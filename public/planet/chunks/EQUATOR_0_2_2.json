@@ -1,0 +1,55 @@
+{
+  "sectorId": "EQUATOR_0_2_2",
+  "words": [
+    {
+      "id": "EQUATOR_0_2_2_w1",
+      "answer": "МИР",
+      "clue": "Согласие, покой или наша вселенная и планета.",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "category": "general"
+    },
+    {
+      "id": "EQUATOR_0_2_2_w2",
+      "answer": "ГОРОД",
+      "clue": "Крупный населенный пункт с жителями.",
+      "startX": 1,
+      "startY": -2,
+      "direction": "V",
+      "category": "geography"
+    },
+    {
+      "id": "EQUATOR_0_2_2_w3",
+      "answer": "ОКНО",
+      "clue": "Проем в стене здания для света и воздуха.",
+      "startX": -1,
+      "startY": 2,
+      "direction": "H",
+      "category": "general"
+    },
+    {
+      "id": "EQUATOR_0_2_2_w4",
+      "answer": "РЕКА",
+      "clue": "Природный водный поток, текущий в русле.",
+      "startX": 2,
+      "startY": 0,
+      "direction": "V",
+      "category": "nature"
+    },
+    {
+      "id": "EQUATOR_0_2_2_w5",
+      "answer": "АРХИВ",
+      "clue": "Собрание старинных документов и рукописей.",
+      "startX": 2,
+      "startY": 3,
+      "direction": "H",
+      "category": "history"
+    }
+  ],
+  "stats": {
+    "wordsCount": 5,
+    "lettersCount": 21,
+    "intersectionsCount": 3
+  }
+}

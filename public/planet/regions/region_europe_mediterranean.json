@@ -1,0 +1,5514 @@
+{
+  "regionId": "region_europe_mediterranean",
+  "regionName": "Средиземноморский Архипелаг",
+  "continentName": "Европа",
+  "difficulty": 1,
+  "wordsCount": 549,
+  "lettersCount": 2413,
+  "intersectionsCount": 563,
+  "boundingBox": {
+    "minX": -62,
+    "maxX": 48,
+    "minY": -26,
+    "maxY": 79
+  },
+  "words": [
+    {
+      "id": "region_europe_mediterranean_w1",
+      "answer": "ВЫСТРЕЛ",
+      "clue": "Взрыв заряда в канале ствола огнестрельного оружия, выбрасывающий пулю, снаряд на определённую дальность (также пуск стрелы, ядра); звук такого взрыва.",
+      "category": "history",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w2",
+      "answer": "РАЗ",
+      "clue": "Обозначение однократного действия (при подсчёте, указании на количество).",
+      "category": "general",
+      "startX": 4,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w3",
+      "answer": "ВИД",
+      "clue": "Внешность, видимый облик; состояние.",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w4",
+      "answer": "ХОД",
+      "clue": "Движение в каком-нибудь направлении.",
+      "category": "tech",
+      "startX": -2,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w5",
+      "answer": "ВЫХОД",
+      "clue": "Проем или дверь для выхода наружу из помещения",
+      "category": "general",
+      "startX": -2,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w6",
+      "answer": "ПОЛ",
+      "clue": "В доме, помещении: нижнее покрытие, настил.",
+      "category": "general",
+      "startX": 6,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w7",
+      "answer": "ЗУБ",
+      "clue": "Костное образование во рту для механического измельчения и пережевывания пищи",
+      "category": "nature",
+      "startX": 4,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w8",
+      "answer": "ДУХ",
+      "clue": "Сознание, мышление, психические способности; начало, определяющее поведение, действия.",
+      "category": "general",
+      "startX": -2,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w9",
+      "answer": "ЩИТ",
+      "clue": "Древнее защитное вооружение воина, прикрывающее тело от ударов меча и стрел",
+      "category": "history",
+      "startX": 3,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w10",
+      "answer": "ПЕРУН",
+      "clue": "Главный громовержец и повелитель молний в славянской языческой мифологии",
+      "category": "history",
+      "startX": 6,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w11",
+      "answer": "ЛУЧ",
+      "clue": "Узкий поток светового, лазерного или рентгеновского излучения",
+      "category": "science",
+      "startX": 9,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w12",
+      "answer": "СКЛАД",
+      "clue": "Специальное помещение для хранения чего-нибудь.",
+      "category": "history",
+      "startX": 2,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w13",
+      "answer": "ГАЗ",
+      "clue": "Вещество в таком состоянии, при котором его частицы движутся свободно и распространяются по всему доступному пространству, равномерно заполняя его.",
+      "category": "general",
+      "startX": 1,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w14",
+      "answer": "ХОР",
+      "clue": "Коллектив вокалистов, слаженно поющих многоголосное произведение",
+      "category": "cinema",
+      "startX": 0,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w15",
+      "answer": "БЫК",
+      "clue": "Крупное рогатое домашнее или дикое копытное животное",
+      "category": "nature",
+      "startX": 6,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w16",
+      "answer": "ПРЕДОК",
+      "clue": "Древний предшественник по роду, а также соотечественник из прежних поколений.",
+      "category": "history",
+      "startX": -1,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w17",
+      "answer": "ДУБ",
+      "clue": "Могучее лесное дерево-долгожитель с ценной твердой древесиной и желудями",
+      "category": "nature",
+      "startX": 2,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w18",
+      "answer": "БАРОН",
+      "clue": "Дворянский титул ниже графского, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 2,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w19",
+      "answer": "ЭХО",
+      "clue": "Возвращение отраженной звуковой волны от препятствия обратно к источнику",
+      "category": "nature",
+      "startX": -4,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w20",
+      "answer": "ТОК",
+      "clue": "Поток, движущаяся масса жидкости, воздуха.",
+      "category": "history",
+      "startX": 5,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w21",
+      "answer": "РАК",
+      "clue": "Покрытое панцирем пресноводное или морское членистоногое с клешнями и брюшком.",
+      "category": "history",
+      "startX": 4,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w22",
+      "answer": "ПУЛЕМЕТ",
+      "clue": "Скорострельное автоматическое оружие для стрельбы пулями.",
+      "category": "history",
+      "startX": -1,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w23",
+      "answer": "СТИХ",
+      "clue": "Ритмическая строка или короткое поэтическое произведение",
+      "category": "cinema",
+      "startX": -2,
+      "startY": 12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w24",
+      "answer": "БИНОКЛЬ",
+      "clue": "Оптический прибор из двух зрительных трубок для наблюдения двумя глазами",
+      "category": "science",
+      "startX": -6,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w25",
+      "answer": "ОЛИГАРХ",
+      "clue": "Правитель олигархии.",
+      "category": "history",
+      "startX": -5,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w26",
+      "answer": "ПАЛУБА",
+      "clue": "Горизонтальное перекрытие в корпусе судна, самолёта, а также часть такого перекрытия, прилегающая к наружной стенке судна.",
+      "category": "history",
+      "startX": -10,
+      "startY": 10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w27",
+      "answer": "ТЮРЬМА",
+      "clue": "Место содержания лиц, лишённых свободы (арестантов, заключённых), место заключения.",
+      "category": "general",
+      "startX": -9,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w28",
+      "answer": "СТРУЯ",
+      "clue": "Узкий поток жидкости, света, газа.",
+      "category": "history",
+      "startX": -2,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w29",
+      "answer": "СМЕХ",
+      "clue": "Короткие характерные голосовые звуки, выражающие веселье, радость, удовольствие, а также насмешку, злорадство и другие чувства.",
+      "category": "general",
+      "startX": -2,
+      "startY": 10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w30",
+      "answer": "СУЕТА",
+      "clue": "Всё тщетное, пустое, не имеющее истинной ценности, прах (и).",
+      "category": "history",
+      "startX": -7,
+      "startY": 9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w31",
+      "answer": "БОБ",
+      "clue": "Семя или стручок бобового растения",
+      "category": "nature",
+      "startX": -6,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w32",
+      "answer": "САЛЮТ",
+      "clue": "Торжественная ночная стрельба разноцветными праздничными огнями в небе",
+      "category": "general",
+      "startX": -12,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w33",
+      "answer": "СЛУГА",
+      "clue": "Работник в частном доме, в каком-нибудь заведении для выполнения различных услуг.",
+      "category": "history",
+      "startX": -12,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w34",
+      "answer": "ЯТЬ",
+      "clue": "Старинная буква кириллического алфавита, упраздненная реформой 1918 года.",
+      "category": "history",
+      "startX": -2,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w35",
+      "answer": "ВАКУУМ",
+      "clue": "Состояние глубокой разреженности газа, практически пустое пространство",
+      "category": "science",
+      "startX": -16,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w36",
+      "answer": "ВЕЛИКАН",
+      "clue": "Существо огромного, исполинского роста и силы в сказках",
+      "category": "general",
+      "startX": -16,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w37",
+      "answer": "ГРАВЮРА",
+      "clue": "Оттиск графического рисунка с печатной формы из дерева или металла",
+      "category": "cinema",
+      "startX": -11,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w38",
+      "answer": "КЕДР",
+      "clue": "Могучее хвойное дерево сибирской тайги, дающее съедобные орешки",
+      "category": "nature",
+      "startX": -14,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w39",
+      "answer": "МАГНИТ",
+      "clue": "Тело, обладающее способностью притягивать железные и стальные предметы",
+      "category": "science",
+      "startX": -17,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w40",
+      "answer": "ПОРУЧИК",
+      "clue": "В царской армии: офицерский чин рангом выше подпоручика и ниже штабс-капитана, а также лицо, имеющее этот чин.",
+      "category": "history",
+      "startX": -10,
+      "startY": 10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w41",
+      "answer": "ПЕЛЕНА",
+      "clue": "Сплошной сглаживающий покров тумана или снега",
+      "category": "nature",
+      "startX": -15,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w42",
+      "answer": "МАТ",
+      "clue": "В шахматах: такое положение короля, при котором ему нет защиты; поражение в игре.",
+      "category": "history",
+      "startX": -8,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w43",
+      "answer": "КУБ",
+      "clue": "Правильный многогранник с шестью равными квадратными гранями",
+      "category": "science",
+      "startX": -10,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w44",
+      "answer": "РУБКА",
+      "clue": "Надстройка на палубе судна разного назначения, в том числе для управления, а также помещение сходного назначения в дирижабле, на радиостанции.",
+      "category": "history",
+      "startX": -2,
+      "startY": 14,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w45",
+      "answer": "ПРИНТЕР",
+      "clue": "Внешнее устройство компьютера для распечатки цифрового текста на бумагу",
+      "category": "tech",
+      "startX": -20,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w46",
+      "answer": "ИВА",
+      "clue": "Лиственное дерево или кустарник, растущий по влажным берегам рек и озер",
+      "category": "nature",
+      "startX": -18,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w47",
+      "answer": "ЛЮК",
+      "clue": "Закрывающееся отверстие, на палубе корабля, в полу сцены, в борту судна, самолёта, в танке.",
+      "category": "history",
+      "startX": -12,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w48",
+      "answer": "ПИРАТ",
+      "clue": "Морской разбойник, а также вообще разбойник, грабитель.",
+      "category": "history",
+      "startX": -20,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w49",
+      "answer": "АБАЖУР",
+      "clue": "Колпак для лампы, светильника, защищающий глаза от яркого света",
+      "category": "general",
+      "startX": -19,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w50",
+      "answer": "САНКИ",
+      "clue": "Зимняя детская повозка на узких полозьях для катания с ледяных горок",
+      "category": "general",
+      "startX": -24,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w51",
+      "answer": "РИС",
+      "clue": "Важнейшая зерновая культура Азии, выращиваемая на залитых водой чеках",
+      "category": "nature",
+      "startX": -5,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w52",
+      "answer": "ЛЕДНИК",
+      "clue": "Огромная естественная масса движущегося льда на склонах гор",
+      "category": "geography",
+      "startX": -22,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w53",
+      "answer": "НЕГР",
+      "clue": "Человек, тяжело и бесправно работающий на другого, других.",
+      "category": "history",
+      "startX": -13,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w54",
+      "answer": "ИЗДАНИЕ",
+      "clue": "Изданное произведение печати.",
+      "category": "general",
+      "startX": -14,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w55",
+      "answer": "СЕВ",
+      "clue": "Весенняя посадка семян хлебных злаков в распаханную пашню",
+      "category": "nature",
+      "startX": -24,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w56",
+      "answer": "ТЕМНОТА",
+      "clue": "Отсутствие света, освещения; тьма, мрак.",
+      "category": "general",
+      "startX": -1,
+      "startY": 16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w57",
+      "answer": "ТИТУЛ",
+      "clue": "В феодальном и буржуазном обществе: почётное звание, наследственное или пожалованное.",
+      "category": "history",
+      "startX": -6,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w58",
+      "answer": "АБРИКОС",
+      "clue": "Южное плодовое дерево со сладкими сочными желто-оранжевыми плодами",
+      "category": "nature",
+      "startX": -1,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w59",
+      "answer": "ЗИМОВКА",
+      "clue": "Проведение зимнего холодного периода в специально оборудованном жилище",
+      "category": "general",
+      "startX": 2,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w60",
+      "answer": "ПОКЛОН",
+      "clue": "Наклонение головы или верхней части туловища в знак приветствия, благодарности, покорности.",
+      "category": "history",
+      "startX": 4,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w61",
+      "answer": "БУК",
+      "clue": "Широколиственное лесное дерево с гладкой пепельно-серой корой",
+      "category": "nature",
+      "startX": 0,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w62",
+      "answer": "ГАРМОНЬ",
+      "clue": "Язычковый клавишно-пневматический музыкальный инструмент с мехами",
+      "category": "cinema",
+      "startX": -4,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w63",
+      "answer": "ГЛАГОЛ",
+      "clue": "В грамматике: часть речи, обозначающая действие или состояние, выражающая это значение в формах времени, лица, числа (в), рода (в) и образующая формы причастия и деепричастия.",
+      "category": "history",
+      "startX": -4,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w64",
+      "answer": "КАЮТА",
+      "clue": "Отдельное помещение на судне (пассажирское, для членов экипажажилое).",
+      "category": "history",
+      "startX": -20,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w65",
+      "answer": "ФОН",
+      "clue": "Основной цвет, тон, на котором пишется картина, рисуется, изображается что-нибудь.",
+      "category": "general",
+      "startX": -2,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w66",
+      "answer": "ЛЕОПАРД",
+      "clue": "Крупная пятнистая кошка, искусный древолаз тропических лесов",
+      "category": "nature",
+      "startX": 4,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w67",
+      "answer": "БУНТ",
+      "clue": "Стихийно возникшее восстание, мятеж.",
+      "category": "history",
+      "startX": -8,
+      "startY": 16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w68",
+      "answer": "ЕРШ",
+      "clue": "Небольшая пресноводная колючая рыба с вкусным наваристым мясом для ухи",
+      "category": "nature",
+      "startX": -8,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w69",
+      "answer": "БИЗОН",
+      "clue": "Могучее дикое копытное животное Северной Америки с горбом и бородой",
+      "category": "nature",
+      "startX": -12,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w70",
+      "answer": "БИАТЛОН",
+      "clue": "Зимний олимпийский вид спорта, сочетающий лыжные гонки и стрельбу",
+      "category": "general",
+      "startX": -11,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w71",
+      "answer": "ДОМКРАТ",
+      "clue": "Переносной рычажный или гидравлический механизм для подъема тяжелых грузов и машин",
+      "category": "tech",
+      "startX": -12,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w72",
+      "answer": "БРА",
+      "clue": "Настенный электрический светильник",
+      "category": "general",
+      "startX": -8,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w73",
+      "answer": "ХРОНИКА",
+      "clue": "Вид средневековой повествовательной литературы запись исторических событий в хронологическом порядке.",
+      "category": "history",
+      "startX": 9,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w74",
+      "answer": "ОБИТЕЛЬ",
+      "clue": "Место, где кто-нибудь живет, жилище.",
+      "category": "history",
+      "startX": 7,
+      "startY": 27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w75",
+      "answer": "РАЗНИЦА",
+      "clue": "Несходство, различие в чём-нибудь.",
+      "category": "general",
+      "startX": -20,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w76",
+      "answer": "МОЛ",
+      "clue": "Длинное каменное защитное гидротехническое сооружение порта от морских волн",
+      "category": "geography",
+      "startX": -3,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w77",
+      "answer": "ШТЫК",
+      "clue": "Колющее оружие, прикрепляемое на конец ствола винтовки, ружья.",
+      "category": "history",
+      "startX": -8,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w78",
+      "answer": "ЛОРД",
+      "clue": "В Англии: высший дворянский наследственный титул или титул высших должностных лиц, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 6,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w79",
+      "answer": "ЗАЛП",
+      "clue": "Одновременный выстрел из нескольких огнестрельных орудий, из ручного оружия.",
+      "category": "history",
+      "startX": 8,
+      "startY": 29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w80",
+      "answer": "СТВОЛ",
+      "clue": "Основная часть дерева или кустарника от корней до вершины, несущая на себе ветви.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w81",
+      "answer": "КОРМА",
+      "clue": "Задняя часть судна, лодки и некоторых других транспортных средств.",
+      "category": "history",
+      "startX": -2,
+      "startY": 27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w82",
+      "answer": "ПОЛВЕКА",
+      "clue": "В и согласуется с прилагательным в форме, со сказуемым-глаголом или кратким страдательным причастием в форме или (при наличии определения глагол-сказуемое или страдательное причастие всегда в форме).",
+      "category": "history",
+      "startX": 11,
+      "startY": 29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w83",
+      "answer": "ПОСТЕЛЬ",
+      "clue": "Место для спанья с постланными на нём спальными принадлежностями; сами такие принадлежности.",
+      "category": "general",
+      "startX": 12,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w84",
+      "answer": "ЖРЕЦ",
+      "clue": "В древних религиях: служитель божества, совершающий жертвоприношения и другие обряды.",
+      "category": "history",
+      "startX": 9,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w85",
+      "answer": "ОБСТРЕЛ",
+      "clue": "Боевая стрельба по цели из нескольких орудий или ручного оружия.",
+      "category": "history",
+      "startX": 11,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w86",
+      "answer": "КУЛАК",
+      "clue": "Кисть руки со сжатыми пальцами.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w87",
+      "answer": "СТАДИЯ",
+      "clue": "Период, ступень в развитии чего-нибудь.",
+      "category": "science",
+      "startX": 12,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w88",
+      "answer": "ПОЛПРЕД",
+      "clue": "Полномочный представитель.",
+      "category": "history",
+      "startX": 12,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w89",
+      "answer": "КОРПУС",
+      "clue": "Туловище человека или животного.",
+      "category": "general",
+      "startX": -1,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w90",
+      "answer": "КИНЖАЛ",
+      "clue": "Обоюдоострое колющее оружие с коротким клинком.",
+      "category": "history",
+      "startX": -11,
+      "startY": 25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w91",
+      "answer": "СЕКТОР",
+      "clue": "В математике: часть круга, ограниченная дугой и двумя радиусами.",
+      "category": "science",
+      "startX": -1,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w92",
+      "answer": "ПОЛОСА",
+      "clue": "Длинный ровный след (на какой-нибудь поверхности, в рисунке, в чертеже), длинная узкая часть какого-нибудь пространства.",
+      "category": "general",
+      "startX": -1,
+      "startY": 29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w93",
+      "answer": "СВЕТИЛО",
+      "clue": "Светящееся небесное тело.",
+      "category": "history",
+      "startX": 16,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w94",
+      "answer": "ШТУРМАН",
+      "clue": "Специалист по проведению по курсу судов, летательных аппаратов.",
+      "category": "history",
+      "startX": -17,
+      "startY": -7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w95",
+      "answer": "СБОР",
+      "clue": "То, что добыто, получено и собрано вместе.",
+      "category": "general",
+      "startX": 16,
+      "startY": 19,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w96",
+      "answer": "ШТАТ",
+      "clue": "Постоянный состав сотрудников учреждения.",
+      "category": "general",
+      "startX": -17,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w97",
+      "answer": "ЖИЛЬЕ",
+      "clue": "Обитаемое место, где живут люди.",
+      "category": "general",
+      "startX": -8,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w98",
+      "answer": "ОСАДОК",
+      "clue": "Твёрдые частицы, находящиеся в жидкости и осаждающиеся на дне или на стенках сосуда после отстаивания.",
+      "category": "history",
+      "startX": 16,
+      "startY": 34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w99",
+      "answer": "ОСАДКИ",
+      "clue": "Атмосферная влага, выпадающая из облаков или осаждающаяся на земной поверхности и на предметах непосредственно из воздуха (в виде дождя, снега, града, росы, инея, измороси и тому подобное).",
+      "category": "history",
+      "startX": 15,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w100",
+      "answer": "МЯТЕЖ",
+      "clue": "Стихийное восстание, вооружённое выступление против власти.",
+      "category": "history",
+      "startX": -13,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w101",
+      "answer": "ШЛЮПКА",
+      "clue": "Гребная, парусная или моторная лодка с прочным широким корпусом.",
+      "category": "history",
+      "startX": -9,
+      "startY": 27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w102",
+      "answer": "ЭПОПЕЯ",
+      "clue": "Большое произведение эпического жанра, повествующее о каких-либо значительных исторических событиях.",
+      "category": "history",
+      "startX": 20,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w103",
+      "answer": "ШПАГА",
+      "clue": "Колющее оружие с прямым длинным клинком.",
+      "category": "history",
+      "startX": -4,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w104",
+      "answer": "КАРЦЕР",
+      "clue": "Помещение для временного одиночного заключения в наказание за что-нибудь (в тюрьмах, в России до революциив учебных заведениях).",
+      "category": "history",
+      "startX": 1,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w105",
+      "answer": "БОЦМАН",
+      "clue": "На судне: лицо младшего начальствующего состава, которому непосредственно подчинена палубная команда.",
+      "category": "history",
+      "startX": -1,
+      "startY": 34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w106",
+      "answer": "РАЦИОН",
+      "clue": "Пищевой паёк или порция пищи, корма на определённый срок.",
+      "category": "history",
+      "startX": 20,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w107",
+      "answer": "КУРГАН",
+      "clue": "Древний могильный холм, а также вообще небольшая возвышенность.",
+      "category": "history",
+      "startX": 12,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w108",
+      "answer": "ПИКА",
+      "clue": "Колющее оружие, род копья.",
+      "category": "history",
+      "startX": -13,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w109",
+      "answer": "ДУРАК",
+      "clue": "Глупый человек, глупец.",
+      "category": "general",
+      "startX": 10,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w110",
+      "answer": "ПРИБОЙ",
+      "clue": "Набегающие на берег морские волны.",
+      "category": "history",
+      "startX": 19,
+      "startY": 25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w111",
+      "answer": "ВИНА",
+      "clue": "Проступок, преступление.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w112",
+      "answer": "ШТУРВАЛ",
+      "clue": "Рулевое колесо на судне, самолёте, комбайне.",
+      "category": "history",
+      "startX": -28,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w113",
+      "answer": "КЛИНОК",
+      "clue": "Режущая и колющая часть холодного оружия.",
+      "category": "history",
+      "startX": 8,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w114",
+      "answer": "ЛАДЬЯ",
+      "clue": "Лодка, парусное судно (и).",
+      "category": "history",
+      "startX": 16,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w115",
+      "answer": "ЭГИДА",
+      "clue": "Название щита Зевса, Афины, реже - Аполлона (в древнегреческой мифологии).",
+      "category": "history",
+      "startX": 20,
+      "startY": 32,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w116",
+      "answer": "ДОБРО",
+      "clue": "Нечто положительное, хорошее, полезное, противоположное злу; добрый поступок.",
+      "category": "general",
+      "startX": 15,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w117",
+      "answer": "ПОДСТУП",
+      "clue": "Обычно Место, путь для подхода, приближения к чему-нибудь.",
+      "category": "history",
+      "startX": -26,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w118",
+      "answer": "ТУЗ",
+      "clue": "Старшая игральная карта с одним очком.",
+      "category": "history",
+      "startX": -18,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w119",
+      "answer": "ПУЧИНА",
+      "clue": "Водоворот, а также провал в болоте.",
+      "category": "history",
+      "startX": -6,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w120",
+      "answer": "РЕВАНШ",
+      "clue": "Отплата за поражение (в войне, в игре).",
+      "category": "history",
+      "startX": 1,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w121",
+      "answer": "ЯСЛИ",
+      "clue": "Кормушка для скота в виде ящика, наклонно прикрепленного к стене или сужающегося книзу.",
+      "category": "history",
+      "startX": 13,
+      "startY": 32,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w122",
+      "answer": "БРАК",
+      "clue": "Семейные супружеские отношения между мужчиной и женщиной.",
+      "category": "general",
+      "startX": 15,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w123",
+      "answer": "ЗАПИСКА",
+      "clue": "Листок бумаги с записью, коротенькое письмо.",
+      "category": "general",
+      "startX": -28,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w124",
+      "answer": "ОСАДА",
+      "clue": "Окружение войсками укреплённого места с целью его захвата.",
+      "category": "history",
+      "startX": -24,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w125",
+      "answer": "УСТРИЦА",
+      "clue": "Съедобный двустворчатый морской моллюск, обитающий в тропических морях.",
+      "category": "history",
+      "startX": -15,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w126",
+      "answer": "КУБРИК",
+      "clue": "Жилое помещение для судовой команды на корабле.",
+      "category": "history",
+      "startX": -16,
+      "startY": -13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w127",
+      "answer": "РИФ",
+      "clue": "Ряд подводных или выступающих из воды скалистых возвышений морского дна.",
+      "category": "history",
+      "startX": -13,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w128",
+      "answer": "СНАСТЬ",
+      "clue": "Совокупность рыболовных принадлежностей или судовых тросов.",
+      "category": "history",
+      "startX": 16,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w129",
+      "answer": "УБЛЮДОК",
+      "clue": "Непородистое животное, помесь.",
+      "category": "history",
+      "startX": -1,
+      "startY": 33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w130",
+      "answer": "ШЕЛЬФ",
+      "clue": "Прибрежная мелководная зона океана (с глубинами до 200 м).",
+      "category": "history",
+      "startX": -28,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w131",
+      "answer": "КОТИК",
+      "clue": "Морское ластоногое млекопитающее ушастых тюленей с ценным мехом, а также мех его.",
+      "category": "history",
+      "startX": 20,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w132",
+      "answer": "ЛАГУНА",
+      "clue": "Морской залив, отделённый от моря песчаной косой.",
+      "category": "history",
+      "startX": 16,
+      "startY": 37,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w133",
+      "answer": "КРЕДИТ",
+      "clue": "В приходно-расходных книгах: счёт расходов и долгов данного учреждения.",
+      "category": "general",
+      "startX": -1,
+      "startY": 39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w134",
+      "answer": "НАКАЗ",
+      "clue": "Наставление, поучение, распоряжение (и).",
+      "category": "history",
+      "startX": 20,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w135",
+      "answer": "ТОП",
+      "clue": "Открытая короткая небольшого объема маечка как предмет летнего женского туалета.",
+      "category": "history",
+      "startX": -8,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w136",
+      "answer": "ЛАДАН",
+      "clue": "Ароматическая смола, для курения при богослужении.",
+      "category": "history",
+      "startX": -10,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w137",
+      "answer": "ТЕНТ",
+      "clue": "Плотный матерчатый навес (на палубе, пляже, веранде) для защиты от солнца, дождя.",
+      "category": "history",
+      "startX": 6,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w138",
+      "answer": "ПОБОИЩЕ",
+      "clue": "Битва с большим количеством жертв.",
+      "category": "history",
+      "startX": -2,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w139",
+      "answer": "САГА",
+      "clue": "Древнескандинавское и древнеирландское народное эпическое сказание о богах и героях.",
+      "category": "history",
+      "startX": 14,
+      "startY": 39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w140",
+      "answer": "СХОД",
+      "clue": "Место, по которому сходят, спуск.",
+      "category": "history",
+      "startX": 3,
+      "startY": 29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w141",
+      "answer": "ФРЕГАТ",
+      "clue": "Военный парусный трёхмачтовый корабль.",
+      "category": "history",
+      "startX": -13,
+      "startY": -11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w142",
+      "answer": "УКАЗ",
+      "clue": "Постановление верховного органа власти, имеющее силу закона.",
+      "category": "science",
+      "startX": 19,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w143",
+      "answer": "КОЛЬТ",
+      "clue": "Револьвер (а также пулемёт или другое стрелковое оружие) особой системы.",
+      "category": "history",
+      "startX": 23,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w144",
+      "answer": "МОРЖ",
+      "clue": "Крупное ластоногое морское северное млекопитающее с длинными клыками и усатой мордой.",
+      "category": "history",
+      "startX": -17,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w145",
+      "answer": "ОПАЛА",
+      "clue": "В старину: немилость царя, князя к кому-нибудь, а также наказание впавшему в немилость.",
+      "category": "history",
+      "startX": -10,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w146",
+      "answer": "ЗНАТЬ",
+      "clue": "Высший привилегированный слой общества, родовая аристократия.",
+      "category": "history",
+      "startX": -32,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w147",
+      "answer": "ВЫСЛУГА",
+      "clue": "За выслугой лет (и) вследствие истечения определённого срока службы.",
+      "category": "history",
+      "startX": 10,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w148",
+      "answer": "ФЕРЗЬ",
+      "clue": "В шахматах: самая сильная фигура, передвигаемая во всех направлениях по прямой и по диагонали, королева.",
+      "category": "history",
+      "startX": -32,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w149",
+      "answer": "БРЕМЯ",
+      "clue": "Тяжёлая ноша.",
+      "category": "history",
+      "startX": -34,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w150",
+      "answer": "ГЕНЕЗИС",
+      "clue": "Происхождение, история зарождения.",
+      "category": "history",
+      "startX": 10,
+      "startY": 45,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w151",
+      "answer": "КОРАЛЛ",
+      "clue": "Морской полип, живущий обычно большими колониями на возвышениях морского дна.",
+      "category": "history",
+      "startX": -21,
+      "startY": 10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w152",
+      "answer": "ОСЕЧКА",
+      "clue": "При стрельбе: отсутствие выстрела вследствие неисправности оружия, патрона.",
+      "category": "history",
+      "startX": 16,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w153",
+      "answer": "ПЛЕЯДА",
+      "clue": "Группа выдающихся деятелей одной эпохи, одного направления.",
+      "category": "history",
+      "startX": 9,
+      "startY": 43,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w154",
+      "answer": "ТОЛИКА",
+      "clue": "Некоторое - малое - количество чего-либо.",
+      "category": "history",
+      "startX": 11,
+      "startY": 49,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w155",
+      "answer": "КИЛЬ",
+      "clue": "Продольный брус, проходящий по всей длине судна в середине его днища.",
+      "category": "history",
+      "startX": 13,
+      "startY": 47,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w156",
+      "answer": "КАРБАС",
+      "clue": "На Севере: небольшое парусное судно для рыбного промысла, перевозки грузов.",
+      "category": "history",
+      "startX": 20,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w157",
+      "answer": "ПАТ",
+      "clue": "В шахматах: положение, при котором один из игроков не может сделать хода, не подставив под удар своего короля.",
+      "category": "history",
+      "startX": 11,
+      "startY": 47,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w158",
+      "answer": "БОТ",
+      "clue": "Небольшое парусное, гребное или моторное судно.",
+      "category": "history",
+      "startX": -34,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w159",
+      "answer": "ОКАЗИЯ",
+      "clue": "Удобный случай для посылки, отправки чего-нибудь с кем-нибудь.",
+      "category": "history",
+      "startX": -28,
+      "startY": -6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w160",
+      "answer": "СЕЛО",
+      "clue": "Большое крестьянское селение (в настоящее время административный центр сельского района).",
+      "category": "general",
+      "startX": -4,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w161",
+      "answer": "ТРАУЛЕР",
+      "clue": "Морское судно, оборудованное рыболовными тралами.",
+      "category": "history",
+      "startX": -8,
+      "startY": -11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w162",
+      "answer": "ШТИЛЬ",
+      "clue": "Полное безветрие на море.",
+      "category": "history",
+      "startX": 4,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w163",
+      "answer": "ВИКИНГ",
+      "clue": "Древнескандинавский воин, участник морских завоевательных походов.",
+      "category": "history",
+      "startX": -16,
+      "startY": -9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w164",
+      "answer": "ЕДА",
+      "clue": "То, что служит для питания.",
+      "category": "general",
+      "startX": -8,
+      "startY": -6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w165",
+      "answer": "СУМА",
+      "clue": "Мешок из ткани, кожи для ношения, перевозки чего-нибудь (заставить нищенствовать; также: довести до разорения).",
+      "category": "history",
+      "startX": -4,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w166",
+      "answer": "ПОСЫЛ",
+      "clue": "Действие или процесс: отправлять, направлять кого-либо куда-либо с какой-либо целью.",
+      "category": "history",
+      "startX": -29,
+      "startY": -6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w167",
+      "answer": "РОЖОН",
+      "clue": "Острый кол, укрепленный в наклонном положении.",
+      "category": "history",
+      "startX": -1,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w168",
+      "answer": "ФЕОДАЛ",
+      "clue": "При феодализме: землевладелец, представитель господствующего класса.",
+      "category": "history",
+      "startX": -6,
+      "startY": 35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w169",
+      "answer": "ВЗМОРЬЕ",
+      "clue": "Морское побережье, а также море у берега.",
+      "category": "history",
+      "startX": -5,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w170",
+      "answer": "ГРИВНА",
+      "clue": "Денежная и весовая единица в Древней Руси серебряный слиток весом около полуфунта.",
+      "category": "history",
+      "startX": -33,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w171",
+      "answer": "ЗЛО",
+      "clue": "Нечто дурное, вредное, противоположное добру; злой поступок.",
+      "category": "general",
+      "startX": 22,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w172",
+      "answer": "РЕГАЛИЯ",
+      "clue": "Предмет, являющийся символом монархической власти, корона, скипетр.",
+      "category": "history",
+      "startX": -8,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w173",
+      "answer": "ЦАРИЗМ",
+      "clue": "Царский режим, форма правления, при которой верховная власть принадлежит царю, монархия.",
+      "category": "history",
+      "startX": -5,
+      "startY": 41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w174",
+      "answer": "ДЕНЩИК",
+      "clue": "До революции: солдат, состоящий при офицере для личных услуг.",
+      "category": "history",
+      "startX": -8,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w175",
+      "answer": "КНЯГИНЯ",
+      "clue": "Жена князя.",
+      "category": "history",
+      "startX": -21,
+      "startY": 10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w176",
+      "answer": "АННАЛЫ",
+      "clue": "Запись каких-либо событий в хронологической последовательности (у древних народов - римлян, египтян и тому подобное и в Западной Европе в средние века); летопись.",
+      "category": "history",
+      "startX": 24,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w177",
+      "answer": "БАКЕН",
+      "clue": "Укреплённый на якоре плавучий знак пирамидальной, конической или иной формы для обозначения фарватера и мелей.",
+      "category": "history",
+      "startX": -22,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w178",
+      "answer": "КАСТЕТ",
+      "clue": "Холодное оружие в виде стальной пластинки или спаянных колец, надеваемых на пальцы и зажимаемых в кулак.",
+      "category": "history",
+      "startX": -20,
+      "startY": -11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w179",
+      "answer": "РУБЕЖ",
+      "clue": "Участок или полоса местности, удобные или оборудованные для ведения боевых действий.",
+      "category": "general",
+      "startX": -9,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w180",
+      "answer": "ШХУНА",
+      "clue": "Морское судно с косыми парусами.",
+      "category": "history",
+      "startX": 18,
+      "startY": 15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w181",
+      "answer": "ЭМИР",
+      "clue": "Титул владетельного князя в некоторых мусульманских странах.",
+      "category": "history",
+      "startX": -11,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w182",
+      "answer": "ВИЗИРЬ",
+      "clue": "Во многих странах Ближнего и Среднего Востока: титул министра, высшего сановника, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": -5,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w183",
+      "answer": "НИРВАНА",
+      "clue": "В буддизме и некоторых других религиях: блаженное состояние отрешённости от жизни, освобождения от жизненных забот и стремлений.",
+      "category": "history",
+      "startX": -2,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w184",
+      "answer": "ФЛЕР",
+      "clue": "Прозрачная, шёлковая ткань.",
+      "category": "history",
+      "startX": -6,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w185",
+      "answer": "ФЛЮГЕР",
+      "clue": "Прибор для измерения направления и скорости ветра с вращающейся на вертикальном стержне пластинкой или с флажком; устройство для определения направления ветра.",
+      "category": "history",
+      "startX": -24,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w186",
+      "answer": "АНАБИОЗ",
+      "clue": "Резкое снижение жизнедеятельности организма с последующим восстановлением её при благоприятных условиях.",
+      "category": "history",
+      "startX": -30,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w187",
+      "answer": "АРМАДА",
+      "clue": "Большое соединение кораблей, самолётов, танков.",
+      "category": "history",
+      "startX": -32,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w188",
+      "answer": "КОНТАКТ",
+      "clue": "Соприкосновение, соединение.",
+      "category": "general",
+      "startX": -6,
+      "startY": 44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w189",
+      "answer": "МИДИЯ",
+      "clue": "Съедобный двустворчатый морской моллюск.",
+      "category": "history",
+      "startX": -3,
+      "startY": -11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w190",
+      "answer": "РЕЛИКТ",
+      "clue": "Животный или растительный организм, сохранившийся как пережиток древних эпох.",
+      "category": "history",
+      "startX": -39,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w191",
+      "answer": "СЕКИРА",
+      "clue": "Старинное оружие в виде топора на длинной рукояти.",
+      "category": "history",
+      "startX": -36,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w192",
+      "answer": "АРБАЛЕТ",
+      "clue": "Старинное ручное метательное оружие в форме лука.",
+      "category": "history",
+      "startX": -35,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w193",
+      "answer": "АРХАИКА",
+      "clue": "О чём-нибудь старинном, древнем.",
+      "category": "history",
+      "startX": -34,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w194",
+      "answer": "ВАНДАЛ",
+      "clue": "Разрушитель культуры, варвар.",
+      "category": "history",
+      "startX": 6,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w195",
+      "answer": "ВОСТОРГ",
+      "clue": "Подъём радостных чувств, восхищение.",
+      "category": "general",
+      "startX": -39,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w196",
+      "answer": "КУПЧИХА",
+      "clue": "Женщина из купеческого сословия.",
+      "category": "history",
+      "startX": 13,
+      "startY": 47,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w197",
+      "answer": "ЛАЗУРЬ",
+      "clue": "Светло-синий цвет, синева (и).",
+      "category": "history",
+      "startX": 2,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w198",
+      "answer": "ОТТЯЖКА",
+      "clue": "Движение, которым рубящее оружие или плеть, кнут при ударе оттягивается немного назад.",
+      "category": "history",
+      "startX": 16,
+      "startY": 44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w199",
+      "answer": "ПРЕМИЯ",
+      "clue": "Официальное денежное или иное материальное поощрение в награду за что-нибудь.",
+      "category": "general",
+      "startX": -19,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w200",
+      "answer": "ИЗВОЗ",
+      "clue": "До революции: крестьянский отхожий промысел перевозка грузов на лошадях.",
+      "category": "history",
+      "startX": -31,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w201",
+      "answer": "МЫТАРЬ",
+      "clue": "В библейских сказаниях: сборщик податей в Иудее.",
+      "category": "history",
+      "startX": 0,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w202",
+      "answer": "ПЕНАТЫ",
+      "clue": "Домашний очаг, родной дом.",
+      "category": "history",
+      "startX": 18,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w203",
+      "answer": "СЕЧА",
+      "clue": "Кровавая битва, сражение (теперь обычно в торжественно-риторическом употреблении).",
+      "category": "history",
+      "startX": -35,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w204",
+      "answer": "ХЕРУВИМ",
+      "clue": "В христианстве: ангел, относящийся к одному из высших ангельских ликов.",
+      "category": "history",
+      "startX": 18,
+      "startY": 47,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w205",
+      "answer": "ШАНС",
+      "clue": "Вероятная возможность осуществления чего-нибудь.",
+      "category": "general",
+      "startX": 18,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w206",
+      "answer": "ЭСКУЛАП",
+      "clue": "Врач (обычно с оттенком шутливости, иронии или о плохом специалисте).",
+      "category": "history",
+      "startX": -6,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w207",
+      "answer": "АРАП",
+      "clue": "Чернокожий, темнокожий человек, негр.",
+      "category": "history",
+      "startX": -19,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w208",
+      "answer": "ЗАКАЗ",
+      "clue": "Заказанный предмет, предметы.",
+      "category": "general",
+      "startX": -27,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w209",
+      "answer": "КОРТИК",
+      "clue": "Офицерское короткое колющее оружие.",
+      "category": "history",
+      "startX": 21,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w210",
+      "answer": "ЛЕЖБИЩЕ",
+      "clue": "Место на суше, где залегают морские звери.",
+      "category": "history",
+      "startX": -13,
+      "startY": 34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w211",
+      "answer": "МОРЕХОД",
+      "clue": "В старину: мореплаватель, открыватель морских путей.",
+      "category": "history",
+      "startX": 18,
+      "startY": 53,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w212",
+      "answer": "РАЧОК",
+      "clue": "Общее название группы мелких морских ракообразных животных.",
+      "category": "history",
+      "startX": -31,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w213",
+      "answer": "АТОМЩИК",
+      "clue": "Специалист в области атомной физики.",
+      "category": "history",
+      "startX": -1,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w214",
+      "answer": "БУЙ",
+      "clue": "Сигнальный плавучий знак (поплавок) для ограждения фарватера, для обозначения отмели, местоположения якоря, места рыбацкой сети.",
+      "category": "history",
+      "startX": 17,
+      "startY": 50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w215",
+      "answer": "МИГ",
+      "clue": "Мгновение, очень короткий промежуток времени.",
+      "category": "general",
+      "startX": -10,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w216",
+      "answer": "ОСАДКА",
+      "clue": "Постепенное оседание, опускание (сооружения, грунта).",
+      "category": "history",
+      "startX": -4,
+      "startY": 46,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w217",
+      "answer": "РЕЙ",
+      "clue": "Подвижной поперечный брус на мачте, служащий для крепления парусов, для установки антенн и для подъёма сигналов.",
+      "category": "history",
+      "startX": -30,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w218",
+      "answer": "ШВАРТОВ",
+      "clue": "Канат, трос, которым морское судно крепится к причалу.",
+      "category": "history",
+      "startX": -44,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w219",
+      "answer": "ШТУКА",
+      "clue": "Отдельный предмет из числа однородных, считаемых.",
+      "category": "general",
+      "startX": -44,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w220",
+      "answer": "БУЛАВА",
+      "clue": "Короткий жезл с шарообразной тяжёлой головкой, символ власти военачальника, в старину ударное оружие.",
+      "category": "history",
+      "startX": 6,
+      "startY": 48,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w221",
+      "answer": "ДИАДЕМА",
+      "clue": "Женское головное драгоценное украшение.",
+      "category": "history",
+      "startX": -16,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w222",
+      "answer": "КОРМИЛО",
+      "clue": "У кормила правления, власти (стоять, быть) во главе государства, управления.",
+      "category": "history",
+      "startX": -41,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w223",
+      "answer": "ПРИСЕСТ",
+      "clue": "Действие или процесс: согнув колени, опуститься.",
+      "category": "history",
+      "startX": -33,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w224",
+      "answer": "СИНКЛИТ",
+      "clue": "Собрание, заседание избранных или высокопоставленных лиц.",
+      "category": "history",
+      "startX": -50,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w225",
+      "answer": "ЧТЕНИЕ",
+      "clue": "То, что читается, читаемое произведение, сочинение.",
+      "category": "general",
+      "startX": -29,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w226",
+      "answer": "ПОЛИП",
+      "clue": "Морское непередвигающееся животное.",
+      "category": "history",
+      "startX": -23,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w227",
+      "answer": "ПОСЕЛОК",
+      "clue": "Населённый пункт, первоначально небольшой.",
+      "category": "general",
+      "startX": -47,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w228",
+      "answer": "СТАВКА",
+      "clue": "Место расположения высшего военачальника, стратегического руководства во время войны.",
+      "category": "general",
+      "startX": 6,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w229",
+      "answer": "ВЕЛЬБОТ",
+      "clue": "Лёгкая быстроходная шлюпка с острым носом и кормой, обычно с небольшой мачтой.",
+      "category": "history",
+      "startX": 8,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w230",
+      "answer": "ВИКОНТ",
+      "clue": "Во Франции, Англии: дворянский титул, средний между бароном и графом, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 5,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w231",
+      "answer": "ДРАХМА",
+      "clue": "Серебряная монета в Древней Греции, а также денежная единица в современной Греции.",
+      "category": "history",
+      "startX": -16,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w232",
+      "answer": "ОСАННА",
+      "clue": "Восторженное славословие.",
+      "category": "history",
+      "startX": -50,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w233",
+      "answer": "ПАССАТ",
+      "clue": "Устойчивый ветер в тропических широтах океанов.",
+      "category": "history",
+      "startX": 1,
+      "startY": 45,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w234",
+      "answer": "ПЛЯСУН",
+      "clue": "Человек, который умеет и любит плясать; тот, кто пляшет.",
+      "category": "history",
+      "startX": -46,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w235",
+      "answer": "ПЭР",
+      "clue": "Высший дворянский титул в Англии, Франции, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": -6,
+      "startY": 48,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w236",
+      "answer": "САРДИНА",
+      "clue": "Небольшая морская рыбка сельдевых, обычно в консервированном виде.",
+      "category": "history",
+      "startX": -51,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w237",
+      "answer": "ТРЕПАНГ",
+      "clue": "Морское беспозвоночное животное типа иглокожих, в пищу.",
+      "category": "history",
+      "startX": 20,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w238",
+      "answer": "АБОРДАЖ",
+      "clue": "В эпоху гребного и парусного флота: атака корабля противника при непосредственном сближении с ним для рукопашного боя.",
+      "category": "history",
+      "startX": 6,
+      "startY": 51,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w239",
+      "answer": "БАРК",
+      "clue": "Морское парусное судно с косыми парусами на кормовой мачте.",
+      "category": "history",
+      "startX": -10,
+      "startY": 34,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w240",
+      "answer": "БОННА",
+      "clue": "До революции в богатых семьях: воспитательница-иностранка при маленьких детях.",
+      "category": "history",
+      "startX": 23,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w241",
+      "answer": "КНЕХТ",
+      "clue": "Тумба на палубе судна или на пристани для закрепления троса, каната.",
+      "category": "history",
+      "startX": 15,
+      "startY": 49,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w242",
+      "answer": "ПАЛАШ",
+      "clue": "Рубящее и колющее ручное оружие с длинным прямым клинком.",
+      "category": "history",
+      "startX": 23,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w243",
+      "answer": "РАДЖА",
+      "clue": "Княжеский титул в Индии, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 2,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w244",
+      "answer": "ТЕЧЬ",
+      "clue": "Пробоина или щель в корпусе судна, пропускающая забортную воду.",
+      "category": "history",
+      "startX": 6,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w245",
+      "answer": "ЭМПИРЕЙ",
+      "clue": "Наиболее высокая часть неба, наполненная чистым огнем и светом, где - по представлению древних греков - обитают боги или - по представлению христиан - святые.",
+      "category": "history",
+      "startX": -5,
+      "startY": 48,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w246",
+      "answer": "АКТРИСА",
+      "clue": "Женщина по отношению к понятию «актер».",
+      "category": "cinema",
+      "startX": -45,
+      "startY": -6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w247",
+      "answer": "ИДАЛЬГО",
+      "clue": "В средневековой Испании: рыцарь.",
+      "category": "history",
+      "startX": -48,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w248",
+      "answer": "КАШАЛОТ",
+      "clue": "Морское млекопитающее подотряда зубатых китов.",
+      "category": "history",
+      "startX": 27,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w249",
+      "answer": "КЛИПЕР",
+      "clue": "Быстроходное морское парусное (или парусно-паровое) судно.",
+      "category": "history",
+      "startX": 27,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w250",
+      "answer": "МАЕВКА",
+      "clue": "В дореволюционной России: нелегальное собрание революционно настроенных рабочих в день-го Мая.",
+      "category": "history",
+      "startX": -14,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w251",
+      "answer": "МАЙДАН",
+      "clue": "На Украине и в южных областях России: базар, базарная площадь.",
+      "category": "history",
+      "startX": -7,
+      "startY": 54,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w252",
+      "answer": "НЕОЛИТ",
+      "clue": "Позднейший период каменного века.",
+      "category": "history",
+      "startX": -51,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w253",
+      "answer": "ПРАЩА",
+      "clue": "Древнее ручное боевое оружие для метания камней.",
+      "category": "history",
+      "startX": 18,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w254",
+      "answer": "ПРОГНОЗ",
+      "clue": "Основанное на специальном исследовании заключение о предстоящем развитии и исходе чего-нибудь.",
+      "category": "nature",
+      "startX": -46,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w255",
+      "answer": "ТЕЛЬНИК",
+      "clue": "Матросская нижняя трикотажная рубашка в синюю и белую полоску.",
+      "category": "history",
+      "startX": 21,
+      "startY": 47,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w256",
+      "answer": "ТУФ",
+      "clue": "Горная порода вулканического или осадочного происхождения, как строительный материал.",
+      "category": "history",
+      "startX": -46,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w257",
+      "answer": "ХВОСТ",
+      "clue": "Придаток (обычно подвижный) на задней части тела животного или вообще задняя суженная часть тела животного.",
+      "category": "general",
+      "startX": -37,
+      "startY": 14,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w258",
+      "answer": "ЯЛИК",
+      "clue": "Небольшая двухвёсельная или четырёхвёсельная шлюпка.",
+      "category": "history",
+      "startX": -31,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w259",
+      "answer": "ВХОД",
+      "clue": "Место, где входят.",
+      "category": "general",
+      "startX": -11,
+      "startY": 37,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w260",
+      "answer": "ЯЙЦО",
+      "clue": "Женская половая клетка, развивающаяся в новый организм после оплодотворения, яйцеклетка.",
+      "category": "science",
+      "startX": -19,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w261",
+      "answer": "БАРМЫ",
+      "clue": "Часть парадной одежды московских князей и царей в виде широкого оплечья, украшенного различными изображениями и драгоценными камнями.",
+      "category": "history",
+      "startX": -7,
+      "startY": 51,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w262",
+      "answer": "БЕЙ",
+      "clue": "Титул мелких феодальных правителей и должностных лиц в некоторых странах Ближнего и Среднего Востока.",
+      "category": "history",
+      "startX": 1,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w263",
+      "answer": "БЕЧЕВА",
+      "clue": "Прочная толстая верёвка, канат.",
+      "category": "history",
+      "startX": 31,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w264",
+      "answer": "ВЕЖДА",
+      "clue": "Века, вежди покрышка глазного яблока. Верхнее и нижнее веко. У птиц есть еще третье веко, мигалка.",
+      "category": "history",
+      "startX": -14,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w265",
+      "answer": "ВЕКША",
+      "clue": "Самая мелкая денежная единица Древней Руси.",
+      "category": "history",
+      "startX": -36,
+      "startY": 14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w266",
+      "answer": "ВОРВАНЬ",
+      "clue": "Вытопленный жир морских животных и некоторых рыб.",
+      "category": "history",
+      "startX": -2,
+      "startY": 49,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w267",
+      "answer": "ГАГА",
+      "clue": "Полярная морская нырковая утка с ценным пухом.",
+      "category": "history",
+      "startX": -12,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w268",
+      "answer": "ГИЧКА",
+      "clue": "Узкая быстроходная гребная шлюпка с острым носом и низким бортом.",
+      "category": "history",
+      "startX": -40,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w269",
+      "answer": "ГУАНО",
+      "clue": "Разложившийся помёт морских птиц, как удобрение, а также удобрение из отходов рыболовного и зверобойного промыслов.",
+      "category": "history",
+      "startX": -40,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w270",
+      "answer": "ДУБЬЕ",
+      "clue": "Палки, дубинки, в старину как оружие.",
+      "category": "history",
+      "startX": -39,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w271",
+      "answer": "ДЫХАЛО",
+      "clue": "Отверстие для дыхания у кита и сродных с ним морских животных.",
+      "category": "history",
+      "startX": -4,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w272",
+      "answer": "КИМВАЛ",
+      "clue": "Древний ударный музыкальный инструмент в виде двух медных тарелок или чаш.",
+      "category": "history",
+      "startX": -23,
+      "startY": -13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w273",
+      "answer": "ЛАЗАРЬ",
+      "clue": "Наобум лазаря то же, что наобум.",
+      "category": "history",
+      "startX": -7,
+      "startY": 57,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w274",
+      "answer": "ЛЬЯЛО",
+      "clue": "Водосток в нижней части трюма.",
+      "category": "history",
+      "startX": 24,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w275",
+      "answer": "МУССОН",
+      "clue": "Устойчивый сезонный ветер, дующий зимой с суши на море, а летом с моря на сушу.",
+      "category": "history",
+      "startX": -14,
+      "startY": 37,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w276",
+      "answer": "ПАЛАДИН",
+      "clue": "В средневековой Европе: рыцарь, преданный своему государю или даме.",
+      "category": "history",
+      "startX": -41,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w277",
+      "answer": "ПАША",
+      "clue": "В старой Турции и некоторых других мусульманских странах: титул высших сановников и генералов, а также лицо, носящее этот титул.",
+      "category": "history",
+      "startX": -17,
+      "startY": 35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w278",
+      "answer": "ПИРОГА",
+      "clue": "Узкая длинная лодка у индейцев, у народов Океании.",
+      "category": "history",
+      "startX": 1,
+      "startY": 45,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w279",
+      "answer": "ПОВЕСТЬ",
+      "clue": "Литературное повествовательное произведение с сюжетом менее сложным, чем в романе.",
+      "category": "cinema",
+      "startX": -41,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w280",
+      "answer": "ПРОСЫП",
+      "clue": "Без просыпу пить о беспробудном пьянстве.",
+      "category": "history",
+      "startX": -26,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w281",
+      "answer": "ПСАРЬ",
+      "clue": "Слуга на псарне, ухаживающий за собаками и участвующий в охоте.",
+      "category": "history",
+      "startX": -41,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w282",
+      "answer": "РАСШИВА",
+      "clue": "В старое время на Волге, на Каспийском море: большое плоскодонное парусное судно для перевозки грузов.",
+      "category": "history",
+      "startX": -47,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w283",
+      "answer": "РИТОР",
+      "clue": "В Древней Греции и Риме: оратор, а также учитель красноречия.",
+      "category": "history",
+      "startX": -47,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w284",
+      "answer": "РОЯЛИЗМ",
+      "clue": "Приверженность к королевской власти, монархизм.",
+      "category": "history",
+      "startX": 26,
+      "startY": 43,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w285",
+      "answer": "САЛТЫК",
+      "clue": "Вкус, лад, манер, образец (только во фразеологизмах).",
+      "category": "history",
+      "startX": -23,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w286",
+      "answer": "СЕКАЧ",
+      "clue": "Острый нож, инструмент, механизм для рубки, сечки, резания.",
+      "category": "history",
+      "startX": -14,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w287",
+      "answer": "СЕЛИЩЕ",
+      "clue": "Место, на котором в древности было расположено неукреплённое селение.",
+      "category": "history",
+      "startX": 3,
+      "startY": -12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w288",
+      "answer": "СИВУЧ",
+      "clue": "Крупное морское млекопитающее ушастых тюленей.",
+      "category": "history",
+      "startX": 29,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w289",
+      "answer": "СКАЛЬД",
+      "clue": "Древнескандинавский певец.",
+      "category": "history",
+      "startX": -34,
+      "startY": 14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w290",
+      "answer": "СОРГО",
+      "clue": "Крупный южный злак с метельчатым соцветием, в пищу, для корма и для технических нужд.",
+      "category": "history",
+      "startX": 4,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w291",
+      "answer": "ТЕМЛЯК",
+      "clue": "Петля с кистью на конце на эфесе холодного оружия.",
+      "category": "history",
+      "startX": 27,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w292",
+      "answer": "ФЕЛЮГА",
+      "clue": "Небольшое парусное (теперь также и моторное) беспалубное судно на южных морях.",
+      "category": "history",
+      "startX": -46,
+      "startY": 10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w293",
+      "answer": "ШКАНЦЫ",
+      "clue": "Средняя часть верхней палубы военного корабля (от грот-мачты до юта), где совершаются все официальные церемонии (смотры, парады, встречи и тому подобное).",
+      "category": "history",
+      "startX": -44,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w294",
+      "answer": "ЯРЫГА",
+      "clue": "Низший полицейский служитель.",
+      "category": "history",
+      "startX": -54,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w295",
+      "answer": "СТРОЙ",
+      "clue": "Система государственного или общественного устройства.",
+      "category": "general",
+      "startX": -14,
+      "startY": 39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w296",
+      "answer": "ЛАПА",
+      "clue": "Стопа ноги или вся нога у животных, имеющих подвижные конечные члены пальцы, а также о руке (реже о ноге) человека.",
+      "category": "nature",
+      "startX": -48,
+      "startY": -6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w297",
+      "answer": "ПИЩА",
+      "clue": "То, что едят, чем питаются.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w298",
+      "answer": "ТЬМА",
+      "clue": "Полное отсутствие света, глубокий ночной мрак.",
+      "category": "nature",
+      "startX": -36,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w299",
+      "answer": "МАСШТАБ",
+      "clue": "Отношение длины линий на карте, чертеже к действительной длине.",
+      "category": "general",
+      "startX": -14,
+      "startY": -19,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w300",
+      "answer": "НЕБЫТИЕ",
+      "clue": "Отсутствие жизни.",
+      "category": "history",
+      "startX": 23,
+      "startY": 55,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w301",
+      "answer": "ХОЗЯЙКА",
+      "clue": "О женщине, хорошо ведущей домашнее хозяйство.",
+      "category": "general",
+      "startX": -5,
+      "startY": 59,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w302",
+      "answer": "ДОЧКА",
+      "clue": "Ласковое обращение пожилого человека к девочке, молодой женщине.",
+      "category": "general",
+      "startX": -34,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w303",
+      "answer": "ЗВЕРЬ",
+      "clue": "Дикое животное.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 43,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w304",
+      "answer": "ПЕНСИЯ",
+      "clue": "Денежное обеспечение за выслугу лет, по инвалидности, нетрудоспособности, в случае потери кормильца.",
+      "category": "general",
+      "startX": 21,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w305",
+      "answer": "АВИАЦИЯ",
+      "clue": "Теория и практика передвижения по воздуху на летательных аппаратах тяжелее воздуха.",
+      "category": "science",
+      "startX": -3,
+      "startY": 52,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w306",
+      "answer": "БАНЯ",
+      "clue": "Специальное помещение или учреждение, где моются и парятся.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 50,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w307",
+      "answer": "КРИЗИС",
+      "clue": "Резкий, крутой перелом в чём-нибудь (вызванная острыми политическими разногласиями частичная или полная отставка правительства).",
+      "category": "general",
+      "startX": -45,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w308",
+      "answer": "ОСТАТОК",
+      "clue": "Оставшаяся часть чего-нибудь израсходованного, истраченного.",
+      "category": "general",
+      "startX": -16,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w309",
+      "answer": "СМЕСЬ",
+      "clue": "Совокупность чего-нибудь разного, разнородного, собранного вместе.",
+      "category": "science",
+      "startX": 3,
+      "startY": -12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w310",
+      "answer": "ЗАТРАТА",
+      "clue": "Обычно То, что истрачено, израсходовано.",
+      "category": "general",
+      "startX": 2,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w311",
+      "answer": "СТРОКА",
+      "clue": "Ряд слов, букв или иных знаков (нотных), написанных в одну линию.",
+      "category": "general",
+      "startX": -12,
+      "startY": 52,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w312",
+      "answer": "ЕДИНИЦА",
+      "clue": "В математике: действительное число, от умножения на которое любое число не меняется.",
+      "category": "general",
+      "startX": 14,
+      "startY": 56,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w313",
+      "answer": "КАФЕ",
+      "clue": "Небольшой ресторан с подачей кофе.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 59,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w314",
+      "answer": "МОЛИТВА",
+      "clue": "В религии: установленный канонический текст, произносимый при обращении к Богу, к святым.",
+      "category": "general",
+      "startX": -3,
+      "startY": 50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w315",
+      "answer": "МЫШЦА",
+      "clue": "Орган тела человека и животного, состоящий из ткани, способной сокращаться под влиянием нервных импульсов.",
+      "category": "science",
+      "startX": 26,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w316",
+      "answer": "АРЕСТ",
+      "clue": "Заключение под стражу.",
+      "category": "science",
+      "startX": -26,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w317",
+      "answer": "ПРЕССА",
+      "clue": "Массовая периодическая печать.",
+      "category": "general",
+      "startX": 14,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w318",
+      "answer": "МЭР",
+      "clue": "Глава муниципалитета.",
+      "category": "geography",
+      "startX": 12,
+      "startY": 55,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w319",
+      "answer": "УЧИЛИЩЕ",
+      "clue": "Название некоторых низших и средних специальных, а также некоторых высших учебных заведений.",
+      "category": "nature",
+      "startX": -32,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w320",
+      "answer": "ГОРОДОК",
+      "clue": "Комплекс отдельно расположенных сооружений, зданий, учреждений единого назначения.",
+      "category": "nature",
+      "startX": -42,
+      "startY": 10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w321",
+      "answer": "МИНИМУМ",
+      "clue": "Наименьшее количество чего-либо; наименьшая величина (противоп.: максимум).",
+      "category": "general",
+      "startX": 18,
+      "startY": 55,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w322",
+      "answer": "КОНЬЯК",
+      "clue": "Крепкий алкогольный напиток из выдержанного виноградного спирта.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 51,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w323",
+      "answer": "ЧАДО",
+      "clue": "Дитя, ребёнок.",
+      "category": "history",
+      "startX": 19,
+      "startY": 23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w324",
+      "answer": "ЖАНР",
+      "clue": "Вид художественных произведений, характеризующийся теми или иными сюжетными и стилистическими признаками.",
+      "category": "cinema",
+      "startX": -16,
+      "startY": 42,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w325",
+      "answer": "КОНЬ",
+      "clue": "В шахматах: фигура, изображающая конскую голову на высоко изогнутой шее.",
+      "category": "general",
+      "startX": 27,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w326",
+      "answer": "МОГИЛА",
+      "clue": "Яма для погребения тела умершего, а также насыпь на месте погребения.",
+      "category": "general",
+      "startX": 25,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w327",
+      "answer": "СТЕНКА",
+      "clue": "Боковая сторона какого-нибудь вместилища; оболочка.",
+      "category": "general",
+      "startX": -24,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w328",
+      "answer": "ТРЕВОГА",
+      "clue": "Беспокойство, волнение (обычно в ожидании опасности или чего-нибудь неизвестного).",
+      "category": "general",
+      "startX": -14,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w329",
+      "answer": "ЛОГИКА",
+      "clue": "Наука о законах и формах мышления.",
+      "category": "general",
+      "startX": 2,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w330",
+      "answer": "ЗАДАНИЕ",
+      "clue": "То, что назначено для выполнения, поручение.",
+      "category": "general",
+      "startX": -20,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w331",
+      "answer": "НЕРВ",
+      "clue": "Один из тончайших отростков-волокон, образующий разветвляющуюся систему, которая связывает мозг с другими органами и тканями тела.",
+      "category": "science",
+      "startX": -11,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w332",
+      "answer": "ПЯТНО",
+      "clue": "Место иной окраски на какой-нибудь поверхности, а также место, запачканное чем-нибудь (покрылось красными пятнами от волнения, гнева).",
+      "category": "general",
+      "startX": 12,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w333",
+      "answer": "РАСТВОР",
+      "clue": "Угол, образуемый раздвинутыми концами какого-нибудь инструмента (лезвиями ножниц, ножками циркуля).",
+      "category": "science",
+      "startX": -11,
+      "startY": 49,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w334",
+      "answer": "АНЕКДОТ",
+      "clue": "Очень маленький рассказ с забавным, смешным содержанием и неожиданным острым концом.",
+      "category": "cinema",
+      "startX": -22,
+      "startY": -24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w335",
+      "answer": "НАДПИСЬ",
+      "clue": "Короткий текст на поверхности чего-нибудь.",
+      "category": "general",
+      "startX": -51,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w336",
+      "answer": "ПЛЕНКА",
+      "clue": "Тонкая оболочка или тонкий слой, покрывающий что-нибудь (на застывающей воде).",
+      "category": "nature",
+      "startX": -44,
+      "startY": 9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w337",
+      "answer": "ТКАНЬ",
+      "clue": "Текстильное полотно, изготовляемое переплетением взаимно перпендикулярных нитей на станке.",
+      "category": "general",
+      "startX": 12,
+      "startY": 59,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w338",
+      "answer": "ПАСПОРТ",
+      "clue": "Официальный документ, удостоверяющий личность владельца.",
+      "category": "general",
+      "startX": -53,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w339",
+      "answer": "ПАУЗА",
+      "clue": "В музыке: краткий перерыв в звучании.",
+      "category": "general",
+      "startX": -53,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w340",
+      "answer": "ДАТА",
+      "clue": "Календарное время какого-нибудь события.",
+      "category": "general",
+      "startX": 10,
+      "startY": 51,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w341",
+      "answer": "МОРДА",
+      "clue": "Передняя часть головы животного.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w342",
+      "answer": "ПЕРО",
+      "clue": "Роговое образование кожи у птиц полый стерженёк с пушистыми отростками по бокам.",
+      "category": "nature",
+      "startX": -50,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w343",
+      "answer": "ВПАДИНА",
+      "clue": "Ямка, углубление.",
+      "category": "history",
+      "startX": -16,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w344",
+      "answer": "ОТРОК",
+      "clue": "Мальчик-подросток.",
+      "category": "history",
+      "startX": 27,
+      "startY": 41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w345",
+      "answer": "ТЕПЛО",
+      "clue": "Нагретое, тёплое состояние чего-нибудь (включено центральное отопление).",
+      "category": "general",
+      "startX": -23,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w346",
+      "answer": "ЦАРЕВИЧ",
+      "clue": "Красивый юноша.",
+      "category": "history",
+      "startX": 26,
+      "startY": 57,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w347",
+      "answer": "АДВОКАТ",
+      "clue": "Юрист, которому поручается оказание юридической помощи гражданам и организациям, в том числе защита чьих-нибудь интересов в суде, защитник.",
+      "category": "general",
+      "startX": -18,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w348",
+      "answer": "ОБОРОТ",
+      "clue": "Употребление, использование.",
+      "category": "general",
+      "startX": -21,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w349",
+      "answer": "НАЦИЯ",
+      "clue": "Исторически сложившаяся устойчивая общность людей, образующаяся в процессе формирования общности их территории, экономических связей, литературного языка, особенностей культуры и духовного облика.",
+      "category": "general",
+      "startX": -8,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w350",
+      "answer": "ОМАР",
+      "clue": "Крупный морской рак.",
+      "category": "history",
+      "startX": -26,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w351",
+      "answer": "СТЫЧКА",
+      "clue": "Небольшой бой.",
+      "category": "history",
+      "startX": -5,
+      "startY": -15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w352",
+      "answer": "ЛЮКС",
+      "clue": "Единица освещённости.",
+      "category": "history",
+      "startX": -36,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w353",
+      "answer": "ОТЧЕТ",
+      "clue": "Сообщение, доклад о своих действиях, работе.",
+      "category": "general",
+      "startX": -42,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w354",
+      "answer": "ПАЛЬТО",
+      "clue": "Верхняя одежда, обычно ниже колен.",
+      "category": "general",
+      "startX": 30,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w355",
+      "answer": "ОБМЕН",
+      "clue": "В экономике: процесс движения продуктов труда как форма распределения производимых обществом ценностей.",
+      "category": "general",
+      "startX": 30,
+      "startY": 41,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w356",
+      "answer": "ПРИБЫЛЬ",
+      "clue": "Сумма, на которую доход, выручка превышает затраты на экономическую деятельность, на производство товара.",
+      "category": "general",
+      "startX": -17,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w357",
+      "answer": "ЭПИЗОД",
+      "clue": "Происшествие, случай.",
+      "category": "cinema",
+      "startX": 28,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w358",
+      "answer": "ШКАФ",
+      "clue": "Предмет мебели род большого стоячего ящика с дверцами для хранения вещей, одежды.",
+      "category": "tech",
+      "startX": -43,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w359",
+      "answer": "МЕБЕЛЬ",
+      "clue": "Предметы для сидения, лежания, размещения вещей и других потребностей быта.",
+      "category": "general",
+      "startX": 29,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w360",
+      "answer": "ТОПЛИВО",
+      "clue": "Горючее вещество, дающее тепло, являющееся источником получения энергии.",
+      "category": "science",
+      "startX": 12,
+      "startY": 59,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w361",
+      "answer": "ВЕТВЬ",
+      "clue": "Ответвление от чего-нибудь основного, главного, отходящая в сторону часть чего-нибудь.",
+      "category": "nature",
+      "startX": -39,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w362",
+      "answer": "ГОСПОДЬ",
+      "clue": "В христианстве: Бог.",
+      "category": "general",
+      "startX": -21,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w363",
+      "answer": "ДЕВИЦА",
+      "clue": "Нар.-То же, что: девушка (1).",
+      "category": "cinema",
+      "startX": -33,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w364",
+      "answer": "МАРКА",
+      "clue": "Маленький, обычно четырёхугольный бумажный знак оплаты почтовых и некоторых других сборов, с рисунком и обозначением цены.",
+      "category": "general",
+      "startX": 18,
+      "startY": 61,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w365",
+      "answer": "ПАЛКА",
+      "clue": "Срезанный тонкий ствол или срезанная прямая ветка дерева без сучков.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w366",
+      "answer": "ЦАРЕВНА",
+      "clue": "Дочь царя.",
+      "category": "history",
+      "startX": -29,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w367",
+      "answer": "ЛИХВА",
+      "clue": "С лихвой с избытком.",
+      "category": "history",
+      "startX": -48,
+      "startY": -6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w368",
+      "answer": "МАТЧ",
+      "clue": "В спортивных играх: состязание.",
+      "category": "general",
+      "startX": -37,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w369",
+      "answer": "СПРОС",
+      "clue": "Требования к тому, кто должен нести ответственность, отвечать за что-нибудь.",
+      "category": "general",
+      "startX": -40,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w370",
+      "answer": "ТРАССА",
+      "clue": "Направление линии дороги, канала, трубопровода.",
+      "category": "science",
+      "startX": -53,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w371",
+      "answer": "КАБИНА",
+      "clue": "Небольшое помещение специального назначения.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 61,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w372",
+      "answer": "МОТОР",
+      "clue": "Двигатель (внутреннего сгорания или электрический).",
+      "category": "tech",
+      "startX": 29,
+      "startY": 54,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w373",
+      "answer": "РАЗДЕЛ",
+      "clue": "Часть какого-нибудь текста.",
+      "category": "general",
+      "startX": 26,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w374",
+      "answer": "СОРОДИЧ",
+      "clue": "Родственник, родич (и).",
+      "category": "history",
+      "startX": 32,
+      "startY": 51,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w375",
+      "answer": "ТРЮМО",
+      "clue": "Большое стоячее зеркало.",
+      "category": "history",
+      "startX": -5,
+      "startY": -14,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w376",
+      "answer": "МОТИВ",
+      "clue": "Побудительная причина, повод к какому-нибудь действию.",
+      "category": "general",
+      "startX": -33,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w377",
+      "answer": "СИМВОЛ",
+      "clue": "То, что служит условным знаком какого-нибудь понятия, явления, идеи.",
+      "category": "general",
+      "startX": -40,
+      "startY": -9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w378",
+      "answer": "БЛЮДО",
+      "clue": "Большая тарелка, круглая или продолговатая, для подачи кушанья на стол.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 54,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w379",
+      "answer": "КРИТИК",
+      "clue": "Человек, занимающийся критикой; тот, кто критикует кого-что-нибудь.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w380",
+      "answer": "БАРКАС",
+      "clue": "Большая гребная шлюпка.",
+      "category": "history",
+      "startX": -57,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w381",
+      "answer": "ЛИНКОР",
+      "clue": "Линейный корабль.",
+      "category": "history",
+      "startX": 31,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w382",
+      "answer": "НУЖДА",
+      "clue": "Недостаток в необходимом, бедность.",
+      "category": "general",
+      "startX": 30,
+      "startY": 45,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w383",
+      "answer": "СЪЕМКА",
+      "clue": "Производство кинематографического изображения.",
+      "category": "general",
+      "startX": -2,
+      "startY": -17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w384",
+      "answer": "ФРОНДА",
+      "clue": "Во Франции в 17 веке.",
+      "category": "history",
+      "startX": 0,
+      "startY": 61,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w385",
+      "answer": "ПОЛОН",
+      "clue": "Плен, неволя.",
+      "category": "history",
+      "startX": 12,
+      "startY": 61,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w386",
+      "answer": "ОБОЗНИК",
+      "clue": "Обозный возчик.",
+      "category": "history",
+      "startX": 35,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w387",
+      "answer": "ПОЛИТИК",
+      "clue": "Политический деятель, лицо, занимающееся вопросами политики; знаток политики.",
+      "category": "general",
+      "startX": -14,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w388",
+      "answer": "РЫНДА",
+      "clue": "На Руси в 1517 веках.",
+      "category": "history",
+      "startX": 4,
+      "startY": 58,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w389",
+      "answer": "ПУЛЯ",
+      "clue": "Заключённый в патрон небольшой снаряд для стрельбы из ружей, винтовок, пулемётов, револьверов.",
+      "category": "general",
+      "startX": -26,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w390",
+      "answer": "ЖЕСТ",
+      "clue": "Движение рукой или другое телодвижение, что-нибудь выражающее или сопровождающее речь.",
+      "category": "general",
+      "startX": 5,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w391",
+      "answer": "НАПИТОК",
+      "clue": "Продукт, приготовленный для питья.",
+      "category": "nature",
+      "startX": -56,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w392",
+      "answer": "ГОЛИК",
+      "clue": "Веник из сухих прутьев.",
+      "category": "history",
+      "startX": -32,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w393",
+      "answer": "ГРАНД",
+      "clue": "В Испании до 1931 году.",
+      "category": "history",
+      "startX": 20,
+      "startY": 58,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w394",
+      "answer": "ЛАТНИК",
+      "clue": "Воин в латах.",
+      "category": "history",
+      "startX": -32,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w395",
+      "answer": "САЛОН",
+      "clue": "Помещение для выставок, демонстрации товаров, а также магазин, где продаются художественно изготовленные товары, произведения искусства, или ателье, где работа выполняется художественно.",
+      "category": "general",
+      "startX": 29,
+      "startY": 52,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w396",
+      "answer": "ДАР",
+      "clue": "Подарок, приношение, пожертвование.",
+      "category": "general",
+      "startX": 24,
+      "startY": 58,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w397",
+      "answer": "КРИТИКА",
+      "clue": "Обсуждение, разбор чего-нибудь с целью оценить, выявить недостатки.",
+      "category": "general",
+      "startX": 10,
+      "startY": 63,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w398",
+      "answer": "МИФ",
+      "clue": "Древнее народное сказание о легендарных героях, богах, о явлениях природы.",
+      "category": "cinema",
+      "startX": -19,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w399",
+      "answer": "ШАР",
+      "clue": "В математике: часть пространства, ограниченная сферой.",
+      "category": "general",
+      "startX": 18,
+      "startY": 33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w400",
+      "answer": "ТЕТКА",
+      "clue": "Сестра отца или матери, а также жена дяди.",
+      "category": "general",
+      "startX": 5,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w401",
+      "answer": "ЦИКЛ",
+      "clue": "Совокупность явлений, процессов, составляющая кругооборот в течение определённого промежутка времени.",
+      "category": "general",
+      "startX": -57,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w402",
+      "answer": "ГЕН",
+      "clue": "Материальный носитель наследственности, единица наследственного материала, определяющая формирование элементарного признака в живом организме.",
+      "category": "science",
+      "startX": -9,
+      "startY": -15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w403",
+      "answer": "ПЕВЕЦ",
+      "clue": "Человек, который умеет, любит петь, а также вообще тот, кто поёт.",
+      "category": "cinema",
+      "startX": 28,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w404",
+      "answer": "ВКЛАД",
+      "clue": "Вложенные куда-нибудь деньги, ценности.",
+      "category": "general",
+      "startX": 34,
+      "startY": 32,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w405",
+      "answer": "КАРЬЕРА",
+      "clue": "Род занятий, деятельности.",
+      "category": "general",
+      "startX": -54,
+      "startY": 14,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w406",
+      "answer": "МАМОЧКА",
+      "clue": "Употребляется как ласково-фамильярное обращение к мужчине или женщине.",
+      "category": "history",
+      "startX": 10,
+      "startY": 58,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w407",
+      "answer": "БАНДИТ",
+      "clue": "Участник банды, вооружённый грабитель.",
+      "category": "general",
+      "startX": -24,
+      "startY": 23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w408",
+      "answer": "АТАКА",
+      "clue": "Стремительное наступательное движение войск.",
+      "category": "general",
+      "startX": -46,
+      "startY": 20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w409",
+      "answer": "РЮМКА",
+      "clue": "Небольшой на тонкой ножке сосуд для вина.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 53,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w410",
+      "answer": "СКАНДАЛ",
+      "clue": "Случай, происшествие, позорящее его участников.",
+      "category": "general",
+      "startX": -58,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w411",
+      "answer": "ЗВЕНО",
+      "clue": "Одно из колец, составляющих цепь.",
+      "category": "science",
+      "startX": -16,
+      "startY": -19,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w412",
+      "answer": "ОРДЕН",
+      "clue": "Особый знак отличия в награду за выдающиеся заслуги перед государством.",
+      "category": "general",
+      "startX": 35,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w413",
+      "answer": "МУХА",
+      "clue": "Общее название широко распространённых двукрылых насекомых.",
+      "category": "nature",
+      "startX": -50,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w414",
+      "answer": "ПЕДАГОГ",
+      "clue": "Специалист по педагогике.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w415",
+      "answer": "ЮНОША",
+      "clue": "Человек мужского пола в возрасте, переходном от отрочества к зрелости.",
+      "category": "general",
+      "startX": 20,
+      "startY": 65,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w416",
+      "answer": "ВЫЗОВ",
+      "clue": "Требование, приглашение явиться куда-нибудь.",
+      "category": "general",
+      "startX": -45,
+      "startY": 29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w417",
+      "answer": "ИЗДЕЛИЕ",
+      "clue": "Выделка, производство.",
+      "category": "general",
+      "startX": 5,
+      "startY": -9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w418",
+      "answer": "СЕМЯ",
+      "clue": "Орган размножения у растений, зерно.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w419",
+      "answer": "ПОКУПКА",
+      "clue": "Купленная, покупаемая вещь.",
+      "category": "general",
+      "startX": -57,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w420",
+      "answer": "КОЛОННА",
+      "clue": "Сооружение в виде высокого столба, служащее опорой в здании или воздвигаемое в качестве монумента.",
+      "category": "general",
+      "startX": 11,
+      "startY": 65,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w421",
+      "answer": "УЖИН",
+      "clue": "Вечерняя еда.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w422",
+      "answer": "СПАЛЬНЯ",
+      "clue": "Комната, предназначенная для спанья.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 43,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w423",
+      "answer": "ПОЭМА",
+      "clue": "Большое стихотворное произведение на историческую, героическую или возвышенную лирическую тему.",
+      "category": "cinema",
+      "startX": -20,
+      "startY": -24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w424",
+      "answer": "УДАЧА",
+      "clue": "Успех, нужный или желательный исход дела.",
+      "category": "general",
+      "startX": -53,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w425",
+      "answer": "ДЕЯТЕЛЬ",
+      "clue": "Человек который проявил себя в какой-нибудь общественной деятельности.",
+      "category": "general",
+      "startX": 38,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w426",
+      "answer": "ПАР",
+      "clue": "Вода в газообразном состоянии.",
+      "category": "science",
+      "startX": -57,
+      "startY": 25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w427",
+      "answer": "КУРТКА",
+      "clue": "Короткая верхняя одежда на застёжке.",
+      "category": "general",
+      "startX": -55,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w428",
+      "answer": "ТУР",
+      "clue": "Отдельный этап по отношению к другим таким же в каких-нибудь событиях.",
+      "category": "geography",
+      "startX": -42,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w429",
+      "answer": "ДРОВА",
+      "clue": "Распиленные и обычно расколотые на поленья деревья, используемые как топливо.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w430",
+      "answer": "ПРИХОД",
+      "clue": "Поступление сумм, товаров.",
+      "category": "general",
+      "startX": -49,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w431",
+      "answer": "ШЕФ",
+      "clue": "В царской России и в некоторых странах: начальник, глава.",
+      "category": "general",
+      "startX": -43,
+      "startY": 16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w432",
+      "answer": "НОГОТЬ",
+      "clue": "Плотная роговая защитная пластинка на тыльной стороне кончика пальца.",
+      "category": "science",
+      "startX": -50,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w433",
+      "answer": "ЛОЖКА",
+      "clue": "Предмет для зачерпывания жидкой, рассыпчатой пищи.",
+      "category": "tech",
+      "startX": -7,
+      "startY": 57,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w434",
+      "answer": "УЩЕРБ",
+      "clue": "Потеря, убыток, урон.",
+      "category": "science",
+      "startX": -39,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w435",
+      "answer": "КУЧА",
+      "clue": "Скопление чего-нибудь сыпучего.",
+      "category": "general",
+      "startX": 19,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w436",
+      "answer": "ПЛАТОК",
+      "clue": "Предмет одежды кусок ткани, обычно квадратный, или вязаное изделие такой формы.",
+      "category": "general",
+      "startX": -60,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w437",
+      "answer": "ГОЛОД",
+      "clue": "Ощущение потребности в еде.",
+      "category": "general",
+      "startX": -36,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w438",
+      "answer": "МЕЛОЧЬ",
+      "clue": "Мелкие, менее крупные (по сравнению с другими однородными) предметы.",
+      "category": "general",
+      "startX": -38,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w439",
+      "answer": "ПУШКА",
+      "clue": "Длинноствольное артиллерийское орудие с отлогой траекторией для стрельбы на дальние расстояния.",
+      "category": "nature",
+      "startX": -60,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w440",
+      "answer": "КРЕМ",
+      "clue": "Сладкое густое кушанье из взбитых сливок, масла с шоколадом, фруктовым соком.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 58,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w441",
+      "answer": "ПОДУШКА",
+      "clue": "Зашитый со всех сторон чехол, набитый пухом (перьями, волосом, ватой), для подкладывания под голову, для сидения.",
+      "category": "general",
+      "startX": 35,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w442",
+      "answer": "ПЕРЕДЕЛ",
+      "clue": "Перераспределение крестьянских наделов по едокам (при общинном землепользовании).",
+      "category": "history",
+      "startX": -53,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w443",
+      "answer": "ТАРИФ",
+      "clue": "Ставка или система ставок обложения, платы за пользование чем-нибудь.",
+      "category": "general",
+      "startX": 5,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w444",
+      "answer": "УМЕНИЕ",
+      "clue": "Навык в каком-нибудь деле, опыт.",
+      "category": "general",
+      "startX": 19,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w445",
+      "answer": "ИСК",
+      "clue": "Заявление в суд или арбитраж о разрешении какого-нибудь гражданского спора.",
+      "category": "general",
+      "startX": -20,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w446",
+      "answer": "ЛЕКЦИЯ",
+      "clue": "Устное изложение учебного предмета или какой-нибудь темы, а также запись этого изложения.",
+      "category": "general",
+      "startX": 37,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w447",
+      "answer": "ПОДВИГ",
+      "clue": "Героический, самоотверженный поступок.",
+      "category": "general",
+      "startX": -21,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w448",
+      "answer": "ОДЕЯЛО",
+      "clue": "Постельная принадлежность покрывало (обычно тёплое) для тела.",
+      "category": "general",
+      "startX": 14,
+      "startY": 65,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w449",
+      "answer": "ПРОБА",
+      "clue": "Часть вещества, материала, кушанья, взятая для анализа, испытания, проверки.",
+      "category": "science",
+      "startX": -24,
+      "startY": 20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w450",
+      "answer": "ТЕТРАДЬ",
+      "clue": "Сшитые листы чистой бумаги в обложке.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w451",
+      "answer": "КИСЛОТА",
+      "clue": "Химическое соединение, содержащее водород, дающее при реакции с основаниями соли и окрашивающее лакмусовую бумагу в красный цвет.",
+      "category": "science",
+      "startX": -17,
+      "startY": 50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w452",
+      "answer": "ИЗОЛЯТ",
+      "clue": "Тот, который находится в состоянии изоляции.",
+      "category": "history",
+      "startX": 41,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w453",
+      "answer": "САМКА",
+      "clue": "Особь животного женского пола.",
+      "category": "nature",
+      "startX": -35,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w454",
+      "answer": "ПИДЖАК",
+      "clue": "Верхняя часть костюма однобортная или двубортная куртка с отложным воротником.",
+      "category": "general",
+      "startX": 32,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w455",
+      "answer": "СВИНЬЯ",
+      "clue": "Парнокопытное нежвачное животное с крупным телом и короткими ногами.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 49,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w456",
+      "answer": "ХРЕН",
+      "clue": "Растение крестоцветных с корнем, содержащим едкое эфирное масло, а также корень этого растения, как приправа к пище.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 59,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w457",
+      "answer": "МАНЕРА",
+      "clue": "Способ что-нибудь делать, та или иная особенность поведения, образ действия.",
+      "category": "general",
+      "startX": -52,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w458",
+      "answer": "ПОЛЧАСА",
+      "clue": "Половина часа, тридцать минут.",
+      "category": "general",
+      "startX": 2,
+      "startY": 60,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w459",
+      "answer": "ЯГОДА",
+      "clue": "Небольшой сочный плод кустарников, полукустарников, кустарничков и травянистых растений.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 68,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w460",
+      "answer": "ПОДЪЕМ",
+      "clue": "Место в пути, где дорога поднимается кверху.",
+      "category": "general",
+      "startX": 33,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w461",
+      "answer": "КОМЕДИЯ",
+      "clue": "Драматическое произведение с весёлым, смешным сюжетом.",
+      "category": "cinema",
+      "startX": 23,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w462",
+      "answer": "ПОБЕГ",
+      "clue": "Бегство из места заключения, из плена, тайный уход.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w463",
+      "answer": "ПРОВАЛ",
+      "clue": "Провалившееся место, углубление.",
+      "category": "science",
+      "startX": 8,
+      "startY": 57,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w464",
+      "answer": "КЛИМАТ",
+      "clue": "Многолетний режим погоды какой-нибудь местности, одна из её основных географических характеристик.",
+      "category": "science",
+      "startX": -14,
+      "startY": 58,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w465",
+      "answer": "СИНТЕЗ",
+      "clue": "Метод исследования явления в его единстве и взаимной связи частей, обобщение, сведение в единое целое данных, добытых анализом.",
+      "category": "science",
+      "startX": 2,
+      "startY": 65,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w466",
+      "answer": "ГРЯЗЬ",
+      "clue": "Размякшая от воды почва.",
+      "category": "general",
+      "startX": 10,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w467",
+      "answer": "РАНГ",
+      "clue": "Категория, разряд, класс.",
+      "category": "nature",
+      "startX": -34,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w468",
+      "answer": "НАДЗОР",
+      "clue": "Орган, группа лиц для наблюдения за кем-чем-нибудь, за соблюдением каких-нибудь правил.",
+      "category": "science",
+      "startX": -13,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w469",
+      "answer": "ПЛИТА",
+      "clue": "Плоский прямоугольный кусок металла, камня или иного твёрдого материала.",
+      "category": "general",
+      "startX": -12,
+      "startY": 56,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w470",
+      "answer": "ПОЯС",
+      "clue": "Лента, шнур, ремень или прошитая полоса ткани для завязывания, застёгивания по талии.",
+      "category": "general",
+      "startX": 39,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w471",
+      "answer": "ЛУЖА",
+      "clue": "Небольшое углубление на почве, наполненное дождевой или подпочвенной водой.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 62,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w472",
+      "answer": "СПИРТ",
+      "clue": "Горючая и обычно опьяняющая жидкость, добываемая особой перегонкой веществ, содержащих сахар или крахмал.",
+      "category": "science",
+      "startX": -21,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w473",
+      "answer": "МАТЕРИЯ",
+      "clue": "Объективная реальность, существующая вне и независимо от человеческого сознания.",
+      "category": "science",
+      "startX": -25,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w474",
+      "answer": "ТРЕНЕР",
+      "clue": "Специалист по тренировке спортсменов.",
+      "category": "general",
+      "startX": -12,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w475",
+      "answer": "ХИРУРГ",
+      "clue": "Врач специалист по хирургии.",
+      "category": "nature",
+      "startX": -39,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w476",
+      "answer": "ЧЕРНОТА",
+      "clue": "Яркий чёрный или тёмный цвет чего-либо.",
+      "category": "history",
+      "startX": -31,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w477",
+      "answer": "ЖИР",
+      "clue": "Органическое соединение, нерастворяющееся в воде маслянистое вещество, один из основных компонентов клеток и тканей живых организмов.",
+      "category": "science",
+      "startX": 31,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w478",
+      "answer": "ЗАМЫСЕЛ",
+      "clue": "Задуманный план действий, деятельности, намерение.",
+      "category": "general",
+      "startX": 7,
+      "startY": 65,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w479",
+      "answer": "АПОСТОЛ",
+      "clue": "В христианстве: ученик Христа, несущий людям его учение.",
+      "category": "cinema",
+      "startX": -26,
+      "startY": 22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w480",
+      "answer": "ШВЕД",
+      "clue": "Представитель германоязычного народа, составляющего коренное население Швеции; также житель или уроженец Швеции.",
+      "category": "history",
+      "startX": 23,
+      "startY": 65,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w481",
+      "answer": "КАПУСТА",
+      "clue": "Огородное растение крестоцветных, растущее обычно кочаном.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 47,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w482",
+      "answer": "ПОСОЛ",
+      "clue": "Дипломатический представитель высшего ранга.",
+      "category": "general",
+      "startX": -59,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w483",
+      "answer": "ОСЬ",
+      "clue": "Стержень, на котором держатся колёса, вращающиеся части машин, механизмов.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w484",
+      "answer": "ПАЧКА",
+      "clue": "Несколько однородных предметов, сложенных, упакованных вместе, а также вообще упаковка.",
+      "category": "general",
+      "startX": -16,
+      "startY": -25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w485",
+      "answer": "САПОЖОК",
+      "clue": "Уменьшительно-ласковая форма к слову «сапог».",
+      "category": "history",
+      "startX": 34,
+      "startY": 43,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w486",
+      "answer": "БАБОЧКА",
+      "clue": "Насекомое с двумя парами крыльев разнообразной окраски, покрытых мельчайшими чешуйками.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 67,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w487",
+      "answer": "БРЕД",
+      "clue": "Симптом психического заболевания расстройство мыслительной деятельности.",
+      "category": "science",
+      "startX": 5,
+      "startY": 70,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w488",
+      "answer": "СЕССИЯ",
+      "clue": "Периодически повторяющиеся рабочие заседания какого-нибудь учреждения, организации, органа.",
+      "category": "science",
+      "startX": 42,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w489",
+      "answer": "ХАЛАТ",
+      "clue": "Домашняя или рабочая одежда, запахивающаяся или застёгивающаяся сверху донизу (у некоторых азиатских народов верхняя запахивающаяся одежда).",
+      "category": "general",
+      "startX": -49,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w490",
+      "answer": "ВУЗ",
+      "clue": "Высшее учебное заведение.",
+      "category": "general",
+      "startX": 23,
+      "startY": 63,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w491",
+      "answer": "ОТКАЗ",
+      "clue": "Остановка механизма вследствие порчи.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w492",
+      "answer": "ЧАСТИЦА",
+      "clue": "Небольшая часть, степень, количество чего-нибудь.",
+      "category": "general",
+      "startX": -16,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w493",
+      "answer": "ЩЕНОК",
+      "clue": "Детёныш собаки, а также лисы, волчицы, соболя, котика и некоторых других животных.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 67,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w494",
+      "answer": "БОМБА",
+      "clue": "Разрывной снаряд, сбрасываемый с самолёта, а также вообще разрывной снаряд, ручной или орудийный; взрывное устройство.",
+      "category": "general",
+      "startX": 39,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w495",
+      "answer": "КРЫЛЬЦО",
+      "clue": "Наружный настил перед входной дверью дома, обычно под навесом, со ступенькой или лесенкой.",
+      "category": "general",
+      "startX": 5,
+      "startY": 68,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w496",
+      "answer": "ЗАМЕНА",
+      "clue": "Тот, кто (или то, что) заменяет кого-что-нибудь.",
+      "category": "general",
+      "startX": -8,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w497",
+      "answer": "ЧЕМПИОН",
+      "clue": "Спортсмен (или спортивная команда) победитель в соревнованиях по какому-нибудь виду спорта на первенство города, страны, какого-нибудь региона, мира.",
+      "category": "general",
+      "startX": 41,
+      "startY": 32,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w498",
+      "answer": "КОПЕЙКА",
+      "clue": "Мелкая монета, сотая доля рубля.",
+      "category": "general",
+      "startX": 36,
+      "startY": 41,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w499",
+      "answer": "ПЛАКАТ",
+      "clue": "Настенный лист крупный рисунок с пояснительным агитационным, рекламным или учебным текстом.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w500",
+      "answer": "ТУАЛЕТ",
+      "clue": "Предметы одежды, гардероб.",
+      "category": "general",
+      "startX": 41,
+      "startY": 15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w501",
+      "answer": "ОХВАТ",
+      "clue": "Включение кого-либо, чего-либо в свой состав, в свое содержание, в сферу своего действия.",
+      "category": "history",
+      "startX": -39,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w502",
+      "answer": "СКОТ",
+      "clue": "Сельскохозяйственные млекопитающие животные.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 72,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w503",
+      "answer": "СЫРЬЕ",
+      "clue": "Сырые материалы, предназначенные для дальнейшей обработки.",
+      "category": "general",
+      "startX": -20,
+      "startY": -17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w504",
+      "answer": "ШТАНЫ",
+      "clue": "Одежда, покрывающая нижнюю часть туловища и ноги и имеющая две штанины.",
+      "category": "general",
+      "startX": 20,
+      "startY": 71,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w505",
+      "answer": "ЗАД",
+      "clue": "Задняя часть чего-нибудь.",
+      "category": "nature",
+      "startX": -43,
+      "startY": 29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w506",
+      "answer": "ВАРЯГ",
+      "clue": "Скупщик всячины по деревням; маяк, тархан, орел; или кулак, маклак, прасол, перекупщик; или офеня, коробейник, щепетильник, меняющий мелочной товар на шкуры, шерсть, щетину, масло, посконь и прочее.",
+      "category": "history",
+      "startX": 1,
+      "startY": -20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w507",
+      "answer": "ПОХОД",
+      "clue": "Передвижение войск или флота с какой-нибудь целью.",
+      "category": "general",
+      "startX": -51,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w508",
+      "answer": "КОНФЕТА",
+      "clue": "Сахаристое кондитерское изделие в виде плиточки, шарика, батончика.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w509",
+      "answer": "ТРАВМА",
+      "clue": "Повреждение органа, ткани в результате внешнего воздействия.",
+      "category": "science",
+      "startX": -50,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w510",
+      "answer": "ПОЛОТНО",
+      "clue": "Гладкая льняная или хлопчатобумажная ткань, выработанная из основы и утка одинаковой толщины и плотности.",
+      "category": "cinema",
+      "startX": -16,
+      "startY": -25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w511",
+      "answer": "ПРОЗА",
+      "clue": "Нестихотворная литература, в отличие от поэзии.",
+      "category": "general",
+      "startX": -16,
+      "startY": 60,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w512",
+      "answer": "СЕРЖАНТ",
+      "clue": "Звание младшего начальствующего состава в армии, а также лицо, имеющее это звание.",
+      "category": "general",
+      "startX": -31,
+      "startY": -20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w513",
+      "answer": "ВЕДРО",
+      "clue": "Сосуд, обычно цилиндрической формы, с ручкой в виде дужки для жидкостей, сыпучего.",
+      "category": "general",
+      "startX": -45,
+      "startY": 29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w514",
+      "answer": "ССЫЛКА",
+      "clue": "Пребывание ссыльного на поселении, а также время такого пребывания.",
+      "category": "general",
+      "startX": 18,
+      "startY": 75,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w515",
+      "answer": "БЫТ",
+      "clue": "Жизненный уклад, повседневная жизнь.",
+      "category": "general",
+      "startX": -37,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w516",
+      "answer": "ПЛЮС",
+      "clue": "Знак в виде крестика (+), обозначающий сложение или положительную величину в математике.",
+      "category": "science",
+      "startX": 6,
+      "startY": -15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w517",
+      "answer": "ТОЛК",
+      "clue": "Смысл, разумное содержание чего-нибудь.",
+      "category": "general",
+      "startX": -10,
+      "startY": -26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w518",
+      "answer": "ПРИЗЫВ",
+      "clue": "Политический лозунг, обращение, в лаконичной форме выражающее руководящую политическую идею, требование.",
+      "category": "general",
+      "startX": -16,
+      "startY": 60,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w519",
+      "answer": "СТИХИЯ",
+      "clue": "В древних натурфилософских учениях: один из основных элементов природы.",
+      "category": "science",
+      "startX": 33,
+      "startY": 34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w520",
+      "answer": "ОБЛИК",
+      "clue": "Внешний вид, очертание, наружность.",
+      "category": "general",
+      "startX": 8,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w521",
+      "answer": "НАТУРА",
+      "clue": "Характер человека, темперамент.",
+      "category": "general",
+      "startX": -27,
+      "startY": -24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w522",
+      "answer": "МЕД",
+      "clue": "Сладкое густое вещество, вырабатываемое пчёлами из нектара.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 51,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w523",
+      "answer": "ХЕР",
+      "clue": "Название буквы древней славянской или старой русской азбуки.",
+      "category": "history",
+      "startX": 29,
+      "startY": 39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w524",
+      "answer": "ВАКЦИНА",
+      "clue": "Препарат из микроорганизмов или продуктов их жизнедеятельности, применяемый для предохранительных или лечебных прививок против инфекционных болезней.",
+      "category": "science",
+      "startX": -16,
+      "startY": 65,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w525",
+      "answer": "СУКА",
+      "clue": "Самка домашней собаки, а также вообще животного собачьих.",
+      "category": "nature",
+      "startX": -46,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w526",
+      "answer": "ДИКОСТЬ",
+      "clue": "Название первой из трех эпох в истории человечества, сменившейся варварством.",
+      "category": "history",
+      "startX": 26,
+      "startY": 65,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w527",
+      "answer": "ЧАШКА",
+      "clue": "Небольшой, обычно округлой формы, с ручкой, сосуд для питья.",
+      "category": "general",
+      "startX": -13,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w528",
+      "answer": "КВАРТАЛ",
+      "clue": "Часть города, ограниченная пересекающимися улицами.",
+      "category": "general",
+      "startX": -54,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w529",
+      "answer": "ЭЛИТА",
+      "clue": "Отборные, лучшие семена, растения или животные, полученные в результате селекции и предназначенные для дальнейшего размножения или разведения.",
+      "category": "general",
+      "startX": -2,
+      "startY": 66,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w530",
+      "answer": "КНОПКА",
+      "clue": "Тонкий короткий гвоздик с широкой плоской шляпкой для закрепления бумаги, ткани.",
+      "category": "general",
+      "startX": -53,
+      "startY": 23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w531",
+      "answer": "ОТКАТ",
+      "clue": "Обратное движение ствола или всего артиллерийского орудия после выстрела.",
+      "category": "history",
+      "startX": -22,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w532",
+      "answer": "ПУСТОТА",
+      "clue": "Отсутствие интересов, стремлений.",
+      "category": "general",
+      "startX": 24,
+      "startY": 69,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w533",
+      "answer": "ШТОК",
+      "clue": "Месторождение полезного ископаемого, заполняющего какое-либо ограниченное пространство.",
+      "category": "history",
+      "startX": -3,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w534",
+      "answer": "ПРЕМЬЕР",
+      "clue": "Артист, играющий первые роли.",
+      "category": "general",
+      "startX": -29,
+      "startY": -21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w535",
+      "answer": "СТОЛБ",
+      "clue": "Бревно, толстый брус, укреплённый стоймя.",
+      "category": "general",
+      "startX": 12,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w536",
+      "answer": "СИДЕНЬЕ",
+      "clue": "Предназначенный для сидения предмет, часть мебели.",
+      "category": "general",
+      "startX": 45,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w537",
+      "answer": "ПОНТ",
+      "clue": "В греческой мифологии бог, олицетворявший море, порождение Геи.",
+      "category": "history",
+      "startX": -22,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w538",
+      "answer": "ТЕМНИЦА",
+      "clue": "Место заключения; тюрьма.",
+      "category": "history",
+      "startX": -59,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w539",
+      "answer": "ФАСЦИЯ",
+      "clue": "Пучок прутьев с топориком в середине, перевязанный ремнем, как показатель власти высших должностных лиц в Древнем Риме.",
+      "category": "history",
+      "startX": -31,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w540",
+      "answer": "АНГЕЛ",
+      "clue": "В религии: служитель Бога, исполнитель его воли и его посланец к людям (изображаемый обычно крылатым отроком, юношей).",
+      "category": "general",
+      "startX": -18,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w541",
+      "answer": "ДОМЕН",
+      "clue": "Часть феодального владения, на которой феодал вел собственное хозяйство (в средние века в Западной Европе).",
+      "category": "history",
+      "startX": 11,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w542",
+      "answer": "ЛИФТ",
+      "clue": "Вертикально движущийся подъёмник с кабиной для перемещения людей, грузов.",
+      "category": "general",
+      "startX": 21,
+      "startY": 75,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w543",
+      "answer": "ТОННА",
+      "clue": "Единица массы, равная 1000 кг.",
+      "category": "science",
+      "startX": 34,
+      "startY": 34,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w544",
+      "answer": "ГРАДУС",
+      "clue": "Единица измерения дуг и углов, равная/360 окружности.",
+      "category": "general",
+      "startX": 35,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w545",
+      "answer": "ЗАПРОС",
+      "clue": "Документ, запрашивающий о чём-нибудь.",
+      "category": "general",
+      "startX": 4,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w546",
+      "answer": "ШТРАФ",
+      "clue": "Денежное взыскание в наказание за что-нибудь.",
+      "category": "general",
+      "startX": -35,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w547",
+      "answer": "ПЕРЕРЫВ",
+      "clue": "Промежуток, на время которого прекращается какая-нибудь деятельность.",
+      "category": "general",
+      "startX": -58,
+      "startY": 15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w548",
+      "answer": "РАЗРЫВ",
+      "clue": "Место, где что-нибудь разорвано; промежуток, образовавшийся между чем-нибудь.",
+      "category": "general",
+      "startX": -62,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_europe_mediterranean_w549",
+      "answer": "ТРЕНД",
+      "clue": "Основная устойчивая тенденция развития или направление в экономике, моде и культуре.",
+      "category": "history",
+      "startX": -10,
+      "startY": -26,
+      "direction": "H",
+      "tier": 1
+    }
+  ],
+  "sampleWords": [
+    "ВЫСТРЕЛ",
+    "ВЫХОД",
+    "ПЕРУН",
+    "СКЛАД",
+    "ПРЕДОК"
+  ]
+}

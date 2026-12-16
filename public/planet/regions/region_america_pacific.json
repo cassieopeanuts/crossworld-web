@@ -1,0 +1,5724 @@
+{
+  "regionId": "region_america_pacific",
+  "regionName": "Каньон Инноваций",
+  "continentName": "Северная Америка",
+  "difficulty": 3,
+  "wordsCount": 570,
+  "lettersCount": 3611,
+  "intersectionsCount": 596,
+  "boundingBox": {
+    "minX": -33,
+    "maxX": 102,
+    "minY": -40,
+    "maxY": 90
+  },
+  "words": [
+    {
+      "id": "region_america_pacific_w1",
+      "answer": "МОЩНОСТЬ",
+      "clue": "Физическая величина, характеризующая работу, совершаемую в единицу времени.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w2",
+      "answer": "ПАССАЖИР",
+      "clue": "Тот, кто совершает поездку в транспортном средстве.",
+      "category": "tech",
+      "startX": 5,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w3",
+      "answer": "ПИТАНИЕ",
+      "clue": "Пища, характер и качество пищи.",
+      "category": "tech",
+      "startX": 5,
+      "startY": -2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w4",
+      "answer": "ТАРЕЛКА",
+      "clue": "Столовая посуда круглой формы с приподнятыми краями и широким плоским дном.",
+      "category": "tech",
+      "startX": 4,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w5",
+      "answer": "АЭРОПОРТ",
+      "clue": "Крупная станция воздушного транспорта с большим аэродромом, воздушный порт.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w6",
+      "answer": "ШОФЕР",
+      "clue": "Водитель автомобиля.",
+      "category": "tech",
+      "startX": 1,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w7",
+      "answer": "НОЖКА",
+      "clue": "Опора, стойка (мебели, утвари, прибора, какого-нибудь устройства).",
+      "category": "tech",
+      "startX": 9,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w8",
+      "answer": "ПОСАДКА",
+      "clue": "Обычно Место, на котором посажены растения, а также сами посаженные растения.",
+      "category": "tech",
+      "startX": 9,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w9",
+      "answer": "ПРЕМЬЕРА",
+      "clue": "Первое представление спектакля, цирковой программы, фильма.",
+      "category": "tech",
+      "startX": 11,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w10",
+      "answer": "ТАКСИ",
+      "clue": "Автомобиль с оплатой по таксе (по счётчику).",
+      "category": "tech",
+      "startX": 10,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w11",
+      "answer": "АВАРИЯ",
+      "clue": "Повреждение, выход из строя какого-нибудь механизма, машины, устройства во время работы, движения.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w12",
+      "answer": "ПРОГУЛКА",
+      "clue": "Хождение или недалёкая поездка для развлечения, отдыха на открытом воздухе.",
+      "category": "tech",
+      "startX": 11,
+      "startY": -7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w13",
+      "answer": "ФАЗА",
+      "clue": "Момент, отдельная стадия в ходе развития и изменения чего-нибудь (положения планеты, формы или состояния вещества, периодического явления, общественного процесса), а также само положение, форма в этот момент.",
+      "category": "tech",
+      "startX": 18,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w14",
+      "answer": "РЕШЕТКА",
+      "clue": "Заграждение из планок, прутьев, проволоки (обычно переплетающихся); устройство из таких переплетений или с чередующимися отверстиями.",
+      "category": "tech",
+      "startX": 10,
+      "startY": -5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w15",
+      "answer": "ОГОНЕК",
+      "clue": "Вечер с развлекательной программой, с лёгким угощением.",
+      "category": "tech",
+      "startX": 13,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w16",
+      "answer": "ОБРАБОТКА",
+      "clue": "Психологическое давление, принуждение, допрос.",
+      "category": "tech",
+      "startX": 8,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w17",
+      "answer": "ПРОВОД",
+      "clue": "Металлическая проволока, служащая для передачи электрического тока.",
+      "category": "tech",
+      "startX": 14,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w18",
+      "answer": "КРУЖКА",
+      "clue": "Сосуд в форме стакана с ручкой.",
+      "category": "tech",
+      "startX": 12,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w19",
+      "answer": "ПЛАТФОРМА",
+      "clue": "Возвышение, площадка для посадки пассажиров, погрузки багажа.",
+      "category": "tech",
+      "startX": 3,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w20",
+      "answer": "СТРОЕНИЕ",
+      "clue": "Здание, постройка.",
+      "category": "tech",
+      "startX": 6,
+      "startY": -11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w21",
+      "answer": "ПОКРЫТИЕ",
+      "clue": "Материал, состав, которым что-нибудь покрыто.",
+      "category": "tech",
+      "startX": 3,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w22",
+      "answer": "СНАРЯД",
+      "clue": "Вид боеприпасов для стрельбы из артиллерийских орудий, имеющий цилиндрический корпус и заострённую головную часть, а также летательный аппарат с боевым зарядом.",
+      "category": "tech",
+      "startX": -2,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w23",
+      "answer": "МАШИНКА",
+      "clue": "Механический прибор для производства какой-нибудь работы.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w24",
+      "answer": "МАРШРУТ",
+      "clue": "Путь следования.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w25",
+      "answer": "ВЕНА",
+      "clue": "Кровеносный сосуд, проводящий кровь к сердцу.",
+      "category": "tech",
+      "startX": 12,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w26",
+      "answer": "РЕЙС",
+      "clue": "Путь транспортного средства (судна, самолёта, автомашины) по определённому маршруту.",
+      "category": "tech",
+      "startX": -2,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w27",
+      "answer": "ЛАМПОЧКА",
+      "clue": "Колбообразная осветительная электрическая лампа с тугоплавким накаливающимся проводником.",
+      "category": "tech",
+      "startX": 11,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w28",
+      "answer": "ВЗВОД",
+      "clue": "Приспособление в ударном механизме оружия, служащее упором для поднятого курка.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w29",
+      "answer": "ГРУЗОВИК",
+      "clue": "Грузовой автомобиль.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w30",
+      "answer": "АППАРАТУРА",
+      "clue": "Оборудование лаборатории, цеха и тому подобное.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w31",
+      "answer": "АГРЕГАТ",
+      "clue": "Соединение для общей работы двух или нескольких разнотипных машин.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w32",
+      "answer": "МОТОЦИКЛ",
+      "clue": "Двухколесный моторный транспорт с открытой посадкой водителя.",
+      "category": "tech",
+      "startX": 11,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w33",
+      "answer": "СТАНОК",
+      "clue": "Машина для обработки (металла, дерева, твёрдых материалов), изготовления чего-нибудь (непосредственно из рабочей среды;).",
+      "category": "tech",
+      "startX": 6,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w34",
+      "answer": "ПАНЕЛЬ",
+      "clue": "Дорожка для пешеходов по двум сторонам улицы, тротуар.",
+      "category": "tech",
+      "startX": 4,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w35",
+      "answer": "МОДУЛЬ",
+      "clue": "В точных науках: название некоторых коэффициентов, каких-нибудь величин.",
+      "category": "tech",
+      "startX": 14,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w36",
+      "answer": "ДЕКЛАРАЦИЯ",
+      "clue": "Официальное или торжественное программное заявление.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w37",
+      "answer": "ВВОД",
+      "clue": "Место, через которое что-нибудь входит, вставляется куда-нибудь; приёмная часть машины или установки.",
+      "category": "tech",
+      "startX": 15,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w38",
+      "answer": "УДИВЛЕНИЕ",
+      "clue": "Впечатление от чего-нибудь неожиданного и странного, непонятного.",
+      "category": "general",
+      "startX": 12,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w39",
+      "answer": "МАНЕВР",
+      "clue": "Передвижение войск (или флота) на театре военных действий с целью нанести удар противнику.",
+      "category": "tech",
+      "startX": 20,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w40",
+      "answer": "КОНТЕЙНЕР",
+      "clue": "Стандартное вместилище для транспортировки в нём грузов без упаковки.",
+      "category": "tech",
+      "startX": 17,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w41",
+      "answer": "СТЕНД",
+      "clue": "Устройства для сборки или испытаний машин, механизмов.",
+      "category": "tech",
+      "startX": 6,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w42",
+      "answer": "МГНОВЕНИЕ",
+      "clue": "Очень короткий промежуток времени, момент, миг.",
+      "category": "general",
+      "startX": 15,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w43",
+      "answer": "ТОРМОЗ",
+      "clue": "Механизм или устройство для уменьшения скорости или остановки машины, поезда.",
+      "category": "tech",
+      "startX": 17,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w44",
+      "answer": "ВЫПОЛНЕНИЕ",
+      "clue": "Действие или процесс: точно исполнять, осуществлять целиком.",
+      "category": "general",
+      "startX": 19,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w45",
+      "answer": "ФИЛЬТР",
+      "clue": "Прибор, устройство или сооружение для очищения жидкостей, газов от твёрдых частиц, примесей.",
+      "category": "tech",
+      "startX": 18,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w46",
+      "answer": "МАГНИТОФОН",
+      "clue": "Аппарат для магнитной записи и воспроизведения звука.",
+      "category": "tech",
+      "startX": 15,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w47",
+      "answer": "ТРОЛЛЕЙБУС",
+      "clue": "Многоместная электрическая транспортная машина, идущая по безрельсовым путям.",
+      "category": "tech",
+      "startX": 20,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w48",
+      "answer": "ЛОКОМОТИВ",
+      "clue": "Машина (тепловоз, электровоз, паровоз, моторный вагон), движущаяся по рельсам и предназначенная для передвижения поездов.",
+      "category": "tech",
+      "startX": 19,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w49",
+      "answer": "ТАКТ",
+      "clue": "Метрическая музыкальная единица каждая из долей, обычно равных по длительности, на которые делится музыкальное произведение по числу метрических ударений в нём.",
+      "category": "tech",
+      "startX": 22,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w50",
+      "answer": "НАСОС",
+      "clue": "Машина, устройство для накачивания или выкачивания жидкостей, газов.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w51",
+      "answer": "ОБЪЯСНЕНИЕ",
+      "clue": "Письменное или устное изложение в оправдание чего-нибудь, признание в чём-нибудь.",
+      "category": "general",
+      "startX": 23,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w52",
+      "answer": "УХОД",
+      "clue": "Действие или процесс: изнурить, измучить.",
+      "category": "general",
+      "startX": 0,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w53",
+      "answer": "ПЯТКА",
+      "clue": "Задняя часть ступни, а также часть чулка или обуви, закрывающая её.",
+      "category": "tech",
+      "startX": 4,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w54",
+      "answer": "ФАРА",
+      "clue": "Электрический фонарь с отражателем в передней (иногда и в задней) части автомобиля, локомотива, мотоцикла и некоторых других машин, освещающий путь.",
+      "category": "tech",
+      "startX": -1,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w55",
+      "answer": "ДЫРКА",
+      "clue": "Небольшая дыра.",
+      "category": "tech",
+      "startX": 17,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w56",
+      "answer": "ПОКУПАТЕЛЬ",
+      "clue": "Тот, кто покупает что-нибудь.",
+      "category": "general",
+      "startX": 21,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w57",
+      "answer": "ДИНАМО",
+      "clue": "Прежнее название генератора постоянного тока.",
+      "category": "tech",
+      "startX": 17,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w58",
+      "answer": "РУКОПИСЬ",
+      "clue": "Подлинник или копия текста, написанные от руки или переписанные на пишущей машинке.",
+      "category": "cinema",
+      "startX": 14,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w59",
+      "answer": "АВТОРИТЕТ",
+      "clue": "Общепризнанное значение, влияние, общее уважение.",
+      "category": "cinema",
+      "startX": 27,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w60",
+      "answer": "МИЛИЦИОНЕР",
+      "clue": "Рядовой или сержант милиции.",
+      "category": "general",
+      "startX": 26,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w61",
+      "answer": "ПУТЕВКА",
+      "clue": "Удостоверение о направлении, командировании куда-нибудь.",
+      "category": "tech",
+      "startX": 18,
+      "startY": -12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w62",
+      "answer": "МОНТАЖ",
+      "clue": "Соединённые в целое различные части чего-нибудь.",
+      "category": "tech",
+      "startX": 23,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w63",
+      "answer": "ГУДОК",
+      "clue": "Механическое устройство для подачи гудящих сигналов.",
+      "category": "tech",
+      "startX": 1,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w64",
+      "answer": "КОМБАЙН",
+      "clue": "Сложная машина, агрегат, выполняющий работу нескольких более простых машин.",
+      "category": "tech",
+      "startX": 19,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w65",
+      "answer": "НОРМАТИВ",
+      "clue": "Экономический или технический показатель норм, в соответствии с которыми производится работа.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w66",
+      "answer": "РОЛИК",
+      "clue": "Вращающаяся часть механизма в виде небольшого цилиндра, катушки.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w67",
+      "answer": "ЛОПАСТЬ",
+      "clue": "Широкий плоский конец чего-нибудь.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w68",
+      "answer": "ПЛИТКА",
+      "clue": "Небольшой плоский четырёхугольный предмет.",
+      "category": "tech",
+      "startX": 29,
+      "startY": 28,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w69",
+      "answer": "КОНВЕЙЕР",
+      "clue": "Машина для непрерывного перемещения обрабатываемого изделия от одного рабочего к другому, а также для транспортировки сыпучих, кусковых или штучных грузов.",
+      "category": "tech",
+      "startX": 22,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w70",
+      "answer": "ПАРОВОЗ",
+      "clue": "Локомотив с паровым двигателем.",
+      "category": "tech",
+      "startX": 29,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w71",
+      "answer": "КАРТИНКА",
+      "clue": "Иллюстрация, рисунок в книге или отдельный рисунок.",
+      "category": "cinema",
+      "startX": 29,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w72",
+      "answer": "ИЗОЛЯЦИЯ",
+      "clue": "Приспособление, материал, которым изолируют электрические провода и другие проводники энергии.",
+      "category": "tech",
+      "startX": 25,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w73",
+      "answer": "КОМПОЗИТОР",
+      "clue": "Музыкант, создатель музыкальных произведений.",
+      "category": "cinema",
+      "startX": 12,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w74",
+      "answer": "ПРИЕМНИК",
+      "clue": "Аппарат для приёма чего-нибудь (сигналов, речи, музыки, изображений) при помощи электромагнитных, световых и иных волн.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w75",
+      "answer": "ЗАЖИГАЛКА",
+      "clue": "Прибор для получения огня.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w76",
+      "answer": "ПЕРРОН",
+      "clue": "Пассажирская платформа на железнодорожной станции.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w77",
+      "answer": "АВТОМАШИНА",
+      "clue": "АВТОМАШ’ИНА, -ы, ж. То же, что автомобиль.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w78",
+      "answer": "ТЕЛЕЖКА",
+      "clue": "Небольшая повозка, устройство, передвигаемое ручным или механическим способом.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w79",
+      "answer": "БАГАЖНИК",
+      "clue": "Вместилище в автомобиле, приспособление у велосипеда, мотоцикла для перевозки поклажи.",
+      "category": "tech",
+      "startX": -3,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w80",
+      "answer": "РУКОЯТКА",
+      "clue": "Ручка оружия, ручного инструмента.",
+      "category": "tech",
+      "startX": 29,
+      "startY": -6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w81",
+      "answer": "МАШИНИСТ",
+      "clue": "Механик, управляющий транспортной или другой самодвижущейся машиной, механическим устройством.",
+      "category": "tech",
+      "startX": 28,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w82",
+      "answer": "ПРОЖЕКТОР",
+      "clue": "Осветительный прибор с системой зеркал (или линз), дающий пучок сильного света в ограниченном пространственном угле.",
+      "category": "tech",
+      "startX": 24,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w83",
+      "answer": "КЛАВИША",
+      "clue": "Пластинка, удар по которой приводит в движение рычаги механизма (рояля, пишущей машинки, компьютера, телеграфа и).",
+      "category": "tech",
+      "startX": 2,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w84",
+      "answer": "ДАТЧИК",
+      "clue": "Устройство, непосредственно принимающее, преобразующее и передающее специальным приборам данные каких-нибудь измерений.",
+      "category": "tech",
+      "startX": 20,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w85",
+      "answer": "БАЛКА",
+      "clue": "Часть сооружения, машины, станка опорный брус.",
+      "category": "tech",
+      "startX": -3,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w86",
+      "answer": "ПАРАШЮТ",
+      "clue": "Устройство с раскрывающимся в воздухе куполом и стропами для прыжка с самолёта или спуска с высоты груза, космического аппарата, а также для уменьшения пробега при посадке самолёта, торможения гоночного автомобиля.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w87",
+      "answer": "КАБЕЛЬ",
+      "clue": "Один или несколько герметически изолированных проводов, для передачи на расстояние электрической энергии или электрических сигналов.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w88",
+      "answer": "МАГИСТРАЛЬ",
+      "clue": "Основное направление, главная линия в системе какой-нибудь коммуникации, сети (транспортной, электрической, телеграфной).",
+      "category": "tech",
+      "startX": 34,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w89",
+      "answer": "МОНИТОР",
+      "clue": "Контролирующее или видеоконтролирующее устройство.",
+      "category": "tech",
+      "startX": 34,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w90",
+      "answer": "ПОСТАНОВКА",
+      "clue": "Положение, манера держать какую-нибудь часть тела.",
+      "category": "general",
+      "startX": 39,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w91",
+      "answer": "СТРЕЛОК",
+      "clue": "Человек, который умеет стрелять; тот, кто стреляет.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w92",
+      "answer": "МАСТЕРСКАЯ",
+      "clue": "Небольшое производственное или ремонтное предприятие, а также промышленное ремонтное предприятие.",
+      "category": "cinema",
+      "startX": 15,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w93",
+      "answer": "ШНУР",
+      "clue": "Кручёная или плетёная тонкая верёвка.",
+      "category": "tech",
+      "startX": 36,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w94",
+      "answer": "КОЛЕЯ",
+      "clue": "Канавка, углубление от колёс на дороге.",
+      "category": "tech",
+      "startX": 15,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w95",
+      "answer": "ПУБЛИКАЦИЯ",
+      "clue": "Доведение чего-либо до всеобщего сведения посредством печати.",
+      "category": "general",
+      "startX": 33,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w96",
+      "answer": "УТЮГ",
+      "clue": "Нагревающийся металлический прибор для глаженья.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w97",
+      "answer": "ПЕДАЛЬ",
+      "clue": "Ножной рычаг в машинах, музыкальных инструментах.",
+      "category": "tech",
+      "startX": 25,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w98",
+      "answer": "ЗАТВОР",
+      "clue": "Запирающее устройство, механизм у различных машин, сооружений, оружия.",
+      "category": "tech",
+      "startX": 13,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w99",
+      "answer": "ТЕПЛОХОД",
+      "clue": "Судно с двигателем внутреннего сгорания.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w100",
+      "answer": "СТРЕМЛЕНИЕ",
+      "clue": "Настойчивое желание чего-нибудь добиться, что-нибудь осуществить; устремлённость к чему-нибудь.",
+      "category": "general",
+      "startX": 15,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w101",
+      "answer": "СЧЕТЧИК",
+      "clue": "Лицо, производящее подсчёт кого-чего-нибудь.",
+      "category": "tech",
+      "startX": 19,
+      "startY": -16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w102",
+      "answer": "АРХИТЕКТОР",
+      "clue": "Специалист по архитектуре, зодчий.",
+      "category": "cinema",
+      "startX": -11,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w103",
+      "answer": "ВООРУЖЕНИЕ",
+      "clue": "Совокупность средств для ведения войны, боя, оружие, техника.",
+      "category": "general",
+      "startX": 1,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w104",
+      "answer": "СВЕТИЛЬНИК",
+      "clue": "Осветительный прибор, лампа.",
+      "category": "tech",
+      "startX": 38,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w105",
+      "answer": "ИНДИКАТОР",
+      "clue": "Прибор (устройство, элемент), отражающий какой-нибудь процесс, состояние наблюдаемого объекта.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w106",
+      "answer": "РЕГУЛЯТОР",
+      "clue": "Прибор для регулирования чего-нибудь.",
+      "category": "tech",
+      "startX": -10,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w107",
+      "answer": "КРУШЕНИЕ",
+      "clue": "Авария (поезда, судна), катастрофа.",
+      "category": "tech",
+      "startX": 36,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w108",
+      "answer": "СВЕТОФОР",
+      "clue": "Световое сигнальное устройство для регулирования движения на улицах, автомобильных и железных дорогах.",
+      "category": "tech",
+      "startX": 26,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w109",
+      "answer": "ШПРИЦ",
+      "clue": "Медицинский инструмент цилиндрик с поршнем и иглой для впрыскивания или отсасывания жидкостей.",
+      "category": "tech",
+      "startX": 36,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w110",
+      "answer": "ГЕНЕРАТОР",
+      "clue": "Общее название устройств, машин, производящих какой-нибудь продукт, вырабатывающих энергию или преобразующих один вид энергии в другой.",
+      "category": "tech",
+      "startX": -6,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w111",
+      "answer": "КАЛИБР",
+      "clue": "Определенный размер какого-нибудь изделия, предмета.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w112",
+      "answer": "ПИАНИНО",
+      "clue": "Клавишный музыкальный инструмент со стоячим корпусом и вертикально натянутыми струнами, разновидность фортепьяно.",
+      "category": "tech",
+      "startX": 33,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w113",
+      "answer": "КАПОТ",
+      "clue": "Откидная крышка в различных механизмах.",
+      "category": "tech",
+      "startX": -2,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w114",
+      "answer": "АВТОПИЛОТ",
+      "clue": "Устройство для автоматического управления летательным аппаратом.",
+      "category": "tech",
+      "startX": -16,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w115",
+      "answer": "ДЕПО",
+      "clue": "Предприятие, помещение для стоянки и ремонта железнодорожного подвижного состава.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w116",
+      "answer": "ПРЕСС",
+      "clue": "Машина для сильного сжатия чего-нибудь, разглаживания, обработки давлением.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w117",
+      "answer": "АТТРАКЦИОН",
+      "clue": "Эффектный цирковой или эстрадный номер.",
+      "category": "tech",
+      "startX": 38,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w118",
+      "answer": "ДИЗЕЛЬ",
+      "clue": "Поршневой двигатель внутреннего сгорания, работающий на жидком топливе.",
+      "category": "tech",
+      "startX": 19,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w119",
+      "answer": "УКЛАД",
+      "clue": "Установившийся порядок, сложившееся устройство (общественной жизни, быта).",
+      "category": "tech",
+      "startX": 47,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w120",
+      "answer": "СИРЕНА",
+      "clue": "В греческой мифологии: демоническое существо, полуптица-полуженщина, обитающее на морских скалах и своим сладкогласным пением завлекающее мореплавателей в гибельные места.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w121",
+      "answer": "ТРАКТ",
+      "clue": "Большая наезженная дорога.",
+      "category": "tech",
+      "startX": 32,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w122",
+      "answer": "ШАССИ",
+      "clue": "Основная часть автомобиля, трактора или другого транспортного средства рама, на которой укреплены кузов, двигатель, все механизмы и детали.",
+      "category": "tech",
+      "startX": 17,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w123",
+      "answer": "ЗАБОЙ",
+      "clue": "Постепенно продвигающаяся в ходе работ поверхность горной выработки.",
+      "category": "tech",
+      "startX": 31,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w124",
+      "answer": "РЕАЛЬНОСТЬ",
+      "clue": "Объективно существующая действительность.",
+      "category": "general",
+      "startX": 31,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w125",
+      "answer": "ЗНАКОМСТВО",
+      "clue": "Отношения между людьми, знающими друг друга.",
+      "category": "general",
+      "startX": 8,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w126",
+      "answer": "ПАНОРАМА",
+      "clue": "Вид, открывающийся с высоты, с открытого места.",
+      "category": "tech",
+      "startX": 33,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w127",
+      "answer": "ТАМБУР",
+      "clue": "Предохраняющее от холода отдельное небольшое помещение перед входной дверью, а также закрытая площадка железнодорожного вагона.",
+      "category": "tech",
+      "startX": -15,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w128",
+      "answer": "АВТО",
+      "clue": "Легковой самоходный экипаж с двигателем для перевозки пассажиров.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w129",
+      "answer": "ПОЛНОМОЧИЕ",
+      "clue": "Официально предоставленное кому-нибудь право какой-нибудь деятельности, ведения дел.",
+      "category": "general",
+      "startX": -13,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w130",
+      "answer": "РАЗВЯЗКА",
+      "clue": "Конец, завершение (обычно решительное, действенное) каких-нибудь сложных событий, ситуаций; заключительная часть драматического или иного литературного произведения.",
+      "category": "tech",
+      "startX": 43,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w131",
+      "answer": "ДУХОВКА",
+      "clue": "Сильно нагревающаяся железная коробка (в духовой плите или с электрическим устройством), служащая для приготовления пищи, духовой шкаф.",
+      "category": "tech",
+      "startX": 2,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w132",
+      "answer": "ПОРТФЕЛЬ",
+      "clue": "Род жёсткой прямоугольной сумки с закидывающейся крышкой и запором для ношения бумаг, книг.",
+      "category": "cinema",
+      "startX": 33,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w133",
+      "answer": "РАДИАТОР",
+      "clue": "Аппарат для охлаждения в двигателях внутреннего сгорания, в полупроводниковых приборах.",
+      "category": "tech",
+      "startX": 3,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w134",
+      "answer": "ТЕРМИНАЛ",
+      "clue": "Устройство в ЭВМ, предназначенное для ввода и вывода информации.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w135",
+      "answer": "ПЕРЕСАДКА",
+      "clue": "Переход с одного транспортного средства на другое для продолжения поездки.",
+      "category": "tech",
+      "startX": 39,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w136",
+      "answer": "ПЫЛЕСОС",
+      "clue": "Машина для удаления пыли посредством засасывания её струёй воздуха.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w137",
+      "answer": "УЧЕБНИК",
+      "clue": "Книга для обучения какому-нибудь отдельному предмету.",
+      "category": "cinema",
+      "startX": -14,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w138",
+      "answer": "СЦЕПЛЕНИЕ",
+      "clue": "Механизм в транспортной машине для соединения или разъединения валов, сцепная муфта.",
+      "category": "tech",
+      "startX": 26,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w139",
+      "answer": "ФЛЕЙТА",
+      "clue": "Деревянный духовой музыкальный инструмент высокого тона в виде прямой трубки с отверстиями и клапанами.",
+      "category": "tech",
+      "startX": 28,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w140",
+      "answer": "ПРИСЛУГА",
+      "clue": "Наёмная работница в доме, в семье.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w141",
+      "answer": "САМОСВАЛ",
+      "clue": "Грузовой автомобиль с механически опрокидывающимся кузовом, а также саморазгружающийся вагон.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w142",
+      "answer": "ЭКСКАВАТОР",
+      "clue": "Выемочно-погрузочная машина для производства земляных и горных работ, рабочим элементом которой является ковш или система ковшей.",
+      "category": "tech",
+      "startX": 24,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w143",
+      "answer": "РИТМ",
+      "clue": "Равномерное чередование каких-нибудь элементов (в звучании, в движении).",
+      "category": "science",
+      "startX": -8,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w144",
+      "answer": "БАРИТОН",
+      "clue": "Мужской голос, средний между тенором и басом.",
+      "category": "tech",
+      "startX": -11,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w145",
+      "answer": "КАРУСЕЛЬ",
+      "clue": "Вращающееся устройство для катанья по кругу, с сиденьями, сделанными в виде кресел, лошадей, лодок.",
+      "category": "tech",
+      "startX": 49,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w146",
+      "answer": "ЛИМУЗИН",
+      "clue": "Большой легковой автомобиль с закрытым кузовом, снабжённым остеклённой перегородкой.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w147",
+      "answer": "ТЕЛЕГРАФ",
+      "clue": "Система связи для передачи сообщений на расстояние при помощи электрических сигналов по проводам или по радио с записью сообщений в пункте приёма.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w148",
+      "answer": "ОБЪЕКТИВ",
+      "clue": "Линзовая или зеркально-линзовая система в оптическом приборе, дающая перевёрнутое изображение объекта.",
+      "category": "tech",
+      "startX": 3,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w149",
+      "answer": "ПЛАНШЕТ",
+      "clue": "Специальная плоская сумка с прозрачным верхом для ношения карт.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w150",
+      "answer": "ПРОТИВОВЕС",
+      "clue": "Груз для уравновешивания сил, действующих в машинах, сооружениях и их частях.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w151",
+      "answer": "МАНИФЕСТ",
+      "clue": "Торжественное письменное обращение верховной власти к народу.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w152",
+      "answer": "ТОПКА",
+      "clue": "Часть печи или котельного агрегата, где сжигается топливо.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w153",
+      "answer": "ТРЕНАЖЕР",
+      "clue": "Устройство для тренажа, тренировки.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 43,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w154",
+      "answer": "КУРОК",
+      "clue": "Часть ударного механизма в ручном огнестрельном оружии.",
+      "category": "tech",
+      "startX": 5,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w155",
+      "answer": "ПРОБЕГ",
+      "clue": "Спортивное состязание в беге, езде.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w156",
+      "answer": "УВЕЛИЧЕНИЕ",
+      "clue": "Действие или процесс: сделать больше (по величине, объему, количеству).",
+      "category": "general",
+      "startX": 35,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w157",
+      "answer": "ВЛАГАЛИЩЕ",
+      "clue": "Конечный отдел половых проводящих путей у женщины.",
+      "category": "tech",
+      "startX": -1,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w158",
+      "answer": "НАУШНИК",
+      "clue": "Часть тёплой шапки, закрывающая ухо, а также предмет одежды из тёплой материи, надеваемый на ухо.",
+      "category": "tech",
+      "startX": 26,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w159",
+      "answer": "СБОРНИК",
+      "clue": "Книга, в которой собраны какие-нибудь произведения, материалы, документы.",
+      "category": "cinema",
+      "startX": 49,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w160",
+      "answer": "ТУРБИНА",
+      "clue": "Двигатель, в котором энергия пара, газа или движущейся воды преобразуется в механическую работу.",
+      "category": "tech",
+      "startX": 37,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w161",
+      "answer": "ВЕНТИЛЯЦИЯ",
+      "clue": "Регулируемый воздухообмен помещений при помощи особых устройств.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w162",
+      "answer": "ДИСПЛЕЙ",
+      "clue": "Устройство, отображающее на экране (в виде текстов, чертежей, схем) информацию, полученную от ЭВМ, экранный пульт.",
+      "category": "tech",
+      "startX": 38,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w163",
+      "answer": "ЗАПОР",
+      "clue": "Устройство, которым запирают, замыкают.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w164",
+      "answer": "КОМПРЕССОР",
+      "clue": "Машина для сжатия воздуха, газов, паров до избыточного давления.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w165",
+      "answer": "БУКСИР",
+      "clue": "Самоходное судно, буксирующее другие суда, плоты.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w166",
+      "answer": "ЖЕЛЕЗКА",
+      "clue": "Кусок железа, железный предмет.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w167",
+      "answer": "ПАРАЛИЧ",
+      "clue": "Утрата, расстройство двигательных функций вследствие поражения нервной системы.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w168",
+      "answer": "СТЮАРДЕССА",
+      "clue": "Служащая пассажирского морского судна или самолета, обслуживающая пассажиров; бортпроводница.",
+      "category": "tech",
+      "startX": 46,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w169",
+      "answer": "КОНТРАБАС",
+      "clue": "Самый большой по размеру струнный смычковый музыкальный инструмент наиболее низкого регистра.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w170",
+      "answer": "ПОДШИПНИК",
+      "clue": "Часть опоры вращающейся или качающейся части механизма.",
+      "category": "tech",
+      "startX": 46,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w171",
+      "answer": "ВЕРЕТЕНО",
+      "clue": "Приспособление для прядения (ручного или машинного) утолщённый стержень для навивания нити.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w172",
+      "answer": "ЗАЖИГАНИЕ",
+      "clue": "Воспламенение горючего в двигателях внутреннего сгорания, работающих на лёгком жидком и газовом топливах.",
+      "category": "tech",
+      "startX": 34,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w173",
+      "answer": "ЛОКАТОР",
+      "clue": "Устройство для локации оптической, звуковой или по радио.",
+      "category": "tech",
+      "startX": 50,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w174",
+      "answer": "ПРИЦЕП",
+      "clue": "Повозка (вагон, платформа, а также орудие на лафете), прицепляемая к самодвижущемуся транспортному средству.",
+      "category": "tech",
+      "startX": 42,
+      "startY": -7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w175",
+      "answer": "ТЕПЛОВОЗ",
+      "clue": "Локомотив с двигателем внутреннего сгорания.",
+      "category": "tech",
+      "startX": 28,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w176",
+      "answer": "ДИКТОФОН",
+      "clue": "Портативный прибор для магнитной записи и последующего воспроизведения устной речи (как диктуемой).",
+      "category": "tech",
+      "startX": 46,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w177",
+      "answer": "МЯСОРУБКА",
+      "clue": "Машинка для размалывания мяса, для приготовления фарша.",
+      "category": "tech",
+      "startX": 28,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w178",
+      "answer": "МАШИНИСТКА",
+      "clue": "Специалистка, печатающая на пишущей машинке.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w179",
+      "answer": "ЭЛЕКТРОД",
+      "clue": "Проводник в виде пластинки, стержня и тому подобное, через который электрический ток вводится в жидкость или газ.",
+      "category": "tech",
+      "startX": 32,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w180",
+      "answer": "БУФЕР",
+      "clue": "У вагонов, локомотивов, автомобилей: специальное устройство для смягчения силы удара, толчка при столкновении.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w181",
+      "answer": "БАТАРЕЙКА",
+      "clue": "Маленькая аккумуляторная батарея.",
+      "category": "tech",
+      "startX": 36,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w182",
+      "answer": "ЗОНД",
+      "clue": "Название различных инструментов и устройств для исследования почвы, скважин при бурении, внутренностей организма.",
+      "category": "tech",
+      "startX": 17,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w183",
+      "answer": "РЕЛЕ",
+      "clue": "Устройство для замыкания и размыкания электрической цепи.",
+      "category": "tech",
+      "startX": 50,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w184",
+      "answer": "СКОБА",
+      "clue": "Подковообразный инструмент для измерения деталей машин.",
+      "category": "tech",
+      "startX": 50,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w185",
+      "answer": "ЦИФЕРБЛАТ",
+      "clue": "Пластинка с делениями, по которым движется стрелка в часах, измерительных приборах; вообще пластинка с показателями измерительных приборов.",
+      "category": "tech",
+      "startX": 45,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w186",
+      "answer": "ГРАБЛИ",
+      "clue": "Сельскохозяйственное орудие для сгребания травы, сена, соломы и для разрыхления земли в виде колодки с зубьями, насаженной на длинную палку.",
+      "category": "tech",
+      "startX": 31,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w187",
+      "answer": "ПРИЗМА",
+      "clue": "Многогранник с двумя равными параллельными основаниями-многоугольниками и боковыми гранями-параллелограммами.",
+      "category": "tech",
+      "startX": 54,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w188",
+      "answer": "РУЛЕТКА",
+      "clue": "Инструмент для измерения длины свёртывающаяся в ролик лента с делениями.",
+      "category": "tech",
+      "startX": 47,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w189",
+      "answer": "ХРАП",
+      "clue": "Храпение, а также самый звук его.",
+      "category": "tech",
+      "startX": 23,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w190",
+      "answer": "ДЕГОТЬ",
+      "clue": "Темная смолистая жидкость, получаемая сухой перегонкой березовой коры.",
+      "category": "tech",
+      "startX": 53,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w191",
+      "answer": "САКСОФОН",
+      "clue": "Медный духовой мундштучный музыкальный инструмент, по тембру близкий к кларнету.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w192",
+      "answer": "СИТО",
+      "clue": "Предмет утвари обруч с натянутой на него частой мелкой сеткой для процеживания, просеивания.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w193",
+      "answer": "СТАТИСТИКА",
+      "clue": "Наука, изучающая количественные показатели развития общества и общественного производства.",
+      "category": "general",
+      "startX": -4,
+      "startY": -6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w194",
+      "answer": "ЖЕЗЛ",
+      "clue": "Трость, короткая палка, обычно украшенная, служащая символом власти, почётного положения.",
+      "category": "tech",
+      "startX": 34,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w195",
+      "answer": "ПЕРЕДАТЧИК",
+      "clue": "Аппарат для передачи сообщений, сигналов, изображений в радиовещании, телевидении, телеграфной связи.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w196",
+      "answer": "ШЛАГБАУМ",
+      "clue": "Подъёмное или выдвижное устройство для открытия и закрытия пути на переездах, заставах.",
+      "category": "tech",
+      "startX": 49,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w197",
+      "answer": "ШЛЕЙФ",
+      "clue": "У длинного женского платья: волочащаяся сзади удлинённая часть подола.",
+      "category": "tech",
+      "startX": 37,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w198",
+      "answer": "ЭКСПРЕСС",
+      "clue": "Транспортное средство (поезд, судно, автобус и тому подобное), идущее с повышенной скоростью и с остановками лишь на крупных станциях.",
+      "category": "tech",
+      "startX": 32,
+      "startY": 56,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w199",
+      "answer": "ЛАБОРАНТ",
+      "clue": "Научно-технический сотрудник лаборатории, научного учреждения.",
+      "category": "tech",
+      "startX": 17,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w200",
+      "answer": "ТЕМБР",
+      "clue": "Характерная окраска звука (у голоса, инструмента), сообщаемая ему обертонами, призвуками.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w201",
+      "answer": "ТУРНЕ",
+      "clue": "Путешествие по круговому маршруту.",
+      "category": "tech",
+      "startX": -11,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w202",
+      "answer": "УГОН",
+      "clue": "Продольное перемещение рельсов, вызываемое движением поездов.",
+      "category": "tech",
+      "startX": 55,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w203",
+      "answer": "УСИЛИТЕЛЬ",
+      "clue": "Устройство для усиления мощности или напряжения чего-нибудь.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w204",
+      "answer": "ВЫМПЕЛ",
+      "clue": "Узкий длинный раздвоенный на конце флаг на мачте военного корабля.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w205",
+      "answer": "ИСКАТЕЛЬ",
+      "clue": "Тот, кто занят поисками, добыванием чего-нибудь (о человеке с авантюристическими склонностями).",
+      "category": "tech",
+      "startX": 37,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w206",
+      "answer": "ПОПЛАВОК",
+      "clue": "Лёгкий плавающий предмет, прикрепляемый к леске, к сети или держащийся на якоре.",
+      "category": "tech",
+      "startX": 52,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w207",
+      "answer": "РУКОЯТЬ",
+      "clue": "Часть инструмента или холодного оружия, за которую его держат рукой.",
+      "category": "tech",
+      "startX": 22,
+      "startY": -21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w208",
+      "answer": "ШИЛО",
+      "clue": "Инструмент для прокалывания отверстий в виде заострённой спицы на рукоятке.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w209",
+      "answer": "ЩИТОК",
+      "clue": "Защитное устройство, закрывающее лицо, глаза.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w210",
+      "answer": "ЖЕСТЬ",
+      "clue": "Тонкая холоднокатаная листовая сталь, покрытая защитным слоем олова.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w211",
+      "answer": "ПРИМА",
+      "clue": "В музыке: первая ступень гаммы, а также интервал шириной в одну ступень звукоряда.",
+      "category": "tech",
+      "startX": -16,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w212",
+      "answer": "РАФИК",
+      "clue": "Микроавтобус марки РАФ (Рижского автомобильного завода, фабрики).",
+      "category": "tech",
+      "startX": -9,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w213",
+      "answer": "ФЮЗЕЛЯЖ",
+      "clue": "Корпус летательного аппарата.",
+      "category": "tech",
+      "startX": -9,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w214",
+      "answer": "ЗАДВИЖКА",
+      "clue": "Приспособление с подвижной планкой для запора чего-нибудь.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w215",
+      "answer": "КРЕН",
+      "clue": "Наклон набок (судна, летательного аппарата, транспортного средства).",
+      "category": "tech",
+      "startX": 45,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w216",
+      "answer": "ПРИМУС",
+      "clue": "Нагревательный прибор с насосом, подающим горючее к горелке.",
+      "category": "tech",
+      "startX": -17,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w217",
+      "answer": "ГЛУШИТЕЛЬ",
+      "clue": "Устройство для снижения шума.",
+      "category": "tech",
+      "startX": 37,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w218",
+      "answer": "ПОДЪЕМНИК",
+      "clue": "Вертикально или наклонно движущаяся машина для подъема и спуска людей, грузов.",
+      "category": "tech",
+      "startX": 24,
+      "startY": -23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w219",
+      "answer": "ПРОВОДКА",
+      "clue": "Проволочная сеть для передачи тока низкого напряжения.",
+      "category": "tech",
+      "startX": 53,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w220",
+      "answer": "ТОЛЧЕЯ",
+      "clue": "Приспособление для толчения чего-нибудь, небольшая мельница.",
+      "category": "tech",
+      "startX": 31,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w221",
+      "answer": "ЛУПА",
+      "clue": "Увеличительное стекло (выпуклая или двояковыпуклая линза) в оправе.",
+      "category": "tech",
+      "startX": 39,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w222",
+      "answer": "СТАВЕНЬ",
+      "clue": "Дощатая или железная створка для прикрытия окна.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w223",
+      "answer": "ТЯГАЧ",
+      "clue": "Трактор, автомобиль для тяги прицепных машин, платформ, повозок.",
+      "category": "tech",
+      "startX": -4,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w224",
+      "answer": "ФЕДЕРАЛИЗМ",
+      "clue": "Принцип государственного устройства, основанного на федерации.",
+      "category": "tech",
+      "startX": 37,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w225",
+      "answer": "КОНДУКТОР",
+      "clue": "Работник, сопровождающий поезда, а также обслуживающий пассажиров на городском транспорте.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w226",
+      "answer": "КОЧЕРГА",
+      "clue": "Приспособление для перемешивания топлива в печи - толстый железный прут с прямо загнутым концом.",
+      "category": "tech",
+      "startX": 55,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w227",
+      "answer": "МУНДШТУК",
+      "clue": "Часть курительной трубки или папиросы, сигареты, которую берут в рот при курении, а также небольшая трубочка, в которую вставляют папиросу, сигарету.",
+      "category": "tech",
+      "startX": 24,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w228",
+      "answer": "ТРАНЗИСТОР",
+      "clue": "Полупроводниковый прибор, усиливающий, генерирующий и преобразующий электрические колебания.",
+      "category": "tech",
+      "startX": 58,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w229",
+      "answer": "ВЕРТУШКА",
+      "clue": "Название разного рода приспособлений и инструментов, приводимых во вращение.",
+      "category": "tech",
+      "startX": -3,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w230",
+      "answer": "ДЕТЕКТОР",
+      "clue": "В радиотехнике: устройство для преобразования электрических колебаний.",
+      "category": "tech",
+      "startX": -6,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w231",
+      "answer": "ПРЕФЕКТУРА",
+      "clue": "В Римской империи: административная единица.",
+      "category": "tech",
+      "startX": 39,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w232",
+      "answer": "СЛИВ",
+      "clue": "Устройство для стока жидкости.",
+      "category": "tech",
+      "startX": 64,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w233",
+      "answer": "СОРТИРОВКА",
+      "clue": "Сортировочная установка, сортировальная машина.",
+      "category": "tech",
+      "startX": 47,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w234",
+      "answer": "ДРОБИЛКА",
+      "clue": "Машина для дробления кусковых материалов, а также для измельчения или смешивания кормов.",
+      "category": "tech",
+      "startX": 17,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w235",
+      "answer": "КАПЕЛЬНИЦА",
+      "clue": "Прибор, устройство, подающее жидкость каплями.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w236",
+      "answer": "ШЛЮЗ",
+      "clue": "Сооружение на реке, канале для пропуска судов при разном уровне воды на пути их следования, состоящее из камеры (камер) с воротами.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w237",
+      "answer": "АВТОСТРАДА",
+      "clue": "Дорога для автомобильного движения без поперечных наземных переездов.",
+      "category": "tech",
+      "startX": 60,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w238",
+      "answer": "ПОСТРОЕНИЕ",
+      "clue": "Учение, теория; рассуждение.",
+      "category": "general",
+      "startX": -22,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w239",
+      "answer": "ТЕРМОМЕТР",
+      "clue": "Прибор для измерения температуры.",
+      "category": "tech",
+      "startX": 1,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w240",
+      "answer": "ВЗРЫВАТЕЛЬ",
+      "clue": "Механизм, вызывающий взрыв заряда в артиллерийском снаряде, ракете, авиабомбе, торпеде.",
+      "category": "tech",
+      "startX": 57,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w241",
+      "answer": "ЗУБОК",
+      "clue": "Режущий зубец машины, инструмента.",
+      "category": "tech",
+      "startX": 30,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w242",
+      "answer": "КОЖУХ",
+      "clue": "Верхняя одежда из кожи; овчинный тулуп.",
+      "category": "tech",
+      "startX": 1,
+      "startY": -11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w243",
+      "answer": "НАСАДКА",
+      "clue": "Часть прибора или инструмента, надетая на что-нибудь.",
+      "category": "tech",
+      "startX": -5,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w244",
+      "answer": "ОТВЕРТКА",
+      "clue": "Инструмент для ввинчивания и вывинчивания винтов, шурупов.",
+      "category": "tech",
+      "startX": -3,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w245",
+      "answer": "РОТОР",
+      "clue": "Вращающаяся часть в машинах.",
+      "category": "tech",
+      "startX": 55,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w246",
+      "answer": "ПОДРУЧНЫЙ",
+      "clue": "Тот, кто выполняет подсобную работу.",
+      "category": "tech",
+      "startX": -21,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w247",
+      "answer": "ТУРНИКЕТ",
+      "clue": "Устройство, устанавливаемое в проходах для пропуска идущих по очереди, по одному.",
+      "category": "tech",
+      "startX": -24,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w248",
+      "answer": "ШТОРКА",
+      "clue": "Небольшая занавеска в виде шторы.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w249",
+      "answer": "АЭРОПЛАН",
+      "clue": "Самолет (в первые годы развития авиации).",
+      "category": "tech",
+      "startX": 20,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w250",
+      "answer": "ОБОД",
+      "clue": "Наружная часть колеса в виде обтягивающего круга.",
+      "category": "tech",
+      "startX": -6,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w251",
+      "answer": "РАМПА",
+      "clue": "Низкий барьер вдоль авансцены, закрывающий от зрителей осветительные приборы, направленные на сцену.",
+      "category": "tech",
+      "startX": -1,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w252",
+      "answer": "ЭЛЕВАТОР",
+      "clue": "Сооружение для хранения большого количества зерна, оборудованное механизмами для его приема, взвешивания, обработки и отгрузки.",
+      "category": "tech",
+      "startX": 1,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w253",
+      "answer": "АЭРОСТАТ",
+      "clue": "Летательный аппарат легче воздуха с корпусом, наполненным газом.",
+      "category": "tech",
+      "startX": 60,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w254",
+      "answer": "ИСТОРИК",
+      "clue": "Специалист по истории.",
+      "category": "history",
+      "startX": -5,
+      "startY": -11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w255",
+      "answer": "МОНТЕР",
+      "clue": "Сборщик, установщик машин, механизмов.",
+      "category": "tech",
+      "startX": 46,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w256",
+      "answer": "ПЕРЕГОН",
+      "clue": "Участок пути между двумя железнодорожными станциями.",
+      "category": "tech",
+      "startX": 47,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w257",
+      "answer": "СЕЛЕКТОР",
+      "clue": "Электромагнитный аппарат, включённый в сеть с другими аппаратами для осуществления оперативной телефонной связи нескольких пунктов с центром.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w258",
+      "answer": "ДИРИЖАБЛЬ",
+      "clue": "Снабжённый двигателями управляемый аэростат с сигарообразным корпусом.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w259",
+      "answer": "ЖЕЛЕЗЯКА",
+      "clue": "Кусок железа, железный предмет.",
+      "category": "tech",
+      "startX": -15,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w260",
+      "answer": "ИНТОНАЦИЯ",
+      "clue": "Звуковые средства языка, оформляющие высказывание: тон, тембр, интенсивность и длительность звучания.",
+      "category": "cinema",
+      "startX": 26,
+      "startY": -28,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w261",
+      "answer": "ИСПЫТАТЕЛЬ",
+      "clue": "Специалист, производящий проверку, испытание какого-нибудь устройства, механизма.",
+      "category": "tech",
+      "startX": 64,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w262",
+      "answer": "КАЧКА",
+      "clue": "Колебание, качание при движении (экипажа, судна, вагона, летательного аппарата).",
+      "category": "tech",
+      "startX": 59,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w263",
+      "answer": "ПИЛОТАЖ",
+      "clue": "Маневрирование летательного аппарата при выполнении фигур.",
+      "category": "tech",
+      "startX": 29,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w264",
+      "answer": "ПОДДОН",
+      "clue": "Подставка под дно, нижнюю часть чего-нибудь.",
+      "category": "tech",
+      "startX": 58,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w265",
+      "answer": "СПИДОМЕТР",
+      "clue": "Прибор в транспортной машине указатель скорости движения и пройденного расстояния.",
+      "category": "tech",
+      "startX": 24,
+      "startY": -28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w266",
+      "answer": "УГОНЩИК",
+      "clue": "Тот, кто угнал, угоняет кого-что-нибудь.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w267",
+      "answer": "АКВАЛАНГ",
+      "clue": "Аппарат для дыхания под водой при погружении человека на сравнительно небольшую глубину.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w268",
+      "answer": "МАНОМЕТР",
+      "clue": "Прибор для измерения давления газа, жидкостей.",
+      "category": "tech",
+      "startX": -21,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w269",
+      "answer": "НАКОПИТЕЛЬ",
+      "clue": "Человек, который копит, занимается накопительством.",
+      "category": "tech",
+      "startX": 58,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w270",
+      "answer": "ПОЛИГРАФИЯ",
+      "clue": "Отрасль техники, промышленность, занятая производством печатной продукции; совокупность соответствующих технических средств.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w271",
+      "answer": "РАЗВЕРТКА",
+      "clue": "Металлорежущий инструмент.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w272",
+      "answer": "ФОРСУНКА",
+      "clue": "Прибор для распыления жидкого или порошкообразного топлива в топках паровых котлов, цилиндрах дизелей.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w273",
+      "answer": "БАЛЛАСТ",
+      "clue": "Груз для улучшения мореходных качеств судна, для регулирования высоты полёта аэростата.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w274",
+      "answer": "БРОНЕПОЕЗД",
+      "clue": "Вооружённый бронированный железнодорожный состав, предназначенный для боевых действий в полосе железнодорожных путей.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w275",
+      "answer": "ИНЖЕНЕРИЯ",
+      "clue": "Инженерное дело, творческая техническая деятельность.",
+      "category": "tech",
+      "startX": 65,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w276",
+      "answer": "КАНДАЛЫ",
+      "clue": "Железные кольца, скрепленные цепями, надеваемые на руки и на ноги заключенных.",
+      "category": "tech",
+      "startX": 3,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w277",
+      "answer": "КЕРОСИНКА",
+      "clue": "Керосиновый нагревательный прибор с фитилями.",
+      "category": "tech",
+      "startX": 63,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w278",
+      "answer": "КСЕРОКС",
+      "clue": "Устройство для ксерографического электрофотографирования.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w279",
+      "answer": "ПЛАНЕР",
+      "clue": "Безмоторный летательный аппарат тяжелее воздуха для планирующего или парящего полёта.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w280",
+      "answer": "ПРОТЕКЦИЯ",
+      "clue": "Покровительство в устройстве куда-нибудь, в продвижении по службе.",
+      "category": "tech",
+      "startX": 46,
+      "startY": -5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w281",
+      "answer": "ЭСКАДРА",
+      "clue": "Крупное соединение военных кораблей или самолетов.",
+      "category": "tech",
+      "startX": 66,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w282",
+      "answer": "ЗАБРАЛО",
+      "clue": "В старинном вооружении: часть шлема, опускаемая на лицо.",
+      "category": "tech",
+      "startX": -24,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w283",
+      "answer": "КАБРИОЛЕТ",
+      "clue": "Лёгкий двухколёсный экипаж без козел.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w284",
+      "answer": "МОТОРИСТ",
+      "clue": "Рабочий, обслуживающий моторы, двигатели.",
+      "category": "tech",
+      "startX": 57,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w285",
+      "answer": "НАПИЛЬНИК",
+      "clue": "Ручной инструмент в виде стального бруска с насечкой для снятия небольших слоёв металла, грубой шлифовки.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w286",
+      "answer": "ТЕРКА",
+      "clue": "Кухонный прибор металлическая (или пластмассовая) пластина (или несколько соединённых друг с другом таких пластин) со многими отверстиями, об острые края которых растирается что-нибудь твёрдое.",
+      "category": "tech",
+      "startX": -15,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w287",
+      "answer": "АППАРАТЧИК",
+      "clue": "Специалист, управляющий аппаратом, несколькими аппаратами.",
+      "category": "tech",
+      "startX": -15,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w288",
+      "answer": "ГРАММОФОН",
+      "clue": "Механический аппарат, воспроизводящий звуки, записанные на пластинку.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w289",
+      "answer": "ГРЕЛКА",
+      "clue": "Прибор для согревания, обогревания.",
+      "category": "tech",
+      "startX": 47,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w290",
+      "answer": "ПИКАП",
+      "clue": "Небольшой автомобиль для перевозки грузов и пассажиров, с откидными сидениями по бокам.",
+      "category": "tech",
+      "startX": -13,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w291",
+      "answer": "ПРОПЕЛЛЕР",
+      "clue": "У самолётов, вертолетов, дирижаблей, аэросаней: воздушный винт.",
+      "category": "tech",
+      "startX": 50,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w292",
+      "answer": "РАДИОЛА",
+      "clue": "Аппарат, соединяющий в себе радиоприёмник и проигрыватель.",
+      "category": "tech",
+      "startX": 66,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w293",
+      "answer": "РЕССОРА",
+      "clue": "Пружинящая гнутая полоса (или устройство из таких полос) между осью и кузовом экипажа, автомобиля, вагона, смягчающая толчки при езде.",
+      "category": "tech",
+      "startX": 27,
+      "startY": -30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w294",
+      "answer": "СЕДОК",
+      "clue": "Пассажир, едущий в экипаже, а также в автомобиле, на мотоцикле.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w295",
+      "answer": "ТАНДЕМ",
+      "clue": "Машина, механизм, в котором однородные устройства расположены последовательно на одной оси.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w296",
+      "answer": "ЧЕКА",
+      "clue": "Стержень для соединения деталей в машине, механизме.",
+      "category": "tech",
+      "startX": 45,
+      "startY": 57,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w297",
+      "answer": "ЧЕРПАК",
+      "clue": "Приспособление для черпания ковш на длинной рукоятке, черпающая часть механизма.",
+      "category": "tech",
+      "startX": -8,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w298",
+      "answer": "ВИОЛА",
+      "clue": "Старинный струнный смычковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 61,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w299",
+      "answer": "ГИЛЬОТИНА",
+      "clue": "Орудие смертной казни машина, отсекающая голову.",
+      "category": "tech",
+      "startX": 15,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w300",
+      "answer": "ДОЛОТО",
+      "clue": "Инструмент для обработки древесины долблением.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w301",
+      "answer": "ИНДУКТОР",
+      "clue": "Электромагнитное устройство, предназначенное для индукционного нагрева, а также небольшая электромагнитная машина, применяемая в телефонной аппаратуре.",
+      "category": "tech",
+      "startX": -17,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w302",
+      "answer": "КЛАРНЕТ",
+      "clue": "Деревянный духовой музыкальный инструмент в виде трубки с клапанами и небольшим раструбом.",
+      "category": "tech",
+      "startX": 0,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w303",
+      "answer": "КОРПОРАЦИЯ",
+      "clue": "Объединённая группа, круг лиц одной профессии, одного сословия.",
+      "category": "history",
+      "startX": 69,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w304",
+      "answer": "ЛЕКАЛО",
+      "clue": "Чертёжный инструмент для вычерчивания кривых линий.",
+      "category": "tech",
+      "startX": 20,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w305",
+      "answer": "МОТОРОЛЛЕР",
+      "clue": "Разновидность мотоцикла с колёсами малого диаметра, с двигателем, расположенным позади седла или под ним.",
+      "category": "tech",
+      "startX": 71,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w306",
+      "answer": "ЦИРКУЛЬ",
+      "clue": "Инструмент для вычерчивания окружностей, дуг, измерения и переноса размеров на чертежи.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w307",
+      "answer": "ШАРНИР",
+      "clue": "Подвижное соединение частей механизма, деталей, обеспечивающее их вращение вокруг общей оси или общей точки.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w308",
+      "answer": "ШТЕМПЕЛЬ",
+      "clue": "Прибор с выпуклым обратным изображением чего-либо (рисунка, подписи и тому подобное), служащий для получения оттиска, печати, клейма.",
+      "category": "tech",
+      "startX": 67,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w309",
+      "answer": "ЭМКА",
+      "clue": "Название легкового автомобиля марки \"М\".",
+      "category": "tech",
+      "startX": 66,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w310",
+      "answer": "ДРЕЛЬ",
+      "clue": "Ручной инструмент для сверления отверстий.",
+      "category": "tech",
+      "startX": 49,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w311",
+      "answer": "ИЗМЕРИТЕЛЬ",
+      "clue": "Прибор, инструмент для измерения чего-нибудь.",
+      "category": "tech",
+      "startX": 41,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w312",
+      "answer": "ПРОЕКТОР",
+      "clue": "Оптико-механический проекционный прибор, применяемый для получения увеличенного изображения на экране.",
+      "category": "tech",
+      "startX": -8,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w313",
+      "answer": "РЕШЕТО",
+      "clue": "Предмет обихода широкий обруч с натянутой на него частой сеткой для просеивания чего-нибудь (: заниматься пустяками, бессмысленным делом;).",
+      "category": "tech",
+      "startX": -15,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w314",
+      "answer": "СЕКУНДОМЕР",
+      "clue": "Точный прибор, показывающий время в долях секунды, секундах, минутах и часах.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w315",
+      "answer": "ФАБРИКАНТ",
+      "clue": "Владелец большой фабрики.",
+      "category": "tech",
+      "startX": 2,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w316",
+      "answer": "ВОЛЫНКА",
+      "clue": "Народный духовой музыкальный инструмент из нескольких трубок, вделанных в кожаный мешок или пузырь, через который вдувается воздух.",
+      "category": "tech",
+      "startX": 67,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w317",
+      "answer": "ГАРМОНИКА",
+      "clue": "Духовой язычковый музыкальный инструмент подвижные меха с двумя дощечками, снабжёнными клавиатурой.",
+      "category": "tech",
+      "startX": 37,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w318",
+      "answer": "КОММУТАТОР",
+      "clue": "Название различных устройств для изменения направления, переключения электрического тока.",
+      "category": "tech",
+      "startX": 80,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w319",
+      "answer": "ПАЯЛЬНИК",
+      "clue": "Ручной инструмент для паяния.",
+      "category": "tech",
+      "startX": 54,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w320",
+      "answer": "ПИНЦЕТ",
+      "clue": "Медицинский или технический инструмент в виде пружинящих щипчиков.",
+      "category": "tech",
+      "startX": 63,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w321",
+      "answer": "СВАХА",
+      "clue": "Женщина, занимающаяся сватаньем, устройством браков.",
+      "category": "tech",
+      "startX": -20,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w322",
+      "answer": "СМЕСИТЕЛЬ",
+      "clue": "Аппарат, приспособление для приготовления смесей, для смешивания.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w323",
+      "answer": "СТАРТЕР",
+      "clue": "Устройство в двигателе внутреннего сгорания, служащее для его механического пуска.",
+      "category": "tech",
+      "startX": -24,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w324",
+      "answer": "СТРОП",
+      "clue": "Устройство для захвата и подвешивания груза к крюку, скобе или человека, груза к куполу парашюта, гондолы к дирижаблю, аэростату.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w325",
+      "answer": "ТЕРМОСТАТ",
+      "clue": "Прибор для поддержания постоянной температуры.",
+      "category": "tech",
+      "startX": 78,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w326",
+      "answer": "ХОДИКИ",
+      "clue": "Стенные часы упрощенного устройства с гирями.",
+      "category": "tech",
+      "startX": 27,
+      "startY": -32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w327",
+      "answer": "ШТАТИВ",
+      "clue": "Складное устройство (часто тренога) для установки каких-нибудь аппаратов.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w328",
+      "answer": "ВТУЛКА",
+      "clue": "Цилиндрическая или конической формы деталь машины с продольным отверстием для вставляемой другой детали.",
+      "category": "tech",
+      "startX": 54,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w329",
+      "answer": "ГОНГ",
+      "clue": "Ударный музыкальный инструмент в виде металлического диска, также для подачи сигналов.",
+      "category": "tech",
+      "startX": 52,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w330",
+      "answer": "ДРЕЗИНА",
+      "clue": "Небольшая транспортная машина, передвигающаяся по рельсам с помощью двигателя (с помощью ручного привода).",
+      "category": "tech",
+      "startX": -3,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w331",
+      "answer": "ДУДА",
+      "clue": "Духовой музыкальный инструмент, волынка.",
+      "category": "tech",
+      "startX": 36,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w332",
+      "answer": "КАМЕРТОН",
+      "clue": "Металлический инструмент, издающий при ударе звук, который является эталоном высоты при настраивании инструментов, в хоровом пении.",
+      "category": "tech",
+      "startX": 55,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w333",
+      "answer": "КЛЕТЬ",
+      "clue": "Неотапливаемое бревенчатое помещение при избе или шахтная кабина подъемника.",
+      "category": "tech",
+      "startX": 40,
+      "startY": 71,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w334",
+      "answer": "МАШИНОПИСЬ",
+      "clue": "Печатание на пишущей машинке, а также самый напечатанный на ней текст.",
+      "category": "tech",
+      "startX": 85,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w335",
+      "answer": "ОКУЛЯР",
+      "clue": "В оптическом приборе: часть, обращенная к глазу наблюдателя.",
+      "category": "tech",
+      "startX": -9,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w336",
+      "answer": "ПОГРУЗЧИК",
+      "clue": "Самоходная машина для погрузки и разгрузки и перемещения грузов на небольшие расстояния.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w337",
+      "answer": "СМЕНЩИК",
+      "clue": "Работник, исполняющий свои обязанности посменно с другим (с другими).",
+      "category": "tech",
+      "startX": 30,
+      "startY": -30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w338",
+      "answer": "СНЕГОХОД",
+      "clue": "Автомобиль для передвижения по глубокому снегу.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w339",
+      "answer": "СТАМЕСКА",
+      "clue": "Столярный и плотничный инструмент со стальным плоским заточенным концом.",
+      "category": "tech",
+      "startX": 85,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w340",
+      "answer": "ШАТУН",
+      "clue": "Подвижная деталь, соединяющая поршень с валом двигателя.",
+      "category": "tech",
+      "startX": 81,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w341",
+      "answer": "ДЫРОКОЛ",
+      "clue": "Машинка для пробивания круглых отверстий по краю бумажного листа.",
+      "category": "tech",
+      "startX": 71,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w342",
+      "answer": "ЗУБИЛО",
+      "clue": "Клиновидный инструмент, по которому ударяют, рубя металл, обрабатывая камень.",
+      "category": "tech",
+      "startX": -3,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w343",
+      "answer": "КАЛЬЯН",
+      "clue": "Восточный курительный прибор, в котором табачный дым охлаждается и очищается, проходя через воду.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 68,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w344",
+      "answer": "ЛЕЖАК",
+      "clue": "Род жёсткой переносной кровати для лежания на открытом воздухе, на пляже.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w345",
+      "answer": "НОЖОВКА",
+      "clue": "Узкая ручная пила с мелко и остро насечённым полотном.",
+      "category": "tech",
+      "startX": 53,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w346",
+      "answer": "СВЕРЛО",
+      "clue": "Режущий вращающийся инструмент для получения отверстий.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w347",
+      "answer": "СЕПАРАТОР",
+      "clue": "Аппарат для отделения жидких или твёрдых частиц от газа, твёрдых от жидкости, а также для разделения смесей на составные части.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w348",
+      "answer": "СЕРВИРОВКА",
+      "clue": "Убранство стола: посуда, столовые приборы.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w349",
+      "answer": "СТАНИНА",
+      "clue": "Неподвижное основание машины, станка, рама.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w350",
+      "answer": "ТЕЛЕЦЕНТР",
+      "clue": "Телевизионный центр - станция, создающая телевизионные программы и осуществляющая их вещание.",
+      "category": "tech",
+      "startX": 6,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w351",
+      "answer": "ФРЕЗА",
+      "clue": "Инструмент в виде диска с зубьями по окружности для обработки поверхности металлов, дерева, пластмасс.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w352",
+      "answer": "ГРОМООТВОД",
+      "clue": "Старое название молниеотвода.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w353",
+      "answer": "ДИОД",
+      "clue": "Двухэлектродный прибор с односторонней проводимостью.",
+      "category": "tech",
+      "startX": 39,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w354",
+      "answer": "ЗУММЕР",
+      "clue": "Электрический прибор для подачи звуковых сигналов.",
+      "category": "tech",
+      "startX": 88,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w355",
+      "answer": "КАТАФАЛК",
+      "clue": "Высокая подставка для гроба.",
+      "category": "tech",
+      "startX": 30,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w356",
+      "answer": "МАНДОЛИНА",
+      "clue": "Струнный щипковый музыкальный инструмент с овальным корпусом.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w357",
+      "answer": "ПЕРИСКОП",
+      "clue": "Оптический прибор для наблюдений из укрытий (из блиндажа, с подводной лодки, из броневой башни).",
+      "category": "tech",
+      "startX": 28,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w358",
+      "answer": "РЕЧНИК",
+      "clue": "Работник речного транспорта.",
+      "category": "tech",
+      "startX": -5,
+      "startY": -15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w359",
+      "answer": "СЕМАФОР",
+      "clue": "Сигнальное устройство в виде подвижных крыльев или (у морских, речных семафоров) рея на столбе, мачте.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w360",
+      "answer": "СКУТЕР",
+      "clue": "Одноместная спортивная лодка с подвесным двигателем.",
+      "category": "tech",
+      "startX": 35,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w361",
+      "answer": "АРИФМОМЕТР",
+      "clue": "Настольный ручной вычислительный прибор для механического выполнения арифметических действий.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w362",
+      "answer": "ВОДНИК",
+      "clue": "Работник водного, речного транспорта.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w363",
+      "answer": "ГУСЛИ",
+      "clue": "Старинный русский многострунный щипковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 52,
+      "startY": -11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w364",
+      "answer": "ОТРАЖАТЕЛЬ",
+      "clue": "Устройство или естественное препятствие, изменяющее направление и интенсивность световых или тепловых лучей, электромагнитных волн, ядерных частиц, а также твёрдых упругих тел.",
+      "category": "tech",
+      "startX": -12,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w365",
+      "answer": "САЛАЗКИ",
+      "clue": "Маленькие санки для катания с гор или перевозки грузов вручную.",
+      "category": "tech",
+      "startX": 36,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w366",
+      "answer": "АВТОКЛАВ",
+      "clue": "Аппарат для нагревания под давлением, выше атмосферного, при высокой температуре.",
+      "category": "tech",
+      "startX": -26,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w367",
+      "answer": "АВТОСТОП",
+      "clue": "Устройство для автоматической остановки поезда.",
+      "category": "tech",
+      "startX": 28,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w368",
+      "answer": "КАЙЛО",
+      "clue": "Кайлы, кайл и кайла, кайл.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w369",
+      "answer": "КАРЕТКА",
+      "clue": "Подвижная, скользящая часть некоторых машин, механизмов.",
+      "category": "tech",
+      "startX": 64,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w370",
+      "answer": "КАТАПУЛЬТА",
+      "clue": "В древности: приспособление для метания камней, бочек с горящей смолой, применявшееся при осаде крепостей.",
+      "category": "tech",
+      "startX": 4,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w371",
+      "answer": "КИНЕСКОП",
+      "clue": "Приёмная электронно-лучевая трубка телевизора, воспроизводящая изображение.",
+      "category": "tech",
+      "startX": 61,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w372",
+      "answer": "КЛАВЕСИН",
+      "clue": "Старинный щипково-клавишный музыкальный инструмент.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w373",
+      "answer": "КЛАКСОН",
+      "clue": "Прежнее название устройства для звуковой сигнализации в автомобиле, мотоцикле, а также самый сигнал.",
+      "category": "tech",
+      "startX": 30,
+      "startY": -24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w374",
+      "answer": "ЛЕДОРУБ",
+      "clue": "Инструмент, род кирки, топора, применяемый альпинистами для рубки льда при восхождении на горные вершины.",
+      "category": "tech",
+      "startX": 84,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w375",
+      "answer": "ЛУНОХОД",
+      "clue": "Автоматический самоходный аппарат с дистанционным управлением, передвигающийся по Луне.",
+      "category": "tech",
+      "startX": 44,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w376",
+      "answer": "МЕСЯЧНИК",
+      "clue": "Какая-нибудь работа, общественная кампания, проводимая в течение месяца.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w377",
+      "answer": "ТОВАРНЯК",
+      "clue": "Д., товарный, грузовой поезд.",
+      "category": "tech",
+      "startX": 12,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w378",
+      "answer": "ФАГОТ",
+      "clue": "Деревянный духовой язычковый музыкальный инструмент низкого тембра в виде длинной, слегка расширяющейся трубы.",
+      "category": "tech",
+      "startX": 23,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w379",
+      "answer": "АМФИБИЯ",
+      "clue": "Позвоночное животное, дышащее в раннем возрасте жабрами, а во взрослом состоянии лёгкими.",
+      "category": "tech",
+      "startX": 55,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w380",
+      "answer": "АППАРАТНАЯ",
+      "clue": "Помещение, в котором установлена аппаратура.",
+      "category": "tech",
+      "startX": 54,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w381",
+      "answer": "БРЮХО",
+      "clue": "Живот животного.",
+      "category": "tech",
+      "startX": 61,
+      "startY": 57,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w382",
+      "answer": "ВАЛТОРНА",
+      "clue": "Духовой мундштучный музыкальный инструмент спирально согнутая медная труба с широким раструбом.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w383",
+      "answer": "ГЛАЗОМЕР",
+      "clue": "Способность определять расстояние на глаз, без приборов.",
+      "category": "tech",
+      "startX": 63,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w384",
+      "answer": "ГРЕЙДЕР",
+      "clue": "Колёсная землеройная машина, в дорожном строительстве.",
+      "category": "tech",
+      "startX": 62,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w385",
+      "answer": "ЛЮТНЯ",
+      "clue": "Старинный струнный щипковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 31,
+      "startY": -24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w386",
+      "answer": "МОНОКЛЬ",
+      "clue": "Оптический прибор для одного глаза, вставляемый в глазную впадину.",
+      "category": "tech",
+      "startX": 72,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w387",
+      "answer": "ПОВЕСА",
+      "clue": "Молодой человек, проводящий время в легкомысленных затеях, в безделье.",
+      "category": "tech",
+      "startX": 67,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w388",
+      "answer": "САМОСТРЕЛ",
+      "clue": "Лук с механическим устройством для натягивания и спуска тетивы.",
+      "category": "tech",
+      "startX": 32,
+      "startY": -17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w389",
+      "answer": "СКАЛКА",
+      "clue": "Длинный деревянный валик для раскатывания, катания чего-нибудь (вальком и скалкой).",
+      "category": "tech",
+      "startX": 4,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w390",
+      "answer": "ШЛЕМОФОН",
+      "clue": "Шлем лётчиков, космонавтов, танкистов с приспособлениями для включения в переговорные и другие устройства.",
+      "category": "tech",
+      "startX": 34,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w391",
+      "answer": "БОРМАШИНА",
+      "clue": "Аппарат для обтачивания, сверления.",
+      "category": "tech",
+      "startX": -10,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w392",
+      "answer": "ВОЛЬТМЕТР",
+      "clue": "Прибор для измерения электродвижущей силы и напряжения в электрической цепи.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w393",
+      "answer": "ДОЗАТОР",
+      "clue": "Устройство для автоматического отмеривания жидких или сыпучих материалов, для разделения на дозы.",
+      "category": "tech",
+      "startX": -15,
+      "startY": 28,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w394",
+      "answer": "ЗАПРАВЩИК",
+      "clue": "Рабочий, который заправляет машину, прибор.",
+      "category": "tech",
+      "startX": 36,
+      "startY": -13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w395",
+      "answer": "МЕТРОНОМ",
+      "clue": "Маятниковый прибор, отмечающий ударами короткие промежутки времени, при определении темпа в музыке и для отсчёта времени на слух.",
+      "category": "tech",
+      "startX": 18,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w396",
+      "answer": "МИКРОМЕТР",
+      "clue": "Инструмент для точных измерений линейных размеров.",
+      "category": "tech",
+      "startX": 60,
+      "startY": 59,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w397",
+      "answer": "СПИРТОВКА",
+      "clue": "Спиртовой нагревательный прибор.",
+      "category": "tech",
+      "startX": 57,
+      "startY": -14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w398",
+      "answer": "ШТЕПСЕЛЬ",
+      "clue": "Вилка для присоединения к электрической сети переносных аппаратов.",
+      "category": "tech",
+      "startX": 60,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w399",
+      "answer": "АЭРОБУС",
+      "clue": "Двухпалубный самолёт, предназначенный для одновременной перевозки большого количества людей и их багажа, размещаемого самими пассажирами в багажных отсеках.",
+      "category": "tech",
+      "startX": 49,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w400",
+      "answer": "БАНДАЖ",
+      "clue": "Упруго облегающая повязка для поддержания отдельных частей тела в нужном положении.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w401",
+      "answer": "БАТИСКАФ",
+      "clue": "Самоходный аппарат для глубоководных исследований.",
+      "category": "tech",
+      "startX": 90,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w402",
+      "answer": "БОЙЛЕР",
+      "clue": "Водонагревающее устройство в системе снабжения теплом и горячей водой.",
+      "category": "tech",
+      "startX": 68,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w403",
+      "answer": "ГИРОСКОП",
+      "clue": "Используемый для автоматического регулирования устойчивости прибор с диском и свободной осью, всегда сохраняющей неизменное положение.",
+      "category": "tech",
+      "startX": -8,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w404",
+      "answer": "ДРАНДУЛЕТ",
+      "clue": "Старая, разбитая повозка, машина.",
+      "category": "tech",
+      "startX": 21,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w405",
+      "answer": "ЖЕЛЕЗНЯК",
+      "clue": "Железная руда (только в сочетании с).",
+      "category": "tech",
+      "startX": 63,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w406",
+      "answer": "ЗАПРАВИЛА",
+      "clue": "Тот, кто верховодит, заправляет в каком-нибудь деле, заводила.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w407",
+      "answer": "КЕРОГАЗ",
+      "clue": "Керосиновый нагревательный прибор, род бесшумного примуса.",
+      "category": "tech",
+      "startX": 64,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w408",
+      "answer": "КОНКА",
+      "clue": "Городская железная дорога с конной тягой, а также вагон такой дороги.",
+      "category": "tech",
+      "startX": 48,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w409",
+      "answer": "КОФЕМОЛКА",
+      "clue": "Прибор для размола кофейных зёрен.",
+      "category": "tech",
+      "startX": -26,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w410",
+      "answer": "МОЛОТИЛКА",
+      "clue": "Сельскохозяйственная машина (или часть машины) для молотьбы.",
+      "category": "tech",
+      "startX": 14,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w411",
+      "answer": "МОРЗЯНКА",
+      "clue": "Телеграфный аппарат, передающий сообщения азбукой Морзе, а также сама эта азбука.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w412",
+      "answer": "ОТКРЫВАЛКА",
+      "clue": "Инструмент, приспособление для открывания чего-нибудь.",
+      "category": "tech",
+      "startX": 89,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w413",
+      "answer": "ПУТЕЕЦ",
+      "clue": "Специалист по строительству, ремонту и содержанию железных дорог; работник путевого хозяйства железных дорог.",
+      "category": "tech",
+      "startX": 19,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w414",
+      "answer": "СТОПОР",
+      "clue": "Приспособление для остановки, закрепления частей механизма в каком-нибудь положении.",
+      "category": "tech",
+      "startX": -21,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w415",
+      "answer": "ТЕЛЕТАЙП",
+      "clue": "Телеграфный аппарат с клавиатурой, при приёме автоматически записывающий сообщение буквами.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w416",
+      "answer": "ТОСТЕР",
+      "clue": "Электрический прибор для приготовления тостов.",
+      "category": "tech",
+      "startX": 49,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w417",
+      "answer": "ФУНИКУЛЕР",
+      "clue": "Железная дорога с канатной тягой на крутых подъёмах, в горах.",
+      "category": "tech",
+      "startX": -23,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w418",
+      "answer": "ЧАРТЕР",
+      "clue": "Договор о рейсовой перевозке (на судне, самолёте) грузов или пассажиров.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w419",
+      "answer": "АМПЕРМЕТР",
+      "clue": "Прибор для измерения силы электрического тока.",
+      "category": "tech",
+      "startX": -20,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w420",
+      "answer": "ВЫЖИМКА",
+      "clue": "Сжатое изложение содержания какого-нибудь документа, текста.",
+      "category": "tech",
+      "startX": 29,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w421",
+      "answer": "ГИДРОУЗЕЛ",
+      "clue": "Комплекс гидротехнических сооружений, устройств.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 59,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w422",
+      "answer": "ИОНОСФЕРА",
+      "clue": "Верхний слой земной атмосферы, содержащий большое число ионов и свободных электронов.",
+      "category": "tech",
+      "startX": 54,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w423",
+      "answer": "КОНФЕРАНС",
+      "clue": "Эстрадный жанр - выступление на сцене, связанное с объявлением и комментированием номеров программы, а также текст такого выступления.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w424",
+      "answer": "ПЕРФОРАТОР",
+      "clue": "Устройство для записи информации на перфолентах и перфокартах.",
+      "category": "tech",
+      "startX": 95,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w425",
+      "answer": "ПЛАЦКАРТА",
+      "clue": "Билет на нумерованное место в поездном вагоне.",
+      "category": "tech",
+      "startX": 68,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w426",
+      "answer": "РЕОСТАТ",
+      "clue": "Прибор для регулирования силы тока и его напряжения.",
+      "category": "tech",
+      "startX": 23,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w427",
+      "answer": "СТРУГ",
+      "clue": "Ручной инструмент для грубой обработки древесины строганием.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w428",
+      "answer": "ТАМТАМ",
+      "clue": "Ударный музыкальный инструмент, разновидность гонга.",
+      "category": "tech",
+      "startX": 40,
+      "startY": -14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w429",
+      "answer": "СТАН",
+      "clue": "Туловище человека.",
+      "category": "tech",
+      "startX": 22,
+      "startY": 62,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w430",
+      "answer": "АВИАМОДЕЛЬ",
+      "clue": "Модель летательного аппарата.",
+      "category": "tech",
+      "startX": 68,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w431",
+      "answer": "АВИАПОЧТА",
+      "clue": "Служба срочной доставки писем и посылок воздушными рейсами.",
+      "category": "tech",
+      "startX": -20,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w432",
+      "answer": "АВТОКАР",
+      "clue": "Самодвижущаяся тележка с двигателем внутреннего сгорания для безрельсовой перевозки грузов.",
+      "category": "tech",
+      "startX": 52,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w433",
+      "answer": "АВТОЛ",
+      "clue": "Смазочное масло для карбюраторных двигателей.",
+      "category": "tech",
+      "startX": 68,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w434",
+      "answer": "АВТОСЦЕПКА",
+      "clue": "Устройство для автоматической сцепки вагонов.",
+      "category": "tech",
+      "startX": 78,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w435",
+      "answer": "АСТРОЛЯБИЯ",
+      "clue": "Старинный геодезический (а ещё ранее астрономический) прибор для измерения углов.",
+      "category": "tech",
+      "startX": 80,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w436",
+      "answer": "АЭРОНАВТ",
+      "clue": "Тот, кто летает на аппаратах легче воздуха; воздухоплаватель.",
+      "category": "tech",
+      "startX": 48,
+      "startY": 68,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w437",
+      "answer": "БАЛАНСИР",
+      "clue": "Шест, при помощи которого акробат на канате сохраняет равновесие.",
+      "category": "tech",
+      "startX": 80,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w438",
+      "answer": "БИПЛАН",
+      "clue": "Самолёт с двумя крыльями, расположенными одно над другим.",
+      "category": "tech",
+      "startX": 8,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w439",
+      "answer": "БУРАВ",
+      "clue": "Инструмент для сверления отверстий.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w440",
+      "answer": "ВАЛКИ",
+      "clue": "Механизм или часть механизма в виде спаренных валов.",
+      "category": "tech",
+      "startX": 65,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w441",
+      "answer": "ВАЛЬЦОВКА",
+      "clue": "Инструмент, которым вальцуют.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w442",
+      "answer": "ВАТЕРПАС",
+      "clue": "Прибор для проверки горизонтальности и измерения небольших углов наклона, в строительных, плотничных работах.",
+      "category": "tech",
+      "startX": 69,
+      "startY": 69,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w443",
+      "answer": "ВЕРТЛЮГ",
+      "clue": "Шарнирное звено для соединения двух частей механизма, позволяющее одной из них вращаться независимо от другой.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w444",
+      "answer": "ВЕЯЛКА",
+      "clue": "Сельскохозяйственная машина, на которой веют зерно.",
+      "category": "tech",
+      "startX": 48,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w445",
+      "answer": "ВОДОМЕР",
+      "clue": "Прибор, показывающий уровень воды в каком-нибудь устройстве.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w446",
+      "answer": "ВТУЗ",
+      "clue": "Высшее техническое учебное заведение.",
+      "category": "tech",
+      "startX": -21,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w447",
+      "answer": "ВЫСОТОМЕР",
+      "clue": "Прибор для измерения высоты полёта.",
+      "category": "tech",
+      "startX": 93,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w448",
+      "answer": "ГЕКТОГРАФ",
+      "clue": "Простейший аппарат для размножения оттисков с рукописного или машинописного текста.",
+      "category": "tech",
+      "startX": 83,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w449",
+      "answer": "ГРАДИРНЯ",
+      "clue": "Сооружение для выпаривания соли из воды.",
+      "category": "tech",
+      "startX": 88,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w450",
+      "answer": "ДАЛЬНОМЕР",
+      "clue": "Прибор для определения расстояния.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w451",
+      "answer": "ДВИЖЕНЕЦ",
+      "clue": "Работник службы движения на транспорте.",
+      "category": "tech",
+      "startX": 54,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w452",
+      "answer": "ДЕЛЬТАПЛАН",
+      "clue": "Лёгкий безмоторный летательный аппарат с обтяжным каркасом, с подвесной системой и ручкой, за которую держится спортсмен.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 66,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w453",
+      "answer": "ДИНАМОМЕТР",
+      "clue": "Прибор для измерения силы.",
+      "category": "tech",
+      "startX": 71,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w454",
+      "answer": "ДОЖДЕМЕР",
+      "clue": "Прибор для измерения количества атмосферных осадков.",
+      "category": "tech",
+      "startX": 52,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w455",
+      "answer": "ДОМРА",
+      "clue": "Струнный щипковый музыкальный инструмент с овальным корпусом.",
+      "category": "tech",
+      "startX": 34,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w456",
+      "answer": "ДРАГА",
+      "clue": "Плавучая землечерпальная машина, снабжённая оборудованием для промывки вычерпанного грунта.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w457",
+      "answer": "ДУЛЬЦЕ",
+      "clue": "Отверстие духового инструмента, в которое дуют.",
+      "category": "tech",
+      "startX": 61,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w458",
+      "answer": "ЕЗДКА",
+      "clue": "Одна из нескольких поездок для привоза или отвоза груза.",
+      "category": "tech",
+      "startX": 60,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w459",
+      "answer": "ЖАЛЕЙКА",
+      "clue": "Народный духовой язычковый музыкальный инструмент деревянная трубка с раструбом из коровьего рога или бересты.",
+      "category": "tech",
+      "startX": 63,
+      "startY": -12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w460",
+      "answer": "ЖЕЛОНКА",
+      "clue": "Цилиндрический инструмент для подъёма из скважин жидкости, песка и буровой грязи.",
+      "category": "tech",
+      "startX": 54,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w461",
+      "answer": "ЖНЕЙКА",
+      "clue": "Машина для скашивания сельскохозяйственных культур, транспортировки скошенной массы и укладки ее на поле; жатка.",
+      "category": "tech",
+      "startX": -8,
+      "startY": -14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w462",
+      "answer": "ЗАПАЙКА",
+      "clue": "Действие или процесс: паяя, заделать, починить.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w463",
+      "answer": "ЗЕМЛЕСОС",
+      "clue": "Насос в землесосном снаряде, осуществляющий выемку и транспортировку грунта.",
+      "category": "tech",
+      "startX": 52,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w464",
+      "answer": "ЗУРНА",
+      "clue": "Восточный духовой язычковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 70,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w465",
+      "answer": "КАЛОРИМЕТР",
+      "clue": "Прибор для измерения количества теплоты.",
+      "category": "tech",
+      "startX": -33,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w466",
+      "answer": "КАЛОРИФЕР",
+      "clue": "Прибор для нагревания воздухасистема гладких или пластинчатых труб, по которым идёт горячая вода, пар или нагретый воздух.",
+      "category": "tech",
+      "startX": 32,
+      "startY": -19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w467",
+      "answer": "КАРДАН",
+      "clue": "Шарнирный механизм, обеспечивающий вращение двух валов под переменным углом; карданный механизм.",
+      "category": "tech",
+      "startX": 97,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w468",
+      "answer": "КВИНТА",
+      "clue": "В музыке: пятая ступень гаммы, а также интервал, охватывающий пять ступеней звукоряда.",
+      "category": "tech",
+      "startX": -18,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w469",
+      "answer": "КЛАВИКОРДЫ",
+      "clue": "Старинный струнный клавишно-ударный музыкальный инструмент, близкий по конструкции к клавесину.",
+      "category": "tech",
+      "startX": -16,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w470",
+      "answer": "КОБЗА",
+      "clue": "Старинный украинский струнный щипковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 68,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w471",
+      "answer": "КОЛОРАТУРА",
+      "clue": "Быстрые, технически трудные пассажи 2 в пении.",
+      "category": "tech",
+      "startX": 20,
+      "startY": -32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w472",
+      "answer": "КОПНИТЕЛЬ",
+      "clue": "Сельскохозяйственная машина для сбора сена или соломы и укладки её в копны.",
+      "category": "tech",
+      "startX": -22,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w473",
+      "answer": "КРИВОШИП",
+      "clue": "Деталь механизма, служащая для преобразования одного вида движения в другой.",
+      "category": "tech",
+      "startX": 78,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w474",
+      "answer": "КРУПОРУШКА",
+      "clue": "Машина для изготовления крупы из зёрен.",
+      "category": "tech",
+      "startX": 16,
+      "startY": -31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w475",
+      "answer": "КРЮЧНИК",
+      "clue": "Грузчик, переносящий тяжести на железном крюке на спине.",
+      "category": "tech",
+      "startX": 81,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w476",
+      "answer": "КУВЕРТ",
+      "clue": "Столовый прибор (обычно на парадном обеде, в ресторане).",
+      "category": "tech",
+      "startX": 29,
+      "startY": 68,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w477",
+      "answer": "КУТИЛА",
+      "clue": "Человек, который проводит время в кутежах.",
+      "category": "tech",
+      "startX": 85,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w478",
+      "answer": "ЛЕДОРЕЗ",
+      "clue": "Сваи, забитые перед мостовыми устоями, а также заострённый выступ самого устоя, о который разбивается лёд во время ледохода.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w479",
+      "answer": "ЛЕСОПИЛЬНЯ",
+      "clue": "Небольшой лесопильный завод.",
+      "category": "tech",
+      "startX": 72,
+      "startY": 68,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w480",
+      "answer": "ЛИНОТИП",
+      "clue": "Полиграфическая машина, отливающая набор целыми строками.",
+      "category": "tech",
+      "startX": 67,
+      "startY": 73,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w481",
+      "answer": "ЛОБОГРЕЙКА",
+      "clue": "Жнейка простой конструкции.",
+      "category": "tech",
+      "startX": -31,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w482",
+      "answer": "МАГНЕТО",
+      "clue": "Устройство для образования электрических разрядов с целью воспламенения горючей смеси в цилиндрах двигателей внутреннего сгорания.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w483",
+      "answer": "МАСЛОБОЙКА",
+      "clue": "Аппарат для сбивания животного масла.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 72,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w484",
+      "answer": "МАШИНЕРИЯ",
+      "clue": "О большом количестве машин, механизмов.",
+      "category": "tech",
+      "startX": 93,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w485",
+      "answer": "МЕЖДУПУТЬЕ",
+      "clue": "Расстояние, пространство между двумя железнодорожными путями.",
+      "category": "tech",
+      "startX": 22,
+      "startY": -37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w486",
+      "answer": "МОНОРЕЛЬС",
+      "clue": "Подвесной однорельсовый железнодорожный путь.",
+      "category": "tech",
+      "startX": 47,
+      "startY": 69,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w487",
+      "answer": "МОРОЖЕНИЦА",
+      "clue": "Прибор для приготовления мороженого.",
+      "category": "tech",
+      "startX": 50,
+      "startY": 76,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w488",
+      "answer": "МОТОВОЗ",
+      "clue": "Локомотив с двигателем внутреннего сгорания небольшой мощности.",
+      "category": "tech",
+      "startX": 52,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w489",
+      "answer": "МЯЛКА",
+      "clue": "Разминающая машина, устройство.",
+      "category": "tech",
+      "startX": 19,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w490",
+      "answer": "НАРЕЗ",
+      "clue": "Углубление на чём-нибудь в виде узкой канавки, полоски, сделанное режущим инструментом.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 75,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w491",
+      "answer": "НИВЕЛИР",
+      "clue": "Геодезический прибор для нивелирования.",
+      "category": "tech",
+      "startX": 50,
+      "startY": -16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w492",
+      "answer": "ОБДИРКА",
+      "clue": "Машина для обдирания древесной коры.",
+      "category": "tech",
+      "startX": 20,
+      "startY": -34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w493",
+      "answer": "ОБУШОК",
+      "clue": "В старое время: ручной шахтёрский инструмент для откалывания пласта горной породы.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w494",
+      "answer": "ОГОЛОВЬЕ",
+      "clue": "Уздечка со всем прибором для верховой лошади, а также ремень уздечки, идущий за ушами вокруг головы до удил.",
+      "category": "tech",
+      "startX": 31,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w495",
+      "answer": "ОТБОЙКА",
+      "clue": "Отделение кусков полезных ископаемых или пустых пород от массива с помощью механизмов или ручных инструментов.",
+      "category": "tech",
+      "startX": 79,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w496",
+      "answer": "ПАНЕЛЕВОЗ",
+      "clue": "Грузовой автомобиль-платформа для перевозки панелей.",
+      "category": "tech",
+      "startX": 67,
+      "startY": 69,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w497",
+      "answer": "ПАРОВИК",
+      "clue": "Поезд с паровозом, а также паровоз.",
+      "category": "tech",
+      "startX": 82,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w498",
+      "answer": "ПНЕВМАТИКА",
+      "clue": "Пневматические устройства, механизмы.",
+      "category": "tech",
+      "startX": 43,
+      "startY": 80,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w499",
+      "answer": "ПОДБОРЩИК",
+      "clue": "Работник, который производит подбор, подборку чего-нибудь.",
+      "category": "tech",
+      "startX": 19,
+      "startY": 59,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w500",
+      "answer": "ПОЛЗУН",
+      "clue": "Тот, кто ползёт или ползает.",
+      "category": "tech",
+      "startX": 12,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w501",
+      "answer": "ПОРОЖНЯК",
+      "clue": "Транспорт, идущий без груза.",
+      "category": "tech",
+      "startX": -3,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w502",
+      "answer": "ПРИСОС",
+      "clue": "Приспособление, устройство, при помощи которого что-нибудь присасывается к чему-нибудь.",
+      "category": "tech",
+      "startX": 90,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w503",
+      "answer": "ПРИЦЕПЩИК",
+      "clue": "Работник, обслуживающий прицепное устройство, орудие.",
+      "category": "tech",
+      "startX": 12,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w504",
+      "answer": "ПРОБОЧНИК",
+      "clue": "Прибор для откупоривания бутылок; штопор.",
+      "category": "tech",
+      "startX": -12,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w505",
+      "answer": "ПРОВОДЫ",
+      "clue": "Провожание кого-либо, чего-либо; прощание с отъезжающим, уходящим.",
+      "category": "tech",
+      "startX": 90,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w506",
+      "answer": "ПРОСОРУШКА",
+      "clue": "Машина, а также небольшая мельница, очищающая просо от шелухи, перерабатывающая его в пшено.",
+      "category": "tech",
+      "startX": 56,
+      "startY": -6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w507",
+      "answer": "ПЭТЭУШНИК",
+      "clue": "Учащийся профессионально-технического училища (ПТУ).",
+      "category": "tech",
+      "startX": 76,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w508",
+      "answer": "ПЯТИТОНКА",
+      "clue": "Грузовой автомобиль грузоподъёмностью в пять тонн.",
+      "category": "tech",
+      "startX": 87,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w509",
+      "answer": "РЕЙСФЕДЕР",
+      "clue": "Чертёжный инструмент для проведения линий тушью, жидкой краской.",
+      "category": "tech",
+      "startX": -29,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w510",
+      "answer": "РОТАПРИНТ",
+      "clue": "Небольшая машина для печатания малотиражных изданий с машинописного текста, а также способ такого печатания (офсетный).",
+      "category": "tech",
+      "startX": 37,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w511",
+      "answer": "РОТАТОР",
+      "clue": "Множительный аппарат для печатания копий с машинописи, с рукописей, документов, чертежей.",
+      "category": "tech",
+      "startX": -14,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w512",
+      "answer": "РЫДВАН",
+      "clue": "В старину: большая дорожная карета.",
+      "category": "tech",
+      "startX": 59,
+      "startY": 77,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w513",
+      "answer": "САЖАЛКА",
+      "clue": "Сельскохозяйственная машина для посадки картофеля, овощей, семян кукурузы, сеянцев.",
+      "category": "tech",
+      "startX": 29,
+      "startY": -40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w514",
+      "answer": "САМОХОД",
+      "clue": "Самоходная машина, механизм.",
+      "category": "tech",
+      "startX": 58,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w515",
+      "answer": "САТУРАТОР",
+      "clue": "Аппарат для газирования жидкостей.",
+      "category": "tech",
+      "startX": 60,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w516",
+      "answer": "СВЕТИЛЬНЯ",
+      "clue": "Льняная или пеньковая лента, служащая для горения в осветительных и нагревательных приборах; фитиль.",
+      "category": "tech",
+      "startX": 85,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w517",
+      "answer": "СЕКСТАНТ",
+      "clue": "Угломерный инструмент для определения угловых высот небесных светил.",
+      "category": "tech",
+      "startX": 45,
+      "startY": 79,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w518",
+      "answer": "СИЛОМЕР",
+      "clue": "Прибор для измерения величины силы; динамометр.",
+      "category": "tech",
+      "startX": 14,
+      "startY": -28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w519",
+      "answer": "СОПЕЛЬ",
+      "clue": "Народный музыкальный инструмент, род свистковой флейты, свирели.",
+      "category": "tech",
+      "startX": 51,
+      "startY": -19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w520",
+      "answer": "СТАТОР",
+      "clue": "Неподвижная часть электрической машины роторного типа.",
+      "category": "tech",
+      "startX": -25,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w521",
+      "answer": "СТЕКЛОГРАФ",
+      "clue": "Предшествовавший ротапринту аппарат для печатания смачиваемое клейкой жидкостью матовое стекло, на котором делается оттиск оригинала.",
+      "category": "tech",
+      "startX": -24,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w522",
+      "answer": "СТЕРЕОСКОП",
+      "clue": "Оптический прибор, в котором два плоских изображения предмета сливаются в одно объёмное изображение.",
+      "category": "tech",
+      "startX": 14,
+      "startY": -34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w523",
+      "answer": "СУППОРТ",
+      "clue": "Подвижное приспособление для укрепления режущего инструмента или изделия в металлорежущих станках.",
+      "category": "tech",
+      "startX": 20,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w524",
+      "answer": "СЦЕП",
+      "clue": "Приспособление, при помощи которого сцепляют, соединяют что-нибудь.",
+      "category": "tech",
+      "startX": -25,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w525",
+      "answer": "СЫРОМЯТЬ",
+      "clue": "Также Недублёная кожа (рогатого скота, свиней, верблюдов, лосей), идущая на производство упряжи, технических изделий.",
+      "category": "tech",
+      "startX": 40,
+      "startY": 76,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w526",
+      "answer": "ТАКСОМОТОР",
+      "clue": "Автомобиль, снабженный счетчиком (таксиметром, таксометром).",
+      "category": "tech",
+      "startX": 79,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w527",
+      "answer": "ТАМБУРИН",
+      "clue": "Ударный музыкальный инструмент, род бубна.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w528",
+      "answer": "ТАНБУР",
+      "clue": "Восточный струнный щипковый музыкальный инструмент.",
+      "category": "tech",
+      "startX": 89,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w529",
+      "answer": "ТАНКОДРОМ",
+      "clue": "Участок местности, на котором производятся испытания танков и других боевых гусеничных машин, обучение управлению ими.",
+      "category": "tech",
+      "startX": 94,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w530",
+      "answer": "ТЕЛЕГРАФИЯ",
+      "clue": "Научно-техническая дисциплина, изучающая телеграфную связь.",
+      "category": "tech",
+      "startX": 91,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w531",
+      "answer": "ТЕЛЕКС",
+      "clue": "Международная сеть абонентного телеграфирования.",
+      "category": "tech",
+      "startX": 14,
+      "startY": -33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w532",
+      "answer": "ТЕХМИНИМУМ",
+      "clue": "Технический минимум - совокупность знаний, необходимых для владения какой-нибудь технической профессией.",
+      "category": "tech",
+      "startX": 31,
+      "startY": -22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w533",
+      "answer": "ТЕХНИЦИЗМ",
+      "clue": "Увлечение технической стороной дела в ущерб его сущности.",
+      "category": "tech",
+      "startX": 82,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w534",
+      "answer": "ТЕХРЕД",
+      "clue": "Технический редактор - работник издательства, осуществляющий полиграфическое оформление издания.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 73,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w535",
+      "answer": "ТИМПАН",
+      "clue": "Древний ударный музыкальный инструмент, род тарелок, литавр.",
+      "category": "tech",
+      "startX": -17,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w536",
+      "answer": "ТИХОХОД",
+      "clue": "Тот, кто ходит, передвигается медленно.",
+      "category": "tech",
+      "startX": 51,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w537",
+      "answer": "ТОРПЕДИСТ",
+      "clue": "Военнослужащий, обслуживающий торпедный аппарат.",
+      "category": "tech",
+      "startX": 38,
+      "startY": 82,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w538",
+      "answer": "ТРАМВАЙЩИК",
+      "clue": "Работник трамвайного транспорта.",
+      "category": "tech",
+      "startX": 5,
+      "startY": 66,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w539",
+      "answer": "ТРЕХТОНКА",
+      "clue": "Автомобиль грузоподъёмностью в три тонны.",
+      "category": "tech",
+      "startX": 63,
+      "startY": 69,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w540",
+      "answer": "ТРИЕР",
+      "clue": "Сельскохозяйственная машина для очистки и сортировки зерна и трав.",
+      "category": "tech",
+      "startX": 94,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w541",
+      "answer": "ТУРБОВОЗ",
+      "clue": "Локомотив, основным двигателем которого является газовая турбина.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w542",
+      "answer": "УГЛОМЕР",
+      "clue": "Прибор для измерения углов.",
+      "category": "tech",
+      "startX": 6,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w543",
+      "answer": "УКЛАДЧИК",
+      "clue": "Рабочий, занимающийся укладыванием, укладкой чего-нибудь.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w544",
+      "answer": "ФАБРИКАТ",
+      "clue": "Готовый продукт промышленного производства.",
+      "category": "tech",
+      "startX": -29,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w545",
+      "answer": "ФЛЮГАРКА",
+      "clue": "Вращающаяся часть флюгера.",
+      "category": "tech",
+      "startX": -23,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w546",
+      "answer": "ЦЕВКА",
+      "clue": "Деталь машины цилиндрический стержень, часть колеса в зубчатой передаче.",
+      "category": "tech",
+      "startX": 54,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w547",
+      "answer": "ЦЕВНИЦА",
+      "clue": "Народный духовой музыкальный инструмент в виде нескольких соединённых свирелей.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 85,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w548",
+      "answer": "ЦИТРА",
+      "clue": "Небольшой щипковый музыкальный инструмент, обычно в виде фигурного ящика со струнами.",
+      "category": "tech",
+      "startX": 42,
+      "startY": 85,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w549",
+      "answer": "ШКВОРЕНЬ",
+      "clue": "Стержень, штырь, являющийся вертикальной осью передка повозки или поворотной части локомотива, автомобиля и тому подобное, который обеспечивает поворот на ходу.",
+      "category": "tech",
+      "startX": 7,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w550",
+      "answer": "ШПАНГОУТ",
+      "clue": "Также. Ребро корпуса судна, дирижабля или фюзеляжа самолёта, служащее основой для обшивки.",
+      "category": "tech",
+      "startX": 7,
+      "startY": 64,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w551",
+      "answer": "ШПУЛЬКА",
+      "clue": "Катушка для намотки ниток в швейных, ткацких и других машинах.",
+      "category": "tech",
+      "startX": 5,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w552",
+      "answer": "ШТИФТ",
+      "clue": "Стержень для неподвижного соединения чего-нибудь (деталей машины).",
+      "category": "tech",
+      "startX": 76,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w553",
+      "answer": "ЭБОНИТ",
+      "clue": "Твердый черный материал из вулканизированных резиновых смесей, используемый для различных поделок и в электротехнике.",
+      "category": "tech",
+      "startX": 76,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w554",
+      "answer": "ЭЛЕКТРОХОД",
+      "clue": "Судно, приводимое в движение электродвигателем.",
+      "category": "tech",
+      "startX": 28,
+      "startY": -36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w555",
+      "answer": "ЭНДОСКОП",
+      "clue": "Прибор в виде трубки, снабженной осветительным аппаратом и оптической системой и предназначенный для эндоскопии.",
+      "category": "tech",
+      "startX": 87,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w556",
+      "answer": "НАБЛЮДЕНИЕ",
+      "clue": "Вывод, результат, полученный в процессе изучения, исследования.",
+      "category": "general",
+      "startX": 87,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w557",
+      "answer": "ПРОТЯЖЕНИЕ",
+      "clue": "Расстояние по одному из трёх измерений (длине, ширине, высоте).",
+      "category": "general",
+      "startX": 87,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w558",
+      "answer": "НОТА",
+      "clue": "Графический знак, изображающий музыкальный звук, а также самый звук.",
+      "category": "cinema",
+      "startX": 41,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w559",
+      "answer": "ДЕМОКРАТИЯ",
+      "clue": "Политический строй, основанный на признании принципов народовластия, свободы и равноправия граждан.",
+      "category": "general",
+      "startX": -17,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w560",
+      "answer": "БАШМАК",
+      "clue": "Ботинок или полуботинок.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w561",
+      "answer": "ПРОСТОТА",
+      "clue": "Отсутствие ума, глупость.",
+      "category": "history",
+      "startX": 79,
+      "startY": 66,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w562",
+      "answer": "РАЗВЕДЧИК",
+      "clue": "Специалист по разведке недр, полезных ископаемых.",
+      "category": "history",
+      "startX": -14,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w563",
+      "answer": "РАМА",
+      "clue": "Четырёхугольное, овальное или иной формы скрепление для обрамления чего-нибудь (стекла, картины).",
+      "category": "cinema",
+      "startX": 94,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w564",
+      "answer": "ПРЕСТУПНИК",
+      "clue": "Человек, который совершает или совершил преступление.",
+      "category": "general",
+      "startX": 87,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w565",
+      "answer": "ВЕКО",
+      "clue": "Подвижная кожная складка, закрывающая глазное яблоко.",
+      "category": "history",
+      "startX": 21,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w566",
+      "answer": "СООРУЖЕНИЕ",
+      "clue": "Всякая значительная постройка (различного вида и назначения).",
+      "category": "general",
+      "startX": -10,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w567",
+      "answer": "ВИНТОВКА",
+      "clue": "Ручное огнестрельное оружие с винтовой нарезкой в канале ствола, с надевающимся штыком.",
+      "category": "history",
+      "startX": 100,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w568",
+      "answer": "ПРОЦЕССИЯ",
+      "clue": "Торжественное шествие.",
+      "category": "tech",
+      "startX": 59,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w569",
+      "answer": "МОЛЧАНИЕ",
+      "clue": "Отсутствие публичных высказываний о чем-либо.",
+      "category": "cinema",
+      "startX": 58,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_america_pacific_w570",
+      "answer": "РАЗЪЕЗД",
+      "clue": "Поездки в разные места.",
+      "category": "tech",
+      "startX": 74,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    }
+  ],
+  "sampleWords": [
+    "МОЩНОСТЬ",
+    "ПАССАЖИР",
+    "ПИТАНИЕ",
+    "ТАРЕЛКА",
+    "АЭРОПОРТ"
+  ]
+}

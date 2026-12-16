@@ -1,0 +1,6024 @@
+{
+  "regionId": "region_antarctica_glacier",
+  "regionName": "Океан Знаний",
+  "continentName": "Всемирный Океан",
+  "difficulty": 5,
+  "wordsCount": 600,
+  "lettersCount": 4988,
+  "intersectionsCount": 636,
+  "boundingBox": {
+    "minX": -11,
+    "maxX": 132,
+    "minY": -22,
+    "maxY": 150
+  },
+  "words": [
+    {
+      "id": "region_antarctica_glacier_w1",
+      "answer": "САМОТЕК",
+      "clue": "Течение жидкости или сыпучих тел, совершающееся силой собственной тяжести, по уклону.",
+      "category": "science",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w2",
+      "answer": "ПРАВИТЕЛЬСТВО",
+      "clue": "Высший исполнительный орган государственной власти в стране.",
+      "category": "geography",
+      "startX": 1,
+      "startY": -2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w3",
+      "answer": "ПРЕДСТАВИТЕЛЬ",
+      "clue": "Лицо, которое действует по чьему-нибудь поручению, выражает чьи-нибудь интересы, взгляды.",
+      "category": "geography",
+      "startX": 1,
+      "startY": -2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w4",
+      "answer": "ДОКАЗАТЕЛЬСТВО",
+      "clue": "Логическое рассуждение в науке, устанавливающее истинность суждения",
+      "category": "science",
+      "startX": 0,
+      "startY": 10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w5",
+      "answer": "ИСПОЛЬЗОВАНИЕ",
+      "clue": "Действие или процесс: воспользоваться (пользоваться) кем-чем-нибудь, употребить (-реблять) с пользой.",
+      "category": "general",
+      "startX": 1,
+      "startY": 2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w6",
+      "answer": "ПРЕДСТАВЛЕНИЕ",
+      "clue": "Письменное заявление о чём-нибудь.",
+      "category": "general",
+      "startX": -1,
+      "startY": 4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w7",
+      "answer": "СТРОИТЕЛЬСТВО",
+      "clue": "Отрасль науки и техники, занимающаяся возведением и реконструкцией зданий, сооружений.",
+      "category": "general",
+      "startX": 1,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w8",
+      "answer": "ОБСТОЯТЕЛЬСТВО",
+      "clue": "Явление, сопутствующее какому-нибудь другому явлению и с ним связанное.",
+      "category": "general",
+      "startX": 13,
+      "startY": 10,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w9",
+      "answer": "НЕОБХОДИМОСТЬ",
+      "clue": "Надобность, потребность.",
+      "category": "general",
+      "startX": 7,
+      "startY": 9,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w10",
+      "answer": "СОТРУДНИЧЕСТВО",
+      "clue": "Участие в каком-либо общем деле.",
+      "category": "science",
+      "startX": 13,
+      "startY": 12,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w11",
+      "answer": "АДМИНИСТРАЦИЯ",
+      "clue": "Органы управления исполнительной власти, а также вообще власти.",
+      "category": "general",
+      "startX": 3,
+      "startY": 10,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w12",
+      "answer": "СУЩЕСТВОВАНИЕ",
+      "clue": "Жизнь, бытие.",
+      "category": "general",
+      "startX": 10,
+      "startY": 10,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w13",
+      "answer": "СОБСТВЕННОСТЬ",
+      "clue": "Материальные ценности, имущество, принадлежащие кому-нибудь или находящиеся в полном распоряжении кого-чего-нибудь.",
+      "category": "general",
+      "startX": 23,
+      "startY": 12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w14",
+      "answer": "САМОУПРАВЛЕНИЕ",
+      "clue": "Внутреннее, своими собственными силами управление делами в какой-нибудь организации, коллективе.",
+      "category": "science",
+      "startX": 23,
+      "startY": 22,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w15",
+      "answer": "ХАРАКТЕРИСТИКА",
+      "clue": "Описание характерных, отличительных качеств, черт кого-чего-нибудь.",
+      "category": "general",
+      "startX": 30,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w16",
+      "answer": "ПРОМЫШЛЕННОСТЬ",
+      "clue": "Отрасль производства, охватывающая переработку сырья, разработку недр, создание средств производства и предметов потребления.",
+      "category": "general",
+      "startX": 28,
+      "startY": 22,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w17",
+      "answer": "ПОСТАНОВЛЕНИЕ",
+      "clue": "Коллективное решение, официальное распоряжение.",
+      "category": "general",
+      "startX": 26,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w18",
+      "answer": "ВМЕШАТЕЛЬСТВО",
+      "clue": "Самовольные насильственные действия в чужой стране, в чужих политических сферах.",
+      "category": "science",
+      "startX": 23,
+      "startY": 17,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w19",
+      "answer": "ВТОРОКЛАССНИК",
+      "clue": "Ученик второго года обучения в начальной школе",
+      "category": "general",
+      "startX": 16,
+      "startY": 9,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w20",
+      "answer": "ЗОЛОТОИСКАТЕЛЬ",
+      "clue": "Человек, занимающийся поиском и старательской добычей золотых самородков",
+      "category": "history",
+      "startX": 32,
+      "startY": 10,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w21",
+      "answer": "СТИХОТВОРЕНИЕ",
+      "clue": "Небольшое поэтическое произведение в стихах.",
+      "category": "cinema",
+      "startX": 31,
+      "startY": 14,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w22",
+      "answer": "ИНОПЛАНЕТЯНИН",
+      "clue": "Житель иной планеты, не Земли.",
+      "category": "science",
+      "startX": 42,
+      "startY": 14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w23",
+      "answer": "КРОВООБРАЩЕНИЕ",
+      "clue": "Движение крови в организме по кровеносной системе.",
+      "category": "science",
+      "startX": 30,
+      "startY": 25,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w24",
+      "answer": "НАЦИОНАЛИЗАЦИЯ",
+      "clue": "Передача из частной собственности в собственность государства предприятий и целых отраслей экономики, земель, банков, жилых и общественных зданий.",
+      "category": "science",
+      "startX": 42,
+      "startY": 20,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w25",
+      "answer": "СПЕРМАТОЗОИД",
+      "clue": "Мужская половая клетка животного организма и некоторых растений.",
+      "category": "science",
+      "startX": 41,
+      "startY": 17,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w26",
+      "answer": "ЯЙЦЕКЛЕТКА",
+      "clue": "Женская половая клетка животных и растительных организмов.",
+      "category": "science",
+      "startX": 42,
+      "startY": 23,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w27",
+      "answer": "ДИСПАНСЕР",
+      "clue": "Медицинское учреждение, занимающееся лечением определённого контингента больных, систематически наблюдающее за их здоровьем.",
+      "category": "science",
+      "startX": 0,
+      "startY": 10,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w28",
+      "answer": "ЗНАМЕНАТЕЛЬ",
+      "clue": "В математике: делитель в дроби.",
+      "category": "science",
+      "startX": 32,
+      "startY": 10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w29",
+      "answer": "ВЗАИМОДЕЙСТВИЕ",
+      "clue": "Взаимная связь явлений.",
+      "category": "general",
+      "startX": 16,
+      "startY": 9,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w30",
+      "answer": "ВЫТЯЖКА",
+      "clue": "Вещество, извлечённое из органических тканей.",
+      "category": "science",
+      "startX": 37,
+      "startY": 14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w31",
+      "answer": "ТЕРМОДИНАМИКА",
+      "clue": "Раздел физики, изучающий закономерности теплового движения и его влияние на свойства физических тел.",
+      "category": "science",
+      "startX": 20,
+      "startY": 6,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w32",
+      "answer": "КРОВОИЗЛИЯНИЕ",
+      "clue": "Истечение крови из кровеносного сосуда в ткани или полости организма.",
+      "category": "science",
+      "startX": 46,
+      "startY": 23,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w33",
+      "answer": "МИКРОБИОЛОГИЯ",
+      "clue": "Раздел биологии, изучающий микроорганизмы.",
+      "category": "science",
+      "startX": 45,
+      "startY": 31,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w34",
+      "answer": "ОПИУМ",
+      "clue": "Высушенный млечный сок незрелых семенных коробочек мака, употребляемый как наркотик, вызывающий галлюцинации, а в медицине - как болеутоляющее и снотворное средство.",
+      "category": "science",
+      "startX": 28,
+      "startY": 32,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w35",
+      "answer": "ПОДРАЗДЕЛЕНИЕ",
+      "clue": "Часть, раздел чего-нибудь, входящий в состав более крупной части.",
+      "category": "general",
+      "startX": 38,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w36",
+      "answer": "РЕВМАТИЗМ",
+      "clue": "Инфекционно-аллергическая болезнь с поражением суставов, сердечно-сосудистой системы, обычно сопровождающаяся острыми болями.",
+      "category": "science",
+      "startX": 45,
+      "startY": 35,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w37",
+      "answer": "ПАТОЛОГОАНАТОМ",
+      "clue": "Врач специалист по патологической анатомии.",
+      "category": "science",
+      "startX": 55,
+      "startY": 25,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w38",
+      "answer": "ПРОМЕЖНОСТЬ",
+      "clue": "Часть тела между задним проходом и половыми органами.",
+      "category": "science",
+      "startX": 55,
+      "startY": 25,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w39",
+      "answer": "ПАТЕТИКА",
+      "clue": "Патетический тон, патетический элемент в чём-нибудь.",
+      "category": "science",
+      "startX": 5,
+      "startY": 9,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w40",
+      "answer": "ПЕРЕУТОМЛЕНИЕ",
+      "clue": "Состояние организма, вызванное постоянным или чрезмерным утомлением.",
+      "category": "science",
+      "startX": 40,
+      "startY": 24,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w41",
+      "answer": "ТРАНСПЛАНТАЦИЯ",
+      "clue": "Хирургическая операция пересадки тканей, органов на другое место или в другой организм.",
+      "category": "science",
+      "startX": 61,
+      "startY": 17,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w42",
+      "answer": "ЭКСПОНЕНТ",
+      "clue": "Лицо или организация, экспонирующие что-либо.",
+      "category": "science",
+      "startX": 59,
+      "startY": 21,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w43",
+      "answer": "СЕКРЕЦИЯ",
+      "clue": "Выделение секрета клетками железы.",
+      "category": "science",
+      "startX": 48,
+      "startY": 22,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w44",
+      "answer": "НИТРОГЛИЦЕРИН",
+      "clue": "Органическое соединение маслянистая жидкость, получаемая действием азотной кислоты на глицерин, в технике и медицине.",
+      "category": "science",
+      "startX": 35,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w45",
+      "answer": "МЕТЕОРОЛОГ",
+      "clue": "Специалист по метеорологии.",
+      "category": "science",
+      "startX": 53,
+      "startY": 35,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w46",
+      "answer": "САНИНСТРУКТОР",
+      "clue": "Санитарный инструктор - младший медицинский работник в армии, имеющий специальную подготовку.",
+      "category": "science",
+      "startX": 54,
+      "startY": 18,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w47",
+      "answer": "ВОЛДЫРЬ",
+      "clue": "Болезненное образование на коже наполненное жидкостью вздувшееся место.",
+      "category": "science",
+      "startX": 33,
+      "startY": 25,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w48",
+      "answer": "ПАТОКА",
+      "clue": "Густое сладкое вещество, получаемое из крахмала.",
+      "category": "science",
+      "startX": -1,
+      "startY": 4,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w49",
+      "answer": "ЭЛЕКТРОЛИЗ",
+      "clue": "Химический процесс разложения вещества на составные части при прохождении через него электрического тока.",
+      "category": "science",
+      "startX": 31,
+      "startY": 12,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w50",
+      "answer": "ПЕРЕВЫБОРЫ",
+      "clue": "Повторные выборы в случае отмены первых выборов.",
+      "category": "science",
+      "startX": 51,
+      "startY": 40,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w51",
+      "answer": "ПЛАЦЕНТА",
+      "clue": "Орган, осуществляющий связь и обмен веществ между организмом матери (самки) и плодом, детское место.",
+      "category": "science",
+      "startX": 51,
+      "startY": 40,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w52",
+      "answer": "ПУЛЬПА",
+      "clue": "Смесь воды и грунта или горной породы, получаемая при земляных и горных работах гидравлическим способом.",
+      "category": "science",
+      "startX": 53,
+      "startY": 29,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w53",
+      "answer": "РАДИЙ",
+      "clue": "Химический элемент металл, обладающий радиоактивными свойствами.",
+      "category": "science",
+      "startX": 28,
+      "startY": 6,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w54",
+      "answer": "СОМНАМБУЛА",
+      "clue": "Больной сомнамбулизмом, лунатик.",
+      "category": "science",
+      "startX": 51,
+      "startY": 33,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w55",
+      "answer": "СТОМАТОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся заболеваниями полости рта, зубов, челюстей и граничащих с ними областей.",
+      "category": "science",
+      "startX": 24,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w56",
+      "answer": "СУДОУСТРОЙСТВО",
+      "clue": "Система судебных учреждений, организация судебной системы.",
+      "category": "science",
+      "startX": 58,
+      "startY": 32,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w57",
+      "answer": "ТРАВМАТОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся травмами и их лечением.",
+      "category": "science",
+      "startX": 58,
+      "startY": 43,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w58",
+      "answer": "БАДМИНТОН",
+      "clue": "Спортивная игра в волан, перебрасываемый ракетками через сетку от одного игрока к другому, а также соответствующий вид спорта.",
+      "category": "science",
+      "startX": 49,
+      "startY": 34,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w59",
+      "answer": "БУДЕНОВКА",
+      "clue": "Красноармейский суконный головной убор в виде шлема с красной звездой.",
+      "category": "science",
+      "startX": 57,
+      "startY": 36,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w60",
+      "answer": "БУНДЕСТАГ",
+      "clue": "Высший представительный орган Федеративной Республики Германии.",
+      "category": "science",
+      "startX": 44,
+      "startY": 47,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w61",
+      "answer": "ДЕЗОРГАНИЗАЦИЯ",
+      "clue": "Нарушение порядка, дисциплины, организованности.",
+      "category": "science",
+      "startX": 68,
+      "startY": 38,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w62",
+      "answer": "ЖГУТИК",
+      "clue": "У низших организмов: орган передвижения в виде нитевидного выроста.",
+      "category": "science",
+      "startX": 45,
+      "startY": 45,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w63",
+      "answer": "ЗАКИСЬ",
+      "clue": "В химии: соединение элементов низшей степени окисления с кислородом.",
+      "category": "science",
+      "startX": 68,
+      "startY": 40,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w64",
+      "answer": "ЗАТРАВКА",
+      "clue": "То, что кладёт начало чему-нибудь, возбуждает интерес к дальнейшему.",
+      "category": "science",
+      "startX": 51,
+      "startY": 22,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w65",
+      "answer": "КАМФАРА",
+      "clue": "Кристаллическое, сильно пахнущее вещество, в технике и медицине.",
+      "category": "science",
+      "startX": 27,
+      "startY": 13,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w66",
+      "answer": "КАРАКАТИЦА",
+      "clue": "Морской моллюск класса головоногих, выпускающий для самозащиты красящее вещество (сепию).",
+      "category": "science",
+      "startX": 63,
+      "startY": 48,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w67",
+      "answer": "КАРДИОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся болезнями сердечно-сосудистой системы и их лечением.",
+      "category": "science",
+      "startX": 47,
+      "startY": 44,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w68",
+      "answer": "КВАСЦЫ",
+      "clue": "Двойные сернокислые соли алюминия, марганца и других металлов, используемые в промышленности, медицине, фотографии и тому подобное.",
+      "category": "science",
+      "startX": 71,
+      "startY": 44,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w69",
+      "answer": "КРОВОПУСКАНИЕ",
+      "clue": "Извлечение некоторого количества крови из организма с лечебной целью.",
+      "category": "science",
+      "startX": 65,
+      "startY": 47,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w70",
+      "answer": "МАСТЕРОК",
+      "clue": "Род лопаточки, которой наносят раствор штукатуры, каменщики.",
+      "category": "science",
+      "startX": 32,
+      "startY": 32,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w71",
+      "answer": "ПРИПАРКА",
+      "clue": "Лечебная процедура прогревание больного места сыпучим или размягчённым веществом; само такое лечебное средство.",
+      "category": "science",
+      "startX": 45,
+      "startY": 53,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w72",
+      "answer": "ПУРПУР",
+      "clue": "Тёмно- или ярко-красный цвет.",
+      "category": "science",
+      "startX": 50,
+      "startY": 51,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w73",
+      "answer": "СЕКВЕСТР",
+      "clue": "В праве некоторых стран: запрещение пользования каким-нибудь имуществом, налагаемое органами власти.",
+      "category": "science",
+      "startX": 63,
+      "startY": 25,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w74",
+      "answer": "СЕПСИС",
+      "clue": "Инфекционное заболевание заражение крови болезнетворными микробами.",
+      "category": "science",
+      "startX": 64,
+      "startY": 59,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w75",
+      "answer": "ТЕРЦИЯ",
+      "clue": "В музыке: третья ступень гаммы, а также интервал, охватывающий три ступени звукоряда.",
+      "category": "science",
+      "startX": 0,
+      "startY": 20,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w76",
+      "answer": "ТИПУН",
+      "clue": "Болезнь птиц хрящеватый нарост на кончике языка.",
+      "category": "science",
+      "startX": 68,
+      "startY": 58,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w77",
+      "answer": "ТОКСИКОЗ",
+      "clue": "Болезненное состояние организма при отравлении токсинами.",
+      "category": "science",
+      "startX": 12,
+      "startY": 23,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w78",
+      "answer": "ФАРМАКОЛОГИЯ",
+      "clue": "Наука о лекарственных и других биологически активных веществах и о их действии на организм человека и животного.",
+      "category": "science",
+      "startX": 70,
+      "startY": 46,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w79",
+      "answer": "ФИМИАМ",
+      "clue": "Благовонное вещество для курения, а также дым, поднимающийся при таком курении.",
+      "category": "science",
+      "startX": 80,
+      "startY": 43,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w80",
+      "answer": "ЦЕНТРАЛИЗМ",
+      "clue": "Система управления, руководства, при которой местные учреждения, органы подчинены вышестоящим, в свою очередь управляемым, руководимым из единого центра.",
+      "category": "science",
+      "startX": 55,
+      "startY": 23,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w81",
+      "answer": "ЧЕСОТКА",
+      "clue": "Болезнь кожи, вызываемая клещами и характеризующаяся сильным зудом.",
+      "category": "science",
+      "startX": 63,
+      "startY": 54,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w82",
+      "answer": "АТРОФИЯ",
+      "clue": "Уменьшение какого-нибудь органа, потеря им жизнеспособности.",
+      "category": "science",
+      "startX": 57,
+      "startY": 38,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w83",
+      "answer": "БАРИЙ",
+      "clue": "Химический элемент, мягкий металл серебристого цвета.",
+      "category": "science",
+      "startX": 31,
+      "startY": 19,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w84",
+      "answer": "ВОДЯНКА",
+      "clue": "При некоторых болезнях: скопление жидкости в полостях и тканях тела.",
+      "category": "science",
+      "startX": 47,
+      "startY": 35,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w85",
+      "answer": "ГИГАНТОМАНИЯ",
+      "clue": "Стремление к практически неоправданной организации чего-нибудь в очень крупных размерах.",
+      "category": "science",
+      "startX": 64,
+      "startY": 62,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w86",
+      "answer": "ГИПЕРТОНИК",
+      "clue": "Человек, страдающий гипертонической болезнью.",
+      "category": "science",
+      "startX": 66,
+      "startY": 62,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w87",
+      "answer": "ГИПЕРТРОФИЯ",
+      "clue": "Увеличение объёма какого-нибудь органа или ткани.",
+      "category": "science",
+      "startX": 79,
+      "startY": 44,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w88",
+      "answer": "ДИДАКТИКА",
+      "clue": "Раздел педагогики, излагающий общую теорию образования и обучения.",
+      "category": "science",
+      "startX": 18,
+      "startY": 12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w89",
+      "answer": "ЖИВЧИК",
+      "clue": "Живой, подвижной человек.",
+      "category": "science",
+      "startX": 61,
+      "startY": 41,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w90",
+      "answer": "ИНГАЛЯЦИЯ",
+      "clue": "Лечение вдыханием распылённых лекарственных веществ, паров, насыщенных такими веществами.",
+      "category": "science",
+      "startX": 75,
+      "startY": 57,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w91",
+      "answer": "ИНФУЗОРИЯ",
+      "clue": "Микроскопическое одноклеточное животное с более сложным строением клетки, чем у других простейших.",
+      "category": "science",
+      "startX": 87,
+      "startY": 42,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w92",
+      "answer": "КАРБОЛКА",
+      "clue": "Дезинфицирующая жидкость - раствор карболовой кислоты.",
+      "category": "science",
+      "startX": 17,
+      "startY": 23,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w93",
+      "answer": "КОКЛЮШ",
+      "clue": "Острая инфекционная, детская болезнь, выражающаяся в приступах судорожного кашля.",
+      "category": "science",
+      "startX": 14,
+      "startY": 23,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w94",
+      "answer": "КОСМОГОНИЯ",
+      "clue": "Учение о происхождении космических тел и их систем.",
+      "category": "science",
+      "startX": 71,
+      "startY": 59,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w95",
+      "answer": "ЛИГАТУРА",
+      "clue": "Примесь других металлов к золоту, серебру для придания им большей твёрдости.",
+      "category": "science",
+      "startX": 75,
+      "startY": 61,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w96",
+      "answer": "МЕТЕОРОЛОГИЯ",
+      "clue": "Наука о физическом состоянии земной атмосферы и о происходящих в ней процессах.",
+      "category": "science",
+      "startX": 83,
+      "startY": 47,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w97",
+      "answer": "НАТЕК",
+      "clue": "Натёкшее и застывшее скопление какого-нибудь жидкого вещества.",
+      "category": "science",
+      "startX": 74,
+      "startY": 45,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w98",
+      "answer": "НЕВРОЛОГИЯ",
+      "clue": "Совокупность разделов медико-биологических наук, изучающих нервную систему и её заболевания.",
+      "category": "science",
+      "startX": 77,
+      "startY": 54,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w99",
+      "answer": "НЕМОЧЬ",
+      "clue": "Болезнь, недомогание, слабость; немощь.",
+      "category": "science",
+      "startX": 38,
+      "startY": 31,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w100",
+      "answer": "ОРДИНАТОР",
+      "clue": "Лечащий врач в больнице, проходящий специальную подготовку в какой-нибудь отдельной области медицины.",
+      "category": "science",
+      "startX": 77,
+      "startY": 58,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w101",
+      "answer": "ОРТОПЕДИЯ",
+      "clue": "Раздел медицины, занимающийся профилактикой и лечением деформаций позвоночника, конечностей, а также вообще деформаций тела.",
+      "category": "science",
+      "startX": 84,
+      "startY": 58,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w102",
+      "answer": "ОФОРТ",
+      "clue": "Гравюра на металлической пластине с рисунком, протравленным кислотой, а также оттиск с такой гравюры.",
+      "category": "science",
+      "startX": 38,
+      "startY": 22,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w103",
+      "answer": "ПЕДИАТРИЯ",
+      "clue": "Раздел медицины, занимающийся особенностями детского организма, детскими болезнями, их лечением и предупреждением.",
+      "category": "science",
+      "startX": 84,
+      "startY": 62,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w104",
+      "answer": "ПЛЕКСИГЛАС",
+      "clue": "Прозрачная бесцветная пластмасса; органическое стекло.",
+      "category": "science",
+      "startX": 50,
+      "startY": 51,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w105",
+      "answer": "ПОЗИТРОН",
+      "clue": "Элементарная частица с положительным зарядом, с массой, равной массе электрона.",
+      "category": "science",
+      "startX": 19,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w106",
+      "answer": "ПОЛИТУРА",
+      "clue": "Спиртовой лак с прибавлением смолистых веществ, для полировки.",
+      "category": "science",
+      "startX": 78,
+      "startY": 45,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w107",
+      "answer": "РЕВИЗИОНИЗМ",
+      "clue": "Политическое течение, утверждающее необходимость пересмотра основных положений марксизма-ленинизма.",
+      "category": "science",
+      "startX": 45,
+      "startY": 7,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w108",
+      "answer": "РЕЗЕКЦИЯ",
+      "clue": "Операция удаления органа или части органа.",
+      "category": "science",
+      "startX": 45,
+      "startY": 35,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w109",
+      "answer": "РЕСПИРАТОР",
+      "clue": "Прибор для защиты дыхательных органов (а также глаз, ушей) от пыли.",
+      "category": "science",
+      "startX": 76,
+      "startY": 55,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w110",
+      "answer": "СОВНАРХОЗ",
+      "clue": "Совет народного хозяйства - название местного органа управления промышленностью и строительством.",
+      "category": "science",
+      "startX": 13,
+      "startY": 30,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w111",
+      "answer": "СУРЬМА",
+      "clue": "Химический элемент, серебристо-белый металл, в различных сплавах в технике, в типографском деле.",
+      "category": "science",
+      "startX": 49,
+      "startY": 55,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w112",
+      "answer": "УЛЬТРА",
+      "clue": "Обычно Крайний реакционер.",
+      "category": "science",
+      "startX": 43,
+      "startY": 29,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w113",
+      "answer": "АБСЦЕСС",
+      "clue": "Нарыв, гнойник, скопление гноя в органах или тканях в результате воспалительного процесса.",
+      "category": "science",
+      "startX": 22,
+      "startY": 33,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w114",
+      "answer": "ВАНИЛИН",
+      "clue": "Ароматическое вещество, содержащееся в ванили.",
+      "category": "science",
+      "startX": 68,
+      "startY": 67,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w115",
+      "answer": "ГЛАУКОМА",
+      "clue": "Болезнь глаз, вызванная повышением внутриглазного давления.",
+      "category": "science",
+      "startX": 64,
+      "startY": 62,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w116",
+      "answer": "ЗАВКОМ",
+      "clue": "Заводской комитет (профсоюзной организации) - прежнее название заводской местной организации, профкома.",
+      "category": "science",
+      "startX": 64,
+      "startY": 56,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w117",
+      "answer": "ЗАПОЛНИТЕЛЬ",
+      "clue": "Вещество, прибавляемое в вяжущую массу, но не растворяющееся в ней.",
+      "category": "science",
+      "startX": 81,
+      "startY": 42,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w118",
+      "answer": "ЗВЕЗДОПАД",
+      "clue": "Обильное падение метеоров.",
+      "category": "science",
+      "startX": 45,
+      "startY": 11,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w119",
+      "answer": "ИДИОСИНКРАЗИЯ",
+      "clue": "Повышенная болезненная чувствительность организма к определённым веществам или воздействиям.",
+      "category": "science",
+      "startX": 87,
+      "startY": 57,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w120",
+      "answer": "КАВЕРНА",
+      "clue": "Полость, образующаяся в органе вследствие разрушения его тканей патологическим процессом.",
+      "category": "science",
+      "startX": 43,
+      "startY": 9,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w121",
+      "answer": "КОЛТУН",
+      "clue": "Осложнение болезни кожи на голове, при которой волосы слипаются в плотный ком.",
+      "category": "science",
+      "startX": 17,
+      "startY": 6,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w122",
+      "answer": "МАЛОКРОВИЕ",
+      "clue": "Уменьшение количества красных кровяных клеток и гемоглобина в крови, анемия.",
+      "category": "science",
+      "startX": 71,
+      "startY": 32,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w123",
+      "answer": "МЕНТОЛ",
+      "clue": "Прозрачное пахучее холодящее вещество, получаемое из мятного масла, в медицине, пищевой промышленности.",
+      "category": "science",
+      "startX": 71,
+      "startY": 32,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w124",
+      "answer": "НАРКОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся алкоголизмом, наркоманией и токсикоманией и их лечением.",
+      "category": "science",
+      "startX": 45,
+      "startY": 14,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w125",
+      "answer": "ОНИКС",
+      "clue": "Минерал, разновидность агата.",
+      "category": "science",
+      "startX": 74,
+      "startY": 66,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w126",
+      "answer": "ПОСЛЕДЫШ",
+      "clue": "Последний ребёнок в семье.",
+      "category": "science",
+      "startX": 7,
+      "startY": 28,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w127",
+      "answer": "ПРОЯВИТЕЛЬ",
+      "clue": "Химический состав, раствор для получения явного изображения из скрытого (в кино-, фототехнике и некоторых других производствах).",
+      "category": "science",
+      "startX": 45,
+      "startY": 53,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w128",
+      "answer": "РАКЕТОНОСЕЦ",
+      "clue": "Самолёт, корабль или подводная лодка, оснащённые ракетами.",
+      "category": "science",
+      "startX": 87,
+      "startY": 65,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w129",
+      "answer": "САТИР",
+      "clue": "В древнегреческой мифологии: низшее божество, существо с хвостом, рогами и козлиными ногами, развратный спутник бога вина и веселья.",
+      "category": "science",
+      "startX": 59,
+      "startY": 51,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w130",
+      "answer": "СВЕТОТЕХНИКА",
+      "clue": "Область науки и техники теория и практика способов применения света, а также преобразования энергии света в другие виды энергии.",
+      "category": "science",
+      "startX": 11,
+      "startY": 26,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w131",
+      "answer": "СУПЕРФОСФАТ",
+      "clue": "Химическое удобрение, содержащее фосфор.",
+      "category": "science",
+      "startX": 80,
+      "startY": 60,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w132",
+      "answer": "ТАЛЬК",
+      "clue": "Светлый мягкий слоистый минерал, в технике и медицине.",
+      "category": "science",
+      "startX": 55,
+      "startY": 27,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w133",
+      "answer": "ТАНИН",
+      "clue": "Природное дубильное вещество с вяжущим вкусом в коре и листьях чая.",
+      "category": "science",
+      "startX": 82,
+      "startY": 60,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w134",
+      "answer": "ТРИГОНОМЕТРИЯ",
+      "clue": "Раздел математики, изучающий соотношения между сторонами и углами треугольника.",
+      "category": "science",
+      "startX": 34,
+      "startY": -4,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w135",
+      "answer": "УРОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся болезнями мочевой системы (у мужчин мочеполовых органов).",
+      "category": "science",
+      "startX": 93,
+      "startY": 41,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w136",
+      "answer": "ЦИТОЛОГИЯ",
+      "clue": "Наука о клетке, её строении и функциях.",
+      "category": "science",
+      "startX": 25,
+      "startY": 33,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w137",
+      "answer": "ШУТИХА",
+      "clue": "Ракета, выпускаемая при фейерверке.",
+      "category": "science",
+      "startX": 92,
+      "startY": 41,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w138",
+      "answer": "ЩЕЛОК",
+      "clue": "Раствор древесной золы, а также некоторых: щелочей.",
+      "category": "science",
+      "startX": 33,
+      "startY": 4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w139",
+      "answer": "ЭЛЕКТРОХИМИЯ",
+      "clue": "Раздел физической химии, изучающий связь электрических и химических процессов.",
+      "category": "science",
+      "startX": 57,
+      "startY": 50,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w140",
+      "answer": "ЭМБРИОЛОГИЯ",
+      "clue": "Раздел биологии, изучающий развитие эмбрионов.",
+      "category": "science",
+      "startX": 23,
+      "startY": 31,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w141",
+      "answer": "АБСЕНТЕИЗМ",
+      "clue": "Уклонение избирателей от участия в выборах в государственные органы.",
+      "category": "science",
+      "startX": 57,
+      "startY": 11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w142",
+      "answer": "АККОМОДАЦИЯ",
+      "clue": "Приспособление (организма).",
+      "category": "science",
+      "startX": 69,
+      "startY": 67,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w143",
+      "answer": "АЛИЗАРИН",
+      "clue": "Красящее вещество, для крашения тканей, изготовления художественных красок, в полиграфии.",
+      "category": "science",
+      "startX": 69,
+      "startY": 74,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w144",
+      "answer": "АНЕСТЕЗИОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся обезболиванием.",
+      "category": "science",
+      "startX": 78,
+      "startY": 52,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w145",
+      "answer": "АНИЛИН",
+      "clue": "Органическое соединение маслянистая жидкость, при производстве красителей, лекарств, пластмасс, взрывчатых веществ.",
+      "category": "science",
+      "startX": 56,
+      "startY": 15,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w146",
+      "answer": "АПОПЛЕКСИЯ",
+      "clue": "Внезапно развивающееся кровоизлияние в какой-нибудь орган, в мозг, сопровождающееся внезапной потерей сознания, параличом.",
+      "category": "science",
+      "startX": 11,
+      "startY": 37,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w147",
+      "answer": "АРЕОМЕТР",
+      "clue": "Прибор для определения плотности жидкостей и твёрдых тел, а также концентрации веществ в растворах.",
+      "category": "science",
+      "startX": 53,
+      "startY": 59,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w148",
+      "answer": "АСТРОНАВТИКА",
+      "clue": "Теория и практика полетов летательных аппаратов в межпланетном пространстве; космонавтика.",
+      "category": "science",
+      "startX": 53,
+      "startY": 59,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w149",
+      "answer": "АТОМНИК",
+      "clue": "Специалист по атомной физике.",
+      "category": "science",
+      "startX": 30,
+      "startY": 38,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w150",
+      "answer": "БАЛЬНЕОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий лечебное применение минеральных вод.",
+      "category": "science",
+      "startX": 56,
+      "startY": 11,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w151",
+      "answer": "БЕЛОКРОВИЕ",
+      "clue": "Заболевание крови, состоящее в значительном против нормы увеличении числа белых шариков.",
+      "category": "science",
+      "startX": 96,
+      "startY": 64,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w152",
+      "answer": "БЕССОНИЦА",
+      "clue": "Болезненное отсутствие, нарушение сна.",
+      "category": "science",
+      "startX": 48,
+      "startY": 64,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w153",
+      "answer": "БИОНИКА",
+      "clue": "Раздел кибернетики, занимающийся изучением строения и жизнедеятельности организмов в целях постановки и решения новых инженерных задач.",
+      "category": "science",
+      "startX": 48,
+      "startY": 64,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w154",
+      "answer": "БРУЦЕЛЛЕЗ",
+      "clue": "Инфекционная болезнь, передающаяся от животных человеку, поражающая нервную, сердечно-сосудистую системы и костно-суставной аппарат.",
+      "category": "science",
+      "startX": 55,
+      "startY": 61,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w155",
+      "answer": "ВЕНЕРОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий венерические болезни.",
+      "category": "science",
+      "startX": 92,
+      "startY": 69,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w156",
+      "answer": "ВОЛЧАНКА",
+      "clue": "Болезнь, поражающая кожу, а также слизистую оболочку, суставы.",
+      "category": "science",
+      "startX": 63,
+      "startY": 28,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w157",
+      "answer": "ВЫВОРОТ",
+      "clue": "Болезненное состояние, при котором орган или его часть вывернуты внутренней поверхностью наружу.",
+      "category": "science",
+      "startX": 56,
+      "startY": 39,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w158",
+      "answer": "ВЫСКАБЛИВАНИЕ",
+      "clue": "Медицинская операция очистка или удаление чего-нибудь выскабливающим инструментом.",
+      "category": "science",
+      "startX": 65,
+      "startY": 34,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w159",
+      "answer": "ГАНГСТЕРИЗМ",
+      "clue": "Действия гангстеров, целых ганстерских групп, их тайных организаций.",
+      "category": "science",
+      "startX": 34,
+      "startY": 36,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w160",
+      "answer": "ГЕЛИОТЕХНИКА",
+      "clue": "Отрасль науки и техники, теория и практика преобразования энергии солнечной радиации в энергию других видов, удобных для практического использования.",
+      "category": "science",
+      "startX": 40,
+      "startY": 59,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w161",
+      "answer": "ГЕЛИОТРОП",
+      "clue": "Кустарниковое или травянистое растение с лиловыми или белыми цветками.",
+      "category": "science",
+      "startX": 8,
+      "startY": 35,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w162",
+      "answer": "ГЕРОНТОЛОГИЯ",
+      "clue": "Наука о старении живых организмов.",
+      "category": "science",
+      "startX": 8,
+      "startY": 35,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w163",
+      "answer": "ГИПОТОНИК",
+      "clue": "Человек, страдающий гипотонической болезнью.",
+      "category": "science",
+      "startX": 5,
+      "startY": 43,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w164",
+      "answer": "ГЛАЗНИК",
+      "clue": "Специалист в области глазных болезней; окулист.",
+      "category": "science",
+      "startX": 40,
+      "startY": 59,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w165",
+      "answer": "ГРАДОСТРОЕНИЕ",
+      "clue": "Теория и практика планировки (проектирования) и застройки городов.",
+      "category": "science",
+      "startX": 30,
+      "startY": 36,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w166",
+      "answer": "ДЕГЕНЕРАЦИЯ",
+      "clue": "Вырождение, ухудшение от поколения к поколению биологических или психических признаков организма.",
+      "category": "science",
+      "startX": 10,
+      "startY": 32,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w167",
+      "answer": "ДЕРМАТОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий болезни кожи.",
+      "category": "science",
+      "startX": 65,
+      "startY": 2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w168",
+      "answer": "ДИФТЕРИТ",
+      "clue": "Острая инфекционная болезнь, детская, с поражением зева и интоксикацией.",
+      "category": "science",
+      "startX": 87,
+      "startY": 58,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w169",
+      "answer": "ДЮРАЛЮМИНИЙ",
+      "clue": "Лёгкий прочный сплав алюминия с медью, магнием и некоторыми другими элементами.",
+      "category": "science",
+      "startX": 65,
+      "startY": 2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w170",
+      "answer": "ЕССЕНТУКИ",
+      "clue": "Город в России, Ставропольском крае Бальнеологический и грязевой курорт в группе курортов Кавказских Минеральных Вод.",
+      "category": "science",
+      "startX": 33,
+      "startY": 40,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w171",
+      "answer": "ЖАВЕЛЬ",
+      "clue": "Едкий хлористый раствор зеленовато-желтого цвета, при белении тканей.",
+      "category": "science",
+      "startX": 61,
+      "startY": 41,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w172",
+      "answer": "ЖИВИЦА",
+      "clue": "Смолистое вещество, выделяющееся при надрезе, повреждении из стволов хвойных деревьев.",
+      "category": "science",
+      "startX": 92,
+      "startY": 67,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w173",
+      "answer": "ЗАТВЕРДЕЛОСТЬ",
+      "clue": "Свойство или качество: ставший твердым, затвердевший.",
+      "category": "science",
+      "startX": 72,
+      "startY": 74,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w174",
+      "answer": "ЗАТВЕРДЕНИЕ",
+      "clue": "Затвердевшее, болезненно уплотнённое место мышечной ткани, железы.",
+      "category": "science",
+      "startX": 6,
+      "startY": 40,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w175",
+      "answer": "ЗОЛОТУХА",
+      "clue": "Старое название одной из форм диатеза.",
+      "category": "science",
+      "startX": 69,
+      "startY": 0,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w176",
+      "answer": "ИНСТРУМЕНТОВКА",
+      "clue": "Изложение музыкального произведения для исполнения оркестром, камерным ансамблем, а также хором.",
+      "category": "science",
+      "startX": 18,
+      "startY": -4,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w177",
+      "answer": "ИНТЕНДАНТСТВО",
+      "clue": "Военная организация, ведающая хозяйственным снабжением и войсковым хозяйством.",
+      "category": "science",
+      "startX": 32,
+      "startY": -4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w178",
+      "answer": "ИПОХОНДРИЯ",
+      "clue": "Болезненно-угнетенное состояние, болезненная мнительность.",
+      "category": "science",
+      "startX": 67,
+      "startY": 72,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w179",
+      "answer": "ИПРИТ",
+      "clue": "Отравляющее вещество кожно-нарывного действия.",
+      "category": "science",
+      "startX": 67,
+      "startY": 0,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w180",
+      "answer": "ИХТИОЛ",
+      "clue": "Используемый в медицине маслообразный продукт перегонки смолистых горных пород, содержащих остатки ископаемых рыб.",
+      "category": "science",
+      "startX": 18,
+      "startY": -4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w181",
+      "answer": "КАЗЕИН",
+      "clue": "Белковое вещество, образующееся при створаживании молока.",
+      "category": "science",
+      "startX": 71,
+      "startY": 36,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w182",
+      "answer": "КАНЦЕРОГЕН",
+      "clue": "Химическое вещество, способствующее возникновению злокачественных опухолей.",
+      "category": "science",
+      "startX": 68,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w183",
+      "answer": "КАРЛИКОВОСТЬ",
+      "clue": "Вызываемая поражением желёз внутренней секреции болезнь, выражающаяся в ненормально маленьком росте.",
+      "category": "science",
+      "startX": 43,
+      "startY": -11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w184",
+      "answer": "КЛЕЙКОВИНА",
+      "clue": "Белковое вещество, содержащееся в зерне пшеницы.",
+      "category": "science",
+      "startX": 10,
+      "startY": 38,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w185",
+      "answer": "КЛЕПТОМАНИЯ",
+      "clue": "Непреодолимое болезненное стремление к воровству.",
+      "category": "science",
+      "startX": 43,
+      "startY": -6,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w186",
+      "answer": "КОЖНИК",
+      "clue": "Специалист в области кожных болезней; дерматолог.",
+      "category": "science",
+      "startX": 48,
+      "startY": 69,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w187",
+      "answer": "КОЛЛОДИЙ",
+      "clue": "Густой клейкий раствор на смеси спирта и эфира, в медицине, фотографии.",
+      "category": "science",
+      "startX": 43,
+      "startY": 61,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w188",
+      "answer": "КОЛЧЕДАН",
+      "clue": "Руда, состоящая из сернистых минералов.",
+      "category": "science",
+      "startX": 33,
+      "startY": 0,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w189",
+      "answer": "КООПТАЦИЯ",
+      "clue": "Пополнение новыми членами состава какого-нибудь выборного органа без проведения дополнительных выборов.",
+      "category": "science",
+      "startX": 86,
+      "startY": 71,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w190",
+      "answer": "КОРУНД",
+      "clue": "Твёрдый минерал - кристаллический глинозём с примесью железа, хрома, титана.",
+      "category": "science",
+      "startX": 60,
+      "startY": 7,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w191",
+      "answer": "КОСМОВИДЕНИЕ",
+      "clue": "Телевизионные передачи из космоса.",
+      "category": "science",
+      "startX": 41,
+      "startY": -2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w192",
+      "answer": "КОСТОЕДА",
+      "clue": "Болезньразрушение костной ткани.",
+      "category": "science",
+      "startX": 99,
+      "startY": 65,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w193",
+      "answer": "КОШЕНИЛЬ",
+      "clue": "Насекомое, из тела которого добывается ярко-красное красящее вещество, а также само это вещество.",
+      "category": "science",
+      "startX": 14,
+      "startY": 4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w194",
+      "answer": "КСЕНОН",
+      "clue": "Химический элемент, инертный газ без цвета и запаха, применяемый в мощных осветительных приборах.",
+      "category": "science",
+      "startX": 9,
+      "startY": 14,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w195",
+      "answer": "КУРОРТОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий лечебные факторы природы и методы их использования для лечения и профилактики заболеваний.",
+      "category": "science",
+      "startX": 40,
+      "startY": 40,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w196",
+      "answer": "ЛАЗУРИТ",
+      "clue": "Минерал синего цвета, ценный поделочный камень.",
+      "category": "science",
+      "startX": 90,
+      "startY": 47,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w197",
+      "answer": "ЛАКМУС",
+      "clue": "Красящее растительное вещество, раствор которого в щелочной среде окрашивается в синий цвет, а в кислой среде в красный.",
+      "category": "science",
+      "startX": 63,
+      "startY": 11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w198",
+      "answer": "ЛАНДТАГ",
+      "clue": "Собрание представителей орган самоуправления областей и земель в некоторых западноевропейских странах.",
+      "category": "science",
+      "startX": 38,
+      "startY": 63,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w199",
+      "answer": "ЛАРИНГОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий заболевания гортани, их лечение и профилактику.",
+      "category": "science",
+      "startX": 16,
+      "startY": 0,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w200",
+      "answer": "ЛЕКСИКОГРАФИЯ",
+      "clue": "Теория и практика составления словарей.",
+      "category": "science",
+      "startX": 76,
+      "startY": 6,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w201",
+      "answer": "ЛЕКТОРИЙ",
+      "clue": "Учреждение, ведающее организацией публичных лекций; сами такие лекции.",
+      "category": "science",
+      "startX": 81,
+      "startY": 49,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w202",
+      "answer": "ЛЕТАРГИЯ",
+      "clue": "Похожее на длительный сон болезненное состояние с почти неощутимым дыханием и пульсом.",
+      "category": "science",
+      "startX": 49,
+      "startY": -3,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w203",
+      "answer": "ЛУНАТИЗМ",
+      "clue": "Расстройство сознания, при котором автоматически во сне совершаются привычные действия (ходьба, перекладывание вещей и тому подобное); сомнамбулизм.",
+      "category": "science",
+      "startX": 77,
+      "startY": 69,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w204",
+      "answer": "ЛЯПИС",
+      "clue": "Азотнокислое серебро, бесцветный кристаллический порошок, в медицине, фотографии.",
+      "category": "science",
+      "startX": 102,
+      "startY": 68,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w205",
+      "answer": "МАГНЕЗИЯ",
+      "clue": "Окись магния, белый лёгкий порошок, применяемый в медицине и промышленности.",
+      "category": "science",
+      "startX": 25,
+      "startY": -2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w206",
+      "answer": "МАССОВИК",
+      "clue": "Работник, организующий массовый культурный отдых, занятия, игры.",
+      "category": "science",
+      "startX": 36,
+      "startY": 46,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w207",
+      "answer": "МЕТИЛ",
+      "clue": "Входящий в состав многих органических соединений радикал группа из одного атома углерода и трёх атомов водорода.",
+      "category": "science",
+      "startX": 1,
+      "startY": 19,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w208",
+      "answer": "МИЛЛИМЕТРОВКА",
+      "clue": "Чертёжная бумага, размеченная на клетки в один квадратный миллиметр.",
+      "category": "science",
+      "startX": 41,
+      "startY": -8,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w209",
+      "answer": "МИНЕРАЛОГ",
+      "clue": "Специалист по минералогии.",
+      "category": "science",
+      "startX": 84,
+      "startY": 69,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w210",
+      "answer": "МНОГОВЛАСТИЕ",
+      "clue": "Одновременное существование нескольких органов управления с одинаковыми функциями или лиц, ответственных за управление чем-либо, с одинаковыми полномочиями (в отличие от единовластия).",
+      "category": "science",
+      "startX": 73,
+      "startY": 13,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w211",
+      "answer": "МОРФИНИЗМ",
+      "clue": "Болезненное пристрастие к морфину, морфию как наркотику.",
+      "category": "science",
+      "startX": 70,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w212",
+      "answer": "МОСКАТЕЛЬ",
+      "clue": "Краски, клей, непищевое масло и другие химические вещества как предмет торговли.",
+      "category": "science",
+      "startX": 83,
+      "startY": 76,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w213",
+      "answer": "МОЧЕОТДЕЛЕНИЕ",
+      "clue": "Выделение мочи из организма.",
+      "category": "science",
+      "startX": 36,
+      "startY": 46,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w214",
+      "answer": "МУМИЕ",
+      "clue": "Горная смола (горное масло) биологически активное вещество сложного состава, вытекающее из расщелин скал.",
+      "category": "science",
+      "startX": 25,
+      "startY": 15,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w215",
+      "answer": "МУТАГЕН",
+      "clue": "Общее название физических, химических, биологических факторов, способных стимулировать мутацию.",
+      "category": "science",
+      "startX": 68,
+      "startY": 5,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w216",
+      "answer": "НЕВРОПАТОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся болезнями нервной системы и их лечением.",
+      "category": "science",
+      "startX": 30,
+      "startY": 2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w217",
+      "answer": "НЕДОНЕСЕНИЕ",
+      "clue": "Несообщение официальным органам о готовящемся или совершённом преступлении.",
+      "category": "science",
+      "startX": 90,
+      "startY": 45,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w218",
+      "answer": "НЕЙРОХИРУРГИЯ",
+      "clue": "Раздел медицины, занимающийся заболеваниями нервной системы и их хирургическим лечением.",
+      "category": "science",
+      "startX": 27,
+      "startY": -12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w219",
+      "answer": "НЕМЕТАЛЛ",
+      "clue": "Химически простое вещество, не принадлежащее к металлам.",
+      "category": "science",
+      "startX": 71,
+      "startY": 81,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w220",
+      "answer": "НЕРВНОБОЛЬНОЙ",
+      "clue": "Человек, страдающий нервной болезнью.",
+      "category": "science",
+      "startX": 17,
+      "startY": -12,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w221",
+      "answer": "ОБСКУРАНТ",
+      "clue": "Враг просвещения и науки, мракобес, реакционер.",
+      "category": "science",
+      "startX": 39,
+      "startY": -11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w222",
+      "answer": "ОМЫЛЕНИЕ",
+      "clue": "Разложение некоторых органических соединений водой или щелочами.",
+      "category": "science",
+      "startX": 45,
+      "startY": -2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w223",
+      "answer": "ОРЛЕЦ",
+      "clue": "Старинное русское название вишнёво-розового минерала класса силикатов.",
+      "category": "science",
+      "startX": 79,
+      "startY": 11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w224",
+      "answer": "ОФТАЛЬМОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся глазными болезнями, их лечением и профилактикой.",
+      "category": "science",
+      "startX": 67,
+      "startY": 86,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w225",
+      "answer": "ПАРАЗИТИЗМ",
+      "clue": "Сосуществование двух организмов, при котором один организм (паразит) питается за счёт другого (хозяина).",
+      "category": "science",
+      "startX": 87,
+      "startY": 73,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w226",
+      "answer": "ПАРАТИФ",
+      "clue": "Инфекционная кишечная болезнь, сходная с брюшным тифом.",
+      "category": "science",
+      "startX": 70,
+      "startY": 16,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w227",
+      "answer": "ПЕРИГЕЙ",
+      "clue": "Ближайшая к Земле точка лунной орбиты или орбиты искусственного спутника Земли; апогей.",
+      "category": "science",
+      "startX": 70,
+      "startY": 16,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w228",
+      "answer": "ПЕРИСТАЛЬТИКА",
+      "clue": "Волнообразные сокращения стенок полых трубчатых органов (желудка, кишок, мочеточников и).",
+      "category": "science",
+      "startX": 82,
+      "startY": 4,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w229",
+      "answer": "ПИНТА",
+      "clue": "В Англии, США и некоторых других странах: мера вместимости и объёма жидких и сыпучих веществ (около 0,5 л).",
+      "category": "science",
+      "startX": 101,
+      "startY": 71,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w230",
+      "answer": "ПЛАНЕТОХОД",
+      "clue": "Автоматический самоходный аппарат с дистанционным управлением, передвигающийся по поверхности удалённой от Земли планеты.",
+      "category": "science",
+      "startX": 51,
+      "startY": 66,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w231",
+      "answer": "ПОСТПРЕДСТВО",
+      "clue": "Постоянное представительство орган внешних сношений, учреждённый государством за границей при какой-нибудь международной организации, а также учреждение, представляющее автономное образование при правительстве федеративного государства.",
+      "category": "science",
+      "startX": 70,
+      "startY": 84,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w232",
+      "answer": "ПОТНИЦА",
+      "clue": "Болезнь кожи, проявляющаяся в появлении мелких пузырьков при усиленном выделении пота (обычно у грудных детей).",
+      "category": "science",
+      "startX": 78,
+      "startY": 74,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w233",
+      "answer": "ПРОГНОСТИКА",
+      "clue": "Теория и практика прогнозирования.",
+      "category": "science",
+      "startX": 74,
+      "startY": 84,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w234",
+      "answer": "ПРОПОЛИС",
+      "clue": "Клейкое вещество, вырабатываемое пчёлами из целебных смолистых выделений древесных почек (берёзы, тополя, осины).",
+      "category": "science",
+      "startX": 81,
+      "startY": 80,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w235",
+      "answer": "ПРОФОРГ",
+      "clue": "Профсоюзный организатор - руководитель группы внутри первичной профсоюзной организации.",
+      "category": "science",
+      "startX": 76,
+      "startY": 44,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w236",
+      "answer": "РАЗРЫХЛИТЕЛЬ",
+      "clue": "Машина, аппарат для рыхления, разрыхления чего-нибудь.",
+      "category": "science",
+      "startX": 46,
+      "startY": 73,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w237",
+      "answer": "РАКЕТОДРОМ",
+      "clue": "Комплекс сооружений и технических средств для запуска ракет.",
+      "category": "science",
+      "startX": 46,
+      "startY": 73,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w238",
+      "answer": "РЕВМАТОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся изучением и лечением ревматизма.",
+      "category": "science",
+      "startX": 84,
+      "startY": 82,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w239",
+      "answer": "РЕНТГЕНОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся изучением применения рентгеновских лучей для исследования внутренних органов, для диагностики заболеваний и их лечения.",
+      "category": "science",
+      "startX": 49,
+      "startY": 1,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w240",
+      "answer": "РЕФРАКТОР",
+      "clue": "Телескоп с линзовым объективом.",
+      "category": "science",
+      "startX": 45,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w241",
+      "answer": "САМАН",
+      "clue": "В южных областях: кирпич-сырец с примесью навоза, соломы или каких-нибудь волокнистых веществ.",
+      "category": "science",
+      "startX": 76,
+      "startY": 9,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w242",
+      "answer": "САРПИНКА",
+      "clue": "Тонкая хлопчатобумажная ткань в клетку или в полоску.",
+      "category": "science",
+      "startX": 73,
+      "startY": 15,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w243",
+      "answer": "СВЕТЛЫНЬ",
+      "clue": "Обилие света, яркая освещённость.",
+      "category": "science",
+      "startX": 38,
+      "startY": 46,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w244",
+      "answer": "СВЕТОБОЯЗНЬ",
+      "clue": "Болезненная чувствительность глаза к свету.",
+      "category": "science",
+      "startX": 18,
+      "startY": 37,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w245",
+      "answer": "СЕПИЯ",
+      "clue": "Коричневое красящее вещество, выделяемое этим моллюском.",
+      "category": "science",
+      "startX": 89,
+      "startY": 69,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w246",
+      "answer": "СИНОПТИКА",
+      "clue": "Раздел метеорологии, занимающийся изучением физических процессов в атмосфере, определяющих состояние погоды.",
+      "category": "science",
+      "startX": 63,
+      "startY": 30,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w247",
+      "answer": "СИНЮХА",
+      "clue": "Посинение кожи при некоторых болезнях.",
+      "category": "science",
+      "startX": 63,
+      "startY": 16,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w248",
+      "answer": "СКУПЩИНА",
+      "clue": "Выборный представительный орган государственной власти в Югославии.",
+      "category": "science",
+      "startX": 73,
+      "startY": 93,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w249",
+      "answer": "СЛОНОВОСТЬ",
+      "clue": "Болезненное утолщение кожи и подкожной клетчатки, чаще на ногах.",
+      "category": "science",
+      "startX": 81,
+      "startY": 87,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w250",
+      "answer": "СНЕЖНИЦА",
+      "clue": "Талая вода, образующаяся весной на поверхности льда.",
+      "category": "science",
+      "startX": 88,
+      "startY": 87,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w251",
+      "answer": "СОВЕТОЛОГИЯ",
+      "clue": "В зарубежной политологии: изучение жизни Советского Союза.",
+      "category": "science",
+      "startX": 82,
+      "startY": 8,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w252",
+      "answer": "СОВМИН",
+      "clue": "Сокращение: совет министров.",
+      "category": "science",
+      "startX": 45,
+      "startY": 78,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w253",
+      "answer": "СОМНАМБУЛИЗМ",
+      "clue": "Расстройство сознания, при котором во сне автоматически совершаются привычные действия, лунатизм, снохождение.",
+      "category": "science",
+      "startX": 15,
+      "startY": 46,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w254",
+      "answer": "СТЕАРИН",
+      "clue": "Белое или желтоватое жировое вещество, идущее на изготовление свечей, а также в мыловарении и других областях техники.",
+      "category": "science",
+      "startX": 74,
+      "startY": 90,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w255",
+      "answer": "СТРАХДЕЛЕГАТ",
+      "clue": "Страховой делегат - выборное лицо в профгруппе, занимающееся вопросами социального страхования, улучшения условий труда, медицинского обслуживания, оказания помощи заболевших.",
+      "category": "science",
+      "startX": 100,
+      "startY": 39,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w256",
+      "answer": "СТРИХНИН",
+      "clue": "Ядовитое вещество растительного происхождения, алкалоид, в малых дозах в медицине.",
+      "category": "science",
+      "startX": 20,
+      "startY": -5,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w257",
+      "answer": "СУСЛО",
+      "clue": "Неперебродивший отвар крахмалистых и сахаристых веществ, для изготовления пива, кваса.",
+      "category": "science",
+      "startX": 89,
+      "startY": 50,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w258",
+      "answer": "ТОКСИКОМАНИЯ",
+      "clue": "Болезнь, выражающаяся во влечении к употреблению некоторых токсичных для организма веществ, препаратов.",
+      "category": "science",
+      "startX": 20,
+      "startY": 39,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w259",
+      "answer": "ТРАНСПЛАНТАТ",
+      "clue": "Участок ткани, орган, используемый для трансплантации.",
+      "category": "science",
+      "startX": 85,
+      "startY": 91,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w260",
+      "answer": "ТРАХОМА",
+      "clue": "Хроническая вирусная болезнь, поражающая глаза и приводящая к слепоте.",
+      "category": "science",
+      "startX": 45,
+      "startY": 80,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w261",
+      "answer": "ТУЗЛУК",
+      "clue": "Раствор соли для засола рыбы, икры, для обработки кожевенного сырья.",
+      "category": "science",
+      "startX": 67,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w262",
+      "answer": "УРЕМИЯ",
+      "clue": "Отравление организма веществами, накапливающимися в крови при болезни почек.",
+      "category": "science",
+      "startX": 78,
+      "startY": 89,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w263",
+      "answer": "УШНИК",
+      "clue": "Врач специалист по болезням уха.",
+      "category": "science",
+      "startX": 67,
+      "startY": 25,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w264",
+      "answer": "ФИКСАЖ",
+      "clue": "Химический состав, раствор для промывки фотографического негатива или отпечатка с целью закрепления изображения.",
+      "category": "science",
+      "startX": 9,
+      "startY": 25,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w265",
+      "answer": "ФИСТУЛА",
+      "clue": "Название флейты (сначала - одноствольной, позднее - многоствольной).",
+      "category": "science",
+      "startX": 68,
+      "startY": 86,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w266",
+      "answer": "ФОНИКА",
+      "clue": "Звуковая организация художественной речи.",
+      "category": "science",
+      "startX": 17,
+      "startY": 49,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w267",
+      "answer": "ФРАХТОВАТЕЛЬ",
+      "clue": "Лицо или организация, которые фрахтуют транспортное средство.",
+      "category": "science",
+      "startX": 105,
+      "startY": 64,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w268",
+      "answer": "ФРАХТОВЩИК",
+      "clue": "Лицо или организация, предоставляющие транспортное средство под фрахт.",
+      "category": "science",
+      "startX": 17,
+      "startY": 49,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w269",
+      "answer": "ФТИЗИАТРИЯ",
+      "clue": "Раздел медицины, изучающий туберкулёз, методы его лечения и предупреждения.",
+      "category": "science",
+      "startX": 71,
+      "startY": 76,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w270",
+      "answer": "ХИМИКАЛИИ",
+      "clue": "Химические препараты, продукты.",
+      "category": "science",
+      "startX": 27,
+      "startY": -7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w271",
+      "answer": "ХУДОСОЧИЕ",
+      "clue": "Общее болезненное истощение организма.",
+      "category": "science",
+      "startX": 105,
+      "startY": 67,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w272",
+      "answer": "ХУРАЛ",
+      "clue": "В Монголии: выборный орган верховной и местной власти.",
+      "category": "science",
+      "startX": 103,
+      "startY": 65,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w273",
+      "answer": "ЦЕМЕНТАЦИЯ",
+      "clue": "Насыщение поверхностных слоёв стали или железа углеродом для создания твёрдого поверхностного слоя.",
+      "category": "science",
+      "startX": 88,
+      "startY": 93,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w274",
+      "answer": "ЩЕЛЕВОЙ",
+      "clue": "Звук, образуемый трением воздуха в щели между сближенными органами речи; фрикативный (в лингвистике).",
+      "category": "science",
+      "startX": 17,
+      "startY": 56,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w275",
+      "answer": "ЭВАКОПУНКТ",
+      "clue": "Учреждение, организующее лечение и эвакуацию раненых, больных, а также населения из опасных мест, зоны военных действий и тому подобное.",
+      "category": "science",
+      "startX": 21,
+      "startY": 55,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w276",
+      "answer": "ЭКСГУМАЦИЯ",
+      "clue": "Извлечение трупа из места захоронения для судебно-медицинской, криминалистической экспертизы или патологоанатомического исследования.",
+      "category": "science",
+      "startX": 97,
+      "startY": 48,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w277",
+      "answer": "ЭЛЕКТРОЛЕЧЕНИЕ",
+      "clue": "Лечение путем воздействия на организм электрического тока или электромагнитного поля, электротерапия.",
+      "category": "science",
+      "startX": 97,
+      "startY": 48,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w278",
+      "answer": "ЭМФИЗЕМА",
+      "clue": "Чрезмерное скопление воздуха в органах, обычно содержащих его, или наличие воздуха в органах, обычно лишенных его.",
+      "category": "science",
+      "startX": 31,
+      "startY": -2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w279",
+      "answer": "ЭНДОКРИНОЛОГИЯ",
+      "clue": "Научная дисциплина, изучающая строение и функции желез внутренней секреции.",
+      "category": "science",
+      "startX": 49,
+      "startY": 75,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w280",
+      "answer": "ЭНДОСКОПИЯ",
+      "clue": "Метод исследования и осмотра с помощью эндоскопа внутренних полых органов, полостей тела и трубчатых образований.",
+      "category": "science",
+      "startX": 56,
+      "startY": -2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w281",
+      "answer": "ЭРОТОМАНИЯ",
+      "clue": "Чрезмерно повышенная половая возбудимость.",
+      "category": "science",
+      "startX": 89,
+      "startY": 60,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w282",
+      "answer": "ЯДЕРЩИК",
+      "clue": "Специалист по ядерной физике.",
+      "category": "science",
+      "startX": 94,
+      "startY": 71,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w283",
+      "answer": "ЯЙЦЕВОД",
+      "clue": "Канал женских половых органов, по которому яйцеклетка проходит из яичника в матку, маточная труба.",
+      "category": "science",
+      "startX": 97,
+      "startY": 93,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w284",
+      "answer": "ПРОИЗВОДИТЕЛЬ",
+      "clue": "Тот, кто производит, изготовляет что-нибудь (непосредственно руководящий постройкой, сооружением чего-нибудь).",
+      "category": "general",
+      "startX": 21,
+      "startY": 60,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w285",
+      "answer": "ОБЯЗАТЕЛЬСТВО",
+      "clue": "Официально данное обещание, обычно в письменной форме, требующее безусловного выполнения.",
+      "category": "general",
+      "startX": 62,
+      "startY": 73,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w286",
+      "answer": "БИОЛОГ",
+      "clue": "Специалист по биологии.",
+      "category": "science",
+      "startX": 23,
+      "startY": -12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w287",
+      "answer": "ВЛАЖНОСТЬ",
+      "clue": "Наличие влаги.",
+      "category": "science",
+      "startX": 97,
+      "startY": 75,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w288",
+      "answer": "ВСКРЫТИЕ",
+      "clue": "Анатомирование трупа.",
+      "category": "science",
+      "startX": 37,
+      "startY": 44,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w289",
+      "answer": "ВЗРЫВЧАТКА",
+      "clue": "Взрывчатое вещество.",
+      "category": "science",
+      "startX": 97,
+      "startY": 97,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w290",
+      "answer": "ВОЗБУЖДЕНИЕ",
+      "clue": "Состояние недовольства, возмущения какими-либо порядками, социальными установлениями и тому подобное.",
+      "category": "science",
+      "startX": 97,
+      "startY": 75,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w291",
+      "answer": "КРАСИТЕЛЬ",
+      "clue": "Красящее вещество.",
+      "category": "science",
+      "startX": 21,
+      "startY": 58,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w292",
+      "answer": "ЛЕГКОЕ",
+      "clue": "Орган дыхания у животных, употребляемый в пищу.",
+      "category": "science",
+      "startX": 105,
+      "startY": 74,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w293",
+      "answer": "НЕМОЩЬ",
+      "clue": "Слабость, болезнь.",
+      "category": "science",
+      "startX": 87,
+      "startY": 89,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w294",
+      "answer": "ЗАВХОЗ",
+      "clue": "Заведующий хозяйством.",
+      "category": "science",
+      "startX": 25,
+      "startY": 60,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w295",
+      "answer": "ИСПАРЕНИЕ",
+      "clue": "Испаряющееся вещество.",
+      "category": "science",
+      "startX": 55,
+      "startY": 75,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w296",
+      "answer": "ПРЕПОДАВАТЕЛЬ",
+      "clue": "Специалист работник среднего, высшего или специального учебного заведения, преподающий какой-нибудь предмет.",
+      "category": "nature",
+      "startX": 81,
+      "startY": 6,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w297",
+      "answer": "ТУМАННОСТЬ",
+      "clue": "Скопление тумана.",
+      "category": "science",
+      "startX": 105,
+      "startY": 72,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w298",
+      "answer": "СПЕЦСЛУЖБА",
+      "clue": "Обычно секретная правительственная служба, организация для ведения разведывательных, охранных и тому подобное действий.",
+      "category": "science",
+      "startX": 15,
+      "startY": 46,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w299",
+      "answer": "ПЕСЧИНКА",
+      "clue": "Крупинка песка.",
+      "category": "science",
+      "startX": 76,
+      "startY": 93,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w300",
+      "answer": "АСТМА",
+      "clue": "Болезнь приступы удушья.",
+      "category": "science",
+      "startX": 102,
+      "startY": 45,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w301",
+      "answer": "НАДРЫВ",
+      "clue": "Надорванное место.",
+      "category": "science",
+      "startX": 95,
+      "startY": 99,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w302",
+      "answer": "ГЕНЕТИК",
+      "clue": "Специалист по генетике.",
+      "category": "science",
+      "startX": 44,
+      "startY": 63,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w303",
+      "answer": "ФЕНОЛ",
+      "clue": "Карболовая кислота.",
+      "category": "science",
+      "startX": 29,
+      "startY": 48,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w304",
+      "answer": "КОСМОЛОГИЯ",
+      "clue": "Учение о Вселенной.",
+      "category": "science",
+      "startX": 38,
+      "startY": 58,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w305",
+      "answer": "МОНАРХИСТ",
+      "clue": "Сторонник монархизма.",
+      "category": "science",
+      "startX": 50,
+      "startY": 80,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w306",
+      "answer": "СЕРДЦЕБИЕНИЕ",
+      "clue": "Биение, ритм сердца.",
+      "category": "science",
+      "startX": 96,
+      "startY": 56,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w307",
+      "answer": "ОРГАНИКА",
+      "clue": "Органические удобрения.",
+      "category": "science",
+      "startX": 26,
+      "startY": -9,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w308",
+      "answer": "БЛАГОВОНИЕ",
+      "clue": "Аромат, приятный запах.",
+      "category": "science",
+      "startX": 26,
+      "startY": 44,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w309",
+      "answer": "ЗООЛОГИЯ",
+      "clue": "Наука о животных.",
+      "category": "science",
+      "startX": 69,
+      "startY": 0,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w310",
+      "answer": "ФОРМУЛЯР",
+      "clue": "Послужной список.",
+      "category": "science",
+      "startX": 58,
+      "startY": 0,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w311",
+      "answer": "ПРОТИВОСТОЯНИЕ",
+      "clue": "Нахождение верхней (вне орбиты Земли) планеты в точке неба, диаметрально противоположной Солнцу.",
+      "category": "science",
+      "startX": 23,
+      "startY": 64,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w312",
+      "answer": "МИНЕРАЛОГИЯ",
+      "clue": "Наука о минералах.",
+      "category": "science",
+      "startX": 89,
+      "startY": 1,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w313",
+      "answer": "ЭМПИРИЯ",
+      "clue": "Человеческий опыт.",
+      "category": "science",
+      "startX": 7,
+      "startY": 26,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w314",
+      "answer": "ИНТЕРВЕНТ",
+      "clue": "Участник интервенции.",
+      "category": "science",
+      "startX": 20,
+      "startY": 62,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w315",
+      "answer": "ПРЕЛЬ",
+      "clue": "То, что преет, сопрело.",
+      "category": "science",
+      "startX": 55,
+      "startY": 77,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w316",
+      "answer": "БИНОМ",
+      "clue": "В математике: двучлен.",
+      "category": "science",
+      "startX": 102,
+      "startY": 56,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w317",
+      "answer": "МНОЖИТЕЛЬ",
+      "clue": "Один из сомножителей.",
+      "category": "science",
+      "startX": 12,
+      "startY": 53,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w318",
+      "answer": "НЕФРИТ",
+      "clue": "Воспаление почки.",
+      "category": "science",
+      "startX": 73,
+      "startY": 4,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w319",
+      "answer": "КОНТАМИНАЦИЯ",
+      "clue": "Смешение, соединение.",
+      "category": "science",
+      "startX": 108,
+      "startY": 74,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w320",
+      "answer": "НАГОВОР",
+      "clue": "Клевета, напраслина.",
+      "category": "science",
+      "startX": 99,
+      "startY": 74,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w321",
+      "answer": "ПРОТОПЛАЗМА",
+      "clue": "Содержимое клетки.",
+      "category": "science",
+      "startX": 37,
+      "startY": 82,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w322",
+      "answer": "АММОНАЛ",
+      "clue": "Взрывчатое вещество.",
+      "category": "science",
+      "startX": 107,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w323",
+      "answer": "ВТИРАНИЕ",
+      "clue": "Втираемая мазь, состав.",
+      "category": "science",
+      "startX": 28,
+      "startY": 64,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w324",
+      "answer": "ГРУПОРГ",
+      "clue": "Групповой организатор.",
+      "category": "science",
+      "startX": 83,
+      "startY": 39,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w325",
+      "answer": "ДЕННИЦА",
+      "clue": "Утренняя заря.",
+      "category": "science",
+      "startX": 61,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w326",
+      "answer": "ДУБИТЕЛЬ",
+      "clue": "Дубящее вещество.",
+      "category": "science",
+      "startX": 47,
+      "startY": 86,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w327",
+      "answer": "ЗУБОВРАЧЕВАНИЕ",
+      "clue": "Лечение зубных болезней.",
+      "category": "science",
+      "startX": 45,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w328",
+      "answer": "КИСЛИНКА",
+      "clue": "Слабый привкус кислоты.",
+      "category": "science",
+      "startX": 13,
+      "startY": 43,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w329",
+      "answer": "ПАДУЧАЯ",
+      "clue": "Болезнь, эпилепсия.",
+      "category": "science",
+      "startX": 41,
+      "startY": 89,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w330",
+      "answer": "ПЕТРОГРАФИЯ",
+      "clue": "Наука о горных породах.",
+      "category": "science",
+      "startX": 42,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w331",
+      "answer": "ПОЛНОКРОВИЕ",
+      "clue": "Избыток крови.",
+      "category": "science",
+      "startX": 37,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w332",
+      "answer": "САЛИЦИЛКА",
+      "clue": "Салициловая кислота.",
+      "category": "science",
+      "startX": 53,
+      "startY": 84,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w333",
+      "answer": "СИНХРОТРОН",
+      "clue": "Ускоритель электронов.",
+      "category": "science",
+      "startX": 19,
+      "startY": -16,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w334",
+      "answer": "СУХОТКА",
+      "clue": "Болезненная худоба.",
+      "category": "science",
+      "startX": 19,
+      "startY": -16,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w335",
+      "answer": "УЛЬТРАМАРИН",
+      "clue": "Яркая синяя краска.",
+      "category": "science",
+      "startX": 83,
+      "startY": 1,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w336",
+      "answer": "СПЛАВ",
+      "clue": "Однородная смесь, образовавшаяся вследствие затвердения расплава двух или нескольких отдельных веществ.",
+      "category": "science",
+      "startX": 77,
+      "startY": 67,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w337",
+      "answer": "СПЕЦИАЛЬНОСТЬ",
+      "clue": "Отдельная отрасль науки, техники, мастерства или искусства.",
+      "category": "nature",
+      "startX": 105,
+      "startY": 83,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w338",
+      "answer": "ПРЕЗЕНТАЦИЯ",
+      "clue": "Предъявление, представление переводного векселя лицу, обязанному совершить платеж.",
+      "category": "science",
+      "startX": 60,
+      "startY": 58,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w339",
+      "answer": "РЕКОНСТРУКЦИЯ",
+      "clue": "Коренное переустройство, организация чего-нибудь на новых основах.",
+      "category": "history",
+      "startX": 72,
+      "startY": 98,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w340",
+      "answer": "ПРОИСХОЖДЕНИЕ",
+      "clue": "Принадлежность по рождению к какой-нибудь нации, классу, сословию.",
+      "category": "general",
+      "startX": 83,
+      "startY": 95,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w341",
+      "answer": "СПРАВЕДЛИВОСТЬ",
+      "clue": "Справедливое отношение к кому-нибудь, беспристрастие.",
+      "category": "general",
+      "startX": 13,
+      "startY": -15,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w342",
+      "answer": "МЕСТОРОЖДЕНИЕ",
+      "clue": "Место нахождения полезных ископаемых (залежей), целебных источников.",
+      "category": "general",
+      "startX": 39,
+      "startY": 78,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w343",
+      "answer": "ГЕНОМ",
+      "clue": "Совокупность всех генов носителей наследственной информации индивидуума.",
+      "category": "science",
+      "startX": 95,
+      "startY": 97,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w344",
+      "answer": "КОРРЕСПОНДЕНТ",
+      "clue": "Автор корреспонденции.",
+      "category": "general",
+      "startX": 24,
+      "startY": 71,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w345",
+      "answer": "ИСТЕЧЕНИЕ",
+      "clue": "Выделение, выход наружу жидкого или газообразного вещества.",
+      "category": "science",
+      "startX": 105,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w346",
+      "answer": "АНТИГЕН",
+      "clue": "Вещество, которое воспринимаются организмом как чужеродные и вызывает специфический иммунный ответ.",
+      "category": "science",
+      "startX": 104,
+      "startY": 95,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w347",
+      "answer": "РАЗНООБРАЗИЕ",
+      "clue": "Отсутствие единообразия.",
+      "category": "science",
+      "startX": 79,
+      "startY": 98,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w348",
+      "answer": "ГЕНДИРЕКТОР",
+      "clue": "Должность лица, обладающего единоличной исполнительной властью в организации (обычно — коммерческой); также лицо, занимающее такую должность.",
+      "category": "science",
+      "startX": 5,
+      "startY": 43,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w349",
+      "answer": "ОБОСТРЕНИЕ",
+      "clue": "Действие или процесс: стать более напряженным.",
+      "category": "science",
+      "startX": -9,
+      "startY": 17,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w350",
+      "answer": "ДЕСЯТИЛЕТИЕ",
+      "clue": "Срок в десять лет.",
+      "category": "general",
+      "startX": 95,
+      "startY": 79,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w351",
+      "answer": "ГОРЮЧЕЕ",
+      "clue": "Топливо для двигателей (бензин, керосин и тому подобное), ядерных реакторов (уран, плутоний).",
+      "category": "science",
+      "startX": 93,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w352",
+      "answer": "БЕССОННИЦА",
+      "clue": "Болезненное отсутствие, нарушение сна.",
+      "category": "science",
+      "startX": -3,
+      "startY": 16,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w353",
+      "answer": "ВАКЦИНАЦИЯ",
+      "clue": "Введение вакцины в организм человека или животного для создания активного иммунитета против инфекционной болезни.",
+      "category": "science",
+      "startX": 90,
+      "startY": 95,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w354",
+      "answer": "ОТСРОЧКА",
+      "clue": "Действие или процесс: перенести на более поздний срок.",
+      "category": "science",
+      "startX": 115,
+      "startY": 81,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w355",
+      "answer": "ИССЛЕДОВАТЕЛЬ",
+      "clue": "Человек, занимающийся научными исследованиями.",
+      "category": "general",
+      "startX": 16,
+      "startY": -11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w356",
+      "answer": "ТОРМОЖЕНИЕ",
+      "clue": "Активная задержка деятельности нервных центров или рабочих органов (мышц, желез) (в физиологии).",
+      "category": "science",
+      "startX": 36,
+      "startY": 71,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w357",
+      "answer": "ПОЛИМЕР",
+      "clue": "Высокомолекулярное химическое соединение, состоящее из однородных повторяющихся групп атомов.",
+      "category": "science",
+      "startX": 30,
+      "startY": 71,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w358",
+      "answer": "ЭФФЕКТИВНОСТЬ",
+      "clue": "Свойство или качество: дающий эффект, действенный.",
+      "category": "general",
+      "startX": 56,
+      "startY": -2,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w359",
+      "answer": "ГЕНЕРАЦИЯ",
+      "clue": "Совокупность особей одного биологического вида, одновременно появившихся на свет; поколение.",
+      "category": "science",
+      "startX": 107,
+      "startY": 55,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w360",
+      "answer": "КЛАСТЕР",
+      "clue": "Объединение нескольких однородных элементов, которое может рассматриваться как самостоятельная единица, обладающая определенными свойствами.",
+      "category": "science",
+      "startX": 19,
+      "startY": 55,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w361",
+      "answer": "РАССМОТРЕНИЕ",
+      "clue": "Действие или процесс: вникнув, разобрать, обсудить.",
+      "category": "general",
+      "startX": -6,
+      "startY": 15,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w362",
+      "answer": "СПУТНИЦА",
+      "clue": "Женщина по отношению к понятию «спутник».",
+      "category": "science",
+      "startX": 64,
+      "startY": -6,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w363",
+      "answer": "ГЕНОТИП",
+      "clue": "Совокупность генов, наследственная основа данного организма.",
+      "category": "science",
+      "startX": 105,
+      "startY": 54,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w364",
+      "answer": "ЯРКОСТЬ",
+      "clue": "Количество световой энергии, испускаемой источником света.",
+      "category": "science",
+      "startX": 62,
+      "startY": 32,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w365",
+      "answer": "ИНТЕЛЛИГЕНЦИЯ",
+      "clue": "Люди умственного труда, обладающие образованием и специальными знаниями в различных областях науки, техники и культуры; общественный слой людей, занимающихся таким трудом.",
+      "category": "general",
+      "startX": 113,
+      "startY": 82,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w366",
+      "answer": "СУСПЕНЗИЯ",
+      "clue": "Жидкость, в которой мелкие частицы твердого вещества находятся во взвешенном состоянии; взвесь.",
+      "category": "science",
+      "startX": 1,
+      "startY": 49,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w367",
+      "answer": "ЭКОСИСТЕМА",
+      "clue": "Совокупность организмов и среды их обитания; экологическая система.",
+      "category": "science",
+      "startX": 1,
+      "startY": 46,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w368",
+      "answer": "ЗВЕЗДОЛЕТ",
+      "clue": "Летательный аппарат для полета в космос.",
+      "category": "science",
+      "startX": 6,
+      "startY": -10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w369",
+      "answer": "СТАРЕНИЕ",
+      "clue": "Изменение форм и свойств вещества, происходящее с течением времени под влиянием различных физических условий.",
+      "category": "science",
+      "startX": 26,
+      "startY": 68,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w370",
+      "answer": "ХРОМОСОМА",
+      "clue": "Постоянная составная часть ядра живой клетки, носитель наследственной генетической информации.",
+      "category": "science",
+      "startX": 100,
+      "startY": 43,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w371",
+      "answer": "СВИДЕТЕЛЬСТВО",
+      "clue": "Показание свидетеля.",
+      "category": "general",
+      "startX": 91,
+      "startY": 39,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w372",
+      "answer": "ИЗМЕНЧИВОСТЬ",
+      "clue": "Способность живых организмов существовать в различных формах, приобретать признаки, отсутствующие у предшествующих родительских форм.",
+      "category": "science",
+      "startX": 25,
+      "startY": 45,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w373",
+      "answer": "ПРОИЗВОДНАЯ",
+      "clue": "Основное понятие дифференциального исчисления, характеризующее скорость изменения функции (в математике).",
+      "category": "science",
+      "startX": 72,
+      "startY": 97,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w374",
+      "answer": "АМИНОКИСЛОТА",
+      "clue": "Органическое соединение, в молекуле которого одновременно содержатся карбоксильные и аминные группы.",
+      "category": "science",
+      "startX": 1,
+      "startY": 55,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w375",
+      "answer": "АНТИБИОТИК",
+      "clue": "Вещество природного или полусинтетического происхождения, подавляющее рост живых клеток, чаще всего прокариот или простейших (в том числе бактерий, вирусов и др.).",
+      "category": "science",
+      "startX": 40,
+      "startY": 94,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w376",
+      "answer": "ИННОВАЦИЯ",
+      "clue": "В лингвистике - то же, что новообразование.",
+      "category": "science",
+      "startX": 72,
+      "startY": 20,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w377",
+      "answer": "ПЕПТИД",
+      "clue": "Вещество, состоящее из таких молекул.",
+      "category": "science",
+      "startX": -7,
+      "startY": 23,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w378",
+      "answer": "ЛИМФОЦИТ",
+      "clue": "Тип лимфоцитов, образующихся в зобной железе, или тимусе (откуда они и получили своё обозначение), которые как и B-лимфоциты принимают активное участие в иммунных процессах, путём выделения цитокинов, которые передают сигналы другим клеткам, или в результате прямых межклеточных контактов.",
+      "category": "science",
+      "startX": 108,
+      "startY": 92,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w379",
+      "answer": "БЛАГОДАРНОСТЬ",
+      "clue": "Чувство признательности к кому-нибудь за оказанное добро, внимание, услугу.",
+      "category": "general",
+      "startX": -9,
+      "startY": 51,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w380",
+      "answer": "ЭНЕРГОНОСИТЕЛЬ",
+      "clue": "Вещество или иная форма материи (например, поле), энергию которого можно использовать для энергоснабжения.",
+      "category": "science",
+      "startX": 82,
+      "startY": 105,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w381",
+      "answer": "БУГОРОК",
+      "clue": "Небольшая выпуклость на чем-либо (обычно у человека, животного).",
+      "category": "science",
+      "startX": 79,
+      "startY": 40,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w382",
+      "answer": "ИНВЕНТАРИЗАЦИЯ",
+      "clue": "Периодическая проверка наличия и состояния материальных ценностей, денежных средств и тому подобное, принадлежащих кому-либо (учреждению, организации, предприятию и тому подобное) путем подсчета, описи.",
+      "category": "science",
+      "startX": 86,
+      "startY": 4,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w383",
+      "answer": "САНИТАРКА",
+      "clue": "Транспортное средство - автомашина, повозка - для перевозки больных и раненых и лечения их в пути следования.",
+      "category": "science",
+      "startX": 81,
+      "startY": 16,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w384",
+      "answer": "ИЗВРАЩЕНИЕ",
+      "clue": "Противоестественное поведение, ненормальность.",
+      "category": "science",
+      "startX": 29,
+      "startY": 91,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w385",
+      "answer": "НАЛОГОВИК",
+      "clue": "Сотрудник органов налоговой инспекции.",
+      "category": "science",
+      "startX": 56,
+      "startY": 84,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w386",
+      "answer": "РАЗМЕРНОСТЬ",
+      "clue": "Число измерений геометрической фигуры.",
+      "category": "science",
+      "startX": 95,
+      "startY": 2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w387",
+      "answer": "ЛЕЙКОЦИТ",
+      "clue": "(физиол.). Составная часть крови - белый кровяной шарик.",
+      "category": "science",
+      "startX": 9,
+      "startY": 55,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w388",
+      "answer": "РЕАГЕНТ",
+      "clue": "Вещество, участвующее в химической реакции.",
+      "category": "science",
+      "startX": 67,
+      "startY": 9,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w389",
+      "answer": "СЛОГАН",
+      "clue": "Рекламный лозунг, четкая и сжатая формулировка рекламной идеи, которая легко воспринимается и запоминается.",
+      "category": "science",
+      "startX": 68,
+      "startY": 64,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w390",
+      "answer": "УПРУГОСТЬ",
+      "clue": "Способность тела приобретать первоначальную форму после прекращения действия на нее какой-либо силы.",
+      "category": "science",
+      "startX": 63,
+      "startY": -5,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w391",
+      "answer": "НЕЙТРАЛИЗАЦИЯ",
+      "clue": "Объявление нейтральным (на случай войны) какого-либо определенного района или государства (в международном праве).",
+      "category": "science",
+      "startX": 47,
+      "startY": 91,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w392",
+      "answer": "КИБЕРНЕТИКА",
+      "clue": "Наука об общих закономерностях процессов управления и передачи информации в машинах, живых организмах и обществе.",
+      "category": "science",
+      "startX": 35,
+      "startY": 88,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w393",
+      "answer": "ИНГИБИТОР",
+      "clue": "Вещество, замедляющее протекание химических реакций (вплоть до полного их прекращения).",
+      "category": "science",
+      "startX": 107,
+      "startY": 76,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w394",
+      "answer": "ПРЕОБРАЗОВАНИЕ",
+      "clue": "Крупное изменение, перемена.",
+      "category": "general",
+      "startX": 37,
+      "startY": 100,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w395",
+      "answer": "РЕПЛИКАЦИЯ",
+      "clue": "Синтез дочерней молекулы дезоксирибонуклеиновой кислоты на матрице родительской молекулы.",
+      "category": "science",
+      "startX": 24,
+      "startY": 66,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w396",
+      "answer": "ВЫПАДЕНИЕ",
+      "clue": "Выхождение наружу внутреннего органа, сместившегося из-за ослабления мышц.",
+      "category": "science",
+      "startX": 98,
+      "startY": -3,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w397",
+      "answer": "АДРЕНАЛИН",
+      "clue": "Гормон мозгового слоя надпочечников, выполняющий важные функции в жизнедеятельности организма человека и животных.",
+      "category": "science",
+      "startX": 33,
+      "startY": 70,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w398",
+      "answer": "НУКЛЕОТИД",
+      "clue": "Фосфорный эфир нуклеозида, мономер нуклеиновых кислот.",
+      "category": "science",
+      "startX": 94,
+      "startY": 102,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w399",
+      "answer": "АБВЕР",
+      "clue": "Орган военной разведки и контрразведки в Германии в 1919-1944 годах.",
+      "category": "science",
+      "startX": 91,
+      "startY": 95,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w400",
+      "answer": "ГЛИКОПРОТЕИН",
+      "clue": "Сложный белок, в котором белковая (пептидная) часть молекулы ковалентно соединена с одной или несколькими группами гетероолигосахаридов.",
+      "category": "science",
+      "startX": 112,
+      "startY": 87,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w401",
+      "answer": "АСПИРИН",
+      "clue": "Ацетилсалициловая кислота.",
+      "category": "science",
+      "startX": 87,
+      "startY": 99,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w402",
+      "answer": "БИОТЕХНОЛОГИЯ",
+      "clue": "Использование живых организмов и биологических процессов в промышленном производстве.",
+      "category": "science",
+      "startX": -9,
+      "startY": 51,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w403",
+      "answer": "ВОССТАНОВЛЕНИЕ",
+      "clue": "Понижение степени окисления атомов.",
+      "category": "history",
+      "startX": 93,
+      "startY": 10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w404",
+      "answer": "РАСТВОРЕНИЕ",
+      "clue": "Действие или процесс: раскрывать, распахивать (что-либо затворенное).",
+      "category": "science",
+      "startX": 43,
+      "startY": 99,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w405",
+      "answer": "ОДНОРОДНОСТЬ",
+      "clue": "Свойство или качество: относящийся к тому же роду, разряду, одинаковый.",
+      "category": "science",
+      "startX": -11,
+      "startY": 57,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w406",
+      "answer": "ЭЛЕКТРОЛИТ",
+      "clue": "Химическое вещество или система, в которых перенос электричества осуществляется движением ионов.",
+      "category": "science",
+      "startX": 33,
+      "startY": 47,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w407",
+      "answer": "ГОСПИТАЛИЗАЦИЯ",
+      "clue": "Помещение в больницу, госпиталь для лечения или медицинского обследования.",
+      "category": "science",
+      "startX": 40,
+      "startY": 99,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w408",
+      "answer": "КВАЗАР",
+      "clue": "Космический объект, находящийся на расстоянии миллиардов световых лет от Солнечной системы и являющийся сверхмощным источником радиоизлучения (в астрономии).",
+      "category": "science",
+      "startX": 35,
+      "startY": 97,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w409",
+      "answer": "ЛЕСОУСТРОЙСТВО",
+      "clue": "Система мероприятий по организации и ведению лесного хозяйства.",
+      "category": "science",
+      "startX": 42,
+      "startY": 109,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w410",
+      "answer": "ПРЯНОСТЬ",
+      "clue": "Чаще Пряные приправы к кушаньям (горчица, тмин, корица, гвоздика, лавровый лист и).",
+      "category": "science",
+      "startX": 80,
+      "startY": 18,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w411",
+      "answer": "РЕКОМЕНДАЦИЯ",
+      "clue": "Благоприятный отзыв о ком-чём-нибудь.",
+      "category": "general",
+      "startX": 87,
+      "startY": 110,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w412",
+      "answer": "ФЕДЕРАЛ",
+      "clue": "Сотрудник федеральной, общегосударственной организации, службы, представитель федерального органа.",
+      "category": "science",
+      "startX": 96,
+      "startY": 1,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w413",
+      "answer": "ВЛИВАНИЕ",
+      "clue": "Введение в организм (под кожу или в вену) лекарственного, питательного раствора или крови.",
+      "category": "science",
+      "startX": 51,
+      "startY": 89,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w414",
+      "answer": "ГЕНИТАЛИИ",
+      "clue": "Органы размножения; в более узком значении — наружные половые органы.",
+      "category": "science",
+      "startX": 94,
+      "startY": 89,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w415",
+      "answer": "ПСИХОАНАЛИЗ",
+      "clue": "Учение и основанный на нем метод лечения неврозов, заключающийся в изучении заболевания и комплекса обстоятельств, его вызвавших (включая отношения больного с внешним миром, людьми), и в выработке у больного правильных установок по отношению к окружающему его миру.",
+      "category": "science",
+      "startX": 37,
+      "startY": 100,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w416",
+      "answer": "СЕКВЕНИРОВАНИЕ",
+      "clue": "Установление последовательности звеньев в молекулах нуклеиновых кислот или белков (полипептидов).",
+      "category": "science",
+      "startX": 101,
+      "startY": 7,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w417",
+      "answer": "СТЕРИЛИЗАЦИЯ",
+      "clue": "Уничтожение микроорганизмов действием высоких температур, воздействием химических веществ и тому подобное; обеззараживание.",
+      "category": "science",
+      "startX": 48,
+      "startY": 108,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w418",
+      "answer": "КАТАЛИЗ",
+      "clue": "Ускорение химической реакции под влиянием некоторых веществ.",
+      "category": "science",
+      "startX": 89,
+      "startY": 15,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w419",
+      "answer": "МИКРОЭЛЕМЕНТ",
+      "clue": "Элемент, который необходим организму в минимальной концентрации для его нормального роста и развития.",
+      "category": "science",
+      "startX": -7,
+      "startY": 54,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w420",
+      "answer": "УГЛЕВОД",
+      "clue": "Широко распространенное в животном и растительном мире органическое вещество, состоящее из углерода, кислорода и водорода. К углеводам, относятся крахмал, сахар, клетчатка и так далее.",
+      "category": "science",
+      "startX": 110,
+      "startY": 85,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w421",
+      "answer": "ЩЕЛОЧКА",
+      "clue": "Уменьшительно-ласковая форма к слову «щелка».",
+      "category": "science",
+      "startX": 38,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w422",
+      "answer": "АККРЕДИТАЦИЯ",
+      "clue": "Процедура назначения дипломатического представителя какой-либо страны при иностранном государстве или постоянного представителя какой-либо страны при международной организации.",
+      "category": "science",
+      "startX": 108,
+      "startY": 43,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w423",
+      "answer": "ЛИПИД",
+      "clue": "Жироподобное вещество, входящее в состав всех живых клеток.",
+      "category": "science",
+      "startX": 108,
+      "startY": 92,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w424",
+      "answer": "НАРКОТА",
+      "clue": "Наркотическое вещество, наркотики.",
+      "category": "science",
+      "startX": 88,
+      "startY": 18,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w425",
+      "answer": "ХОЛЕСТЕРИН",
+      "clue": "Полициклический спирт из группы стеринов, нарушение обмена которого влияет на возникновение атеросклероза, желчнокаменной болезни и тому подобное.",
+      "category": "science",
+      "startX": 32,
+      "startY": 84,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w426",
+      "answer": "АЭРОЗОЛЬ",
+      "clue": "Мельчайшие частицы твердого или жидкого вещества, находящиеся во взвешенном состоянии в газообразной среде.",
+      "category": "science",
+      "startX": 70,
+      "startY": 86,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w427",
+      "answer": "КОММЕНТАРИЙ",
+      "clue": "Разъяснительные примечания к какому-нибудь тексту.",
+      "category": "general",
+      "startX": 108,
+      "startY": 44,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w428",
+      "answer": "ЛОГИСТИКА",
+      "clue": "Математическая логика.",
+      "category": "science",
+      "startX": 50,
+      "startY": 108,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w429",
+      "answer": "МУТАНТ",
+      "clue": "Вид организма, возникший в результате мутаций.",
+      "category": "science",
+      "startX": 69,
+      "startY": 106,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w430",
+      "answer": "ПЕСТИЦИД",
+      "clue": "Химическое средство борьбы с вредными организмами.",
+      "category": "science",
+      "startX": 97,
+      "startY": 13,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w431",
+      "answer": "ТУРФИРМА",
+      "clue": "Фирма, занимающаяся организацией туристических путешествий, обслуживанием туристов.",
+      "category": "science",
+      "startX": 111,
+      "startY": 89,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w432",
+      "answer": "КРИСТАЛЛИЗАЦИЯ",
+      "clue": "Процесс образования кристаллов при переходе вещества из газообразного или жидкого состояния в кристаллическое.",
+      "category": "science",
+      "startX": 107,
+      "startY": 46,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w433",
+      "answer": "ПОЛИТСОВЕТ",
+      "clue": "Политический совет (коллегиальный руководящий орган партии).",
+      "category": "science",
+      "startX": 93,
+      "startY": 107,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w434",
+      "answer": "СОРБЕНТ",
+      "clue": "Твердые тела или жидкости, избирательно поглощающие (сорбирующие) из окружающей среды газы, пары или растворенные вещества.",
+      "category": "science",
+      "startX": 82,
+      "startY": 101,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w435",
+      "answer": "ЗАТЕМНЕНИЕ",
+      "clue": "Маскировка света как одно из средств противовоздушной обороны.",
+      "category": "science",
+      "startX": 106,
+      "startY": 50,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w436",
+      "answer": "ИММУНОДЕФИЦИТ",
+      "clue": "Нарушение защитных функций организма.",
+      "category": "science",
+      "startX": 107,
+      "startY": 62,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w437",
+      "answer": "СПЕКТРОСКОПИЯ",
+      "clue": "Раздел физики, изучающий спектры электромагнитного излучения атомов, атомных ядер, молекул, кристаллов.",
+      "category": "science",
+      "startX": 99,
+      "startY": 13,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w438",
+      "answer": "ТОКСИЧНОСТЬ",
+      "clue": "Способность некоторых химических соединений и веществ биологической природы оказывать вредное действие на организм человека, животных и растений.",
+      "category": "science",
+      "startX": 29,
+      "startY": 87,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w439",
+      "answer": "АЛЬДЕГИД",
+      "clue": "Органическое соединение, содержащее карбонильную группу, связанную с атомом водорода и углеводородным радикалом.",
+      "category": "science",
+      "startX": 31,
+      "startY": 102,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w440",
+      "answer": "АСТРОФИЗИКА",
+      "clue": "Научная дисциплина, изучающая физическую природу и эволюцию небесных тел и физических явлений во Вселенной.",
+      "category": "science",
+      "startX": 103,
+      "startY": 74,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w441",
+      "answer": "БИОМАССА",
+      "clue": "Количество вещества живых организмов на единицу поверхности суши (дна водоема) или объема воды, выражаемое в весовых единицах.",
+      "category": "science",
+      "startX": 45,
+      "startY": 98,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w442",
+      "answer": "БИОХИМИЯ",
+      "clue": "Научная дисциплина, изучающая химический состав живой материи, свойственные ей химические процессы.",
+      "category": "science",
+      "startX": 23,
+      "startY": 53,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w443",
+      "answer": "ВОЕНВРАЧ",
+      "clue": "В красной армии в 1936—1943 годах: группа воинских званий для военнослужащих медицинской службы.",
+      "category": "science",
+      "startX": 7,
+      "startY": -8,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w444",
+      "answer": "ЗОНИРОВАНИЕ",
+      "clue": "Рациональные организация и использование какой-либо площади, территории, осуществляемые путем распределения зон, предназначенных для конкретных видов деятельности.",
+      "category": "science",
+      "startX": 56,
+      "startY": 87,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w445",
+      "answer": "МАКРОФАГ",
+      "clue": "Защитная клетка соединительной ткани в организме человека и животных, обладающая способностью захватывать и поглощать чужеродные для организма частицы, в том числе и бактерии; фагоцит.",
+      "category": "science",
+      "startX": 36,
+      "startY": 74,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w446",
+      "answer": "НАРКОБИЗНЕС",
+      "clue": "Бизнес, приносящий доход от незаконной торговли наркотиками.",
+      "category": "science",
+      "startX": 60,
+      "startY": -5,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w447",
+      "answer": "ПАТОГЕНЕЗ",
+      "clue": "Особенности возникновения и развития болезненного процесса или болезни в целом.",
+      "category": "science",
+      "startX": 94,
+      "startY": 17,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w448",
+      "answer": "ТЕКСТУРА",
+      "clue": "Строение (твёрдого вещества, древесины, горной породы).",
+      "category": "science",
+      "startX": 26,
+      "startY": 95,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w449",
+      "answer": "ФУТЕРОВКА",
+      "clue": "Облицовочный слой из огнеупорного, химически стойкого и теплоизоляционного материала, которым покрывается внутренняя поверхность металлургических печей, паровых котлов, ковшей и тому подобное.",
+      "category": "science",
+      "startX": 110,
+      "startY": 90,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w450",
+      "answer": "ЭЛЕКТРОФОРЕЗ",
+      "clue": "Лечебный метод воздействия на организм постоянным током и лекарственными веществами, вводимыми при его помощи через кожу или слизистые оболочки.",
+      "category": "science",
+      "startX": 89,
+      "startY": 107,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w451",
+      "answer": "АЦЕТАТ",
+      "clue": "Соль и эфир уксусной кислоты.",
+      "category": "science",
+      "startX": 45,
+      "startY": 92,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w452",
+      "answer": "ГОМОЛОГИЯ",
+      "clue": "Соответствие органов у организмов разных видов, обусловленное общностью их происхождения.",
+      "category": "science",
+      "startX": -11,
+      "startY": 56,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w453",
+      "answer": "МАСТУРБАЦИЯ",
+      "clue": "Форма удовлетворения индивидом сексуальной потребности путём возбуждения собственных гениталий или эрогенных зон партнёра.",
+      "category": "science",
+      "startX": 60,
+      "startY": 82,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w454",
+      "answer": "НИТРАТ",
+      "clue": "Соль азотной кислоты; селитра.",
+      "category": "science",
+      "startX": -7,
+      "startY": 25,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w455",
+      "answer": "РАЦИОНАЛИЗАЦИЯ",
+      "clue": "Усовершенствование методов и организации труда, обеспечивающие повышение производительности труда и экономию производственных мощностей.",
+      "category": "science",
+      "startX": 106,
+      "startY": 52,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w456",
+      "answer": "СТЫКОВКА",
+      "clue": "В космонавтике - сближение и соединение космических летательных аппаратов на орбите.",
+      "category": "science",
+      "startX": -1,
+      "startY": 56,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w457",
+      "answer": "ЭТИОЛОГИЯ",
+      "clue": "Раздел медицины, изучающий причины и условия возникновения болезней.",
+      "category": "science",
+      "startX": 119,
+      "startY": 61,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w458",
+      "answer": "АРОМАТИЗАТОР",
+      "clue": "Вещество, обладающее приятным запахом и используемое для придания аромата продуктам питания, парфюмерным изделиям и тому подобное.",
+      "category": "science",
+      "startX": 91,
+      "startY": 107,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w459",
+      "answer": "КЛИТОР",
+      "clue": "Непарный половой орган у самок млекопитающих.",
+      "category": "science",
+      "startX": 47,
+      "startY": 113,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w460",
+      "answer": "КОЛЛАПС",
+      "clue": "Внезапное резкое падение кровяного давления, требующее немедленного врачебного вмешательства, без которого может наступить смерть.",
+      "category": "science",
+      "startX": -1,
+      "startY": 62,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w461",
+      "answer": "НАВЕСКА",
+      "clue": "Петля, на которую навешивается что-либо (дверь, ставни, створки и тому подобное).",
+      "category": "science",
+      "startX": 83,
+      "startY": 16,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w462",
+      "answer": "ПАЛЛАДИЙ",
+      "clue": "Редкий тугоплавкий металл серебристо-белого цвета, применяющийся в технике, медицине и тому подобное.",
+      "category": "science",
+      "startX": 98,
+      "startY": -1,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w463",
+      "answer": "ТИТРОВАНИЕ",
+      "clue": "Определение количества вещества, содержащегося в каком-либо растворе, путем сравнения его реакций с реакциями раствора, концентрация которого известна.",
+      "category": "science",
+      "startX": -7,
+      "startY": 65,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w464",
+      "answer": "АСТРОФИЗИК",
+      "clue": "Специалист в области астрофизики.",
+      "category": "science",
+      "startX": 80,
+      "startY": 96,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w465",
+      "answer": "ВИРУЛЕНТНОСТЬ",
+      "clue": "Степень болезнетворности (патогенности) данного микроорганизма.",
+      "category": "science",
+      "startX": 54,
+      "startY": 109,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w466",
+      "answer": "КАТАРСИС",
+      "clue": "Термин \"Поэтики\" Аристотеля, очищение духа при помощи \"страха и сострадания\" как цель трагедии.",
+      "category": "science",
+      "startX": 43,
+      "startY": -11,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w467",
+      "answer": "МАРСИАНИН",
+      "clue": "Житель или уроженец планеты марс.",
+      "category": "science",
+      "startX": 104,
+      "startY": -5,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w468",
+      "answer": "МИНЕРАЛИЗАЦИЯ",
+      "clue": "Разложение органических веществ на простые неорганические вещества или химические элементы.",
+      "category": "science",
+      "startX": 55,
+      "startY": 96,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w469",
+      "answer": "ОВУЛЯЦИЯ",
+      "clue": "Выход созревшего яйца - женской половой клетки - из яичника.",
+      "category": "science",
+      "startX": 44,
+      "startY": 119,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w470",
+      "answer": "ПЛАЗМИДА",
+      "clue": "Небольшая молекула днк, физически отдельная от геномных хромосом и способная реплицироваться автономно.",
+      "category": "science",
+      "startX": 84,
+      "startY": 10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w471",
+      "answer": "ПРИСАДКА",
+      "clue": "Материал, вводимый в плавильную печь в процессе плавки для получения шлака нужного состава, для раскисления или легирования металла и тому подобное.",
+      "category": "science",
+      "startX": 99,
+      "startY": 23,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w472",
+      "answer": "ПРОВИРУС",
+      "clue": "Геном вируса, встроенный в ДНК клетки хозяина.",
+      "category": "science",
+      "startX": 59,
+      "startY": 91,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w473",
+      "answer": "СИНЕРГЕТИКА",
+      "clue": "Научное направление, изучающее связи между элементами структуры (подсистемами), которые образуются в открытых системах (биологической, физико-химической и др.) благодаря интенсивному (потоковому) обмену веществом и энергией с окружающей средой в неравновесных условиях. В таких системах наблюдается согласованное поведение подсистем, в результате чего возрастает степень ее упорядоченности, то есть уменьшается энтропия (так называемый самоорганизация). Основа синергетики - термодинамика неравновесных процессов, теория случайных процессов, теория нелинейных колебаний и волн.",
+      "category": "science",
+      "startX": 52,
+      "startY": 117,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w474",
+      "answer": "СТУПОР",
+      "clue": "Состояние резкой угнетенности, выражающееся в полной неподвижности, ослабленной реакции на раздражение.",
+      "category": "science",
+      "startX": 92,
+      "startY": 103,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w475",
+      "answer": "СУЛЬФАТ",
+      "clue": "(хим.). Общее название сернокислых солей разных веществ.",
+      "category": "science",
+      "startX": 88,
+      "startY": 36,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w476",
+      "answer": "ФИЗТЕХ",
+      "clue": "Физико-технический институт, факультет.",
+      "category": "science",
+      "startX": 1,
+      "startY": 64,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w477",
+      "answer": "ФОРМУЛИРОВАНИЕ",
+      "clue": "Действие или процесс: кратко и точно выразить (-ажать) мысли, решения.",
+      "category": "science",
+      "startX": 101,
+      "startY": -5,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w478",
+      "answer": "БИОЦЕНОЗ",
+      "clue": "Сообщество растительных, животных и микроскопических организмов, населяющих участок суши или водоема с более или менее однородными условиями.",
+      "category": "science",
+      "startX": 45,
+      "startY": 107,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w479",
+      "answer": "ДИОКСИД",
+      "clue": "Химическое соединение, в котором один атом какого-нибудь элемента соединён с двумя атомами кислорода.",
+      "category": "science",
+      "startX": 104,
+      "startY": 13,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w480",
+      "answer": "ДИССОЦИАЦИЯ",
+      "clue": "Распад частицы (молекулы, радикала, иона) на несколько более простых частиц (в химии и физике).",
+      "category": "science",
+      "startX": 62,
+      "startY": 90,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w481",
+      "answer": "КВАРК",
+      "clue": "Элементарная частица материи.",
+      "category": "science",
+      "startX": 74,
+      "startY": 98,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w482",
+      "answer": "КОНВЕРГЕНЦИЯ",
+      "clue": "Схождение, взаимоуподобление элементов языка, а также самих языков (в лингвистике).",
+      "category": "science",
+      "startX": 92,
+      "startY": 17,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w483",
+      "answer": "МЕТАБОЛИЗМ",
+      "clue": "Направление в архитектуре и градостроительстве, развивающееся с 1960-х годах (японские архитекторы Кэндзо Тангэ, Киенори Кикутакэ и др.).",
+      "category": "science",
+      "startX": 107,
+      "startY": -12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w484",
+      "answer": "МОДУЛЯЦИЯ",
+      "clue": "Переход из одной тональности в другую.",
+      "category": "science",
+      "startX": 104,
+      "startY": 21,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w485",
+      "answer": "НАЧМЕД",
+      "clue": "Начальник медицинской службы в воинской части.",
+      "category": "science",
+      "startX": 104,
+      "startY": 101,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w486",
+      "answer": "НИТРИТ",
+      "clue": "Неорганическое соединение, соль азотистой кислоты.",
+      "category": "science",
+      "startX": 105,
+      "startY": -10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w487",
+      "answer": "ОЛИГОМЕР",
+      "clue": "Полимер с низкой молекулярной массой; вещество, молекула которого имеет вид цепочки из небольшого числа одинаковых составных звеньев.",
+      "category": "science",
+      "startX": 104,
+      "startY": 15,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w488",
+      "answer": "ФОСФАТ",
+      "clue": "Соль или эфир фосфорной кислоты.",
+      "category": "science",
+      "startX": 61,
+      "startY": 94,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w489",
+      "answer": "ЦИРКОНИЙ",
+      "clue": "Химический элемент, серебристо-белый металл, применяемый в технике.",
+      "category": "science",
+      "startX": 86,
+      "startY": 80,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w490",
+      "answer": "ЦИРРОЗ",
+      "clue": "Разрастание в каком-либо органе плотной соединительной ткани, нарушающее функции этого органа.",
+      "category": "science",
+      "startX": 100,
+      "startY": 56,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w491",
+      "answer": "АМПУТАЦИЯ",
+      "clue": "Отсечение хирургическим путем поврежденной конечности или ее части, а также периферической части больного органа.",
+      "category": "science",
+      "startX": -3,
+      "startY": 67,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w492",
+      "answer": "БИОСИНТЕЗ",
+      "clue": "Образование различных органических веществ в живых организмах.",
+      "category": "science",
+      "startX": 81,
+      "startY": 118,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w493",
+      "answer": "БИТУМ",
+      "clue": "Твёрдые или смолоподобные продукты, представляющие собой смесь углеводородов и их азотистых, кислородистых, сернистых и металлсодержащих производных.",
+      "category": "science",
+      "startX": 103,
+      "startY": 28,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w494",
+      "answer": "ГЕНОФОНД",
+      "clue": "Генетический состав популяции (группа организмов одного вида).",
+      "category": "science",
+      "startX": 4,
+      "startY": -9,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w495",
+      "answer": "КОНТИНУУМ",
+      "clue": "Непрерывная совокупность, например совокупность всех точек отрезка на прямой или всех точек прямой, эквивалентная совокупности всех действительных чисел.",
+      "category": "science",
+      "startX": 60,
+      "startY": 113,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w496",
+      "answer": "МАКРОМОЛЕКУЛА",
+      "clue": "Молекула полимера. Содержит большое число (от сотен до миллионов) атомов, соединенных химическими связями.",
+      "category": "science",
+      "startX": 103,
+      "startY": -7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w497",
+      "answer": "ПОХУДЕНИЕ",
+      "clue": "Преднамеренное или непреднамеренное снижение массы тела живого организма.",
+      "category": "science",
+      "startX": 75,
+      "startY": 19,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w498",
+      "answer": "ПУЛЬСАР",
+      "clue": "Космический источник электромагнитного излучения.",
+      "category": "science",
+      "startX": 56,
+      "startY": 5,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w499",
+      "answer": "РАЙОТДЕЛ",
+      "clue": "Районный отдел, районное отделение какого-либо учреждения, организации.",
+      "category": "science",
+      "startX": 114,
+      "startY": -14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w500",
+      "answer": "РАСТВОРИМОСТЬ",
+      "clue": "Способность вещества в смеси с одним или несколькими другими веществами образовывать растворы.",
+      "category": "science",
+      "startX": 85,
+      "startY": -11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w501",
+      "answer": "РЕАКТИВ",
+      "clue": "Вещество, применяемое для проведения химической реакции.",
+      "category": "science",
+      "startX": 39,
+      "startY": 14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w502",
+      "answer": "РЕЗИСТЕНТНОСТЬ",
+      "clue": "Устойчивость организма, невосприимчивость к внешнему воздействию различных повреждающих факторов. (способность сохранять целость сосудистой стенки при воздействии).",
+      "category": "science",
+      "startX": 30,
+      "startY": 55,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w503",
+      "answer": "ФЕНОТИП",
+      "clue": "Совокупность всех признаков и свойств организма, сформировавшихся в процессе его индивидуального развития.",
+      "category": "science",
+      "startX": 115,
+      "startY": 62,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w504",
+      "answer": "ХЛОРИД",
+      "clue": "Соль хлороводородной (соляной) кислоты hcl.",
+      "category": "science",
+      "startX": -4,
+      "startY": 46,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w505",
+      "answer": "ХРОМАТОГРАФИЯ",
+      "clue": "Физико-химический способ разделения смесей веществ в потоке жидкости или газа за счёт взаимодействия с неподвижным сорбентом.",
+      "category": "science",
+      "startX": 1,
+      "startY": 69,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w506",
+      "answer": "АДГЕЗИЯ",
+      "clue": "Слипание поверхностей двух соприкасающихся разнородных твердых или жидких тел.",
+      "category": "science",
+      "startX": 69,
+      "startY": 9,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w507",
+      "answer": "БЕЙСБОЛКА",
+      "clue": "Кепка особого фасона с высокой тульей и большим козырьком (первоначально являвшаяся одним из элементов экипировки бейсболистов).",
+      "category": "science",
+      "startX": 7,
+      "startY": 57,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w508",
+      "answer": "БИОФИЗИКА",
+      "clue": "Научная дисциплина, изучающая физические и физико-химические процессы в живых организмах, влияние на них различных физических факторов.",
+      "category": "science",
+      "startX": 9,
+      "startY": -8,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w509",
+      "answer": "БОЛЕЗНЕННОСТЬ",
+      "clue": "Крайняя степень выражения, проявления чего-либо.",
+      "category": "science",
+      "startX": 84,
+      "startY": -6,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w510",
+      "answer": "ИНИЦИИРОВАНИЕ",
+      "clue": "Возбуждение цепной химической или ядерной реакции в результате внешнего воздействия на систему.",
+      "category": "science",
+      "startX": 97,
+      "startY": 110,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w511",
+      "answer": "КАРБОНАТ",
+      "clue": "Соль угольной кислоты (сода, поташ и тому подобное).",
+      "category": "science",
+      "startX": 96,
+      "startY": 119,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w512",
+      "answer": "КАСАТЕЛЬНАЯ",
+      "clue": "Прямая линия, имеющая с кривой одну общую точку, но не пересекающая ее (в математике).",
+      "category": "science",
+      "startX": 86,
+      "startY": 36,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w513",
+      "answer": "КОНСЕРВАНТ",
+      "clue": "Антисептическое вещество, обеспечивающее длительную сохранность пищевых продуктов, крови, некоторых материалов и тому подобное.",
+      "category": "science",
+      "startX": 42,
+      "startY": 67,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w514",
+      "answer": "ЛИБИДО",
+      "clue": "(псих.). Энергия, запас сил, рождаемые половым инстинктом (термин психоаналитической школы Фрейда).",
+      "category": "science",
+      "startX": 39,
+      "startY": 2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w515",
+      "answer": "ЛИТИЙ",
+      "clue": "Химический элемент, серебристо-белый, мягкий, очень легкий щелочной металл.",
+      "category": "science",
+      "startX": 47,
+      "startY": 97,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w516",
+      "answer": "МИКРОСТРУКТУРА",
+      "clue": "Строение твердых веществ, видимое под микроскопом (противоп.: макроструктура).",
+      "category": "science",
+      "startX": 4,
+      "startY": 69,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w517",
+      "answer": "ПЕДСОВЕТ",
+      "clue": "Орган учителей школы, полномочный решать учебные и административные вопросы; педагогический совет.",
+      "category": "science",
+      "startX": 97,
+      "startY": 13,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w518",
+      "answer": "ПЛАЦЕБО",
+      "clue": "Физиологически инертное вещество, используемое в качестве лекарственного средства, положительный лечебный эффект которого связан с подсознательным психологическим ожиданием пациента.",
+      "category": "science",
+      "startX": -9,
+      "startY": 11,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w519",
+      "answer": "ПРОТИВОРАКЕТА",
+      "clue": "Боевая ракета, предназначенная для уничтожения вражеских ракет дальнего действия.",
+      "category": "science",
+      "startX": 96,
+      "startY": 116,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w520",
+      "answer": "РЕАКТИВНОСТЬ",
+      "clue": "Свойство или качество: способный отвечать на воздействие извне, наступающий под влиянием внешнего в оздействия.",
+      "category": "science",
+      "startX": 105,
+      "startY": 113,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w521",
+      "answer": "РЕМИССИЯ",
+      "clue": "Временное ослабление проявлений хронической болезни.",
+      "category": "science",
+      "startX": 2,
+      "startY": 69,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w522",
+      "answer": "СВЕРХПРОВОДНИК",
+      "clue": "Вещество, у которого при охлаждении ниже определенной критической температуры электрического сопротивление падает до нуля, то есть наблюдается сверхпроводимость.",
+      "category": "science",
+      "startX": 7,
+      "startY": 62,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w523",
+      "answer": "СКРИНИНГ",
+      "clue": "Массовое обследование населения с целью выявить заболевание у отдельных индивидуумов.",
+      "category": "science",
+      "startX": 105,
+      "startY": 122,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w524",
+      "answer": "СОРБЦИЯ",
+      "clue": "Поглощение твердым телом или жидкостью какого-либо вещества из окружающей среды.",
+      "category": "science",
+      "startX": 101,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w525",
+      "answer": "СУЛЬФИД",
+      "clue": "Химическое соединение серы, в котором сера имеет степень окисления –2.",
+      "category": "science",
+      "startX": 3,
+      "startY": 77,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w526",
+      "answer": "ТОПОЛОГИЯ",
+      "clue": "Раздел математики, изучающий качественные свойства геометрических фигур, не зависящие от их длины, величины углов, прямолинейности и тому подобное.",
+      "category": "science",
+      "startX": 103,
+      "startY": 119,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w527",
+      "answer": "УЛЬТРАФИОЛЕТ",
+      "clue": "Невидимое глазом электромагнитное излучение, располагающееся в спектре между фиолетовыми и рентгеновскими лучами, отличающееся сильным химическим и биологическим действием; ультрафиолетовые лучи.",
+      "category": "science",
+      "startX": 103,
+      "startY": 25,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w528",
+      "answer": "ФАЛЛОС",
+      "clue": "Мужской половой орган или его изображение, обоготворявшиеся некоторыми народами как символ оплодотворяющего или рождающего начала природы.",
+      "category": "science",
+      "startX": 66,
+      "startY": 91,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w529",
+      "answer": "ЦЕОЛИТ",
+      "clue": "Породообразующий минерал со стеклянным или перламутровым блеском, относящийся к водным кремнекислым соединениям главным образом кальция и натрия.",
+      "category": "science",
+      "startX": 62,
+      "startY": 98,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w530",
+      "answer": "ЭНЕРГОБЛОК",
+      "clue": "Часть тепловой или атомной электрической станции, представляющая собой технологический комплекс для производства электроэнергии.",
+      "category": "science",
+      "startX": 119,
+      "startY": 61,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w531",
+      "answer": "БИОПОЛЕ",
+      "clue": "В парапсихологии: невидимое поле, создаваемое каким-нибудь организмом, группой организмов вокруг себя.",
+      "category": "science",
+      "startX": -5,
+      "startY": 60,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w532",
+      "answer": "ГЕОХИМИЯ",
+      "clue": "Научная дисциплина, изучающая химический состав Земли и законы распространения, распределения, сочетания химических элементов в ней.",
+      "category": "science",
+      "startX": 78,
+      "startY": 109,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w533",
+      "answer": "ДЕТЕРМИНАЦИЯ",
+      "clue": "(Эмбриологическое), возникновение качественного своеобразия частей развивающегося организма (на стадиях до появления морфологически различимых закладок тканей и органов, например бластулы), в известной мере определяющего (детерминирующего) дальнейшее развитие частей зародыша.",
+      "category": "science",
+      "startX": 7,
+      "startY": 72,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w534",
+      "answer": "ДИСФУНКЦИЯ",
+      "clue": "Нарушение работы системы, органа или ткани организма.",
+      "category": "science",
+      "startX": 109,
+      "startY": 22,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w535",
+      "answer": "ИГРЕК",
+      "clue": "В математике: обозначение (латинской буквой «у») неизвестной или переменной величины.",
+      "category": "science",
+      "startX": 49,
+      "startY": 3,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w536",
+      "answer": "КРИСТАЛЛИЗАТОР",
+      "clue": "Аппарат или форма для кристаллизации какого-либо вещества.",
+      "category": "science",
+      "startX": 81,
+      "startY": -8,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w537",
+      "answer": "МАНГАНИТ",
+      "clue": "Главный минерал марганцевых руд, встречающийся в виде тонкокристаллических масс черного или бурого цвета.",
+      "category": "science",
+      "startX": 86,
+      "startY": 116,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w538",
+      "answer": "МИКРОЧАСТИЦА",
+      "clue": "Частица весьма малой массы.",
+      "category": "science",
+      "startX": 69,
+      "startY": 106,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w539",
+      "answer": "НАПЫЛЕНИЕ",
+      "clue": "Нанесение вещества в дисперсном состоянии на поверхность изделий или полуфабрикатов в защитных или декоративных целях.",
+      "category": "science",
+      "startX": 121,
+      "startY": 56,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w540",
+      "answer": "НЕКРОЗ",
+      "clue": "Омертвение в живом организме группы клеток, органа или его части.",
+      "category": "science",
+      "startX": 89,
+      "startY": -6,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w541",
+      "answer": "НЕФТЕХИМИЯ",
+      "clue": "Область химии, изучающая состав, свойства и химические превращения компонентов нефтей и природного газа, а также процессы их переработки.",
+      "category": "science",
+      "startX": 105,
+      "startY": 120,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w542",
+      "answer": "ПРОТЕАЗА",
+      "clue": "Протеолитический фермент класса гидролаз, расщепляющий пептидную связь между аминокислотами в белках.",
+      "category": "science",
+      "startX": 111,
+      "startY": 14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w543",
+      "answer": "РАДИОГАЛАКТИКА",
+      "clue": "Галактика, отличающаяся мощным радиоизлучением.",
+      "category": "science",
+      "startX": 68,
+      "startY": 112,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w544",
+      "answer": "РАСКРЫВАЕМОСТЬ",
+      "clue": "Отношение количества раскрытых преступлений к их общему числу как показатель эффективности правоохранительных органов.",
+      "category": "science",
+      "startX": 74,
+      "startY": 123,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w545",
+      "answer": "РЕКОМБИНАЦИЯ",
+      "clue": "В генетике - появление новых сочетаний генов, ведущих к новым сочетаниям признаков у потомства.",
+      "category": "science",
+      "startX": 77,
+      "startY": 110,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w546",
+      "answer": "СЕМЯИЗВЕРЖЕНИЕ",
+      "clue": "Выход, излияние семени, спермы.",
+      "category": "science",
+      "startX": 17,
+      "startY": 68,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w547",
+      "answer": "СИМПТОМАТИКА",
+      "clue": "Совокупность симптомов какого-либо заболевания.",
+      "category": "science",
+      "startX": 76,
+      "startY": 123,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w548",
+      "answer": "ТЕРМИНАТОР",
+      "clue": "Граница света и тени на поверхности Луны, планеты или спутника.",
+      "category": "science",
+      "startX": 4,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w549",
+      "answer": "ФОЛЛИКУЛ",
+      "clue": "(анат.). Долька лимфатической железы, железистый пузырек.",
+      "category": "science",
+      "startX": 23,
+      "startY": -2,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w550",
+      "answer": "АБСОРБЦИЯ",
+      "clue": "Поглощение, всасывание какого-либо вещества из раствора или из газа всей массой другого вещества.",
+      "category": "science",
+      "startX": 93,
+      "startY": 53,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w551",
+      "answer": "АБСЦИССА",
+      "clue": "Одна из прямоугольных координат, определяющих положение точки на плоскости или в пространстве (в математике).",
+      "category": "science",
+      "startX": 81,
+      "startY": 123,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w552",
+      "answer": "АНТИОКСИДАНТ",
+      "clue": "Вещество, способное нейтрализовать свободные радикалы кислорода; ингибитор, замедлитель окисления.",
+      "category": "science",
+      "startX": 62,
+      "startY": 108,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w553",
+      "answer": "ГИПЕРССЫЛКА",
+      "clue": "Часть гипертекстового документа, ссылающаяся на другой элемент в том же документе либо на другой объект.",
+      "category": "science",
+      "startX": 102,
+      "startY": 126,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w554",
+      "answer": "КОИТУС",
+      "clue": "(мед.). Половой акт, совокупление.",
+      "category": "science",
+      "startX": 7,
+      "startY": 75,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w555",
+      "answer": "ЛИГАНД",
+      "clue": "(В комплексных соединениях) молекула или ион, связанный с центральным атомом (комплексообразователем).",
+      "category": "science",
+      "startX": 42,
+      "startY": 109,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w556",
+      "answer": "МЕТАБОЛИТ",
+      "clue": "Вещество, образующееся в процессе метаболизма; продукт обмена веществ, происходящего в организме.",
+      "category": "science",
+      "startX": -2,
+      "startY": 67,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w557",
+      "answer": "МОНОКОК",
+      "clue": "Тип пространственной конструкции, в которой внешняя оболочка является основным и, как правило, единственным несущим элементом.",
+      "category": "science",
+      "startX": 81,
+      "startY": -12,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w558",
+      "answer": "МОЧЕВИНА",
+      "clue": "Бесцветное кристаллическое растворимое в воде вещество, являющееся конечным продуктом белкового обмена у большинства позвоночных животных и человека.",
+      "category": "science",
+      "startX": 68,
+      "startY": 110,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w559",
+      "answer": "РАСХОДОМЕР",
+      "clue": "Прибор для определения расхода газа, жидкости или сыпучих материалов.",
+      "category": "science",
+      "startX": 100,
+      "startY": -12,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w560",
+      "answer": "СУБВЕНЦИЯ",
+      "clue": "Разновидность денежного пособия местным органам власти со стороны правительства.",
+      "category": "science",
+      "startX": 101,
+      "startY": 87,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w561",
+      "answer": "ТЕСТОСТЕРОН",
+      "clue": "Основной мужской половой гормон (андроген) позвоночных животных и человека.",
+      "category": "science",
+      "startX": 17,
+      "startY": -22,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w562",
+      "answer": "ХИМИЗАЦИЯ",
+      "clue": "Широкое внедрение достижений химии и химических методов обработки веществ во все отрасли народного хозяйства.",
+      "category": "science",
+      "startX": 7,
+      "startY": 66,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w563",
+      "answer": "ХИМИОТЕРАПИЯ",
+      "clue": "Лечение инфекционных и онкологических заболеваний химическими веществами, нарушающими жизнедеятельность возбудителя или воздействующими на опухолевые клетки.",
+      "category": "science",
+      "startX": 115,
+      "startY": 36,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w564",
+      "answer": "ШОУМЕН",
+      "clue": "Артист, ведущий эстрадное представление; вообще тот, кто ведёт развлекательную программу.",
+      "category": "science",
+      "startX": 38,
+      "startY": 7,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w565",
+      "answer": "АПОПТОЗ",
+      "clue": "Программируемая клеточная смерть, регулируемый процесс самоликвидации на клеточном уровне, в результате которого клетка фрагментируется на отдельные апоптотические тельца, ограниченные плазматической мембраной.",
+      "category": "science",
+      "startX": 111,
+      "startY": 23,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w566",
+      "answer": "АТТРАКТОР",
+      "clue": "Состояние динамической системы, к которому она стремится с течением времени.",
+      "category": "science",
+      "startX": 113,
+      "startY": -10,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w567",
+      "answer": "ГЕКСОГЕН",
+      "clue": "Высокобризантное взрывчатое вещество. Белый кристаллический порошок.",
+      "category": "science",
+      "startX": 107,
+      "startY": 15,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w568",
+      "answer": "ДУБЛЕНИЕ",
+      "clue": "Обработка кож, шкур вымачиванием в специальных растворах.",
+      "category": "science",
+      "startX": 121,
+      "startY": 80,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w569",
+      "answer": "ИНТЕРПОЛЯЦИЯ",
+      "clue": "Слова или фразы, произвольно или случайно вставленные в текст при переписке или в процессе редактирования (в текстологии).",
+      "category": "science",
+      "startX": 120,
+      "startY": 85,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w570",
+      "answer": "КАНАТИК",
+      "clue": "Совокупность волокон, образующих любой из трех столбов белого вещества спинного мозга.",
+      "category": "science",
+      "startX": 89,
+      "startY": 15,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w571",
+      "answer": "КОНТРАЦЕПТИВ",
+      "clue": "Противозачаточное средство.",
+      "category": "science",
+      "startX": 66,
+      "startY": 132,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w572",
+      "answer": "КРАТНОСТЬ",
+      "clue": "Свойство или качество: делящийся без остатка на какое-нибудь число.",
+      "category": "science",
+      "startX": 64,
+      "startY": 84,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w573",
+      "answer": "ЛЕТАЛЬНОСТЬ",
+      "clue": "Показатель медицинской статистики: отношение числа умерших от какого-либо заболевания, ранения и тому подобное к числу переболевших этой болезнью (раненых) за определенный промежуток времени.",
+      "category": "science",
+      "startX": 127,
+      "startY": 81,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w574",
+      "answer": "ЛЖЕНАУКА",
+      "clue": "Псевдонаучные теории, концепции, учения, выдаваемые за научные.",
+      "category": "science",
+      "startX": 35,
+      "startY": 100,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w575",
+      "answer": "ЛЮМИНЕСЦЕНЦИЯ",
+      "clue": "Холодное свечение некоторых веществ, вызываемое различными причинами (воздействием света, радиоактивным и рентгеновским излучениями, прохождением электрического тока, химическими процессами и тому подобное).",
+      "category": "science",
+      "startX": 110,
+      "startY": 126,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w576",
+      "answer": "МЕДИАТОР",
+      "clue": "Вещество, играющее важную роль в животных организмах при передаче возбуждения с нервного окончания на рабочие органы и с одной нервной клетки на другую.",
+      "category": "science",
+      "startX": 115,
+      "startY": 38,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w577",
+      "answer": "МЕТЕОСТАНЦИЯ",
+      "clue": "Метеорологическая станция.",
+      "category": "science",
+      "startX": 83,
+      "startY": 123,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w578",
+      "answer": "МЕТЕОУСЛОВИЯ",
+      "clue": "Метеорологические, погодные условия.",
+      "category": "science",
+      "startX": 60,
+      "startY": 121,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w579",
+      "answer": "МОДИФИКАТОР",
+      "clue": "Приспособление, изменяющее работу, действие машины.",
+      "category": "science",
+      "startX": 109,
+      "startY": 99,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w580",
+      "answer": "МОНОМЕР",
+      "clue": "Вещество, молекулы которого способны реагировать между собой или с молекулами др. веществ с образованием полимера.",
+      "category": "science",
+      "startX": 83,
+      "startY": 109,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w581",
+      "answer": "НЕРВНОСТЬ",
+      "clue": "Болезненная раздражительность, впечатлительность.",
+      "category": "science",
+      "startX": 93,
+      "startY": 110,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w582",
+      "answer": "НОРМАЛЬ",
+      "clue": "Перпендикуляр к касательной (прямой или плоскости), проходящий через точку касания (в математике).",
+      "category": "science",
+      "startX": 101,
+      "startY": 75,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w583",
+      "answer": "ОБРАЗУЮЩАЯ",
+      "clue": "Линия, движением которой образуется какая-либо поверхность (в математике).",
+      "category": "science",
+      "startX": 99,
+      "startY": 118,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w584",
+      "answer": "ПИРОЛИЗ",
+      "clue": "Разложение химических соединений при нагревании.",
+      "category": "science",
+      "startX": 53,
+      "startY": 79,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w585",
+      "answer": "ПРОДУЦЕНТ",
+      "clue": "Обычно В биологии — то же, что автотрофы.",
+      "category": "science",
+      "startX": 70,
+      "startY": 131,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w586",
+      "answer": "РЕЦИПИЕНТ",
+      "clue": "Человек или какой-либо иной живой организм, которому переливают кровь, пересаживают ткань или орган другого человека или организма.",
+      "category": "science",
+      "startX": 78,
+      "startY": 123,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w587",
+      "answer": "СКАНДИЙ",
+      "clue": "Редкоземельный химический элемент, серебристо-белый металл, не встречающийся в природе в свободном состоянии.",
+      "category": "science",
+      "startX": 2,
+      "startY": 31,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w588",
+      "answer": "СТРУКТУРАЛИЗМ",
+      "clue": "Направление в гуманитарных науках, использующее в исследованиях структурный метод, моделирование, элементы семиотики, формализации, математизации и тому подобное.",
+      "category": "science",
+      "startX": 83,
+      "startY": 128,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w589",
+      "answer": "ТЕЛЕГРАММА",
+      "clue": "Срочное сообщение, передаваемое по телеграфу, а также бланк с таким сообщением.",
+      "category": "general",
+      "startX": 70,
+      "startY": 139,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w590",
+      "answer": "АГЛОМЕРАЦИЯ",
+      "clue": "Термическая обработка мелкой руды или пылевидных материалов путем спекания для укрупнения и улучшения их металлургических свойств (в металлургии).",
+      "category": "science",
+      "startX": 76,
+      "startY": 139,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w591",
+      "answer": "АКТИВАТОР",
+      "clue": "Вещество, усиливающее воздействие катализатора, фермента на скорость химической реакции.",
+      "category": "science",
+      "startX": 122,
+      "startY": 30,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w592",
+      "answer": "АНТИВЕЩЕСТВО",
+      "clue": "Материя, образованная из античастиц.",
+      "category": "science",
+      "startX": 85,
+      "startY": 14,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w593",
+      "answer": "АНТИМИР",
+      "clue": "Гипотетический космический объект (обычно звезда или галактика), представляющий собою особую форму материи, образованную из антивещества.",
+      "category": "science",
+      "startX": 68,
+      "startY": 131,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w594",
+      "answer": "ВЫВЕТРИВАНИЕ",
+      "clue": "Процесс изменения (разрушения) минералов, горных пород, почвы и тому подобное на поверхности земли под воздействием физических, химических и других факторов.",
+      "category": "science",
+      "startX": 105,
+      "startY": 70,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w595",
+      "answer": "ГЕРМАНИЙ",
+      "clue": "Химический элемент, твердое вещество серовато-белого цвета с металлическим блеском, являющееся полупроводниковым материалом.",
+      "category": "science",
+      "startX": 123,
+      "startY": 61,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w596",
+      "answer": "ГИБРИДОМА",
+      "clue": "Клеточный гибрид, получаемый слиянием нормальной клетки (например, иммунного лимфоцита) с опухолевой.",
+      "category": "science",
+      "startX": 46,
+      "startY": -19,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w597",
+      "answer": "ЗМЕЕНОСЕЦ",
+      "clue": "Экваториальное созвездие.",
+      "category": "science",
+      "startX": 108,
+      "startY": 131,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w598",
+      "answer": "ИЗОМОРФИЗМ",
+      "clue": "Сходство свойств элементов или их совокупностей, определяющее их способность замещать друг друга в каких-нибудь соединениях; соответствие объектов, тождественных по своей структуре.",
+      "category": "science",
+      "startX": 109,
+      "startY": -14,
+      "direction": "H",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w599",
+      "answer": "ИННЕРВАЦИЯ",
+      "clue": "Связь органов и тканей с центральной нервной системой посредством нервов (в анатомии).",
+      "category": "science",
+      "startX": 112,
+      "startY": 130,
+      "direction": "V",
+      "tier": 5
+    },
+    {
+      "id": "region_antarctica_glacier_w600",
+      "answer": "КАЛЬЦИТ",
+      "clue": "Один из наиболее распространенных в земной коре минералов класса карбонатов, используемый как строительный и поделочный материал; известковый шпат.",
+      "category": "science",
+      "startX": 122,
+      "startY": 31,
+      "direction": "H",
+      "tier": 5
+    }
+  ],
+  "sampleWords": [
+    "САМОТЕК",
+    "ВЫТЯЖКА",
+    "ОПИУМ",
+    "ПАТЕТИКА",
+    "СЕКРЕЦИЯ"
+  ]
+}

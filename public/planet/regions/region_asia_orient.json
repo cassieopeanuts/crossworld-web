@@ -1,0 +1,5524 @@
+{
+  "regionId": "region_asia_orient",
+  "regionName": "Императорские Долины",
+  "continentName": "Азия",
+  "difficulty": 3,
+  "wordsCount": 550,
+  "lettersCount": 2997,
+  "intersectionsCount": 566,
+  "boundingBox": {
+    "minX": -53,
+    "maxX": 83,
+    "minY": -44,
+    "maxY": 65
+  },
+  "words": [
+    {
+      "id": "region_asia_orient_w1",
+      "answer": "ЛЕТЧИК",
+      "clue": "Специалист, управляющий самолётом, вертолётом.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w2",
+      "answer": "СООБЩЕСТВО",
+      "clue": "Объединение людей, народов, государств, имеющих общие интересы, цели.",
+      "category": "nature",
+      "startX": 1,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w3",
+      "answer": "ПОДВАЛ",
+      "clue": "Помещение в здании, расположенное ниже уровня земли.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w4",
+      "answer": "КУРИЦА",
+      "clue": "Одомашненный вид птиц отряда куриных, с кожным выростом на голове (гребнем) и под клювом (серёжками).",
+      "category": "nature",
+      "startX": 5,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w5",
+      "answer": "ФАКУЛЬТЕТ",
+      "clue": "В высшем учебном заведении: учебное, научное и административное подразделение, объединяющее кафедры какой-нибудь одной отрасли знания.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w6",
+      "answer": "ШАМПАНСКОЕ",
+      "clue": "Игристое виноградное вино, насыщенное углекислым газом.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w7",
+      "answer": "ОБВИНЕНИЕ",
+      "clue": "Обычно Упрёки, укоры.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w8",
+      "answer": "МЕНЕДЖЕР",
+      "clue": "Специалист по управлению производством, работой предприятия.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w9",
+      "answer": "СТРОИТЕЛЬ",
+      "clue": "Специалист по строительству, по строительным работам.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w10",
+      "answer": "КОЛБАСА",
+      "clue": "Пищевой продуктособо приготовленный мясной фарш в округлой и удлинённой прозрачной оболочке из кишки или из искусственной плёнки.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w11",
+      "answer": "НАБЕРЕЖНАЯ",
+      "clue": "Берег, укреплённый стенкой из бетона, камня, дерева, а также улица, идущая вдоль такого берега или вообще вдоль берега.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w12",
+      "answer": "КАША",
+      "clue": "Кушанье из сваренной или запаренной крупы.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w13",
+      "answer": "САМЕЦ",
+      "clue": "Особь животного мужского пола.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w14",
+      "answer": "БЕДРО",
+      "clue": "Часть ноги (у животных задней конечности) от тазобедренного сустава до коленного.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w15",
+      "answer": "БЛИН",
+      "clue": "Тонкая круглая лепешка из жидкого теста, испеченная на раскаленной сковороде",
+      "category": "general",
+      "startX": 3,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w16",
+      "answer": "ЖЕЛУДОК",
+      "clue": "Орган пищеварения расширенный отдел пищеварительного канала, следующий за пищеводом.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w17",
+      "answer": "РЫБАК",
+      "clue": "Специалист по добыче рыбы, а также любитель рыбной ловли; вообще тот, кто ловит рыбу.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w18",
+      "answer": "ПРОБКА",
+      "clue": "Лёгкий и мягкий пористый наружный слой коры некоторых древесных растений (пробкового дуба).",
+      "category": "nature",
+      "startX": -11,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w19",
+      "answer": "СПЕЦИФИКА",
+      "clue": "Совокупность специфических особенностей.",
+      "category": "nature",
+      "startX": -11,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w20",
+      "answer": "ПРОПАСТЬ",
+      "clue": "Глубокая горная бездна, крутой обрыв или огромная расселина.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w21",
+      "answer": "ПЕЧЕНЬ",
+      "clue": "Крупная железа у животных и человека, вырабатывающая желчь, участвующая в процессах пищеварения, кровообращения, обмена веществ.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w22",
+      "answer": "МОРОЖЕНОЕ",
+      "clue": "Замороженное сладкое кушанье из сливок, сахара, сока ягод, ароматических веществ.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w23",
+      "answer": "СТАДО",
+      "clue": "Группа животных одного вида, а также пасущийся вместе скот.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w24",
+      "answer": "ОКРАСКА",
+      "clue": "Цвет или сочетание цветов1 на чём-нибудь.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w25",
+      "answer": "ЧАЙКА",
+      "clue": "Живущая по берегам морей, рек, озёр птица с короткими ногами, длинными крыльями и густым оперением.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w26",
+      "answer": "НАСЕКОМОЕ",
+      "clue": "Маленькое беспозвоночное членистоногое животное.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w27",
+      "answer": "ПОРЦИЯ",
+      "clue": "Определённая доля, количество чего-нибудь (о пище).",
+      "category": "nature",
+      "startX": 15,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w28",
+      "answer": "ШЕРСТЬ",
+      "clue": "Волосяной покров млекопитающих животных и пряжа из него.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w29",
+      "answer": "ЭКОНОМИСТ",
+      "clue": "Специалист в области экономики.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w30",
+      "answer": "ОБЛОЖКА",
+      "clue": "Верхние плотные листы, с двух сторон закрывающие книгу, тетрадь.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w31",
+      "answer": "ТАБАК",
+      "clue": "Травянистое и кустарниковое растение паслёновых, обычно с крупными листьями.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w32",
+      "answer": "НАСАЖДЕНИЕ",
+      "clue": "Обычно Посаженные деревья, растения.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w33",
+      "answer": "БУХГАЛТЕР",
+      "clue": "Специалист по бухгалтерии; работник бухгалтерии.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w34",
+      "answer": "ИКРА",
+      "clue": "Масса из яичек самок рыб, моллюсков, иглокожих, некоторых других водных животных и земноводных.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w35",
+      "answer": "ФОРМАТ",
+      "clue": "Размер печатного издания, тетради, листа.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w36",
+      "answer": "ПОМИДОР",
+      "clue": "Огородное растение паслёновых, а также его округлый сочный плод красного или, реже, жёлтого цвета, томат.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w37",
+      "answer": "КОМАР",
+      "clue": "Мелкое двукрылое насекомое с остро жалящим хоботком.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w38",
+      "answer": "ПЕРЕЦ",
+      "clue": "Южное растение, а также плоды (зёрна) его, обладающие острым жгучим вкусом, как пряность.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w39",
+      "answer": "ЗАКУСКА",
+      "clue": "Еда, кушанье, подаваемое перед горячими блюдами.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w40",
+      "answer": "УКОЛ",
+      "clue": "Насмешливое замечание, язвительный намёк.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w41",
+      "answer": "СТАЯ",
+      "clue": "Группа животных одного вида, держащихся вместе.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w42",
+      "answer": "ТОСТ",
+      "clue": "Короткая речь с предложением выпить вина в честь кого-чего-нибудь за праздничным столом.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w43",
+      "answer": "ВАЗА",
+      "clue": "Сосуд изящной формы для фруктов, цветов или декоративный.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w44",
+      "answer": "СЕТКА",
+      "clue": "Небольшая сеть.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w45",
+      "answer": "СУСТАВ",
+      "clue": "Подвижное соединение концов костей у человека, животных.",
+      "category": "nature",
+      "startX": 3,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w46",
+      "answer": "ПОДБОР",
+      "clue": "То, что подобрано, собрание чего-нибудь (о ком-чём-нибудь одинакового вида, качества, обычно хорошего).",
+      "category": "nature",
+      "startX": 14,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w47",
+      "answer": "ИЗДАТЕЛЬ",
+      "clue": "Специалист по изданию произведений печати, тот, кто их издаёт или руководит издательством.",
+      "category": "nature",
+      "startX": -4,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w48",
+      "answer": "КАЗАРМА",
+      "clue": "Специальное здание для размещения воинских частей.",
+      "category": "nature",
+      "startX": -6,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w49",
+      "answer": "СТЕБЕЛЬ",
+      "clue": "Часть растения (у травянистого от корня до вершины), имеющая ответвления, несущая листья, почки и цветки.",
+      "category": "nature",
+      "startX": 3,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w50",
+      "answer": "КРОНА",
+      "clue": "Вся разветвлённая часть дерева с его листвой.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w51",
+      "answer": "ЗМЕЙ",
+      "clue": "Сказочное чудовище с туловищем змеи.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w52",
+      "answer": "ФОТОГРАФ",
+      "clue": "Специалист по фотографии.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w53",
+      "answer": "САНИ",
+      "clue": "Зимняя повозка на полозьях.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w54",
+      "answer": "КИШКА",
+      "clue": "Эластичная трубкачасть пищеварительного аппарата человека и животного.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w55",
+      "answer": "СТОПКА",
+      "clue": "Маленький стакан для вина.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w56",
+      "answer": "ТОНКОСТЬ",
+      "clue": "Мелкая подробность, специальная, частная сторона чего-нибудь.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w57",
+      "answer": "БУЛЬОН",
+      "clue": "Отвар мяса (а также рыбы, грибов, овощей).",
+      "category": "nature",
+      "startX": 9,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w58",
+      "answer": "РОЩА",
+      "clue": "Небольшой, чаще лиственный лес.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w59",
+      "answer": "ПИРОЖОК",
+      "clue": "Маленький закрытый пирог удлинённой формы.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w60",
+      "answer": "КОСТОЧКА",
+      "clue": "Покрытое деревянистой оболочкой ядро плода.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w61",
+      "answer": "СВИСТ",
+      "clue": "Резкий и высокий звук, производимый без участия голоса.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w62",
+      "answer": "ЛИПА",
+      "clue": "Лиственное дерево с сердцевидными зубчатыми листьями и душистыми медоносными цветками.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w63",
+      "answer": "ПАСТЬ",
+      "clue": "Широкая зубастая глотка, зев крупного хищного зверя или рыбы.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w64",
+      "answer": "КОРОБОЧКА",
+      "clue": "Наполненный семенами сухой вскрывающийся плод некоторых растений.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w65",
+      "answer": "ПОДНОС",
+      "clue": "Металлическая (или из другого твёрдого материала) плоскость, лист с загнутыми кверху краями для переноски посуды, для подачи еды на стол.",
+      "category": "nature",
+      "startX": -1,
+      "startY": -13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w66",
+      "answer": "СЛЮНА",
+      "clue": "Бесцветная жидкость, выделяемая в полости рта человека и животного и смачивающая пищу при жевании.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w67",
+      "answer": "ТОРТ",
+      "clue": "Кондитерское изделие из сладкого сдобного теста с кремом, фруктами.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w68",
+      "answer": "МЕНЮ",
+      "clue": "Подбор кушаний, а также листок с их перечнем.",
+      "category": "nature",
+      "startX": 25,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w69",
+      "answer": "ПЬЯНСТВО",
+      "clue": "Постоянное и неумеренное употребление спиртных напитков.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w70",
+      "answer": "КОТЛЕТА",
+      "clue": "Кушанье из рубленого, молотого мяса или рыбы в виде небольшой лепешки.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w71",
+      "answer": "ЛИХОРАДКА",
+      "clue": "Болезненное состояние, сопровождающееся жаром и ознобом.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w72",
+      "answer": "ХРЕБЕТ",
+      "clue": "Позвоночник, а также спина.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w73",
+      "answer": "БЕГСТВО",
+      "clue": "Тайный самовольный уход откуда-нибудь, побег.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w74",
+      "answer": "КОНСЕРВЫ",
+      "clue": "Пищевые продукты, обработанные путем соления, варки и тому подобное и помещенные в герметически закупоренные банки для предохранения их от порчи.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w75",
+      "answer": "ЗОНТИК",
+      "clue": "Упругий матерчатый купол на длинной ручке, натягивающийся на спицах и раскрывающийся над головой для защиты от дождя или солнца.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w76",
+      "answer": "СКОТИНА",
+      "clue": "Четвероногие сельскохозяйственные животные; скот.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w77",
+      "answer": "СОУС",
+      "clue": "Жидкая приправа, подливка к кушанью.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w78",
+      "answer": "ШТАММ",
+      "clue": "Чистая культура микроорганизмов, выделенная из какого-либо одного источника - организма заболевшего животного или человека, из почвы, воды и тому подобное - и используемая для изготовления вакцин и сывороток.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w79",
+      "answer": "БЛАНК",
+      "clue": "Лист со специально напечатанными графами (или грифом), заполняемый какими-нибудь официальными сведениями, официальным текстом.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w80",
+      "answer": "ДЕТЕКТИВ",
+      "clue": "Специалист по расследованию уголовных преступлений.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w81",
+      "answer": "СКЕЛЕТ",
+      "clue": "Совокупность твёрдых образований, составляющих опору, остов тела человека и животного.",
+      "category": "nature",
+      "startX": 12,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w82",
+      "answer": "АЛКОГОЛЬ",
+      "clue": "Одноатомный спирт.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w83",
+      "answer": "ТАРАКАН",
+      "clue": "Прямокрылое всеядное насекомое, вредитель в хозяйстве.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w84",
+      "answer": "РАСЦВЕТ",
+      "clue": "Высшая степень развития чего-нибудь, подъём.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w85",
+      "answer": "КОНВОЙ",
+      "clue": "Вооружённый отряд, сопровождающий кого-что-нибудь для охраны или предупреждения побега.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w86",
+      "answer": "ЯБЛОНЯ",
+      "clue": "Фруктовое дерево розоцветных с шаровидными сладкими или кисло-сладкими плодами.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w87",
+      "answer": "СТИПЕНДИЯ",
+      "clue": "Постоянное денежное пособие, выплачиваемое учащимся высших и специальных учебных заведений.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w88",
+      "answer": "ШАШЛЫК",
+      "clue": "Кушанье из кусочков баранины (а также говядины, свинины), зажаренных на вертеле, шампуре.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w89",
+      "answer": "ЧЕРВЬ",
+      "clue": "Бескостное ползающее животное с вытянутым телом.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w90",
+      "answer": "ЗАПЯСТЬЕ",
+      "clue": "Часть кисти руки (у животных передней пятипалой конечности) между предплечьем и пястью.",
+      "category": "nature",
+      "startX": -1,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w91",
+      "answer": "ТЕХНИКУМ",
+      "clue": "Среднее техническое или вообще специальное учебное заведение.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w92",
+      "answer": "ТОПОЛЬ",
+      "clue": "Дерево ивовых с высоким и прямым стволом.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w93",
+      "answer": "ЭКСПОНАТ",
+      "clue": "Предмет, экспонируемый на выставке или в музее.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w94",
+      "answer": "ВОЛОСОК",
+      "clue": "Тонкая пружина, нить, проволока в каком-нибудь приборе.",
+      "category": "nature",
+      "startX": -6,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w95",
+      "answer": "ГЛОТКА",
+      "clue": "Участок пищеварительного канала, соединяющий полость рта с пищеводом.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w96",
+      "answer": "ЛЕПЕСТОК",
+      "clue": "Одна из тонких, обычно ярко окрашенных, похожих на листики пластинок, составляющих венчик цветка.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w97",
+      "answer": "ПСИХИАТР",
+      "clue": "Врач специалист по психиатрии.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w98",
+      "answer": "РЫБАЛКА",
+      "clue": "Рыбная ловля (у рыбаков-любителей).",
+      "category": "nature",
+      "startX": 19,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w99",
+      "answer": "СЛЕСАРЬ",
+      "clue": "Рабочий специалист по обработке, сборке и ремонту металлических изделий, деталей.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w100",
+      "answer": "ЛИЛИЯ",
+      "clue": "Луковичное растение с прямым стеблем и крупными красивыми цветками в виде колокола.",
+      "category": "nature",
+      "startX": -6,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w101",
+      "answer": "СОЦИОЛОГ",
+      "clue": "Специалист по социологии.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w102",
+      "answer": "БОРЩ",
+      "clue": "Суп со свёклой и другими овощами.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w103",
+      "answer": "ДИЕТА",
+      "clue": "Специально установленный режим питания.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w104",
+      "answer": "КОРКА",
+      "clue": "Кожура некоторых плодов, фруктов.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w105",
+      "answer": "ЦВЕТОЧЕК",
+      "clue": "Обычно Изображение мелких цветков на ткани, узоре.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w106",
+      "answer": "БАРАН",
+      "clue": "Жвачное парнокопытное дикое млекопитающее полорогих с густой волнистой шерстью и изогнутыми рогами.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w107",
+      "answer": "ВОДОРОСЛЬ",
+      "clue": "Низшее водяное растение, у которого отсутствует расчленение на корень, стебель и листья.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w108",
+      "answer": "МОРКОВЬ",
+      "clue": "Огородное растение, корнеплод с оранжевым сладковатым утолщённым корнем.",
+      "category": "nature",
+      "startX": -11,
+      "startY": -12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w109",
+      "answer": "УДОЧКА",
+      "clue": "Рыболовная снасть гибкая длинная палка, к которой прикреплена леса с крючком.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w110",
+      "answer": "КАЛИНА",
+      "clue": "Кустарник жимолостных с белыми цветками и красными горькими ягодами, а также его ягоды.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w111",
+      "answer": "КЛИН",
+      "clue": "Сужающийся к своему заострённому концу кусок дерева, металла; простейшее орудие такой формы.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w112",
+      "answer": "МАКУШКА",
+      "clue": "Верхняя оконечность, вершина чего-нибудь.",
+      "category": "nature",
+      "startX": -11,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w113",
+      "answer": "КОКТЕЙЛЬ",
+      "clue": "Напитоксмесь вина, сока с пряностями, сахаром; вообще смесь напитков с каким-нибудь добавками.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w114",
+      "answer": "ВИНОВНИК",
+      "clue": "Тот, кто виновен в чём-нибудь, а также тот, кто является причиной, источником чего-нибудь (тот, кому посвящено торжество, праздник;).",
+      "category": "nature",
+      "startX": 31,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w115",
+      "answer": "СЕРЕЖКА",
+      "clue": "Соцветие в виде поникающей кисти мелких цветов.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w116",
+      "answer": "ЧЕСНОК",
+      "clue": "Огородное и дикорастущее растение лилейных с острым вкусом и резким запахом, а также его дольчатая луковица.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w117",
+      "answer": "ПАРКЕТ",
+      "clue": "Планки из твёрдых пород дерева для покрытия полов, а также само такое покрытие.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w118",
+      "answer": "АСПИРАНТ",
+      "clue": "Специалист при высшем учебном заведении или научном учреждении, готовящийся к научной, научно-педагогической деятельности и к защите кандидатской диссертации.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w119",
+      "answer": "КОГОТЬ",
+      "clue": "Острое загнутое роговое образование на пальцах хищных птиц и зверей.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w120",
+      "answer": "ТУЛОВИЩЕ",
+      "clue": "Тело человека или животного без головы и конечностей.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w121",
+      "answer": "СИРЕНЬ",
+      "clue": "Крупный садовый кустарник маслиновых с лиловыми, белыми или розовыми душистыми соцветиями.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w122",
+      "answer": "ТРУБОЧКА",
+      "clue": "Кондитерское изделие в форме трубки.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w123",
+      "answer": "ОБОРОТЕНЬ",
+      "clue": "В сказках, народных поверьях: существо, способное менять человеческий облик и превращаться в животное, предмет.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w124",
+      "answer": "ЗУБР",
+      "clue": "Крупный дикий лесной бык, сходный с бизоном.",
+      "category": "nature",
+      "startX": -12,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w125",
+      "answer": "СПАСАТЕЛЬ",
+      "clue": "Специалист по спасательным работам.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w126",
+      "answer": "ТЕХНИК",
+      "clue": "Специалист в области техники, технических наук.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w127",
+      "answer": "ЧАШЕЧКА",
+      "clue": "Наружный зелёный покров цветка, защищающий бутон.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w128",
+      "answer": "ЧЕРЕДА",
+      "clue": "Болотная трава сложноцветных с жёлтыми или белыми цветками, в медицине.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w129",
+      "answer": "КРАБ",
+      "clue": "Десятиногое ракообразное животное.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w130",
+      "answer": "ПЕЧЕНЬЕ",
+      "clue": "Кондитерское изделие из кусочков сладкого теста.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w131",
+      "answer": "ПЕТРУШКА",
+      "clue": "Корнеплод зонтичных, корень и листья которого как приправа к кушаньям.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w132",
+      "answer": "МЕТАЛЛУРГ",
+      "clue": "Специалист по металлургии.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w133",
+      "answer": "БОГОСЛОВ",
+      "clue": "Специалист по богословию.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w134",
+      "answer": "ВИНОВНЫЙ",
+      "clue": "Тот, кто совершил преступление, проступок, на ком лежит вина.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w135",
+      "answer": "СВЕКЛА",
+      "clue": "Корнеплод с толстым сладким корнем, идущим в пищу.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w136",
+      "answer": "КЛЕЩ",
+      "clue": "Мелкое членистоногое животное отряда паукообразных.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w137",
+      "answer": "ПИРОЖНОЕ",
+      "clue": "Кондитерское изделие небольшого размера из сладкого сдобного теста, обычно с начинкой, с кремом.",
+      "category": "nature",
+      "startX": 34,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w138",
+      "answer": "КОМПОТ",
+      "clue": "Сладкое кушанье из сваренных на воде фруктов, ягод.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w139",
+      "answer": "ПЛОТНИК",
+      "clue": "Рабочий, занимающийся простой обработкой дерева, постройкой деревянных зданий.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w140",
+      "answer": "ТЕНДЕР",
+      "clue": "Сцеплённый с паровозом специальный вагон для топлива, воды, инструментов или приспособленная для этого задняя часть паровоза.",
+      "category": "nature",
+      "startX": -8,
+      "startY": -2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w141",
+      "answer": "ЖИЛКА",
+      "clue": "Тонкая ветвеобразная прослойка в горной породе, дереве.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w142",
+      "answer": "ГРАФИН",
+      "clue": "Широкий книзу сосуд с узким длинным горлом (для воды, напитков).",
+      "category": "nature",
+      "startX": 6,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w143",
+      "answer": "ПОВОДОК",
+      "clue": "Короткий повод, а также ремень, на котором водят собак.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w144",
+      "answer": "ПЬЯНКА",
+      "clue": "Распивание спиртных напитков.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w145",
+      "answer": "ФИГА",
+      "clue": "Фиговое дерево, а также плод этого дерева.",
+      "category": "nature",
+      "startX": 3,
+      "startY": -11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w146",
+      "answer": "СЕМИНАРИЯ",
+      "clue": "Название некоторых специальных средних учебных заведений.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w147",
+      "answer": "ЦЫПЛЕНОК",
+      "clue": "Птенец курицы (а также цесарки, индейки и некоторых других птиц из отряда куриных).",
+      "category": "nature",
+      "startX": 37,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w148",
+      "answer": "ЛИЧИНКА",
+      "clue": "У земноводных, рыб и многих беспозвоночных: животное в стадии развития от рождения или выхода из яйца до превращения во взрослую особь или в куколку.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w149",
+      "answer": "ПОРТВЕЙН",
+      "clue": "Сладкое креплёное виноградное вино.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w150",
+      "answer": "КЛОП",
+      "clue": "Насекомое с колющим хоботком, питающееся кровью людей, животных или соком растений.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w151",
+      "answer": "ВОЛКОДАВ",
+      "clue": "Крупная собака, используемая для охоты на волков.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w152",
+      "answer": "ПОЛИТОЛОГ",
+      "clue": "Специалист по политологии.",
+      "category": "nature",
+      "startX": 34,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w153",
+      "answer": "ШАКАЛ",
+      "clue": "Хищное животное псовых, питающееся падалью.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w154",
+      "answer": "ЯРУС",
+      "clue": "Один из рядов расположенных друг над другом предметов.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w155",
+      "answer": "КИШЕЧНИК",
+      "clue": "Отдел пищеварительной системы, состоящий из кишок и следующий за желудком.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w156",
+      "answer": "ПАРИКМАХЕР",
+      "clue": "Мастер специалист по причёскам, завивке, стрижке, бритью.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w157",
+      "answer": "ХВОЯ",
+      "clue": "Игловидный или чешуйчатый лист некоторых (обычно вечнозелёных) деревьев или кустарников.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w158",
+      "answer": "БЕГЛЕЦ",
+      "clue": "Тот, кто предпринял побег, спасся бегством.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w159",
+      "answer": "КОРЕШОК",
+      "clue": "Место, где сшиты листы книги, тетради.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w160",
+      "answer": "МАКАРОНЫ",
+      "clue": "Пищевой продукт из пшеничного пресного теста в виде высушенных длинных узких трубочек.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w161",
+      "answer": "КОЗА",
+      "clue": "Одомашненный вид козлов.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w162",
+      "answer": "ЦВЕТНИК",
+      "clue": "Место, где посажены цветы, клумба.",
+      "category": "nature",
+      "startX": 20,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w163",
+      "answer": "КРОТ",
+      "clue": "Млекопитающее отряда насекомоядных, живущее в норах под землей, а также мех его.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w164",
+      "answer": "ЛЕПЕШКА",
+      "clue": "Плоское круглое изделие из печёного теста.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w165",
+      "answer": "ЛЕШИЙ",
+      "clue": "В славянской мифологии: человекообразное сказочное существо, живущее в лесу, дух леса, враждебный людям.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w166",
+      "answer": "САМОГОН",
+      "clue": "Алкогольный напиток, изготовляемый кустарным способом из хлеба, картофеля, корнеплодов.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w167",
+      "answer": "ВОЖАК",
+      "clue": "Человек, который ведёт за собой кого-нибудь (обычно многих), указывает путь.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w168",
+      "answer": "КЕФИР",
+      "clue": "Густой питательный напиток из перебродившего коровьего молока, заквашенного на специальных грибках.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w169",
+      "answer": "КОСАРЬ",
+      "clue": "Тот, кто косит траву, злаки.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w170",
+      "answer": "МОЙКА",
+      "clue": "Приспособление, специальное оборудование для мытья чего-нибудь.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w171",
+      "answer": "НОСИК",
+      "clue": "Выступающая в виде трубки часть чайника, соусника, кофейника, сосуда, через которую выливается жидкость.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w172",
+      "answer": "ХОРЕК",
+      "clue": "Хищный зверёк куньих с ценным мехом, а также мех его.",
+      "category": "nature",
+      "startX": 41,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w173",
+      "answer": "ПИТОМНИК",
+      "clue": "Место разведения растений или животных, а также опытный участок, на котором производится их изучение.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w174",
+      "answer": "СОСОК",
+      "clue": "Выступающая в виде шишечки, трубочки наружная часть молочной железы, на конце которой открываются молочные протоки.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w175",
+      "answer": "УШКО",
+      "clue": "Отверстие в иголке для продевания нитки.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w176",
+      "answer": "ФАНЕРА",
+      "clue": "Тонкие листы древесины для облицовки столярных изделий.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w177",
+      "answer": "ПЕРЕЛЕТ",
+      "clue": "Передвижение птиц из мест гнездования в места зимовок.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w178",
+      "answer": "ИППОДРОМ",
+      "clue": "Специально оборудованный участок для конных скачек и бегов, а также относящийся к нему комплекс специальных сооружений.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w179",
+      "answer": "МОЗАИКА",
+      "clue": "Узор из скреплённых друг с другом кусочков смальты, разноцветных камешков, эмали, дерева.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w180",
+      "answer": "ПРОЛЕТ",
+      "clue": "Свободное открытое пространство между чем-нибудь.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w181",
+      "answer": "СИМПОЗИУМ",
+      "clue": "Совещание, конференция по специальному научному вопросу.",
+      "category": "nature",
+      "startX": -22,
+      "startY": -11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w182",
+      "answer": "СЛИВА",
+      "clue": "Фруктовое дерево розоцветных с небольшими сочными плодами, а также самый такой плод с крупной косточкой.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w183",
+      "answer": "ТРОПИНКА",
+      "clue": "Тропа, тропка.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w184",
+      "answer": "ЩЕПКА",
+      "clue": "Тонкая пластинка, отколотая по слою дерева.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w185",
+      "answer": "ЩЕТИНА",
+      "clue": "У некоторых животных: жёсткая прямая шерсть.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w186",
+      "answer": "БАТОН",
+      "clue": "Белый хлеб продолговатой формы.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w187",
+      "answer": "БЛЮДЦЕ",
+      "clue": "Тарелочка под чашку или стакан с приподнятыми краями.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w188",
+      "answer": "ВОРОН",
+      "clue": "Большая всеядная птица с блестящим чёрным оперением.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w189",
+      "answer": "ОВЕС",
+      "clue": "Яровой злак, зёрна которого обычно идут на корм лошадям, птице, а также на крупу.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w190",
+      "answer": "РАДИСТ",
+      "clue": "Специалист по передаче и приёму сообщений по радио.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w191",
+      "answer": "РЕВИЗИЯ",
+      "clue": "Обследование чьей-нибудь деятельности для установления правильности и законности действий.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w192",
+      "answer": "РОЗЕТКА",
+      "clue": "Устройство для присоединения электроприборов к сети.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w193",
+      "answer": "АТТЕСТАТ",
+      "clue": "Официальный документ об окончании учебного заведения, о присвоении звания.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w194",
+      "answer": "БУНКЕР",
+      "clue": "Специально оборудованное вместилище для сыпучих и кусковых материалов.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w195",
+      "answer": "ГИБРИД",
+      "clue": "Животное или растение, полученное в результате скрещивания генетически (по видам, линиям, породам, сортам) различающихся особей.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w196",
+      "answer": "МОЛЬ",
+      "clue": "Маленькая бабочка, гусеница которой является вредителем меха, шерсти, хлебных зёрен, растений.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w197",
+      "answer": "ШАЙКА",
+      "clue": "Низкое и широкое деревянное или металлическое ведёрко с двумя ручками по бокам.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w198",
+      "answer": "КУСТАРНИК",
+      "clue": "Заросль кустов.",
+      "category": "nature",
+      "startX": -22,
+      "startY": -13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w199",
+      "answer": "ДИЧЬ",
+      "clue": "Мелкие дикие птицы и звери как предмет охоты.",
+      "category": "nature",
+      "startX": -5,
+      "startY": -15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w200",
+      "answer": "ЖИЛЕТ",
+      "clue": "Короткая мужская одежда без воротника и рукавов, поверх которой надевается пиджак, сюртук, фрак, а также женская одежда такого фасона.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w201",
+      "answer": "КВАС",
+      "clue": "Кисловатый напиток, настаиваемый с дрожжами на солоде, а также на ржаном хлебе, сухарях.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w202",
+      "answer": "КИСЕЛЬ",
+      "clue": "Студенистое жидкое кушанье.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w203",
+      "answer": "МЯКОТЬ",
+      "clue": "Сочная съедобная часть плода, ягоды или бескостного мяса.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w204",
+      "answer": "РЯБИНА",
+      "clue": "Дерево или кустарник розоцветных с собранными в кисти горьковатыми оранжево-красными плодами (ягодами), а также самые ягоды.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w205",
+      "answer": "СЕРДЦЕВИНА",
+      "clue": "Средняя, рыхлая часть стебля, ствола, корня растения.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w206",
+      "answer": "СМОРОДИНА",
+      "clue": "Кустарник со съедобными кисловато-сладкими ягодами, а также самые ягоды.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w207",
+      "answer": "ТВОРОГ",
+      "clue": "Пищевой продукт из сквашенного молока, освобождённого от сыворотки.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w208",
+      "answer": "ТЫКВА",
+      "clue": "Бахчевое растение с большими круглыми или овальными съедобными плодами, а также самый плод его.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w209",
+      "answer": "ДОЩЕЧКА",
+      "clue": "Небольшие деревянные пластинки заготовки для изделий.",
+      "category": "nature",
+      "startX": -18,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w210",
+      "answer": "ЛАВР",
+      "clue": "Южное вечнозелёное дерево или кустарник, душистые листья которого как специя.",
+      "category": "nature",
+      "startX": -23,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w211",
+      "answer": "ЯГОДИЦА",
+      "clue": "Одна из выпуклых частей тела человека между поясницей и бёдрами.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w212",
+      "answer": "БИЛЬЯРД",
+      "clue": "Игра на специальном столе, при которой ударами кия шары загоняются в лузы.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w213",
+      "answer": "ГВОЗДИКА",
+      "clue": "Травянистое дикорастущее и садовое растение с яркими цветками и (у некоторых разновидностей) с пряным запахом.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w214",
+      "answer": "ГИПНОЗ",
+      "clue": "Психофизиологическое состояние, похожее на сон или полусон, вызываемое внушением (словесным) и сопровождающееся подчинением воли спящего воле усыпляющего.",
+      "category": "nature",
+      "startX": -1,
+      "startY": -23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w215",
+      "answer": "КОВШ",
+      "clue": "Округлый сосуд с ручкой для зачерпывания жидкости, сыпучего.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w216",
+      "answer": "ПЕРСИК",
+      "clue": "Южное фруктовое дерево розоцветных, дающее сочные мясистые плоды с пушистой кожицей и крупной косточкой, а также самый плод его.",
+      "category": "nature",
+      "startX": -9,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w217",
+      "answer": "СПЕЦ",
+      "clue": "В первые годы советской власти: опытный специалист из интеллигенции.",
+      "category": "nature",
+      "startX": 19,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w218",
+      "answer": "РОЖЬ",
+      "clue": "Злак, из молотых зёрен которого выпекают чёрный хлеб.",
+      "category": "nature",
+      "startX": -9,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w219",
+      "answer": "СКОРПИОН",
+      "clue": "Ядовитое паукообразное членистоногое животное.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w220",
+      "answer": "ЧАЩА",
+      "clue": "Густой частый лес; заросль.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w221",
+      "answer": "ЯИЧНИЦА",
+      "clue": "Кушанье из поджаренных яиц.",
+      "category": "nature",
+      "startX": -28,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w222",
+      "answer": "ГИГИЕНА",
+      "clue": "Раздел медицины, изучающий условия сохранения здоровья, а также система действий, мероприятий, направленных на поддержание чистоты, здоровья.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w223",
+      "answer": "КУКУШКА",
+      "clue": "Лесная перелётная птица, обычно не вьющая своего гнезда и кладущая яйцо в чужое гнездо.",
+      "category": "nature",
+      "startX": -27,
+      "startY": -13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w224",
+      "answer": "ПРЕДПЛЕЧЬЕ",
+      "clue": "Часть руки (у животных передней конечности) между плечевой костью и кистью.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w225",
+      "answer": "РЫЛО",
+      "clue": "Вытянутая вперёд передняя часть головы у некоторых животных.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w226",
+      "answer": "УКРОП",
+      "clue": "Однолетнее травянистое растение зонтичных с мелкими листьями и жёлтыми соцветиями, как приправа к пище, в солениях.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w227",
+      "answer": "ОДУВАНЧИК",
+      "clue": "Травянистое растение сложноцветных с жёлтыми цветками и семенами на пушистых волосках, разносимых ветром.",
+      "category": "nature",
+      "startX": -16,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w228",
+      "answer": "УЛОВ",
+      "clue": "Количество пойманной рыбы, а также дичи, зверей.",
+      "category": "nature",
+      "startX": -26,
+      "startY": -13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w229",
+      "answer": "ЭЛЕКТРИК",
+      "clue": "Голубовато-синий с сероватым оттенком (о цвете).",
+      "category": "nature",
+      "startX": 17,
+      "startY": -25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w230",
+      "answer": "ДИЛЕТАНТ",
+      "clue": "Тот, кто занимается наукой или искусством без специальной профессиональной подготовки.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w231",
+      "answer": "ЛЮТИК",
+      "clue": "Травянистое растение с едким и ядовитым соком и обычно жёлтыми цветками.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w232",
+      "answer": "МУТЬ",
+      "clue": "Взвешенные в воде мелкие частицы ила или осадка, делающие ее непрозрачной.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w233",
+      "answer": "ХМЕЛЬ",
+      "clue": "Вьющееся растение тутовых с длинным тонким стеблем, а также семена некоторых культурных видов этого растения, в пивоварении, в кондитерском производстве, в промышленности.",
+      "category": "nature",
+      "startX": 10,
+      "startY": -29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w234",
+      "answer": "ЧУЖАК",
+      "clue": "Пришлый, посторонний человек (также о животном).",
+      "category": "nature",
+      "startX": -17,
+      "startY": -16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w235",
+      "answer": "БЛОХА",
+      "clue": "Маленькое прыгающее насекомое-паразит.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w236",
+      "answer": "ГОЛЕНЬ",
+      "clue": "Часть ноги (у животных задней конечности) от колена до стопы.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w237",
+      "answer": "НОРКА",
+      "clue": "Хищный пушной зверёк куньих с густой блестящей шерстью, а также мех его.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w238",
+      "answer": "ПРИМАНКА",
+      "clue": "Кусок пищи, а также всё то, чем приманивают.",
+      "category": "nature",
+      "startX": 16,
+      "startY": -20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w239",
+      "answer": "ФОЛЬГА",
+      "clue": "Тончайший металлический лист, в технике, для тиснения, для упаковки пищевых продуктов.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w240",
+      "answer": "ДОЛЬКА",
+      "clue": "Часть плода некоторых растений.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w241",
+      "answer": "КАБАЧОК",
+      "clue": "Огородное растение тыквенных с овальным продолговатым плодом, а также самый плод.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w242",
+      "answer": "РЖАВЧИНА",
+      "clue": "Красно-бурый налёт на железе, образующийся вследствие окисления и ведущий к разрушению металла, а также след на чём-нибудь от такого налёта.",
+      "category": "nature",
+      "startX": -35,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w243",
+      "answer": "АКАЦИЯ",
+      "clue": "Род деревьев и кустарников мимозовых.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w244",
+      "answer": "БАРАНКА",
+      "clue": "Пшеничный хлебец в виде кольца из заварного крутого теста.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w245",
+      "answer": "ВЕРДИКТ",
+      "clue": "Решение присяжных заседателей о виновности или невиновности обвиняемого.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w246",
+      "answer": "ЛОМОТЬ",
+      "clue": "Отрезанный ножом крупный плоский кусок хлеба или каравая.",
+      "category": "nature",
+      "startX": -26,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w247",
+      "answer": "ПУПОК",
+      "clue": "Впадина (у младенцев выпуклость) на середине живота, оставшаяся после отпадения пуповины.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w248",
+      "answer": "СЕЛЕКЦИЯ",
+      "clue": "Наука о методах создания сортов и гибридов растений, пород животных и культур микроорганизмов.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w249",
+      "answer": "ЧЕШУЯ",
+      "clue": "Мелкие твёрдые пластинки, расположенные по поверхности (растения, кожи некоторых животных) так, что каждая тесно прикрывает край соседней.",
+      "category": "nature",
+      "startX": -24,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w250",
+      "answer": "ВЕТЕРИНАР",
+      "clue": "Специалист по ветеринарии.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w251",
+      "answer": "ГЛУХАРЬ",
+      "clue": "Крупная лесная птица тетеревиных.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w252",
+      "answer": "ЗЕМЛЕДЕЛИЕ",
+      "clue": "Обработка земли с целью выращивания сельскохозяйственных растений.",
+      "category": "nature",
+      "startX": 40,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w253",
+      "answer": "ТОМАТ",
+      "clue": "Паста, соус из помидоров.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w254",
+      "answer": "УПРЯЖКА",
+      "clue": "Несколько упряжных животных, запряжённых вместе.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w255",
+      "answer": "ХЛОПЬЯ",
+      "clue": "Пушистые комочки, клочья чего-либо.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w256",
+      "answer": "ШИПОВНИК",
+      "clue": "Дикая кустарниковая роза с простыми (обычно немахровыми) цветками.",
+      "category": "nature",
+      "startX": -16,
+      "startY": -21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w257",
+      "answer": "БУЛОЧНАЯ",
+      "clue": "Магазин, торгующий хлебными изделиями.",
+      "category": "nature",
+      "startX": 47,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w258",
+      "answer": "РЫБОЛОВ",
+      "clue": "Человек, занимающийся рыбной ловлей; вообще тот, кто ловит рыбу.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w259",
+      "answer": "ЗЕЛЬЕ",
+      "clue": "Лечебный, ядовитый или привораживающий настой (из трав), смесь.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w260",
+      "answer": "ОТПРЫСК",
+      "clue": "Побег, отходящий от пня или корня.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w261",
+      "answer": "ПАНЦИРЬ",
+      "clue": "В старину: металлическая, из колец и пластин, одежда для защиты тела от ударов холодным оружием.",
+      "category": "nature",
+      "startX": -3,
+      "startY": -20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w262",
+      "answer": "ПАСТБИЩЕ",
+      "clue": "Место, где пасётся скот, кормятся животные.",
+      "category": "nature",
+      "startX": 29,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w263",
+      "answer": "ПЫЛЬЦА",
+      "clue": "Мужские половые клетки растения, находящиеся в тычинках.",
+      "category": "nature",
+      "startX": 29,
+      "startY": -5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w264",
+      "answer": "СТРУЖКА",
+      "clue": "Тонкий, узкий, обычно свернувшийся в завиток, слой дерева, металла, какого-нибудь твёрдого материала, срезанный острым инструментом при обработке.",
+      "category": "nature",
+      "startX": -33,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w265",
+      "answer": "ГИНЕКОЛОГ",
+      "clue": "Врач специалист по гинекологии.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w266",
+      "answer": "КАПКАН",
+      "clue": "Ловушка для поимки зверя.",
+      "category": "nature",
+      "startX": -3,
+      "startY": -22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w267",
+      "answer": "КОЛОДКА",
+      "clue": "Кусок дерева, служащий основой в некоторых инструментах, приборах.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w268",
+      "answer": "НАСТОЙ",
+      "clue": "Водный экстракт какого-нибудь вещества, растения.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w269",
+      "answer": "ПЮРЕ",
+      "clue": "Приправа к кушанью из протёртых овощей, а также вообще протёртая масса из фруктов, ягод или овощей.",
+      "category": "nature",
+      "startX": -9,
+      "startY": -14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w270",
+      "answer": "ТЕЛЬЦЕ",
+      "clue": "Обычно Небольшое образование в составе живой ткани человека и животного.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w271",
+      "answer": "ТЕРМОС",
+      "clue": "Специальный сосуд для хранения содержимого при постоянной температуре.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w272",
+      "answer": "УДАВ",
+      "clue": "Большая хищная змея тропических стран, обычно обвивающая свою жертву при нападении.",
+      "category": "nature",
+      "startX": 12,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w273",
+      "answer": "ФИАЛКА",
+      "clue": "Травянистое растение с фиолетовыми (или жёлтыми, белыми) цветками.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 43,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w274",
+      "answer": "ЯЗЫЧОК",
+      "clue": "Отросток в середине заднего края мягкого нёба.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w275",
+      "answer": "ЖЕРДЬ",
+      "clue": "Шест из длинного тонкого ствола дерева.",
+      "category": "nature",
+      "startX": -34,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w276",
+      "answer": "ЛИНГВИСТ",
+      "clue": "Специалист по лингвистике, языковед.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w277",
+      "answer": "ЛОТОС",
+      "clue": "Южное земноводное растение с красивыми крупными цветками, а также цветок его.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w278",
+      "answer": "ОТВАЛ",
+      "clue": "Приспособление в плуге для подъёма, отделения и переворачивания пласта земли.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w279",
+      "answer": "ПОЛЫНЬ",
+      "clue": "Эфироносное растение с мелкими корзинками цветков, с сильным запахом и горьким вкусом.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w280",
+      "answer": "САЖЕНЕЦ",
+      "clue": "Молодое растение, пересаженное из другого места (из питомника), в отличие от сеянца.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w281",
+      "answer": "СПЕЛЕОЛОГ",
+      "clue": "Специалист по спелеологии.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w282",
+      "answer": "ТОРФ",
+      "clue": "Полезное ископаемое плотная масса, образовавшаяся из перегнивших остатков болотных растений, как топливо, удобрение, теплоизоляционный материал.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w283",
+      "answer": "АНГАР",
+      "clue": "Специальное помещение для стоянки и текущего ремонта самолётов, вертолётов, дирижаблей.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w284",
+      "answer": "БУРЬЯН",
+      "clue": "Общее название высоких сорных трав.",
+      "category": "nature",
+      "startX": -24,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w285",
+      "answer": "ВОДОЛАЗ",
+      "clue": "Специалист, занимающийся подводными работами в водонепроницаемом костюме и со специальным снаряжением.",
+      "category": "nature",
+      "startX": 45,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w286",
+      "answer": "ЛИАНА",
+      "clue": "Древесное, кустарниковое или травянистое вьющееся или лазящее цепкое растение.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w287",
+      "answer": "НАЕЗДНИК",
+      "clue": "Тот, кто едет или ездит верхом, всадник.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w288",
+      "answer": "НАПЛЫВ",
+      "clue": "Плавная замена одного кадра другим.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w289",
+      "answer": "ОКУНЬ",
+      "clue": "Рыба с красноватыми нижними плавниками.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w290",
+      "answer": "САДОВОД",
+      "clue": "Специалист по садоводству; человек, разводящий сад, сады.",
+      "category": "nature",
+      "startX": -12,
+      "startY": -6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w291",
+      "answer": "ШМЕЛЬ",
+      "clue": "Родственное пчеле насекомое с толстым мохнатым тельцем.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w292",
+      "answer": "ГАЗЕЛЬ",
+      "clue": "Родственное антилопе полорогое млекопитающее, отличающееся стройностью и быстротой бега.",
+      "category": "nature",
+      "startX": -18,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w293",
+      "answer": "ГОРЧИЦА",
+      "clue": "Травянистое растение крестоцветных с жёлтыми цветками, семена которого используются в пищевой промышленности, в медицине и технике.",
+      "category": "nature",
+      "startX": 26,
+      "startY": -23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w294",
+      "answer": "КРЕМАТОРИЙ",
+      "clue": "Специально оборудованное здание для кремации.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w295",
+      "answer": "КУЛИК",
+      "clue": "Небольшая болотная птица с длинными ногами.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w296",
+      "answer": "ОРАНЖЕРЕЯ",
+      "clue": "Застеклённое помещение для выращивания и содержания теплолюбивых растений.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w297",
+      "answer": "ОШЕЙНИК",
+      "clue": "Кольцо (ременное, металлическое) с застёжкой, надеваемое на шею животного.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w298",
+      "answer": "ПОГОЛОВЬЕ",
+      "clue": "Общее количество голов скота, животных.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w299",
+      "answer": "ПОЛОВИЦА",
+      "clue": "Одна из досок, составляющих деревянный пол.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w300",
+      "answer": "УНИВЕРСАЛ",
+      "clue": "Работник, владеющий всеми специальностями в своей профессии.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w301",
+      "answer": "БУКЛЕТ",
+      "clue": "Печатное издание на одном листе, складывающемся тетрадкой или ширмочкой.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w302",
+      "answer": "КАБАРЕ",
+      "clue": "Небольшой ресторан с эстрадой, а также небольшой эстрадный театр в ресторане, кафе.",
+      "category": "nature",
+      "startX": -37,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w303",
+      "answer": "КУХАРКА",
+      "clue": "Прислуга на кухне, готовящая пищу.",
+      "category": "nature",
+      "startX": -19,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w304",
+      "answer": "ЛИКЕР",
+      "clue": "Сладкий пряный спиртной напиток из фруктовых и ягодных соков, настоев трав.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w305",
+      "answer": "МОЛЛЮСК",
+      "clue": "Беспозвоночное, с мягким телом животное, обычно покрытое раковиной.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w306",
+      "answer": "НАСТОЙКА",
+      "clue": "Спиртовой экстракт какого-нибудь вещества, растения.",
+      "category": "nature",
+      "startX": 30,
+      "startY": -26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w307",
+      "answer": "ПЕЧЕНКА",
+      "clue": "Печень животного как пища.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w308",
+      "answer": "ПИЦЦА",
+      "clue": "Кушанье тонкая лепёшка из теста с запечёнными на ней под соусом кусочками мяса, сыра, овощей, грибов.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w309",
+      "answer": "ПЛАВНИК",
+      "clue": "У водных животных: орган движения.",
+      "category": "nature",
+      "startX": 40,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w310",
+      "answer": "РАССАДА",
+      "clue": "Молодые растения, выращенные в защищённом грунте и предназначенные для пересадки на гряды, в открытый грунт.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w311",
+      "answer": "СМЫЧОК",
+      "clue": "Слегка изогнутая деревянная палочка с натянутым вдоль нее пучком конских волос, которой водят по струнам для извлечения звуков.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w312",
+      "answer": "СОБОЛЬ",
+      "clue": "Хищный зверёк куньих с ценной шелковистой буро-коричневой шерстью.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w313",
+      "answer": "ВИЛЫ",
+      "clue": "Ручное сельскохозяйственное орудие для подъема и разбрасывания сена, соломы и тому подобное в виде длинной рукоятки с деревянными или металлическими зубьями.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w314",
+      "answer": "КАДКА",
+      "clue": "Цилиндрической формы вместилище со стенками из деревянных клёпок, обтянутое обручами.",
+      "category": "nature",
+      "startX": -36,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w315",
+      "answer": "КАМЕНЩИК",
+      "clue": "Рабочий, специалист по кирпичной, каменной кладке.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w316",
+      "answer": "ПЕСЕЦ",
+      "clue": "Хищное млекопитающее псовых с ценным мехом, а также самый мех его (зимой белый).",
+      "category": "nature",
+      "startX": 11,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w317",
+      "answer": "СЕЯНЕЦ",
+      "clue": "Растение, выращенное из семян (в отличие от саженца).",
+      "category": "nature",
+      "startX": 31,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w318",
+      "answer": "АИСТ",
+      "clue": "Крупная перелётная птица с длинным прямым клювом из отряда голенастых.",
+      "category": "nature",
+      "startX": 30,
+      "startY": -25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w319",
+      "answer": "ЗВЕРСТВО",
+      "clue": "Бесчеловечный поступок, жестокость.",
+      "category": "nature",
+      "startX": 32,
+      "startY": -29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w320",
+      "answer": "КАРП",
+      "clue": "Пресноводная рыба, одомашненная разновидность сазана, разводимая в прудах.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w321",
+      "answer": "КОСТЯК",
+      "clue": "Основная, кадровая часть чего-нибудь.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w322",
+      "answer": "МАРИНАД",
+      "clue": "Соус из уксуса, пряностей и масла.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w323",
+      "answer": "МЕСИВО",
+      "clue": "Полужидкая смесь, то, что перемешено в вязкую массу.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w324",
+      "answer": "ОБЛАВА",
+      "clue": "Охота, при которой окружается место, где находится зверь, с тем, чтобы гнать его оттуда на охотника.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w325",
+      "answer": "ТЕПЛИЦА",
+      "clue": "Помещение, участок с защищённым грунтом для разведения и выращивания растений.",
+      "category": "nature",
+      "startX": 33,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w326",
+      "answer": "ТУШКА",
+      "clue": "Освежёванное и выпотрошенное тело убитого небольшого животного, птицы, рыбы.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w327",
+      "answer": "ГРИБОК",
+      "clue": "Лёгкая постройка в форме зонта для защиты от солнца, дождя.",
+      "category": "nature",
+      "startX": -16,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w328",
+      "answer": "ДЕТЕНЫШ",
+      "clue": "Молодое животное, находящееся при матери.",
+      "category": "nature",
+      "startX": -27,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w329",
+      "answer": "МАЛЫШКА",
+      "clue": "Ласково о маленьком ребёнке.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w330",
+      "answer": "МЕРЗЛОТА",
+      "clue": "Мерзлое состояние почвы; промерзшая почва.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w331",
+      "answer": "МЕХАНИК",
+      "clue": "Специалист по механике.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w332",
+      "answer": "МОДЕЛЬЕР",
+      "clue": "Специалист по изготовлению моделей одежды.",
+      "category": "nature",
+      "startX": -21,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w333",
+      "answer": "РАСЦВЕТКА",
+      "clue": "Сочетание цветов, подбор красок.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w334",
+      "answer": "РОГАТКА",
+      "clue": "Обычно Несколько крестообразно сколоченных кольев, преграждающих путь, проход.",
+      "category": "nature",
+      "startX": -23,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w335",
+      "answer": "САНТЕХНИК",
+      "clue": "Санитарный техник - специалист по санитарной технике.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w336",
+      "answer": "СУДАК",
+      "clue": "Промысловая рыба окунёвых.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w337",
+      "answer": "ФАСОЛЬ",
+      "clue": "Растение бобовых с длинными узкими стручками, а также сами стручки и плоды его (зерна).",
+      "category": "nature",
+      "startX": 24,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w338",
+      "answer": "ГРЫЗУН",
+      "clue": "Млекопитающее с сильно развитыми передними зубами, приспособленными для питания твёрдыми растительными кормами.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w339",
+      "answer": "КАНАРЕЙКА",
+      "clue": "Маленькая южная птичка вьюрковых с ярким, обычно жёлтым оперением.",
+      "category": "nature",
+      "startX": 30,
+      "startY": -20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w340",
+      "answer": "ЛАНДЫШ",
+      "clue": "Травянистое растение лилейных с душистыми мелкими белыми цветками в форме колокольчиков.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w341",
+      "answer": "СИНИЦА",
+      "clue": "Небольшая пёстрая птица отряда воробьиных.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w342",
+      "answer": "ЭКОЛОГ",
+      "clue": "Специалист в области экологии.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w343",
+      "answer": "ЛЕСОСЕКА",
+      "clue": "Участок спелого леса, предназначенный для вырубки, повала, а также место, где производятся такие работы.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w344",
+      "answer": "ЛИСИЦА",
+      "clue": "Хищное млекопитающее псовых с длинным пушистым хвостом, а также мех его.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w345",
+      "answer": "ПРАКТИК",
+      "clue": "Специалист, который хорошо изучил своё дело на практике.",
+      "category": "nature",
+      "startX": 29,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w346",
+      "answer": "ПРОГОН",
+      "clue": "Огороженная боковая деревенская улица, дорога, по которой гонят стадо.",
+      "category": "nature",
+      "startX": 33,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w347",
+      "answer": "СЕМЕСТР",
+      "clue": "Учебное полугодие в высших или специальных средних учебных заведениях.",
+      "category": "nature",
+      "startX": -7,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w348",
+      "answer": "ТАБУН",
+      "clue": "Стадо лошадей, а также оленей и некоторых других животных.",
+      "category": "nature",
+      "startX": 38,
+      "startY": -21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w349",
+      "answer": "ХЛЫСТ",
+      "clue": "Тонкий и гибкий прут или упругая плётка.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w350",
+      "answer": "ХОРЕОГРАФ",
+      "clue": "Специалист по хореографии.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w351",
+      "answer": "ХРИЗАНТЕМА",
+      "clue": "Декоративное растение сложноцветных с пышными махровыми цветками.",
+      "category": "nature",
+      "startX": 29,
+      "startY": -29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w352",
+      "answer": "ЗАДНИЦА",
+      "clue": "Ягодицы, зад.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w353",
+      "answer": "КЛУБЕНЬ",
+      "clue": "Мясистое утолщение корня или стебля растения.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w354",
+      "answer": "МАТРЕШКА",
+      "clue": "Полуовальная полая разнимающаяся посередине деревянная расписная кукла, в которую вставляются другие такие же куклы меньшего размера.",
+      "category": "nature",
+      "startX": 33,
+      "startY": -21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w355",
+      "answer": "ПЕКАРНЯ",
+      "clue": "Предприятие по выпечке хлебных изделий.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w356",
+      "answer": "ПОПА",
+      "clue": "Ягодицы (обычно по отношению к ребенку).",
+      "category": "nature",
+      "startX": 29,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w357",
+      "answer": "СРУБ",
+      "clue": "Четырёхугольное сооружение из венцов.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w358",
+      "answer": "УЛЕЙ",
+      "clue": "Специальный ящик (или выдолбленная колода) для содержания пчёл.",
+      "category": "nature",
+      "startX": 25,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w359",
+      "answer": "ЮРТА",
+      "clue": "Переносное - обычно конусообразное - жилище некоторых народов Центральной и Средней Азии и Сибири, состоящее из остова, покрытого войлоком или шкурами.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w360",
+      "answer": "ДУПЛО",
+      "clue": "Полое пространство в стволе дерева.",
+      "category": "nature",
+      "startX": -12,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w361",
+      "answer": "КОФЕЙНЯ",
+      "clue": "Маленький ресторан с продажей кофе.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w362",
+      "answer": "НАВОДЧИК",
+      "clue": "Военнослужащий специалист, который наводит оружие на цель и производит выстрел.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w363",
+      "answer": "ПОТРОХА",
+      "clue": "Внутренности животного (обычно птицы или рыбы), идущие в пищу.",
+      "category": "nature",
+      "startX": 37,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w364",
+      "answer": "ПРИЧАСТИЕ",
+      "clue": "В грамматике: форма глагола, обладающая наряду с категориями глагола (время, залог, вид) категориями прилагательного (род, падеж).",
+      "category": "nature",
+      "startX": 46,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w365",
+      "answer": "ТОКАРЬ",
+      "clue": "Рабочий специалист по механической обработке твёрдых материалов, по токарному делу.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w366",
+      "answer": "ФИКУС",
+      "clue": "Тропическое вечнозелёное дерево тутовых с широкими плотными овальными листьями, разводимое как комнатное декоративное растение.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w367",
+      "answer": "ШЕЛКОПРЯД",
+      "clue": "Бабочка, гусеница которой вьёт коконы, идущие на изготовление шелка.",
+      "category": "nature",
+      "startX": -27,
+      "startY": -23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w368",
+      "answer": "ЯСЕНЬ",
+      "clue": "Дерево маслиновых с перистыми листьями и тяжёлой упругой древесиной.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w369",
+      "answer": "АГНЕЦ",
+      "clue": "Ягнёнок (обычно как жертвенное животное).",
+      "category": "nature",
+      "startX": 24,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w370",
+      "answer": "ВЕРСТАК",
+      "clue": "Специально оборудованный рабочий стол для столярной, слесарной или другой ручной работы.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w371",
+      "answer": "ГРАНАТ",
+      "clue": "Южное дерево, а также круглый зернистый тёмно-красный плод его с многочисленными кисло-сладкими семенами.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w372",
+      "answer": "ДРЕМА",
+      "clue": "Травянистое растение семейства гвоздичных с поникшими, как бы дремлющими цветками.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w373",
+      "answer": "ЗЛАК",
+      "clue": "Растение со стеблем в виде полой коленчатой соломины и с мелкими цветками в колосьях или метёлках.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w374",
+      "answer": "КИЛЬКА",
+      "clue": "Небольшая промысловая рыба сельдевых.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w375",
+      "answer": "КЛИШЕ",
+      "clue": "Рельефное изображение на металле, дереве, пластмассе или линолеуме для полиграфического воспроизведения иллюстраций, чертежей.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w376",
+      "answer": "КОРОМЫСЛО",
+      "clue": "Предмет для ношения двух вёдер на плечетолстая изогнутая деревянная планка с крючками или выемками на концах.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w377",
+      "answer": "ЛЕДЕНЕЦ",
+      "clue": "Сорт фруктовой карамели прозрачная и твёрдая конфета без начинки.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w378",
+      "answer": "ПИХТА",
+      "clue": "Вечнозелёное хвойное дерево сосновых с мягкой плоской хвоей и с прямо стоящими шишками.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w379",
+      "answer": "ПРИПРАВА",
+      "clue": "То, чем приправляют кушанье для вкуса.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w380",
+      "answer": "СЕЛЬДЕРЕЙ",
+      "clue": "Огородное растение зонтичных, корень и листья которого в пищу как приправа.",
+      "category": "nature",
+      "startX": 35,
+      "startY": -33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w381",
+      "answer": "СТЕКЛЫШКО",
+      "clue": "Кусочек или небольшой лист стекла.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w382",
+      "answer": "СТОМАТОЛОГ",
+      "clue": "Врач специалист по стоматологии.",
+      "category": "nature",
+      "startX": -35,
+      "startY": -19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w383",
+      "answer": "ХЛОРОФИЛЛ",
+      "clue": "Зелёный пигмент растений.",
+      "category": "nature",
+      "startX": 41,
+      "startY": -36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w384",
+      "answer": "ЧЕРНИКА",
+      "clue": "Кустарничек брусничных с круглыми чёрно-синими сладкими ягодами, а также ягоды его.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w385",
+      "answer": "ЗАСЛОНКА",
+      "clue": "Железный лист с ручкой, закрывающий входное отверстие печи, а также вообще приспособление для закрывания отверстий.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w386",
+      "answer": "ИРИС",
+      "clue": "Многолетнее травянистое растение с крупными яркими цветками.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w387",
+      "answer": "КИПАРИС",
+      "clue": "Южное вечнозелёное хвойное дерево, с пирамидальной кроной.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w388",
+      "answer": "КОРЕНЬЯ",
+      "clue": "Корни некоторых корнеплодов (пастернака, петрушки, сельдерея и тому подобное), употребляемые в пищу.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w389",
+      "answer": "КОРНЕВИЩЕ",
+      "clue": "Подземный побег многолетних травянистых растений, похожий на корень.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w390",
+      "answer": "ЛЕЧЕБНИЦА",
+      "clue": "Лечебное учреждение специального назначения.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 57,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w391",
+      "answer": "ОБЛИЦОВКА",
+      "clue": "Слой материала, которым облицовываются изделия, сооружения.",
+      "category": "nature",
+      "startX": -33,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w392",
+      "answer": "ОРХИДЕЯ",
+      "clue": "Травянистое растение с душистыми цветками разнообразной формы и окраски, часто разводимое как декоративное.",
+      "category": "nature",
+      "startX": 39,
+      "startY": -36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w393",
+      "answer": "СТУПА",
+      "clue": "Тяжёлый металлический, деревянный или каменный сосуд, в котором толкут что-нибудь пестом.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w394",
+      "answer": "ТРУХА",
+      "clue": "Сыпучая сухая масса мелкие остатки сена, перегнившего дерева, бумаги.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w395",
+      "answer": "БОТВА",
+      "clue": "Стебель и листья корнеплодов, клубнеплодов, бобовых.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w396",
+      "answer": "БУЙВОЛ",
+      "clue": "Крупное жвачное животное, родственное быку, с большой головой на короткой толстой шее и короткими ногами.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w397",
+      "answer": "ВАРЕВО",
+      "clue": "Горячее жидкое кушанье, похлёбка.",
+      "category": "nature",
+      "startX": 40,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w398",
+      "answer": "ГРАЧ",
+      "clue": "Птица вороновых с чёрным, отливающим в блеск оперением.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w399",
+      "answer": "ДЕРЕВЯШКА",
+      "clue": "Кусочек дерева, деревянный брусок.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w400",
+      "answer": "ЖАСМИН",
+      "clue": "Садовый кустарник маслиновых с белыми душистыми цветками.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w401",
+      "answer": "КОРШУН",
+      "clue": "Крупная хищная птица ястребиных.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w402",
+      "answer": "КОСМЕТОЛОГ",
+      "clue": "Врачспециалист по косметологии.",
+      "category": "nature",
+      "startX": -29,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w403",
+      "answer": "ЛОЦМАН",
+      "clue": "Специалист по проводке судов, хорошо знающий фарватер.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w404",
+      "answer": "МОШКА",
+      "clue": "Мелкое двукрылое насекомое.",
+      "category": "nature",
+      "startX": 39,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w405",
+      "answer": "ПЕРЕЛЕСОК",
+      "clue": "Небольшой лес, отделённый полянами от других лесных участков, или редкий лес, соединяющий лесные массивы.",
+      "category": "nature",
+      "startX": 35,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w406",
+      "answer": "ПИОН",
+      "clue": "Декоративное растение лютиковых с крупными яркими цветками (белыми, розовыми, малиново-красными).",
+      "category": "nature",
+      "startX": 63,
+      "startY": 28,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w407",
+      "answer": "ХИМЕРА",
+      "clue": "Неосуществимая, несбыточная и странная мечта.",
+      "category": "nature",
+      "startX": -31,
+      "startY": -17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w408",
+      "answer": "БУЗИНА",
+      "clue": "Кустарник или деревце жимолостных с чёрными или красными ягодами.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w409",
+      "answer": "ВЫПЕЧКА",
+      "clue": "Выпечные изделия из муки.",
+      "category": "nature",
+      "startX": 32,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w410",
+      "answer": "КОРМ",
+      "clue": "Пища животных.",
+      "category": "nature",
+      "startX": 55,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w411",
+      "answer": "КОРЯГА",
+      "clue": "Суковатый (часто погрузившийся в воду) кусок сваленного, подгнившего дерева.",
+      "category": "nature",
+      "startX": -26,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w412",
+      "answer": "МАСЛИНА",
+      "clue": "Вечнозелёное дерево и кустарник, а также съедобный плод его, внешне похожий на маленькую сливу.",
+      "category": "nature",
+      "startX": 15,
+      "startY": -6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w413",
+      "answer": "МИНДАЛЬ",
+      "clue": "Южное дерево или кустарник розоцветных, с плодами светлыми удлинёнными орехами, а также сами орехи.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w414",
+      "answer": "МЯТА",
+      "clue": "Душистая многолетняя трава, в медицине, в парфюмерной, пищевой промышленности.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w415",
+      "answer": "ОБОНЯНИЕ",
+      "clue": "Одно из внешних чувств человека и животного способность воспринимать и различать запахи.",
+      "category": "nature",
+      "startX": -34,
+      "startY": -22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w416",
+      "answer": "ОПЕНОК",
+      "clue": "Съедобный пластинчатый гриб на тонкой ножке, растущий группами у корней деревьев, на пнях.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w417",
+      "answer": "ОСОКА",
+      "clue": "Многолетняя (обычно болотная) трава с твёрдыми узкими и длинными листьями.",
+      "category": "nature",
+      "startX": 10,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w418",
+      "answer": "ПИЩЕВОД",
+      "clue": "Отдел пищеварительной системы трубчатый мышечный орган, соединяющий глотку с желудком и служащий для проведения пищи.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w419",
+      "answer": "ПОМОИ",
+      "clue": "Грязная вода после мытья посуды, продуктов и тому подобное (обычно с какими-либо отбросами).",
+      "category": "nature",
+      "startX": -37,
+      "startY": -16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w420",
+      "answer": "СКВОРЕЦ",
+      "clue": "Небольшая перелётная певчая птица отряда воробьиных с тёмным оперением.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w421",
+      "answer": "ЯЧМЕНЬ",
+      "clue": "Хлебный злак, обычно яровой.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w422",
+      "answer": "БАРБАРИС",
+      "clue": "Колючий кустарник с мелкими красными кислыми ягодами, а также его ягоды.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w423",
+      "answer": "БЛИНЧИК",
+      "clue": "Маленькая тонкая лепёшка из пресного жидкого теста, испечённая на сковороде, на жару.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w424",
+      "answer": "ВИНЕГРЕТ",
+      "clue": "Холодное кушанье из мелко нарезанных овощей, мяса или рыбы, яиц с соусом, маслом.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w425",
+      "answer": "ВОБЛА",
+      "clue": "Небольшая промысловая рыба карповых.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w426",
+      "answer": "ГАРНИР",
+      "clue": "Овощи, каша и другие добавления к мясным и рыбным блюдам.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w427",
+      "answer": "ГРИМЕР",
+      "clue": "Специалист, занимающийся гримировкой артистов.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w428",
+      "answer": "ЖЕЛЕ",
+      "clue": "Сладкое студенистое кушанье из фруктовых соков, сливок, сметаны, приготовляемое с желатином.",
+      "category": "nature",
+      "startX": -33,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w429",
+      "answer": "ЗАНОЗА",
+      "clue": "Тонкая, острая частица дерева, металла и тому подобное, вонзившаяся под кожу.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w430",
+      "answer": "КАЛАЧ",
+      "clue": "Пшеничный хлеб, по форме напоминающий замок с дужкой.",
+      "category": "nature",
+      "startX": 28,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w431",
+      "answer": "НЕБЫЛИЦА",
+      "clue": "Вымысел, лживое сообщение.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w432",
+      "answer": "ОБРУБОК",
+      "clue": "Отрубленный кусок дерева.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w433",
+      "answer": "ПАДАЛЬ",
+      "clue": "Также Труп павшего животного.",
+      "category": "nature",
+      "startX": 43,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w434",
+      "answer": "ПОДВИЖКА",
+      "clue": "Небольшое смещение, продвижение (льда, почвы).",
+      "category": "nature",
+      "startX": 62,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w435",
+      "answer": "ПОХЛЕБКА",
+      "clue": "Жидкая пища, род супа из картофеля или крупы.",
+      "category": "nature",
+      "startX": -43,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w436",
+      "answer": "ПУТЫ",
+      "clue": "Веревки, ремни и тому подобное, которыми связывают руки, ноги с целью лишить свободы.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w437",
+      "answer": "СВОРА",
+      "clue": "Две борзых или две пары борзых собак на сворке.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w438",
+      "answer": "ФЛАГМАН",
+      "clue": "Командующий крупным соединением военных кораблей, эскадрой.",
+      "category": "nature",
+      "startX": 29,
+      "startY": -12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w439",
+      "answer": "ЧЕРНОЗЕМ",
+      "clue": "Плодородная перегнойная почва тёмного цвета.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w440",
+      "answer": "ЧЕРТОПОЛОХ",
+      "clue": "Сорное колючее растение сложноцветных с кустистым стеблем и пунцовыми цветками.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w441",
+      "answer": "ШУРУП",
+      "clue": "Винт с конусообразным стержнем для крепления деревянных деталей.",
+      "category": "nature",
+      "startX": -27,
+      "startY": -23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w442",
+      "answer": "ЩЕТИНКА",
+      "clue": "Один волосок щетины, а также вообще один жёсткий волос.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w443",
+      "answer": "БРАГА",
+      "clue": "Слабоалкогольный напиток, род домашнего пива.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w444",
+      "answer": "КОРИЦА",
+      "clue": "Высушенная кора ветвей некоторых тропических деревьев лавровых, как пряность.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w445",
+      "answer": "ЛАМПАДА",
+      "clue": "Небольшой сосуд с фитилём, наполняемый деревянным маслом и зажигаемый перед иконой, перед божницей.",
+      "category": "nature",
+      "startX": -43,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w446",
+      "answer": "МАЛЕК",
+      "clue": "Маленькая рыбка или моллюск, недавно вышедшие из личинки, из яйца.",
+      "category": "nature",
+      "startX": -35,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w447",
+      "answer": "МЕТАЛЛИСТ",
+      "clue": "Работник металлопромышленности, специалист по металлам, по металловедению.",
+      "category": "nature",
+      "startX": -40,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w448",
+      "answer": "МУХОМОР",
+      "clue": "Ядовитый пластинчатый гриб с белой или красной в белых крапинках шляпкой.",
+      "category": "nature",
+      "startX": 35,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w449",
+      "answer": "НАВАР",
+      "clue": "Жидкость, насыщенная варящимся в ней продуктом.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w450",
+      "answer": "НАМОРДНИК",
+      "clue": "Ременная или проволочная сетка, надеваемая на морду собаки или другого животного.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w451",
+      "answer": "ПАШТЕТ",
+      "clue": "Кушанье в виде пасты из дичи, печёнки, рыбы, а также слоёный пирог с такой пастой.",
+      "category": "nature",
+      "startX": -37,
+      "startY": -16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w452",
+      "answer": "ПОДЕЛКА",
+      "clue": "Обычно Мелкое изделие, изготовленное ручным способом.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w453",
+      "answer": "СТРИЖ",
+      "clue": "Небольшая птица отряда длиннокрылых.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w454",
+      "answer": "ЦАПЛЯ",
+      "clue": "Большая болотная птица отряда голенастых с длинными шеей и клювом.",
+      "category": "nature",
+      "startX": -25,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w455",
+      "answer": "ЭКСКУРС",
+      "clue": "Отступление от главной темы изложения для освещения, разработки побочного вопроса.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w456",
+      "answer": "ЯГУАР",
+      "clue": "Хищное животное кошачьих с яркой жёлтой шерстью и чёрными пятнами на ней.",
+      "category": "nature",
+      "startX": 45,
+      "startY": -36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w457",
+      "answer": "ЯЩЕР",
+      "clue": "Млекопитающее некоторых южных стран с чешуйчатым покрытием тела, длинным хвостом и маленькой головой.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w458",
+      "answer": "ИНДЕЙКА",
+      "clue": "Крупная домашняя птица куриных.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w459",
+      "answer": "КАРАТ",
+      "clue": "Мера массы алмазов и других драгоценных камней, равная 0,2 г.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w460",
+      "answer": "КЛЕШНЯ",
+      "clue": "Нижняя захватывающая часть конечности у ракообразных животных.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w461",
+      "answer": "КУШАНЬЕ",
+      "clue": "То, что приготовлено для еды.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w462",
+      "answer": "ЛЕБЕДА",
+      "clue": "Травянистое или кустарниковое растение, засоряющее посевы.",
+      "category": "nature",
+      "startX": 43,
+      "startY": -13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w463",
+      "answer": "ЛИСИЧКА",
+      "clue": "Съедобный пластинчатый гриб жёлтого цвета.",
+      "category": "nature",
+      "startX": 40,
+      "startY": -30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w464",
+      "answer": "МАРАЛ",
+      "clue": "Крупный сибирский и среднеазиатский олень с большими рогами.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w465",
+      "answer": "МЕТРДОТЕЛЬ",
+      "clue": "Распорядитель в ресторане, руководящий работой официантов.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w466",
+      "answer": "ОЛЬХА",
+      "clue": "Лиственное дерево или кустарник берёзовых.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 56,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w467",
+      "answer": "ПЕДИАТР",
+      "clue": "Врач специалист по педиатрии.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w468",
+      "answer": "ПЛОВ",
+      "clue": "Восточное кушанье из варёного риса с жиром, кусочками мяса и с пряностями.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w469",
+      "answer": "ПОВИДЛО",
+      "clue": "Сладкая масса из протёртых ягод, плодов, сваренных с сахаром.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w470",
+      "answer": "РОМАНИСТ",
+      "clue": "Писатель автор романа, романов.",
+      "category": "nature",
+      "startX": 69,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w471",
+      "answer": "СЕМГА",
+      "clue": "Промысловая рыба лососевых с мясом розового цвета.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w472",
+      "answer": "СУСЛИК",
+      "clue": "Небольшое животное беличьих, вредитель посевов, а также мех его.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w473",
+      "answer": "АВИАТОР",
+      "clue": "Специалист по управлению, вождению и обслуживанию летательных аппаратов.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w474",
+      "answer": "ГЛАДИАТОР",
+      "clue": "В Древнем Риме: боец из рабов или военнопленных, сражающийся на арене цирка с другим бойцом или с диким зверем.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w475",
+      "answer": "ЗВЕРИНЕЦ",
+      "clue": "Место, где в клетках содержат зверей для показа.",
+      "category": "nature",
+      "startX": 71,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w476",
+      "answer": "КЛЕВЕР",
+      "clue": "Кормовая трава бобовых с соцветиями в виде шаровидной головки.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w477",
+      "answer": "КУВШИНКА",
+      "clue": "Водное растение с крупными плавающими листьями и белыми, бело-розовыми или жёлтыми цветками, водяная лилия.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w478",
+      "answer": "КУРОПАТКА",
+      "clue": "Птица тетеревиных и фазановых.",
+      "category": "nature",
+      "startX": -37,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w479",
+      "answer": "ЛЕСПРОМХОЗ",
+      "clue": "Лесопромышленное хозяйство предприятие, занимающееся заготовкой, вывозом и сплавом леса.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w480",
+      "answer": "НАРЦИСС",
+      "clue": "Садовое луковичное растение с белыми или жёлтыми цветками.",
+      "category": "nature",
+      "startX": 12,
+      "startY": -39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w481",
+      "answer": "ОСЕТР",
+      "clue": "Крупная промысловая рыба без костного скелета, ценная своим мясом и икрой.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w482",
+      "answer": "ОСТРОГ",
+      "clue": "В древнерусских княжествах и в Русском государстве 1617 веках.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w483",
+      "answer": "РАЛЛИ",
+      "clue": "Авто- или мотогонки на специальных спортивных машинах.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w484",
+      "answer": "СЛАВИСТ",
+      "clue": "Специалист по славяноведению.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w485",
+      "answer": "СТУДЕНЬ",
+      "clue": "Холодное кушанье из сгустившегося мясного или рыбного навара с кусочками мяса, рыбы, холодец.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w486",
+      "answer": "ФАЗАН",
+      "clue": "Крупная птица отряда куриных с ярким оперением у самцов.",
+      "category": "nature",
+      "startX": -29,
+      "startY": -26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w487",
+      "answer": "ФИЗИОЛОГ",
+      "clue": "Специалист по физиологии.",
+      "category": "nature",
+      "startX": -29,
+      "startY": -26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w488",
+      "answer": "ЩЕГОЛ",
+      "clue": "Певчая птица вьюрковых с пёстрым оперением.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w489",
+      "answer": "АСТРОНАВТ",
+      "clue": "Специалист по астронавтике.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w490",
+      "answer": "БУКАШКА",
+      "clue": "Всякое маленькое, мелкое насекомое.",
+      "category": "nature",
+      "startX": -21,
+      "startY": -19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w491",
+      "answer": "ВЫМЯ",
+      "clue": "Молочные железы у самок млекопитающих животных.",
+      "category": "nature",
+      "startX": 62,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w492",
+      "answer": "ГЕОРГИН",
+      "clue": "Крупное садовое травянистое растение сложноцветных с большими яркими соцветиями.",
+      "category": "nature",
+      "startX": 70,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w493",
+      "answer": "ГОЛОВЕШКА",
+      "clue": "Кусок тлеющего или обуглившегося дерева.",
+      "category": "nature",
+      "startX": 46,
+      "startY": -18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w494",
+      "answer": "ДЖЕМ",
+      "clue": "Варенье из фруктов или ягод в виде густого желе.",
+      "category": "nature",
+      "startX": -46,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w495",
+      "answer": "ИЗЖОГА",
+      "clue": "Ощущение жжения в пищеводе.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w496",
+      "answer": "ЛЕСОРУБ",
+      "clue": "Рабочий, занимающийся рубкой, валкой леса.",
+      "category": "nature",
+      "startX": -38,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w497",
+      "answer": "ЛОСОСЬ",
+      "clue": "Крупная рыба с нежным мясом розового цвета.",
+      "category": "nature",
+      "startX": 41,
+      "startY": -28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w498",
+      "answer": "МОНТАЖНИК",
+      "clue": "Специалист по монтажу конструкций.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w499",
+      "answer": "НАЖИВКА",
+      "clue": "Приманка для рыбы или зверя (на удочке, в капкане, в западне).",
+      "category": "nature",
+      "startX": 76,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w500",
+      "answer": "ОСЬМИНОГ",
+      "clue": "Крупное головоногое животное с восемью большими щупальцами, снабжёнными присосками.",
+      "category": "nature",
+      "startX": 46,
+      "startY": -17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w501",
+      "answer": "ОЦЕНЩИК",
+      "clue": "Специалист, который устанавливает цену, производит оценку чего-нибудь.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w502",
+      "answer": "ПОДЛЕСОК",
+      "clue": "Кустарники и мелкие деревья, не достигающие высоты основного лесного массива и не относящиеся к основным породам данного леса.",
+      "category": "nature",
+      "startX": -46,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w503",
+      "answer": "СИЛОК",
+      "clue": "Петля для ловли птиц, мелких животных.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w504",
+      "answer": "СЫРОК",
+      "clue": "Плавленый сыр в небольшой упаковке.",
+      "category": "nature",
+      "startX": -39,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w505",
+      "answer": "ТРУЩОБА",
+      "clue": "Труднопроходимое, густо заросшее место.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w506",
+      "answer": "УЗДА",
+      "clue": "Часть сбруи ремни с удилами и поводьями, надеваемые на голову упряжного животного.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w507",
+      "answer": "ШАМПИНЬОН",
+      "clue": "Съедобный серовато-белый пластинчатый гриб.",
+      "category": "nature",
+      "startX": 71,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w508",
+      "answer": "АПТЕКАРЬ",
+      "clue": "Специалист работник аптеки.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w509",
+      "answer": "ВЫВОДОК",
+      "clue": "Птенцы или детёныши млекопитающих, выведенные одной самкой и держащиеся вместе.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w510",
+      "answer": "МАКОВКА",
+      "clue": "Плод мака, его семенная коробочка.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w511",
+      "answer": "НАРОСТ",
+      "clue": "То, что наросло, наслоилось на чём-нибудь.",
+      "category": "nature",
+      "startX": 52,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w512",
+      "answer": "НЕЗАБУДКА",
+      "clue": "Родственное медунице травянистое растение с мелкими голубыми цветками.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w513",
+      "answer": "ПАПИРУС",
+      "clue": "Тропическое травянистое растение осоковых.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w514",
+      "answer": "САРАНЧА",
+      "clue": "Также Стадное насекомое, вредитель сельского хозяйства, перелетающее большими массами.",
+      "category": "nature",
+      "startX": 55,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w515",
+      "answer": "СПЕЦОВКА",
+      "clue": "Специальная одежда для работы, обычно в виде куртки.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w516",
+      "answer": "ТРАХЕЯ",
+      "clue": "Часть дыхательных путей хрящевая трубка между гортанью и бронхами впереди пищевода.",
+      "category": "nature",
+      "startX": 52,
+      "startY": -15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w517",
+      "answer": "ТРЕСКА",
+      "clue": "Промысловая рыба северных морей.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w518",
+      "answer": "БОЛВАНКА",
+      "clue": "Заготовка для изделий отлитый в форму слиток металла, а также кусок дерева или другого материала.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w519",
+      "answer": "БОРОВИК",
+      "clue": "Съедобный гриб с темно-коричневой шляпкой на толстой и беловатой ножке; белый гриб.",
+      "category": "nature",
+      "startX": 16,
+      "startY": -36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w520",
+      "answer": "БУРДА",
+      "clue": "Мутное безвкусное жидкое кушанье.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w521",
+      "answer": "КОНЮШНЯ",
+      "clue": "Помещение для лошадей.",
+      "category": "nature",
+      "startX": 76,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w522",
+      "answer": "ЛЕСОВОД",
+      "clue": "Специалист по лесоводству.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w523",
+      "answer": "ЛУНЬ",
+      "clue": "Хищная птица ястребиных с серовато-белым оперением у самца.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w524",
+      "answer": "МАСТИКА",
+      "clue": "Род густой массы различного состава, применяемой в технике, строительстве.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w525",
+      "answer": "НЕРПА",
+      "clue": "Ластоногое млекопитающее тюленей, а также мех его.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w526",
+      "answer": "ПОГАНКА",
+      "clue": "Несъедобный, ядовитый гриб.",
+      "category": "nature",
+      "startX": 81,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w527",
+      "answer": "ПУЩА",
+      "clue": "Большой и густой труднопроходимый лес.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w528",
+      "answer": "РЕДИС",
+      "clue": "Вид редьки овощ с небольшим округлым или продолговатым корнем, покрытым тонкой белой, розовой или яркой красной кожицей.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w529",
+      "answer": "УБОЙ",
+      "clue": "Убивание животных для получения продуктов животноводства и звероводства.",
+      "category": "nature",
+      "startX": -21,
+      "startY": -18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w530",
+      "answer": "ХАРИУС",
+      "clue": "Пресноводная рыба лососей.",
+      "category": "nature",
+      "startX": -31,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w531",
+      "answer": "ЦИКАДА",
+      "clue": "Прыгающее насекомое с прозрачными крыльями, издающее характерный стрекот.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w532",
+      "answer": "АМФОРА",
+      "clue": "В античности: большой, с узким горлом и двумя ручками, сосуд для хранения вина, масла, зерна.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w533",
+      "answer": "БАРСУК",
+      "clue": "Хищный зверь куниц с неуклюжим телом, острой мордой и с густой длинной грубой шерстью, а также мех его.",
+      "category": "nature",
+      "startX": 45,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w534",
+      "answer": "ВЕРМУТ",
+      "clue": "Виноградное вино с настоями из трав.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w535",
+      "answer": "КЛЯП",
+      "clue": "Кусок дерева или тряпка, насильно засовываемая в рот для предупреждения крика, укусов.",
+      "category": "nature",
+      "startX": 57,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w536",
+      "answer": "КОРНЕПЛОД",
+      "clue": "Растение с толстым, мясистым корнем, идущим в пищу или на корм скоту (брюква, репа, свёкла и), а также самый такой корень.",
+      "category": "nature",
+      "startX": -53,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w537",
+      "answer": "ЛИМФА",
+      "clue": "Бесцветная жидкость в теле человека и позвоночных животных, образующаяся из плазмы крови и заполняющая межклеточные пространства.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w538",
+      "answer": "ОБЛЕПИХА",
+      "clue": "Высокий колючий кустарник или дерево лоховых с кисловатыми, тесно сидящими на ветках мелкими оранжево-жёлтыми ягодами, а также сами ягоды, имеющие целебные свойства.",
+      "category": "nature",
+      "startX": -38,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w539",
+      "answer": "ОПАЛУБКА",
+      "clue": "Форма будущей бетонной или железобетонной конструкции, наполняемая арматурой и бетонной смесью.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w540",
+      "answer": "ОТМЕТИНА",
+      "clue": "Метка, знак на чём-нибудь.",
+      "category": "nature",
+      "startX": -52,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w541",
+      "answer": "ПЕСТИК",
+      "clue": "Женский орган цветка, из которого образуется плод после оплодотворения пыльцой.",
+      "category": "nature",
+      "startX": -23,
+      "startY": -23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w542",
+      "answer": "ПИВОВАР",
+      "clue": "Специалист по пивоварению.",
+      "category": "nature",
+      "startX": 20,
+      "startY": -38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w543",
+      "answer": "ПЛАТАН",
+      "clue": "Большое дерево с зеленовато-серой корой и широкими лапчатыми листьями.",
+      "category": "nature",
+      "startX": 20,
+      "startY": -38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w544",
+      "answer": "ПОМЕСЬ",
+      "clue": "Животное, полученное от скрещивания двух разных пород.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w545",
+      "answer": "ПУПОВИНА",
+      "clue": "Плотный тяж, соединяющий тело плода с плацентой и служащий каналом для его питания.",
+      "category": "nature",
+      "startX": 61,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w546",
+      "answer": "ПУТИНА",
+      "clue": "Время промыслового лова рыбы.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w547",
+      "answer": "СЕЙНЕР",
+      "clue": "Рыболовное судно с кошельковым неводом.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w548",
+      "answer": "СЕЛЬДЬ",
+      "clue": "Небольшая морская промысловая рыба.",
+      "category": "nature",
+      "startX": 48,
+      "startY": -20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w549",
+      "answer": "СЛЕДОПЫТ",
+      "clue": "Охотник, выслеживающий зверя по следам.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_asia_orient_w550",
+      "answer": "СТАТИСТИК",
+      "clue": "Специалист по статистике.",
+      "category": "nature",
+      "startX": 78,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    }
+  ],
+  "sampleWords": [
+    "ЛЕТЧИК",
+    "ПОДВАЛ",
+    "КУРИЦА",
+    "МЕНЕДЖЕР",
+    "КОЛБАСА"
+  ]
+}

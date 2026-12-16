@@ -1,0 +1,5224 @@
+{
+  "regionId": "region_america_andes",
+  "regionName": "Андийский Хребет",
+  "continentName": "Южная Америка",
+  "difficulty": 4,
+  "wordsCount": 520,
+  "lettersCount": 3783,
+  "intersectionsCount": 551,
+  "boundingBox": {
+    "minX": -69,
+    "maxX": 81,
+    "minY": -29,
+    "maxY": 113
+  },
+  "words": [
+    {
+      "id": "region_america_andes_w1",
+      "answer": "КАНИКУЛЫ",
+      "clue": "Перерыв в занятиях, предоставляемый для отдыха (обычно в учебных заведениях).",
+      "category": "geography",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w2",
+      "answer": "ОКРЕСТНОСТЬ",
+      "clue": "Местность, прилегающая к чему-нибудь, окружающее пространство.",
+      "category": "geography",
+      "startX": 0,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w3",
+      "answer": "ОБРЫВ",
+      "clue": "Место, где что-нибудь оборвано.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w4",
+      "answer": "ГОНОРАР",
+      "clue": "Вознаграждение за труд лиц свободных профессий.",
+      "category": "geography",
+      "startX": 2,
+      "startY": -2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w5",
+      "answer": "РАЗВАЛИНА",
+      "clue": "Остатки разрушенного строения, поселения.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w6",
+      "answer": "ПРОКАТ",
+      "clue": "Металлические изделия определённого профиля, изготовленные прокаткой.",
+      "category": "geography",
+      "startX": 4,
+      "startY": -3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w7",
+      "answer": "СОДРУЖЕСТВО",
+      "clue": "Взаимная дружба, дружеское единение.",
+      "category": "geography",
+      "startX": -10,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w8",
+      "answer": "КАЗНА",
+      "clue": "Деньги, имущество, принадлежащие государству или общине, организации.",
+      "category": "geography",
+      "startX": 1,
+      "startY": 10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w9",
+      "answer": "РАВНИНА",
+      "clue": "Ровная, без высоких холмов земная поверхность, а также участок дна моря или океана без резких колебаний высот.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 4,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w10",
+      "answer": "СУВЕРЕНИТЕТ",
+      "clue": "Полная независимость государства от других государств в его внутренних делах и во внешней политике.",
+      "category": "geography",
+      "startX": -10,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w11",
+      "answer": "ПОДСОЗНАНИЕ",
+      "clue": "Область неясных, не вполне осознанных мыслей, чувств, представлений.",
+      "category": "geography",
+      "startX": 4,
+      "startY": -3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w12",
+      "answer": "МАТЕРИК",
+      "clue": "Обширное пространство суши, омываемое морями и океанами.",
+      "category": "geography",
+      "startX": 8,
+      "startY": 3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w13",
+      "answer": "ИНВЕСТОР",
+      "clue": "Вкладчик (физическое или юридическое лицо), осуществляемый инвестиции.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w14",
+      "answer": "СОПКА",
+      "clue": "Небольшая гора с округлой вершиной, холм, курган, а также (на Дальнем Востоке) вулкан.",
+      "category": "geography",
+      "startX": -3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w15",
+      "answer": "ПОДНОЖИЕ",
+      "clue": "Место у самого низа чего-нибудь, основание.",
+      "category": "geography",
+      "startX": 8,
+      "startY": 11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w16",
+      "answer": "СУБСИДИЯ",
+      "clue": "Денежное или натуральное пособие со стороны государства, учреждения.",
+      "category": "geography",
+      "startX": 6,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w17",
+      "answer": "УСТЬЕ",
+      "clue": "Место впадения реки (в море, озеро или другую реку).",
+      "category": "geography",
+      "startX": -6,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w18",
+      "answer": "ПЯТИЛЕТКА",
+      "clue": "Пятилетний план развития экономики.",
+      "category": "geography",
+      "startX": -12,
+      "startY": 7,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w19",
+      "answer": "НАЦИОНАЛИЗМ",
+      "clue": "Идеология и политика, исходящая из идей национального превосходства и противопоставления своей нации другим.",
+      "category": "geography",
+      "startX": 12,
+      "startY": -3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w20",
+      "answer": "УРАГАН",
+      "clue": "Ветер разрушительной силы.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w21",
+      "answer": "ГРАМОТА",
+      "clue": "Умение читать и писать.",
+      "category": "geography",
+      "startX": -2,
+      "startY": 5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w22",
+      "answer": "КАВКАЗЕЦ",
+      "clue": "Уроженец Кавказа, принадлежащий к одной из его коренных народностей.",
+      "category": "geography",
+      "startX": 8,
+      "startY": 9,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w23",
+      "answer": "ГОРОЖАНИН",
+      "clue": "Городской житель.",
+      "category": "geography",
+      "startX": -16,
+      "startY": 5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w24",
+      "answer": "МОГУЩЕСТВО",
+      "clue": "Большая сила, власть, влияние, мощь.",
+      "category": "geography",
+      "startX": 12,
+      "startY": 7,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w25",
+      "answer": "ПРОЛИВ",
+      "clue": "Узкое водное пространство, разделяющее участки суши и соединяющее смежные водные бассейны или их части.",
+      "category": "geography",
+      "startX": -12,
+      "startY": 7,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w26",
+      "answer": "ПЛОТИНА",
+      "clue": "Сооружение, перегораживающее реку, течение для подъёма уровня воды.",
+      "category": "geography",
+      "startX": 11,
+      "startY": 4,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w27",
+      "answer": "ГЛАДЬ",
+      "clue": "Обширное и гладкое водное или земное пространство.",
+      "category": "geography",
+      "startX": -16,
+      "startY": 5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w28",
+      "answer": "МОНАРХИЯ",
+      "clue": "Форма правления, при которой верховная власть принадлежит единоличному (обычно наследственному) правителю, а также государство во главе с таким правителем.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 2,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w29",
+      "answer": "НЕБОСКРЕБ",
+      "clue": "Очень высокий многоэтажный дом.",
+      "category": "geography",
+      "startX": -14,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w30",
+      "answer": "ТЫСЯЧЕЛЕТИЕ",
+      "clue": "Срок в тысячу лет.",
+      "category": "geography",
+      "startX": 19,
+      "startY": 7,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w31",
+      "answer": "РЕЗИДЕНТ",
+      "clue": "Представитель колониальной державы в протекторате.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w32",
+      "answer": "ПРИГОРОД",
+      "clue": "Посёлок, населённый пункт, примыкающий к большому городу.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 11,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w33",
+      "answer": "ЗАСТАВА",
+      "clue": "В дореволюционной России: место въезда в город, пункт контроля привозимых грузов и приезжающих.",
+      "category": "geography",
+      "startX": 13,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w34",
+      "answer": "ЗАГРАНИЦА",
+      "clue": "Иностранные государства, зарубежные страны.",
+      "category": "geography",
+      "startX": 10,
+      "startY": -8,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w35",
+      "answer": "ЭПИТЕТ",
+      "clue": "Образное, художественное определение как простейшая форма поэтического тропа.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w36",
+      "answer": "УГОДЬЕ",
+      "clue": "Место, территория как объект сельскохозяйственного использования или как место охоты (лес, озеро, поле, болото).",
+      "category": "geography",
+      "startX": 9,
+      "startY": -6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w37",
+      "answer": "ЖАНДАРМ",
+      "clue": "Человек, служащий в жандармерии.",
+      "category": "geography",
+      "startX": 24,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w38",
+      "answer": "КОНСУЛ",
+      "clue": "Должностное лицо дипломатического ведомства, представляющее и защищающее интересы своего государства и его граждан в каком-нибудь городе или административном районе иностранного государства.",
+      "category": "geography",
+      "startX": 11,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w39",
+      "answer": "БАРРЕЛЬ",
+      "clue": "Мера вместимости и объёма жидких и сыпучих тел в различных странах от 115 до 164 л.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w40",
+      "answer": "ПАРОМ",
+      "clue": "Плоскодонное судно или плот для переправы через реку (озеро, пролив) людей, транспортных средств, грузов.",
+      "category": "geography",
+      "startX": 6,
+      "startY": 7,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w41",
+      "answer": "МУШКЕТЕР",
+      "clue": "Солдат, вооружённый мушкетом.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 4,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w42",
+      "answer": "РАЙЦЕНТР",
+      "clue": "Районный центр город или село, населённый пункт, центр административно-территориального района.",
+      "category": "geography",
+      "startX": -9,
+      "startY": 11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w43",
+      "answer": "РАССОЛ",
+      "clue": "Жидкость, насыщенная соками засоленных в ней продуктов.",
+      "category": "geography",
+      "startX": -9,
+      "startY": 18,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w44",
+      "answer": "ДЕЛЬТА",
+      "clue": "Устье большой реки с его разветвлениями на отдельные рукава и прилегающая к нему часть суши.",
+      "category": "geography",
+      "startX": -4,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w45",
+      "answer": "ТУЗЕМЕЦ",
+      "clue": "Туземный, местный житель (обычно малоцивилизованной страны) в приезжему, иностранцу.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w46",
+      "answer": "АРЕАЛ",
+      "clue": "Область распространения чего-нибудь на земной поверхности, на какой-нибудь территории.",
+      "category": "geography",
+      "startX": 13,
+      "startY": 13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w47",
+      "answer": "ВОДОВОРОТ",
+      "clue": "Место в реке, море, в котором течения образуют вращательное движение.",
+      "category": "geography",
+      "startX": 4,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w48",
+      "answer": "ОБЪЕДИНЕНИЕ",
+      "clue": "Организация, общество.",
+      "category": "general",
+      "startX": 21,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w49",
+      "answer": "ПАТРИАРХИЯ",
+      "clue": "Церковная административно-территориальная единица, управляемая патриархом.",
+      "category": "geography",
+      "startX": 17,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w50",
+      "answer": "ПОЛУЧКА",
+      "clue": "Полученные за работу деньги, полученная заработная плата.",
+      "category": "geography",
+      "startX": 17,
+      "startY": 19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w51",
+      "answer": "ПРОРУБЬ",
+      "clue": "Отверстие, прорубленное во льду, на реке, водоёме.",
+      "category": "geography",
+      "startX": -19,
+      "startY": 1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w52",
+      "answer": "ВОЯКА",
+      "clue": "Испытанный и храбрый воин или тот, кто воюет задиристо и незадачливо.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w53",
+      "answer": "ЗАВОЕВАТЕЛЬ",
+      "clue": "Тот, кто завоевал, завоевывает что-нибудь (страну, земли).",
+      "category": "geography",
+      "startX": -12,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w54",
+      "answer": "ПОСАД",
+      "clue": "В Древней и средневековой Руси: торгово-промышленная часть города, обычно вне городской стены.",
+      "category": "geography",
+      "startX": 6,
+      "startY": -7,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w55",
+      "answer": "УБРАНСТВО",
+      "clue": "Отделка, обстановка, внешний вид.",
+      "category": "geography",
+      "startX": 17,
+      "startY": 22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w56",
+      "answer": "ВЫСЫЛКА",
+      "clue": "Удаление кого-либо с места жительства, из какой-либо местности, страны (обычно по решению административной или судебной власти).",
+      "category": "geography",
+      "startX": -12,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w57",
+      "answer": "ТРИЛЛИОН",
+      "clue": "Название числа, изображаемого единицей с двенадцатью или (в некоторых странах) с восемнадцатью нулями.",
+      "category": "geography",
+      "startX": 16,
+      "startY": -3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w58",
+      "answer": "ПЛАТО",
+      "clue": "Равнина, лежащая сравнительно высоко над уровнем моря и отделённая от соседней местности крутыми склонами, уступами.",
+      "category": "geography",
+      "startX": 15,
+      "startY": 0,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w59",
+      "answer": "ПОЙМА",
+      "clue": "Низкое место, заливаемое во время половодья.",
+      "category": "geography",
+      "startX": 25,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w60",
+      "answer": "ЩЕБЕНЬ",
+      "clue": "Измельчённый камень для строительных работ.",
+      "category": "geography",
+      "startX": -18,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w61",
+      "answer": "МЕМОРАНДУМ",
+      "clue": "Вручаемый представителю другой страны дипломатический документ с изложением взглядов правительства на какой-нибудь вопрос.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 24,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w62",
+      "answer": "НОВАТОР",
+      "clue": "Человек, который вносит новые, прогрессивные идеи, приёмы в какой-нибудь области деятельности.",
+      "category": "geography",
+      "startX": 28,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w63",
+      "answer": "ПОБРАТИМ",
+      "clue": "Человек, который вступил в побратимство, побратался с кем-нибудь (: породнённые города).",
+      "category": "geography",
+      "startX": 27,
+      "startY": 26,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w64",
+      "answer": "КВАРТПЛАТА",
+      "clue": "Сокращение: квартирная плата.",
+      "category": "geography",
+      "startX": -7,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w65",
+      "answer": "КЛАССИЦИЗМ",
+      "clue": "Направление в искусстве 17начала 19 веке.",
+      "category": "geography",
+      "startX": -9,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w66",
+      "answer": "ПРОТОКА",
+      "clue": "Боковой рукав реки, а также река, соединяющая два водоема.",
+      "category": "geography",
+      "startX": -19,
+      "startY": 1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w67",
+      "answer": "ФЕЛЬДМАРШАЛ",
+      "clue": "В дореволюционной русской и некоторых других армиях: высший генеральский чин, а также лицо, имеющее этот чин.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 22,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w68",
+      "answer": "ОЛИГАРХИЯ",
+      "clue": "В древности и в средние века: государство, в котором у власти стоит аристократическая верхушка.",
+      "category": "geography",
+      "startX": -1,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w69",
+      "answer": "ПОЛЫНЬЯ",
+      "clue": "Незамёрзшее или уже растаявшее место на ледяной поверхности реки, водоёма.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w70",
+      "answer": "ГОРСОВЕТ",
+      "clue": "Городской Совет народных депутатов - представительный орган государственной власти в городе.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w71",
+      "answer": "МЕТРОПОЛИЯ",
+      "clue": "Государство по отношению к своим колониям, эксплуатируемым территориям, экономически зависимым странам.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w72",
+      "answer": "ПРЕДМЕСТЬЕ",
+      "clue": "Посёлок, непосредственно примыкающий к городу, но не входящий в его черту.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w73",
+      "answer": "СИНЬОР",
+      "clue": "В Италии: господин, а также форма вежливого обращения или упоминания (обычно перед именем, фамилией).",
+      "category": "geography",
+      "startX": -5,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w74",
+      "answer": "ЛОЩИНА",
+      "clue": "Долина с пологими склонами.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w75",
+      "answer": "ПОЛОВОДЬЕ",
+      "clue": "Весенний разлив реки при таянии снега и вскрытии ото льда.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w76",
+      "answer": "ПРОТЕКТОР",
+      "clue": "Государство, осуществляющее протекторат.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w77",
+      "answer": "ТРУДОДЕНЬ",
+      "clue": "Единица учёта затрат труда и распределения доходов по труду в колхозах.",
+      "category": "geography",
+      "startX": 39,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w78",
+      "answer": "ВЕРХОВЬЕ",
+      "clue": "Часть реки, близкая к её истокам, а также прилегающая к ней местность.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w79",
+      "answer": "ДЕМАРШ",
+      "clue": "Дипломатическое выступление (протест, просьба или предупреждение), адресованное правительству какого-нибудь государства.",
+      "category": "geography",
+      "startX": 39,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w80",
+      "answer": "ПАНАМА",
+      "clue": "Летняя матерчатая шляпа с мягкими полями.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 22,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w81",
+      "answer": "ГОРОДИЩЕ",
+      "clue": "Место, где в древности был город или укреплённое поселение.",
+      "category": "geography",
+      "startX": -23,
+      "startY": 2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w82",
+      "answer": "КИШЛАК",
+      "clue": "В Средней Азии: селение оседлых жителей.",
+      "category": "geography",
+      "startX": -9,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w83",
+      "answer": "МЕЛКОВОДЬЕ",
+      "clue": "Низкий уровень воды в реке, водоёме.",
+      "category": "geography",
+      "startX": 15,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w84",
+      "answer": "УЗОСТЬ",
+      "clue": "Узкий проход, самое узкое место чего-нибудь.",
+      "category": "geography",
+      "startX": 39,
+      "startY": 31,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w85",
+      "answer": "ЦИТАДЕЛЬ",
+      "clue": "В старину: крепость, а также её внутренняя, наиболее укреплённая часть.",
+      "category": "geography",
+      "startX": -3,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w86",
+      "answer": "ЗАВОДЬ",
+      "clue": "Небольшой залив в реке (или озере) с замедленным течением.",
+      "category": "geography",
+      "startX": 10,
+      "startY": -8,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w87",
+      "answer": "ИНОРОДЕЦ",
+      "clue": "В царской России: уроженец окраины страны, по преимуществу восточной, принадлежащий к одному из национальных меньшинств.",
+      "category": "geography",
+      "startX": 38,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w88",
+      "answer": "КОРРИДА",
+      "clue": "Массовое зрелище в Испании и в некоторых других странахбой тореадора с быком.",
+      "category": "geography",
+      "startX": -1,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w89",
+      "answer": "ТОРОС",
+      "clue": "Ледяная глыба, образовавшаяся при сжатии льдов в морях, озёрах, реках.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 4,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w90",
+      "answer": "ЭМИРАТ",
+      "clue": "Система государственного управления в феодальных мусульманских странах.",
+      "category": "geography",
+      "startX": 30,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w91",
+      "answer": "ГОРИЛЛА",
+      "clue": "Крупная человекообразная обезьяна, живущая в Центральной Африке.",
+      "category": "geography",
+      "startX": 1,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w92",
+      "answer": "РУКОМОЙНИК",
+      "clue": "Небольшой висячий умывальник.",
+      "category": "geography",
+      "startX": 35,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w93",
+      "answer": "ЭМИССАР",
+      "clue": "Лицо, посылаемое политической или государственной организацией с определенным поручением (обычно с секретным и в другую страну).",
+      "category": "geography",
+      "startX": 30,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w94",
+      "answer": "ВОЛЬНИЦА",
+      "clue": "В старину: люди, из бежавших от тяжёлых условий крепостной, подневольной жизни, оседавшие по окраинам Русского государства.",
+      "category": "geography",
+      "startX": -3,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w95",
+      "answer": "ЗАТОН",
+      "clue": "Вдавшийся в берег речной залив, заводь.",
+      "category": "geography",
+      "startX": 29,
+      "startY": 37,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w96",
+      "answer": "КАТАР",
+      "clue": "Воспаление слизистой оболочки какого-нибудь органа.",
+      "category": "geography",
+      "startX": 35,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w97",
+      "answer": "ПУСТЫНЬ",
+      "clue": "Небольшой монастырь в труднодоступной пустынной местности.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w98",
+      "answer": "ПЕРЕШЕЕК",
+      "clue": "Полоса суши, соединяющая два материка или находящаяся между двумя водоёмами.",
+      "category": "geography",
+      "startX": 1,
+      "startY": 38,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w99",
+      "answer": "ПРОФАН",
+      "clue": "Человек, совершенно не сведущий в какой-нибудь области.",
+      "category": "geography",
+      "startX": -3,
+      "startY": 22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w100",
+      "answer": "СТАРИЦА",
+      "clue": "Участок старого русла реки, текущей по новому руслу.",
+      "category": "geography",
+      "startX": 37,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w101",
+      "answer": "ОКЛАД",
+      "clue": "Размер заработной платы.",
+      "category": "geography",
+      "startX": 19,
+      "startY": 0,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w102",
+      "answer": "ПАТРИЦИЙ",
+      "clue": "В Древнем Риме: аристократ.",
+      "category": "geography",
+      "startX": -29,
+      "startY": 7,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w103",
+      "answer": "РАСПАДОК",
+      "clue": "Узкая долина в горах, ложбина.",
+      "category": "geography",
+      "startX": -8,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w104",
+      "answer": "ФАКИР",
+      "clue": "Мусульманин-аскет, давший обет нищенства, дервиш.",
+      "category": "geography",
+      "startX": -12,
+      "startY": -6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w105",
+      "answer": "ЛЕСОПАРК",
+      "clue": "Лесной массив в городе, в рабочем посёлке.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 31,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w106",
+      "answer": "МАНГАЛ",
+      "clue": "На юго-востоке и на Кавказе - жаровня.",
+      "category": "geography",
+      "startX": 35,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w107",
+      "answer": "БОЛОНЬЯ",
+      "clue": "Тонкая капроновая плащевая ткань.",
+      "category": "geography",
+      "startX": -11,
+      "startY": 30,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w108",
+      "answer": "КОЛИБРИ",
+      "clue": "Очень маленькая птичка отряда длиннокрылых с пестрыми перьями, живущая в Центральной и Южной Америке.",
+      "category": "geography",
+      "startX": 24,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w109",
+      "answer": "ПАНДЕМИЯ",
+      "clue": "Повальная эпидемия, охватывающая население целой области, страны или ряда стран.",
+      "category": "geography",
+      "startX": -8,
+      "startY": -3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w110",
+      "answer": "ПРАКТИКАНТ",
+      "clue": "Человек, который проходит практику, готовясь к деятельности в какой-нибудь области.",
+      "category": "geography",
+      "startX": 24,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w111",
+      "answer": "БУДУЩНОСТЬ",
+      "clue": "Состояние, положение кого-чего-нибудь в будущем.",
+      "category": "geography",
+      "startX": 19,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w112",
+      "answer": "ВОДОПОЙ",
+      "clue": "Место на реке, водоёме, где поят скот или куда приходят пить звери.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w113",
+      "answer": "ЗАХОЛУСТЬЕ",
+      "clue": "Место, далёкое от культурных центров, глухая провинция.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w114",
+      "answer": "РЕГЕНТ",
+      "clue": "Временный правитель монархического государства.",
+      "category": "geography",
+      "startX": 38,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w115",
+      "answer": "ЧУЖЕЗЕМЕЦ",
+      "clue": "Человек из чужой земли, страны.",
+      "category": "geography",
+      "startX": 20,
+      "startY": 35,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w116",
+      "answer": "ГОРОДНИЧИЙ",
+      "clue": "В России до середины 19 веке.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 36,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w117",
+      "answer": "МАННА",
+      "clue": "По библейской легенде: пища, падавшая с неба для иудеев, странствовавших по пустыне.",
+      "category": "geography",
+      "startX": 20,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w118",
+      "answer": "ПЛОСКОГОРЬЕ",
+      "clue": "Местность с равнинной или холмистой поверхностью, лежащая высоко над уровнем моря.",
+      "category": "geography",
+      "startX": -29,
+      "startY": 7,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w119",
+      "answer": "ГАЛЕРА",
+      "clue": "Старинное гребное многовёсельное военное судно, на котором в Западной Европе гребцами обычно были каторжники.",
+      "category": "geography",
+      "startX": 40,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w120",
+      "answer": "ГОРУШКА",
+      "clue": "Небольшая гора, пригорок.",
+      "category": "geography",
+      "startX": 22,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w121",
+      "answer": "ЛИМАН",
+      "clue": "Залив, образованный морем в низовьях реки, а также солёное озеро вблизи моря, обычно богатое целебными грязями.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 31,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w122",
+      "answer": "МЕЖДУРЕЧЬЕ",
+      "clue": "Местность между двумя или несколькими реками, включающая водоразделы и прилегающие склоны долин.",
+      "category": "geography",
+      "startX": 29,
+      "startY": 40,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w123",
+      "answer": "НИЗОВЬЕ",
+      "clue": "Часть реки, близкая к устью, а также прилегающая к нему местность.",
+      "category": "geography",
+      "startX": 36,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w124",
+      "answer": "ОРДЕНОНОСЕЦ",
+      "clue": "Человек или организация, город, награждённые орденом.",
+      "category": "geography",
+      "startX": 35,
+      "startY": 37,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w125",
+      "answer": "УНЦИЯ",
+      "clue": "Старая мера аптекарского веса, равная 29,8 г; в некоторых странах единица массы (около 29 г).",
+      "category": "geography",
+      "startX": 42,
+      "startY": 38,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w126",
+      "answer": "ХАНСТВО",
+      "clue": "Страна, область, управляемая ханом.",
+      "category": "geography",
+      "startX": -32,
+      "startY": 10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w127",
+      "answer": "АТОЛЛ",
+      "clue": "Коралловый остров кольцеобразной формы.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 28,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w128",
+      "answer": "НАХЛЕБНИК",
+      "clue": "Человек, который получает за плату питание (иногда и помещение) в чужой семье.",
+      "category": "geography",
+      "startX": -32,
+      "startY": 8,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w129",
+      "answer": "ПЕРЕВОЗ",
+      "clue": "Место переправы через реку на пароме, лодках.",
+      "category": "geography",
+      "startX": -15,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w130",
+      "answer": "ТОПОНИМ",
+      "clue": "Собственное название отдельного географического места (населённого пункта, реки, угодья и).",
+      "category": "geography",
+      "startX": -26,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w131",
+      "answer": "ХАЛИФАТ",
+      "clue": "Мусульманское государство, возглавляемое халифом.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 30,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w132",
+      "answer": "АСПИД",
+      "clue": "Ядовитая змея, родственная кобре, ехидне.",
+      "category": "geography",
+      "startX": 37,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w133",
+      "answer": "КУПАЛЬЩИК",
+      "clue": "Тот, кто купается (в реке, море, водоёме).",
+      "category": "geography",
+      "startX": -7,
+      "startY": 31,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w134",
+      "answer": "НАГОРЬЕ",
+      "clue": "Возвышенная местность, сочетающая плоскогорья, горные массивы и долины.",
+      "category": "geography",
+      "startX": 22,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w135",
+      "answer": "НИЗМЕННОСТЬ",
+      "clue": "Равнина, расположенная не выше 200 м над уровнем моря.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 47,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w136",
+      "answer": "ПРИВАТИЗАЦИЯ",
+      "clue": "Передача государственной или муниципальной собственности в частную собственность (безвозмездно или за плату).",
+      "category": "geography",
+      "startX": 9,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w137",
+      "answer": "РУПИЯ",
+      "clue": "Денежная единица в Индии, Индонезии и в некоторых других странах.",
+      "category": "geography",
+      "startX": -15,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w138",
+      "answer": "САКЛЯ",
+      "clue": "Русское название жилища кавказских горцев.",
+      "category": "geography",
+      "startX": 26,
+      "startY": 36,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w139",
+      "answer": "ТОМАГАВК",
+      "clue": "Ударное метательное оружие у некоторых индейских племён Северной Америки.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 44,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w140",
+      "answer": "ФЕСКА",
+      "clue": "Шапочка в виде усечённого конуса с кисточкой, головной убор в некоторых странах Ближнего Востока.",
+      "category": "geography",
+      "startX": -12,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w141",
+      "answer": "ДВОЕВЛАСТИЕ",
+      "clue": "Одновременное существование двух правительств, двух властей в одном государстве.",
+      "category": "geography",
+      "startX": -4,
+      "startY": -13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w142",
+      "answer": "ДЕСПОТИЯ",
+      "clue": "Государство, управляемое деспотом.",
+      "category": "geography",
+      "startX": 6,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w143",
+      "answer": "КАПУЦИН",
+      "clue": "Монах нищенствующего католического ордена.",
+      "category": "geography",
+      "startX": -7,
+      "startY": 39,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w144",
+      "answer": "ПРОТЕКТОРАТ",
+      "clue": "Форма зависимости, при которой слабая страна, формально сохраняя своё государственное устройство и некоторую самостоятельность во внутренних делах, фактически подчинена другой, более сильной державе.",
+      "category": "geography",
+      "startX": 6,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w145",
+      "answer": "РЕПАРАЦИЯ",
+      "clue": "Возмещение за причинённые войной убытки, выплачиваемое стране-победительнице тем побеждённым государством, которое виновно в войне.",
+      "category": "geography",
+      "startX": -1,
+      "startY": -11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w146",
+      "answer": "СТРЕМНИНА",
+      "clue": "Место в реке, потоке с бурным стремительным течением.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w147",
+      "answer": "СУБТРОПИКИ",
+      "clue": "Географические пояса в Северном и Южном полушариях, занимающие по климату, растительности и тому подобное промежуточное положение между тропическим и умеренным поясами.",
+      "category": "geography",
+      "startX": 35,
+      "startY": 45,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w148",
+      "answer": "АЛЛИГАТОР",
+      "clue": "Американский и восточноазиатский крокодил.",
+      "category": "geography",
+      "startX": 40,
+      "startY": 13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w149",
+      "answer": "АННЕКСИЯ",
+      "clue": "Насильственное присоединение государства или части его к другому государству.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w150",
+      "answer": "БЛОКАДНИК",
+      "clue": "Человек, живший в Ленинграде в период фашистской блокады города в 1941-1944 годах.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w151",
+      "answer": "ДИНАР",
+      "clue": "Денежная единица в Югославии, Ираке, Тунисе и некоторых других странах.",
+      "category": "geography",
+      "startX": 19,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w152",
+      "answer": "ДУКАТ",
+      "clue": "Старинная монета в некоторых западноевропейских странах.",
+      "category": "geography",
+      "startX": -14,
+      "startY": -3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w153",
+      "answer": "КОНТРИБУЦИЯ",
+      "clue": "Платежи, налагаемые государством-победителем на побеждённое государство.",
+      "category": "geography",
+      "startX": 43,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w154",
+      "answer": "ПОЛИСМЕН",
+      "clue": "В Англии, США и некоторых других странах: полицейский.",
+      "category": "geography",
+      "startX": -1,
+      "startY": -9,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w155",
+      "answer": "ГИББОН",
+      "clue": "Небольшая человекообразная обезьяна, живущая в Юго-Восточной Азии.",
+      "category": "geography",
+      "startX": 44,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w156",
+      "answer": "ИЗВОРОТ",
+      "clue": "Поворот, извилина, изгиб.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w157",
+      "answer": "МЕЖЕНЬ",
+      "clue": "Низкий уровень воды в реке, озере, а также период, когда сохраняется такой уровень.",
+      "category": "geography",
+      "startX": -26,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w158",
+      "answer": "НАЯДА",
+      "clue": "В древнегреческой мифологии: нимфа рек, ручьёв и озёр (: об обнажённых купальщицах;).",
+      "category": "geography",
+      "startX": -1,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w159",
+      "answer": "ПОЛУПУСТЫНЯ",
+      "clue": "Географическая зона, переходная между пустыней и степью.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w160",
+      "answer": "ФИОРД",
+      "clue": "Узкий, извилистый и глубокий вдавшийся в материк залив со скалистыми, крутыми берегами.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w161",
+      "answer": "ФЬОРД",
+      "clue": "Узкий, глубоко вдавшийся в берег морской залив со скалистыми берегами.",
+      "category": "geography",
+      "startX": -13,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w162",
+      "answer": "АНТАРКТИКА",
+      "clue": "Южная полярная область земного шара: материк Антарктида с прилегающими островами и участками океанов.",
+      "category": "geography",
+      "startX": -6,
+      "startY": 48,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w163",
+      "answer": "АНТИЦИКЛОН",
+      "clue": "Область устойчивого повышенного атмосферного давления.",
+      "category": "geography",
+      "startX": -3,
+      "startY": 48,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w164",
+      "answer": "АРКТИКА",
+      "clue": "Северная полярная область земного шара: окраины материков Евразии и Северной Америки с прилегающими островами, Северным Ледовитым океаном и участками других океанов.",
+      "category": "geography",
+      "startX": 45,
+      "startY": 49,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w165",
+      "answer": "БАРГУЗИН",
+      "clue": "Северо-восточный ветер, дующий в средней части озера Байкал.",
+      "category": "geography",
+      "startX": 44,
+      "startY": 16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w166",
+      "answer": "БИЛЛИОН",
+      "clue": "Название числа, изображаемого единицей с девятью нулями или (в некоторых странах) с двенадцатью нулями.",
+      "category": "geography",
+      "startX": -4,
+      "startY": 13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w167",
+      "answer": "БРАНДМАЙОР",
+      "clue": "Начальник пожарных частей города.",
+      "category": "geography",
+      "startX": 15,
+      "startY": -2,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w168",
+      "answer": "БЫСТРИНА",
+      "clue": "Место быстрого течения реки.",
+      "category": "geography",
+      "startX": 38,
+      "startY": 42,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w169",
+      "answer": "ВЛАДЕТЕЛЬ",
+      "clue": "Правитель какого-либо феодального государства, княжества и тому подобное.",
+      "category": "geography",
+      "startX": 16,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w170",
+      "answer": "ВОДНОСТЬ",
+      "clue": "Наличие воды, степень накопления воды в водоёмах.",
+      "category": "geography",
+      "startX": -10,
+      "startY": 45,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w171",
+      "answer": "ВОЛГАРЬ",
+      "clue": "Уроженец Поволжья (обычно о работающем на реке).",
+      "category": "geography",
+      "startX": -4,
+      "startY": 56,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w172",
+      "answer": "ГИРЛО",
+      "clue": "Рукав в дельте реки или проток, соединяющий лиман с морем, горло (обычно о реках, впадающих в Чёрное и Азовское моря).",
+      "category": "geography",
+      "startX": 17,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w173",
+      "answer": "ГЛЯЦИОЛОГИЯ",
+      "clue": "Наука о ледниках, о формах льда и о снежных покровах.",
+      "category": "geography",
+      "startX": 47,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w174",
+      "answer": "ДЕХКАНИН",
+      "clue": "В Средней Азии и некоторых странах Востока: крестьянин.",
+      "category": "geography",
+      "startX": -8,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w175",
+      "answer": "ДЖИГИТОВКА",
+      "clue": "Разнообразные сложные упражнения на скачущей лошади.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w176",
+      "answer": "ЕВРОВИДЕНИЕ",
+      "clue": "Международная телевизионная организация ряда западноевропейских и некоторых других стран, а также передачи, идущие по её каналам.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w177",
+      "answer": "ЗЕМЩИНА",
+      "clue": "Часть государства, выделенная Иваном IV в управление боярам (в отличие от опричнины).",
+      "category": "geography",
+      "startX": 49,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w178",
+      "answer": "КАБОТАЖ",
+      "clue": "Судоходство между портами одного государства.",
+      "category": "geography",
+      "startX": -1,
+      "startY": 48,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w179",
+      "answer": "КВАРТА",
+      "clue": "В музыке: четвёртая ступень гаммы, а также интервал, охватывающий четыре ступени звукоряда.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w180",
+      "answer": "КИНОРЫНОК",
+      "clue": "Купля и продажа фильмов различными странами.",
+      "category": "geography",
+      "startX": -22,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w181",
+      "answer": "КУНАК",
+      "clue": "У кавказских горцев: друг, приятель.",
+      "category": "geography",
+      "startX": -36,
+      "startY": 16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w182",
+      "answer": "ЛЕДОСТАВ",
+      "clue": "Замерзание реки, водоёма, образование ледяного покрова.",
+      "category": "geography",
+      "startX": -6,
+      "startY": 16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w183",
+      "answer": "МАЙНА",
+      "clue": "Широкая трещина на льду или незамерзшее место на реке; полынья, прорубь.",
+      "category": "geography",
+      "startX": 24,
+      "startY": 40,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w184",
+      "answer": "МАЛОВОДЬЕ",
+      "clue": "Низкий уровень воды в реке, водоёме.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 31,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w185",
+      "answer": "МНОГОВОДЬЕ",
+      "clue": "Избыток воды в реке, водоёме.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 17,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w186",
+      "answer": "МОРЕНА",
+      "clue": "Скопление обломков горных пород, образуемое передвижением ледников.",
+      "category": "geography",
+      "startX": -37,
+      "startY": 9,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w187",
+      "answer": "ОПОКА",
+      "clue": "Рама (ящик без дна) с формовочной смесью, в которой сделана полость для заливки металлом.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w188",
+      "answer": "ОРДИНАР",
+      "clue": "Нулевая отметка на водомерной рейке, показывающая средний многолетний уровень воды в реке, водоёме.",
+      "category": "geography",
+      "startX": -11,
+      "startY": 51,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w189",
+      "answer": "ПАРНАС",
+      "clue": "В древнегреческой мифологии: гора, на которой обитали музы и бог солнца Аполлон.",
+      "category": "geography",
+      "startX": -28,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w190",
+      "answer": "ПОЛНОВОДЬЕ",
+      "clue": "Высокий уровень воды в реке, водоёме.",
+      "category": "geography",
+      "startX": -10,
+      "startY": 40,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w191",
+      "answer": "ПОЛНОГЛАСИЕ",
+      "clue": "В языкознании: наличие в словах восточнославянских языков сочетаний между согласными, соответствующих старославянским.",
+      "category": "geography",
+      "startX": -22,
+      "startY": -5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w192",
+      "answer": "ПОНИЗОВЬЕ",
+      "clue": "Местность по нижнему течению реки.",
+      "category": "geography",
+      "startX": -26,
+      "startY": 11,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w193",
+      "answer": "ПРИВОЛЬЕ",
+      "clue": "Широкое, просторное место, местность.",
+      "category": "geography",
+      "startX": -26,
+      "startY": 22,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w194",
+      "answer": "ПРОНОС",
+      "clue": "Рукав реки, узкий проток.",
+      "category": "geography",
+      "startX": -22,
+      "startY": -5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w195",
+      "answer": "СААМИ",
+      "clue": "Народ, живущий в СССР на Кольском полуострове, а также на севере Норвегии, Финляндии и Швеции.",
+      "category": "geography",
+      "startX": 3,
+      "startY": 47,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w196",
+      "answer": "САНТИМ",
+      "clue": "Мелкая монета во Франции, Бельгии, Швейцарии и некоторых других странах, сотая часть франка.",
+      "category": "geography",
+      "startX": -2,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w197",
+      "answer": "СВЕРХГОРОД",
+      "clue": "Гигантский город с многомиллионным населением.",
+      "category": "geography",
+      "startX": -18,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w198",
+      "answer": "СИРОККО",
+      "clue": "Сухой и знойный африканский ветер, дующий в средиземноморских странах.",
+      "category": "geography",
+      "startX": -18,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w199",
+      "answer": "СНЕТОК",
+      "clue": "Небольшая озёрная рыбка корюшковых.",
+      "category": "geography",
+      "startX": -33,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w200",
+      "answer": "СОМБРЕРО",
+      "clue": "Лёгкая широкополая шляпа (у жителей Латинской Америки, Испании).",
+      "category": "geography",
+      "startX": -24,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w201",
+      "answer": "СУЛТАНАТ",
+      "clue": "Монархическое государство, возглавляемое султаном.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 43,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w202",
+      "answer": "СУХОДОЛ",
+      "clue": "Долина, местность в водоразделах, заполняемая лишь талыми водами.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w203",
+      "answer": "ТЕОКРАТИЯ",
+      "clue": "Форма правления, при которой глава духовенства, церкви является главой государства.",
+      "category": "geography",
+      "startX": -36,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w204",
+      "answer": "ТОПЛЯК",
+      "clue": "Также Затонувшее при сплаве бревно, брёвна.",
+      "category": "geography",
+      "startX": -4,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w205",
+      "answer": "ТРАВЕРС",
+      "clue": "Насыпь по краю окопа, траншеи для защиты от флангового огня.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w206",
+      "answer": "ТУШКАНЧИК",
+      "clue": "Грызун с длинными задними ногами и длинным хвостом, живущий в степях, пустыне.",
+      "category": "geography",
+      "startX": 12,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w207",
+      "answer": "ФАРМАЦИЯ",
+      "clue": "Раздел фармакологии, занимающийся изысканием, исследованием, изготовлением, стандартизацией, хранением и отпуском лекарственных средств; практическая деятельность в этой области.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 49,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w208",
+      "answer": "ФРАХТ",
+      "clue": "Плата за перевозку груза (водным путём).",
+      "category": "geography",
+      "startX": -13,
+      "startY": 25,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w209",
+      "answer": "ЧЕКМЕНЬ",
+      "clue": "Суконная верхняя мужская одежда халатообразного покроя, реже в виде кафтана или полукафтана.",
+      "category": "geography",
+      "startX": -37,
+      "startY": 6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w210",
+      "answer": "ЧИХИРЬ",
+      "clue": "Кавказское домашнее красное вино.",
+      "category": "geography",
+      "startX": -37,
+      "startY": 6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w211",
+      "answer": "ЭСКУДО",
+      "clue": "Денежная единица Португалии и некоторых других стран, равная 100 сентаво.",
+      "category": "geography",
+      "startX": 26,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w212",
+      "answer": "ИСПОЛНИТЕЛЬ",
+      "clue": "Тот, кто исполняет 1 что-нибудь (должностное лицо, осуществляющее принудительное исполнение судебных решений, определений).",
+      "category": "cinema",
+      "startX": 49,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w213",
+      "answer": "ВЪЕЗД",
+      "clue": "Место, где въезжают.",
+      "category": "geography",
+      "startX": 30,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w214",
+      "answer": "ЭКСПЛУАТАЦИЯ",
+      "clue": "Присвоение результатов чужого труда теми, кто владеет средствами производства.",
+      "category": "general",
+      "startX": -28,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w215",
+      "answer": "СУВЕНИР",
+      "clue": "Подарок на память.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 8,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w216",
+      "answer": "ИЗОБРАЖЕНИЕ",
+      "clue": "Предмет, рисунок, изображающий кого-что-нибудь; зрительное воспроизведение чего-нибудь.",
+      "category": "general",
+      "startX": 47,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w217",
+      "answer": "ЛАБОРАТОРИЯ",
+      "clue": "Учреждение, отдел, где проводятся научные и технические опыты, экспериментальные исследования, анализы.",
+      "category": "general",
+      "startX": -46,
+      "startY": 21,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w218",
+      "answer": "ЗАРУБЕЖЬЕ",
+      "clue": "Зарубежные страны.",
+      "category": "geography",
+      "startX": 9,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w219",
+      "answer": "УСТОЙЧИВОСТЬ",
+      "clue": "Свойство или качество: стоящий, держащийся твердо, не колеблясь, на падая.",
+      "category": "geography",
+      "startX": 12,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w220",
+      "answer": "ПОЛИС",
+      "clue": "Документ о страховании.",
+      "category": "geography",
+      "startX": 2,
+      "startY": -12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w221",
+      "answer": "ТЕЛЕВИДЕНИЕ",
+      "clue": "Передача на расстояние и приём на экран средствами радиоэлектроники изображений движущихся и неподвижных объектов и звукового сопровождения.",
+      "category": "general",
+      "startX": 1,
+      "startY": 43,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w222",
+      "answer": "ЛЬДИНА",
+      "clue": "Глыба льда.",
+      "category": "geography",
+      "startX": -20,
+      "startY": -5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w223",
+      "answer": "ПРОКУРАТУРА",
+      "clue": "Государственный орган, осуществляющий надзор за соблюдением законов и законности и привлекающий к ответственности за совершение преступлений.",
+      "category": "general",
+      "startX": 2,
+      "startY": -12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w224",
+      "answer": "НАПРЯЖЕНИЕ",
+      "clue": "Сосредоточенность сил, внимания на чём-нибудь.",
+      "category": "general",
+      "startX": -32,
+      "startY": 31,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w225",
+      "answer": "ОГРАНИЧЕНИЕ",
+      "clue": "Правило, ограничивающее какие-нибудь действия, права.",
+      "category": "general",
+      "startX": -43,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w226",
+      "answer": "РЕПЕТИЦИЯ",
+      "clue": "Предварительное исполнение спектакля, представления, какого-нибудь зрелищного мероприятия, парада во время их подготовки.",
+      "category": "cinema",
+      "startX": -50,
+      "startY": 30,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w227",
+      "answer": "ПОТРЕБИТЕЛЬ",
+      "clue": "Лицо или организация, потребляющие продукты чьего-нибудь производства.",
+      "category": "general",
+      "startX": 25,
+      "startY": 51,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w228",
+      "answer": "ПРЕИМУЩЕСТВО",
+      "clue": "Выгода, превосходство (в сравнении с кем-чем-нибудь другим).",
+      "category": "general",
+      "startX": -48,
+      "startY": 30,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w229",
+      "answer": "ПРОВИНЦИАЛ",
+      "clue": "Житель провинции.",
+      "category": "geography",
+      "startX": -12,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w230",
+      "answer": "ДОПЛАТА",
+      "clue": "Дополнительная плата.",
+      "category": "geography",
+      "startX": 12,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w231",
+      "answer": "ОТЧИЗНА",
+      "clue": "Отечество, родина.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 46,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w232",
+      "answer": "СИБИРЯК",
+      "clue": "Житель, уроженец Сибири.",
+      "category": "geography",
+      "startX": 30,
+      "startY": 49,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w233",
+      "answer": "ЧУЖБИНА",
+      "clue": "Чужая страна.",
+      "category": "geography",
+      "startX": -43,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w234",
+      "answer": "ПЕРЕСТРОЙКА",
+      "clue": "В СССР в 1985-1991 годах.",
+      "category": "history",
+      "startX": 33,
+      "startY": 50,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w235",
+      "answer": "ИЗЛОМ",
+      "clue": "Место разлома, перелома.",
+      "category": "geography",
+      "startX": -7,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w236",
+      "answer": "КОСОГОР",
+      "clue": "Склон горы, холма.",
+      "category": "geography",
+      "startX": 4,
+      "startY": -17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w237",
+      "answer": "УТВЕРЖДЕНИЕ",
+      "clue": "Положение, мысль, которой доказывают, утверждают что-нибудь.",
+      "category": "general",
+      "startX": -48,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w238",
+      "answer": "ОТВЕТВЛЕНИЕ",
+      "clue": "Отросток, боковая ветвь.",
+      "category": "geography",
+      "startX": -40,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w239",
+      "answer": "ПЕРЕКАТ",
+      "clue": "Гул, гром с раскатами.",
+      "category": "geography",
+      "startX": -30,
+      "startY": 31,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w240",
+      "answer": "КОНСТИТУЦИЯ",
+      "clue": "Основной закон государства, определяющий основы общественного и государственного строя, систему государственных органов, права и обязанности граждан.",
+      "category": "general",
+      "startX": 8,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w241",
+      "answer": "ДЖИГИТ",
+      "clue": "Искусный наездник.",
+      "category": "geography",
+      "startX": -42,
+      "startY": 35,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w242",
+      "answer": "ОКОНЕЧНОСТЬ",
+      "clue": "Конец, край чего-нибудь.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 59,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w243",
+      "answer": "УВЕРЕННОСТЬ",
+      "clue": "Твёрдая вера в кого-что-нибудь, убеждённость.",
+      "category": "general",
+      "startX": -48,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w244",
+      "answer": "КИБИТКА",
+      "clue": "Крытый экипаж, повозка.",
+      "category": "geography",
+      "startX": -30,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w245",
+      "answer": "НАМЕТКА",
+      "clue": "Нитка, которой метают2.",
+      "category": "geography",
+      "startX": -20,
+      "startY": 19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w246",
+      "answer": "ПОДРОБНОСТЬ",
+      "clue": "Частность, мелкое обстоятельство какого-нибудь дела, события.",
+      "category": "general",
+      "startX": 0,
+      "startY": -16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w247",
+      "answer": "ТРЕХСОТЛЕТИЕ",
+      "clue": "Срок в триста лет.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 51,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w248",
+      "answer": "ЧАЙХАНА",
+      "clue": "В Средней Азии: чайная.",
+      "category": "geography",
+      "startX": 8,
+      "startY": -13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w249",
+      "answer": "ЮДОЛЬ",
+      "clue": "Долина, равнина.",
+      "category": "geography",
+      "startX": -7,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w250",
+      "answer": "ЗАГОРОД",
+      "clue": "Загородная местность.",
+      "category": "geography",
+      "startX": 52,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w251",
+      "answer": "ДВУХСОТЛЕТИЕ",
+      "clue": "Срок в двести лет.",
+      "category": "geography",
+      "startX": -30,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w252",
+      "answer": "ДЕКАБРИСТКА",
+      "clue": "Жена декабриста.",
+      "category": "geography",
+      "startX": -55,
+      "startY": 38,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w253",
+      "answer": "ДЖЕЙРАН",
+      "clue": "Небольшая антилопа.",
+      "category": "geography",
+      "startX": 22,
+      "startY": -5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w254",
+      "answer": "ЛАМАИЗМ",
+      "clue": "Возникшая в 1415 веках.",
+      "category": "geography",
+      "startX": -23,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w255",
+      "answer": "ПАМПАСЫ",
+      "clue": "Южноамериканские степи.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 55,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w256",
+      "answer": "ПЯТИСОТЛЕТИЕ",
+      "clue": "Срок в пятьсот лет.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 58,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w257",
+      "answer": "РУИНА",
+      "clue": "Обычно Развалина.",
+      "category": "geography",
+      "startX": -10,
+      "startY": 51,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w258",
+      "answer": "СЕМИСОТЛЕТИЕ",
+      "clue": "Срок в семьсот лет.",
+      "category": "geography",
+      "startX": -39,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w259",
+      "answer": "ЩЕКОТ",
+      "clue": "Заливистое птичье пение.",
+      "category": "geography",
+      "startX": 29,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w260",
+      "answer": "ТУРОК",
+      "clue": "Житель или уроженец Турции, представитель народа, составляющего основное население этой страны.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 57,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w261",
+      "answer": "ВОЗДЕЙСТВИЕ",
+      "clue": "Механическое действие, направленное на достижение определенного результата.",
+      "category": "general",
+      "startX": 51,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w262",
+      "answer": "ПРОДОЛЖЕНИЕ",
+      "clue": "Часть чего-нибудь не закончившегося, не завершённого, продолжающегося.",
+      "category": "general",
+      "startX": 25,
+      "startY": 51,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w263",
+      "answer": "ЕВРОПЕЕЦ",
+      "clue": "Уроженец или житель Европы.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 42,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w264",
+      "answer": "ИЗДАТЕЛЬСТВО",
+      "clue": "Учреждение, издающее произведения печати.",
+      "category": "general",
+      "startX": -55,
+      "startY": 36,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w265",
+      "answer": "ВОЗРОЖДЕНИЕ",
+      "clue": "Появление вновь, возобновление, подъём после периода упадка, разрушения.",
+      "category": "history",
+      "startX": 17,
+      "startY": -4,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w266",
+      "answer": "ОДИНОЧЕСТВО",
+      "clue": "Состояние одинокого человека.",
+      "category": "general",
+      "startX": 6,
+      "startY": 50,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w267",
+      "answer": "КОНСТРУКТОР",
+      "clue": "Специалист, который создаёт конструкцию какого-нибудь сооружения, механизма.",
+      "category": "nature",
+      "startX": -46,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w268",
+      "answer": "РАСПОРЯЖЕНИЕ",
+      "clue": "Приказ, постановление.",
+      "category": "general",
+      "startX": -48,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w269",
+      "answer": "ЦИВИЛИЗАЦИЯ",
+      "clue": "Определённая ступень развития общества, его материальной и духовной культуры.",
+      "category": "general",
+      "startX": 59,
+      "startY": 25,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w270",
+      "answer": "ЕВАНГЕЛИЕ",
+      "clue": "Раннехристианское сочинение, повествующее о жизни Иисуса Христа.",
+      "category": "cinema",
+      "startX": -29,
+      "startY": 49,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w271",
+      "answer": "КОНЦЕНТРАЦИЯ",
+      "clue": "Количество вещества, содержащееся в единице массы.",
+      "category": "general",
+      "startX": 49,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w272",
+      "answer": "ОСТРОВОК",
+      "clue": "Уменьшительно-ласковая форма к слову «остров».",
+      "category": "geography",
+      "startX": -55,
+      "startY": 47,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w273",
+      "answer": "ВОСПРИЯТИЕ",
+      "clue": "Форма чувственного отражения действительности в сознании, способность обнаруживать, принимать, различать и усваивать явления внешнего мира и формировать их образ.",
+      "category": "general",
+      "startX": -56,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w274",
+      "answer": "ВОСКРЕСЕНЬЕ",
+      "clue": "Седьмой день недели, общий день отдыха.",
+      "category": "general",
+      "startX": 5,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w275",
+      "answer": "ПОДПОЛКОВНИК",
+      "clue": "Офицерское звание или чин рангом выше майора и ниже полковника, а также лицо, имеющее это звание.",
+      "category": "history",
+      "startX": -65,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w276",
+      "answer": "РАСШИРЕНИЕ",
+      "clue": "Расширенная часть чего-нибудь.",
+      "category": "general",
+      "startX": -10,
+      "startY": -10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w277",
+      "answer": "МИГРАНТ",
+      "clue": "Тот, кто переселился из одного региона (или государства) в другой (другое).",
+      "category": "geography",
+      "startX": 49,
+      "startY": 18,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w278",
+      "answer": "СИЛОВИК",
+      "clue": "Сотрудник силовых структур, то есть министерств и ведомств, которым государство делегирует свою монополию на узаконенное насилие (милиции или полиции, спецслужб, пенитенциарной системы, следственных органов, прокуратуры, армии, флота, прочих войск и тому подобное).",
+      "category": "geography",
+      "startX": -39,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w279",
+      "answer": "СООТНОШЕНИЕ",
+      "clue": "Взаимная связь между чем-нибудь, отношение.",
+      "category": "general",
+      "startX": 13,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w280",
+      "answer": "ДИССЕРТАЦИЯ",
+      "clue": "Научная работа, защищаемая автором в учёном совете для получения учёной степени.",
+      "category": "history",
+      "startX": -22,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w281",
+      "answer": "РИМЛЯНИН",
+      "clue": "Гражданин древнего Римского государства.",
+      "category": "geography",
+      "startX": -46,
+      "startY": 48,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w282",
+      "answer": "СООБРАЖЕНИЕ",
+      "clue": "Ясное понимание, способность соображать.",
+      "category": "general",
+      "startX": 57,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w283",
+      "answer": "ПОСЕТИТЕЛЬ",
+      "clue": "Тот, кто посетил, посещает кого-что-нибудь.",
+      "category": "general",
+      "startX": -65,
+      "startY": 36,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w284",
+      "answer": "СОБЕСЕДНИК",
+      "clue": "Тот, кто участвует в беседе.",
+      "category": "general",
+      "startX": 40,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w285",
+      "answer": "КОНФИСКАЦИЯ",
+      "clue": "Изъятие по постановлению судебной власти в пользу государства имущества, ценностей и тому подобное.",
+      "category": "geography",
+      "startX": -48,
+      "startY": 47,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w286",
+      "answer": "ПРОТИВОРЕЧИЕ",
+      "clue": "Взаимодействие противопоставленных и взаимосвязанных сущностей как источников самодвижения и развития.",
+      "category": "general",
+      "startX": -52,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w287",
+      "answer": "ПРЯМАЯ",
+      "clue": "Бесконечная незамкнутая линия без изгибов в геометрии.",
+      "category": "geography",
+      "startX": 47,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w288",
+      "answer": "КОРЕЕЦ",
+      "clue": "Представитель народа, населяющего Корею, выходец из Кореи или потомок таких выходцев.",
+      "category": "geography",
+      "startX": 40,
+      "startY": 68,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w289",
+      "answer": "ДИАСПОРА",
+      "clue": "Люди одной национальности, живущие вне страны своего происхождения, вне своей исторической родины.",
+      "category": "geography",
+      "startX": -31,
+      "startY": 18,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w290",
+      "answer": "ГАРАНТ",
+      "clue": "Физическое или юридическое лицо, а также государство, дающее гарантию кому-нибудь, ручательство за кого-что-нибудь.",
+      "category": "geography",
+      "startX": 56,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w291",
+      "answer": "ГОЛЛАНДЕЦ",
+      "clue": "Уроженец, житель Голландии или подданный этой страны.",
+      "category": "geography",
+      "startX": -42,
+      "startY": 11,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w292",
+      "answer": "МЕГАПОЛИС",
+      "clue": "Город с многомиллионным населением.",
+      "category": "geography",
+      "startX": -66,
+      "startY": 39,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w293",
+      "answer": "АМЕРИКАНКА",
+      "clue": "Двухколесный гоночный экипаж.",
+      "category": "geography",
+      "startX": -17,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w294",
+      "answer": "БРАЗИЛЕЦ",
+      "clue": "Житель или уроженец Бразилии (города или государства).",
+      "category": "geography",
+      "startX": 40,
+      "startY": 61,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w295",
+      "answer": "ДЕКОРАЦИЯ",
+      "clue": "Устанавливаемое на сцене, съёмочной площадке живописное, объёмное или архитектурное изображение места и обстановки сценического действия.",
+      "category": "cinema",
+      "startX": -33,
+      "startY": 18,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w296",
+      "answer": "ПРЕЛЕСТЬ",
+      "clue": "Очарование, обаяние, привлекательность.",
+      "category": "history",
+      "startX": 36,
+      "startY": 57,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w297",
+      "answer": "АРХИТЕКТУРА",
+      "clue": "Искусство проектирования и строения зданий, сооружений, зодчество.",
+      "category": "general",
+      "startX": 15,
+      "startY": 55,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w298",
+      "answer": "ЛЮБОПЫТСТВО",
+      "clue": "Мелочный интерес ко всяким, даже несущественным подробностям.",
+      "category": "general",
+      "startX": -55,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w299",
+      "answer": "СВЕЧЕНИЕ",
+      "clue": "Действие или процесс: обнаруживать такое чувство.",
+      "category": "geography",
+      "startX": -41,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w300",
+      "answer": "ДИПЛОМАТ",
+      "clue": "Должностное лицо, специалист, занимающийся дипломатической деятельностью, работой в области внешних сношений.",
+      "category": "cinema",
+      "startX": 45,
+      "startY": 58,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w301",
+      "answer": "ЛИТЕРАТОР",
+      "clue": "Писатель; человек, который занимается литературой.",
+      "category": "cinema",
+      "startX": -58,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w302",
+      "answer": "КИНОТЕАТР",
+      "clue": "Здание со зрительным залом и большим экраном для премьерных показов.",
+      "category": "cinema",
+      "startX": 45,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w303",
+      "answer": "ЛЮБОВНИК",
+      "clue": "Мужчина, который находится в связи с женщиной, не состоя с ней в официальном браке.",
+      "category": "cinema",
+      "startX": -55,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w304",
+      "answer": "УКРЕПЛЕНИЕ",
+      "clue": "Оборонительное сооружение.",
+      "category": "general",
+      "startX": 18,
+      "startY": 59,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w305",
+      "answer": "ПЕРСОНАЖ",
+      "clue": "Действующее лицо в литературном произведении, в представлении, а также лицо как предмет жанровой живописи.",
+      "category": "cinema",
+      "startX": 22,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w306",
+      "answer": "ПОВЕСТКА",
+      "clue": "Письменное официальное извещение с вызовом, приглашением куда-нибудь.",
+      "category": "cinema",
+      "startX": 8,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w307",
+      "answer": "ГОРОДИШКО",
+      "clue": "Уменьшительно-ласковая форма к слову «город».",
+      "category": "geography",
+      "startX": 5,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w308",
+      "answer": "РЕЧУШКА",
+      "clue": "Уменьшительно-ласковая форма к слову «река».",
+      "category": "geography",
+      "startX": -18,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w309",
+      "answer": "ИНСТРУКЦИЯ",
+      "clue": "Свод правил, устанавливающих порядок и способ осуществления, выполнения чего-нибудь.",
+      "category": "general",
+      "startX": -34,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w310",
+      "answer": "ШВЕЙЦАРЕЦ",
+      "clue": "Житель или уроженец Швейцарии.",
+      "category": "geography",
+      "startX": 49,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w311",
+      "answer": "СВЕРХДЕРЖАВА",
+      "clue": "Государство, обладающее подавляющим военным, политическим, экономическим и иным превосходством над большинством других государств.",
+      "category": "geography",
+      "startX": -26,
+      "startY": 50,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w312",
+      "answer": "СКУЛЬПТУРА",
+      "clue": "Искусство создания объёмных художественных произведений путём резьбы, высекания, лепки или отливки, ковки, чеканки.",
+      "category": "cinema",
+      "startX": 11,
+      "startY": 60,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w313",
+      "answer": "СОРЕВНОВАНИЕ",
+      "clue": "Форма деятельности (работы, игры), при которой участвующие стремятся превзойти друг друга.",
+      "category": "general",
+      "startX": -36,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w314",
+      "answer": "АФРИКАНЕЦ",
+      "clue": "Коренной житель одного из материков земли.",
+      "category": "geography",
+      "startX": -63,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w315",
+      "answer": "СЕДМИЦА",
+      "clue": "Неделя. «И на первую седмицу братья едут в град столицу.» Ершов.",
+      "category": "geography",
+      "startX": 33,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w316",
+      "answer": "ГОСУДАРЫНЯ",
+      "clue": "Глава монархического государства; царица, императрица.",
+      "category": "geography",
+      "startX": -57,
+      "startY": 44,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w317",
+      "answer": "ДЕПОРТАЦИЯ",
+      "clue": "Высылка из государства как мера уголовного или административного наказания; изгнание, переселение.",
+      "category": "geography",
+      "startX": 40,
+      "startY": 65,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w318",
+      "answer": "ГОСАППАРАТ",
+      "clue": "Государственный аппарат, совокупность сотрудников центральных государственных учреждений, управляющих страной.",
+      "category": "geography",
+      "startX": -39,
+      "startY": 46,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w319",
+      "answer": "ПРОФЕССИОНАЛ",
+      "clue": "Человек, который (в отличие от любителя) занимается каким-нибудь делом как специалист, владеющий профессией.",
+      "category": "general",
+      "startX": -16,
+      "startY": -16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w320",
+      "answer": "СРАЖЕНИЕ",
+      "clue": "Крупное боевое столкновение войск, армий.",
+      "category": "history",
+      "startX": 51,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w321",
+      "answer": "МЕСЬЕ",
+      "clue": "Употребляется как обращение или форма вежливого упоминания по отношению к мужчине во Франции и в некоторых других странах, обычно присоединяемое к фамилии или имени; господин.",
+      "category": "geography",
+      "startX": 56,
+      "startY": 37,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w322",
+      "answer": "ОЛИВЬЕ",
+      "clue": "Английский актер, режиссер. На сцене с 1922. В 1963-73 руководитель Национального театра (Лондон).",
+      "category": "geography",
+      "startX": -7,
+      "startY": -12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w323",
+      "answer": "НЕЛЕГАЛ",
+      "clue": "Разведчик, работающий на территории иностранного государства под глубоким прикрытием, без видимых связей с официальными представительствами своей страны.",
+      "category": "geography",
+      "startX": 22,
+      "startY": 1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w324",
+      "answer": "ПРИГЛАШЕНИЕ",
+      "clue": "Письмо, обращение с просьбой явиться куда-нибудь, принять участие в чём-нибудь.",
+      "category": "general",
+      "startX": -34,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w325",
+      "answer": "РЕПЕРТУАР",
+      "clue": "Совокупность пьес, музыкальных и иных произведений, идущих в театре, в кино, исполняемых в концертных залах, на эстраде, в цирке.",
+      "category": "cinema",
+      "startX": -20,
+      "startY": -15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w326",
+      "answer": "ДЕПАРТАМЕНТ",
+      "clue": "В царской России и некоторых других странах: отдел министерства, высшего государственного учреждения.",
+      "category": "general",
+      "startX": 45,
+      "startY": 44,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w327",
+      "answer": "МИРОК",
+      "clue": "Узкий круг людей, объединенных общностью интересов, занятий и тому подобное.",
+      "category": "geography",
+      "startX": -19,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w328",
+      "answer": "ИММИГРАЦИЯ",
+      "clue": "Выезд в какую-либо страну с целью длительного или постоянного пребывания там.",
+      "category": "geography",
+      "startX": -19,
+      "startY": 25,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w329",
+      "answer": "ИНТРИГА",
+      "clue": "Скрытные действия, обычно неблаговидные, для достижения чего-нибудь, происки.",
+      "category": "cinema",
+      "startX": -40,
+      "startY": 48,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w330",
+      "answer": "ИСТЕБЛИШМЕНТ",
+      "clue": "Правящие круги общества, а также сама система их власти.",
+      "category": "geography",
+      "startX": 48,
+      "startY": 65,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w331",
+      "answer": "КОЭФФИЦИЕНТ",
+      "clue": "Числовой или буквенный множитель в алгебраическом выражении.",
+      "category": "tech",
+      "startX": -19,
+      "startY": -13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w332",
+      "answer": "ИМПИЧМЕНТ",
+      "clue": "Процедура лишения полномочий высших должностных лиц, допустивших грубое нарушение закона.",
+      "category": "geography",
+      "startX": -34,
+      "startY": 40,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w333",
+      "answer": "ПОСОЛЬСТВО",
+      "clue": "Дипломатическое представительство, возглавляемое послом, а также здание, занимаемое этим представительством.",
+      "category": "general",
+      "startX": -59,
+      "startY": 49,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w334",
+      "answer": "ПОЧТАМТ",
+      "clue": "Главное почтовое учреждение города, осуществляющее также все виды телеграфной и телефонной связи, а также здание, где помещается такое учреждение.",
+      "category": "geography",
+      "startX": 51,
+      "startY": 50,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w335",
+      "answer": "ПРОВАЙДЕР",
+      "clue": "Поставщик услуг (преимущественно в области информационных технологий и связи).",
+      "category": "geography",
+      "startX": -18,
+      "startY": -15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w336",
+      "answer": "ТРУППА",
+      "clue": "Коллектив артистов театра, цирка.",
+      "category": "cinema",
+      "startX": -20,
+      "startY": 42,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w337",
+      "answer": "ДИСЦИПЛИНА",
+      "clue": "Обязательное для всех членов какого-нибудь коллектива подчинение установленному порядку, правилам.",
+      "category": "general",
+      "startX": -66,
+      "startY": 47,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w338",
+      "answer": "ЗАЛИВКА",
+      "clue": "Действие или процесс: налить, наполнив что-нибудь.",
+      "category": "geography",
+      "startX": -1,
+      "startY": 45,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w339",
+      "answer": "ЗАТЫЛОК",
+      "clue": "Задняя часть черепа, головы.",
+      "category": "general",
+      "startX": 4,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w340",
+      "answer": "ПРЕДМЕТНОСТЬ",
+      "clue": "Наличие предметного содержания в чем-либо; наглядность.",
+      "category": "geography",
+      "startX": -59,
+      "startY": 49,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w341",
+      "answer": "ХРУЩЕВКА",
+      "clue": "Стандартный пятиэтажный дом с малогабаритными квартирами.",
+      "category": "geography",
+      "startX": 8,
+      "startY": -10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w342",
+      "answer": "ВЕРОЯТНОСТЬ",
+      "clue": "Возможность исполнения, осуществимости чего-нибудь.",
+      "category": "general",
+      "startX": 26,
+      "startY": 64,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w343",
+      "answer": "ОТМАШКА",
+      "clue": "Сигнал фонарем или флажком, даваемый встречному судну на реке, а также сигнал флажком, подаваемый на спортивном поле.",
+      "category": "geography",
+      "startX": -45,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w344",
+      "answer": "ГЕОПОЛИТИКА",
+      "clue": "Политическая концепция, согласно которой внешняя политика государства определяется в основном географическими факторами, положением страны; внешняя политика, опирающаяся на такую концепцию.",
+      "category": "geography",
+      "startX": -43,
+      "startY": 43,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w345",
+      "answer": "ДИЗАЙНЕР",
+      "clue": "Художник-конструктор, специалист по дизайну.",
+      "category": "cinema",
+      "startX": 17,
+      "startY": 64,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w346",
+      "answer": "ДОННА",
+      "clue": "Употребляется как обращение или форма вежливого упоминания по отношению к женщине (в Италии, Португалии и некоторых других странах).",
+      "category": "geography",
+      "startX": 6,
+      "startY": -19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w347",
+      "answer": "ЖАЛОВАНИЕ",
+      "clue": "Денежное вознаграждение за труд, выдаваемое в установленные сроки; заработная плата.",
+      "category": "geography",
+      "startX": -40,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w348",
+      "answer": "КУБИНЕЦ",
+      "clue": "Житель острова и государства Куба.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w349",
+      "answer": "ОТСТУПНОЕ",
+      "clue": "Плата, вознаграждение за отказ от чего-либо.",
+      "category": "geography",
+      "startX": -31,
+      "startY": 37,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w350",
+      "answer": "ПИРОГ",
+      "clue": "Печёное изделие из раскатанного теста с начинкой.",
+      "category": "nature",
+      "startX": -61,
+      "startY": 47,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w351",
+      "answer": "ПОСУДА",
+      "clue": "Хозяйственная утварь для еды, питья, хранения припасов.",
+      "category": "general",
+      "startX": 18,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w352",
+      "answer": "ЗАЗЕРКАЛЬЕ",
+      "clue": "Сказочная страна, расположенная по ту сторону зеркала.",
+      "category": "geography",
+      "startX": 10,
+      "startY": -24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w353",
+      "answer": "КРОМАНЬОНЕЦ",
+      "clue": "Ископаемый человек эпохи позднего палеолита.",
+      "category": "geography",
+      "startX": -32,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w354",
+      "answer": "ОФШОР",
+      "clue": "Коммерческая компания, с целью уменьшения налогового бремени зарегистрированная в стране или регионе с низкими ставками налогов.",
+      "category": "geography",
+      "startX": -49,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w355",
+      "answer": "СКАНДИНАВ",
+      "clue": "Житель или уроженец Скандинавского полуострова, а также, расширительно, Дании и Исландии.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 75,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w356",
+      "answer": "УРБАНИЗАЦИЯ",
+      "clue": "Процесс сосредоточения населения и экономической жизни в крупных городах.",
+      "category": "geography",
+      "startX": 46,
+      "startY": 69,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w357",
+      "answer": "ИНАУГУРАЦИЯ",
+      "clue": "Торжественная церемония официального вступления в должность высшего лица государства.",
+      "category": "geography",
+      "startX": 48,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w358",
+      "answer": "КОНКУРЕНЦИЯ",
+      "clue": "Соперничество; борьба за достижение больших выгод, преимуществ.",
+      "category": "general",
+      "startX": 8,
+      "startY": 60,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w359",
+      "answer": "ПАПУАС",
+      "clue": "Представитель одного из племен, населяющих Новую Гвинею и некоторые другие острова Меланезии.",
+      "category": "geography",
+      "startX": -14,
+      "startY": -10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w360",
+      "answer": "СУАХИЛИ",
+      "clue": "Народ группы банту в Танзании (2060 тысяч), Мозамбике, Заире и др.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 64,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w361",
+      "answer": "СЭНДВИЧ",
+      "clue": "Город и община на юго-востоке Англии.",
+      "category": "geography",
+      "startX": -30,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w362",
+      "answer": "БАКЛУША",
+      "clue": "Мелкое озеро в пойме реки.",
+      "category": "geography",
+      "startX": -12,
+      "startY": 54,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w363",
+      "answer": "ВОДОТОК",
+      "clue": "Естественный или искусственный водный поток (реки, канала и тому подобное).",
+      "category": "geography",
+      "startX": 46,
+      "startY": 73,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w364",
+      "answer": "ОПЫТНОСТЬ",
+      "clue": "Обладание опытом, практическими знаниями в какой-либо области.",
+      "category": "geography",
+      "startX": 50,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w365",
+      "answer": "ТОРНАДО",
+      "clue": "Название смерча в Северной Америке.",
+      "category": "geography",
+      "startX": 51,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w366",
+      "answer": "ВПАДЕНИЕ",
+      "clue": "Место слияния одной реки с другой, более широкой, многоводной и тому подобное.",
+      "category": "geography",
+      "startX": 50,
+      "startY": 75,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w367",
+      "answer": "ГОСПРЕМИЯ",
+      "clue": "Премия, присуждаемая кому-либо от лица государства за выдающиеся достижения в области физического или интеллектуального труда; Государственная премия.",
+      "category": "geography",
+      "startX": -42,
+      "startY": 11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w368",
+      "answer": "НАСТУПЛЕНИЕ",
+      "clue": "Основной вид военных действий в целях разгрома противника, уничтожения его живой силы, захвата военной техники и овладения важными районами местности.",
+      "category": "general",
+      "startX": 44,
+      "startY": 74,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w369",
+      "answer": "ОФОРМЛЕНИЕ",
+      "clue": "Внешний вид, форма чего-нибудь.",
+      "category": "general",
+      "startX": 7,
+      "startY": -20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w370",
+      "answer": "САРАТОВЕЦ",
+      "clue": "Житель или уроженец города Саратова.",
+      "category": "geography",
+      "startX": -66,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w371",
+      "answer": "СТРИТ",
+      "clue": "Экстремальный вид спорта — катание по улицам города на велосипедах, скейтбордах, роликовых коньках и тому подобное с преодолением различных уличных препятствий и выполнением различных акробатических элементов.",
+      "category": "geography",
+      "startX": -66,
+      "startY": 42,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w372",
+      "answer": "БУБНА",
+      "clue": "Река в центре Москвы, левый приток реки Пресни, заключена в подземный коллектор.",
+      "category": "geography",
+      "startX": 54,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w373",
+      "answer": "ВАРНА",
+      "clue": "Город и порт в Болгарии, на Черном м., административный центр Варненской области Крупный транспортный узел.",
+      "category": "geography",
+      "startX": -2,
+      "startY": -6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w374",
+      "answer": "МАЖОРДОМ",
+      "clue": "Титул высшего должностного лица во Франкском государстве V-VIII веках.",
+      "category": "geography",
+      "startX": -2,
+      "startY": -14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w375",
+      "answer": "ОЗЕРКО",
+      "clue": "Уменьшительно-ласковая форма к слову «озеро».",
+      "category": "geography",
+      "startX": 42,
+      "startY": 84,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w376",
+      "answer": "ПОНЕДЕЛЬНИК",
+      "clue": "Первый день недели (после воскресенья).",
+      "category": "general",
+      "startX": 16,
+      "startY": -23,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w377",
+      "answer": "ЭКСКУРСИЯ",
+      "clue": "Коллективное посещение чего-либо - музея, достопримечательного места, выставки и тому подобное - с научной, образовательной или увеселительной целью.",
+      "category": "cinema",
+      "startX": -29,
+      "startY": 60,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w378",
+      "answer": "АКСЕЛЬБАНТ",
+      "clue": "Наплечный шнур из золотых и серебряных нитей с металлическими наконечниками, являющийся принадлежностью военной формы (в армии Российского государства до 1917 году и в армиях некоторых других стран).",
+      "category": "geography",
+      "startX": 30,
+      "startY": 69,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w379",
+      "answer": "АМЕРИКАНИЗМ",
+      "clue": "Слово, выражение, оборот речи, отражающие особенности английского языка, функционирующего в Соединенных Штатах Америки, или заимствованные из американского варианта английского языка.",
+      "category": "geography",
+      "startX": 44,
+      "startY": 63,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w380",
+      "answer": "БЕРЕМЕННОСТЬ",
+      "clue": "Состояние женщины (и живородящих вообще) в период развития в организме зародыша, плода.",
+      "category": "nature",
+      "startX": -32,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w381",
+      "answer": "ИРАНЕЦ",
+      "clue": "Житель Ирана или выходец из этой страны.",
+      "category": "geography",
+      "startX": 29,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w382",
+      "answer": "КУРЬЯ",
+      "clue": "Участок прежнего русла реки.",
+      "category": "geography",
+      "startX": 29,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w383",
+      "answer": "НЕСЧАСТИЕ",
+      "clue": "Тяжелое горестное событие, беда или крупная житейская неудача.",
+      "category": "geography",
+      "startX": 16,
+      "startY": -15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w384",
+      "answer": "ОТКАЗНИК",
+      "clue": "Тот, кто отказывается от исполнения своих обязанностей.",
+      "category": "geography",
+      "startX": -57,
+      "startY": 59,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w385",
+      "answer": "ОТМИРАНИЕ",
+      "clue": "Действие или процесс: делаться омертвевшим, безжизненным (о части тела, живого организма).",
+      "category": "geography",
+      "startX": 23,
+      "startY": -18,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w386",
+      "answer": "ПРОВИНЦИАЛКА",
+      "clue": "Женщина по отношению к понятию «провинциал».",
+      "category": "geography",
+      "startX": 24,
+      "startY": 63,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w387",
+      "answer": "РОСТОВЧАНИН",
+      "clue": "Житель города ростова великого.",
+      "category": "geography",
+      "startX": 18,
+      "startY": -17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w388",
+      "answer": "АБХАЗЕЦ",
+      "clue": "Представитель коренного населения Абхазии.",
+      "category": "geography",
+      "startX": 53,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w389",
+      "answer": "БОНЗА",
+      "clue": "Чванное должностное лицо, надменный чиновник.",
+      "category": "geography",
+      "startX": -40,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w390",
+      "answer": "БОРЖОМ",
+      "clue": "Целебная минеральная вода. Бутылка боржому. Доставка боржома. (По названию города и курорта в Грузии, где находится источник этой воды.).",
+      "category": "geography",
+      "startX": 15,
+      "startY": -22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w391",
+      "answer": "ИГУАНА",
+      "clue": "(зоол.). Очень большая ящерица, живущая преим. в тропической Америке.",
+      "category": "geography",
+      "startX": 18,
+      "startY": -8,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w392",
+      "answer": "ЛЕСОСТЕПЬ",
+      "clue": "Область, зона, в которой чередуются степь и лес.",
+      "category": "geography",
+      "startX": 59,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w393",
+      "answer": "МОСЬЕ",
+      "clue": "Употребляется как обращение или форма вежливого упоминания по отношению к мужчине во Франции и некоторых других странах, обычно присоединяемое к фамилии или имени; господин.",
+      "category": "geography",
+      "startX": -21,
+      "startY": 25,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w394",
+      "answer": "НОРМАНН",
+      "clue": "(Букв. «северные люди») термин, использовавшийся жителями западной Европы по отношению к представителю скандинавов, опустошавшим с viii по xi век морскими разбойничьими набегами государства Европы.",
+      "category": "geography",
+      "startX": 20,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w395",
+      "answer": "ПАРТИЗАНКА",
+      "clue": "Женщина по отношению к понятию «партизан».",
+      "category": "geography",
+      "startX": 48,
+      "startY": 56,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w396",
+      "answer": "ПОГОРЕЛИЦА",
+      "clue": "Женщина по отношению к понятию «погорелец».",
+      "category": "geography",
+      "startX": 66,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w397",
+      "answer": "РЕКВИЗИЦИЯ",
+      "clue": "Принудительное отчуждение или временное изъятие государством имущества, принадлежащего частным лицам или организациям.",
+      "category": "geography",
+      "startX": 22,
+      "startY": 71,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w398",
+      "answer": "ФРЕЙЛЕЙН",
+      "clue": "Употребляется как обращение или форма вежливого упоминания по отношению к незамужней женщине в Германии и в некоторых других странах, обычно присоединяемое к фамилии или имени.",
+      "category": "geography",
+      "startX": 31,
+      "startY": 5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w399",
+      "answer": "ВАРАН",
+      "clue": "Крупная ящерица, обитающая в тропических, субтропических и пустынных областях Африки и Азии.",
+      "category": "geography",
+      "startX": 24,
+      "startY": 66,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w400",
+      "answer": "ВОРОНЕЖЕЦ",
+      "clue": "Житель или уроженец Воронежа либо Воронежской области.",
+      "category": "geography",
+      "startX": -61,
+      "startY": 53,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w401",
+      "answer": "ВСЕЗНАНИЕ",
+      "clue": "Хорошая осведомленность, широкие познания в какой-либо области.",
+      "category": "geography",
+      "startX": -69,
+      "startY": 58,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w402",
+      "answer": "ДЕРЖАВНОСТЬ",
+      "clue": "Утверждение роли своей страны как великой и единой державы.",
+      "category": "geography",
+      "startX": 65,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w403",
+      "answer": "ДЕФЛЯЦИЯ",
+      "clue": "Уменьшение в обращении денежной массы путем изъятия части избыточных, по сравнению с потребностями денежного обращения, бумажных денег (противоп.: инфляция) (в экономике).",
+      "category": "geography",
+      "startX": 29,
+      "startY": 5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w404",
+      "answer": "ЗАКАЗУХА",
+      "clue": "Произведение, созданное по заказу, за плату, а также практика создания таких произведений.",
+      "category": "geography",
+      "startX": 6,
+      "startY": -22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w405",
+      "answer": "ИЛЬМЕНЬ",
+      "clue": "Озеро в Новгородской области 982 км2 (в зависимости от уровня воды меняется от 733 до 2090 км2).",
+      "category": "geography",
+      "startX": 75,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w406",
+      "answer": "КИПРИОТ",
+      "clue": "Житель государства в западной Азии.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w407",
+      "answer": "КОРСИКАНЕЦ",
+      "clue": "Житель или уроженец острова Корсика.",
+      "category": "geography",
+      "startX": 22,
+      "startY": -18,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w408",
+      "answer": "КУБИНКА",
+      "clue": "Город в России (Московская область).",
+      "category": "geography",
+      "startX": 5,
+      "startY": 69,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w409",
+      "answer": "ЛАНДСКНЕХТ",
+      "clue": "Наемный солдат (в Западной Европе - первоначально в Германии - в XV-XVII веках).",
+      "category": "geography",
+      "startX": 38,
+      "startY": 67,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w410",
+      "answer": "ЛОНДОНЕЦ",
+      "clue": "Житель или уроженец города Лондона.",
+      "category": "geography",
+      "startX": 48,
+      "startY": 80,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w411",
+      "answer": "МИТРОПОЛИЯ",
+      "clue": "Епархия, церковно-административный округ, подчиненный митрополиту.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 79,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w412",
+      "answer": "ПЕРВЕРСИЯ",
+      "clue": "Отклонение от нормы в области половых отношений.",
+      "category": "geography",
+      "startX": -49,
+      "startY": 18,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w413",
+      "answer": "ПРОСТИРАНИЕ",
+      "clue": "Направление линии пересечения пласта горной породы с горизонтальной плоскостью.",
+      "category": "geography",
+      "startX": 26,
+      "startY": 79,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w414",
+      "answer": "РЕЦЕПЦИЯ",
+      "clue": "Восприятие и преобразование энергии раздражителей в нервное возбуждение, осуществляемое рецепторами.",
+      "category": "geography",
+      "startX": 45,
+      "startY": 23,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w415",
+      "answer": "САЛУН",
+      "clue": "Закусочная, пивная в Америке.",
+      "category": "geography",
+      "startX": 42,
+      "startY": 75,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w416",
+      "answer": "СЕМИТ",
+      "clue": "Представитель одного из близких по языку народов, населяющих или населявших Северную и Восточную Африку и Юго-Западную Азию (к таким народам относятся древние вавилоняне, ассирийцы, финикийцы, иудеи и тому подобное, а также современные арабы, сирийцы, евреи, эфиопы).",
+      "category": "geography",
+      "startX": -28,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w417",
+      "answer": "СИЕСТА",
+      "clue": "Полуденный, послеобеденный отдых (в Испании, Италии, Латинской Америке и некоторых других странах).",
+      "category": "geography",
+      "startX": -45,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w418",
+      "answer": "ЭТРУСК",
+      "clue": "Представитель древнего народа, населявшего в первом тысячелетии до н. э. северо-запад апеннинского полуострова.",
+      "category": "geography",
+      "startX": -54,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w419",
+      "answer": "ВАВИЛОНЯНИН",
+      "clue": "Житель или уроженец Вавилона, Вавилонии — древнего государства, находившегося в II–I тысячелетии до н. э. в южной части Месопотамии (на территории современного Ирака).",
+      "category": "geography",
+      "startX": -36,
+      "startY": 68,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w420",
+      "answer": "ВЕНЕЦИАНЕЦ",
+      "clue": "Житель или уроженец города Венеция либо одноименной провинции.",
+      "category": "geography",
+      "startX": 25,
+      "startY": 89,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w421",
+      "answer": "ВОЛГОГРАДЕЦ",
+      "clue": "Житель или уроженец Волгограда либо Волгоградской области.",
+      "category": "geography",
+      "startX": -43,
+      "startY": 56,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w422",
+      "answer": "ГОРЮШКО",
+      "clue": "Уменьшительно-ласковая форма к слову «горе».",
+      "category": "geography",
+      "startX": 52,
+      "startY": 71,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w423",
+      "answer": "ЕВРОТУР",
+      "clue": "Туристическая поездка по Европе.",
+      "category": "geography",
+      "startX": 54,
+      "startY": 80,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w424",
+      "answer": "ЗАЛИВНОЕ",
+      "clue": "Холодное кушанье из мяса или рыбы, залитых студенистым наваром.",
+      "category": "geography",
+      "startX": 57,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w425",
+      "answer": "ЗАЛИВЧИК",
+      "clue": "Уменьшительно-ласковая форма к слову «залив».",
+      "category": "geography",
+      "startX": 28,
+      "startY": 77,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w426",
+      "answer": "КАГАНАТ",
+      "clue": "Государство, глава которого носил титул кагана.",
+      "category": "geography",
+      "startX": 31,
+      "startY": 88,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w427",
+      "answer": "КОРИНФЯНИН",
+      "clue": "Житель или уроженец города Коринф.",
+      "category": "geography",
+      "startX": 50,
+      "startY": 73,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w428",
+      "answer": "МАКЕДОНЕЦ",
+      "clue": "Житель исторической области Македонии (Древней Македонии — государства, существовавшего в V–II веках до н. э. и располагавшегося в центральной части Балканского полуострова); македонянин.",
+      "category": "geography",
+      "startX": -14,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w429",
+      "answer": "РЕЦЕНЗИЯ",
+      "clue": "Критический отзыв о каком-нибудь сочинении, спектакле, фильме.",
+      "category": "cinema",
+      "startX": 51,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w430",
+      "answer": "СОЛОНЧАК",
+      "clue": "Почва, насыщенная солями, легкорастворимыми в воде.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 69,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w431",
+      "answer": "СУПЕРДЕРЖАВА",
+      "clue": "Государство, обладающее подавляющим военным, политическим, экономическим и иным превосходством над большинством других государств.",
+      "category": "geography",
+      "startX": 6,
+      "startY": 68,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w432",
+      "answer": "СУПРЕФЕКТ",
+      "clue": "Представитель префекта в округе (во Франции и некоторых других странах).",
+      "category": "geography",
+      "startX": -29,
+      "startY": 66,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w433",
+      "answer": "ФРОЙЛЯЙН",
+      "clue": "Форма вежливого упоминания по отношению к незамужней женщине или к девушке в Германии и в некоторых других странах, обычно присоединяемое к фамилии или имени.",
+      "category": "geography",
+      "startX": 53,
+      "startY": 86,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w434",
+      "answer": "ХАЙВЕЙ",
+      "clue": "Скоростная автострада с односторонним движением (в зарубежных странах).",
+      "category": "geography",
+      "startX": -34,
+      "startY": 65,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w435",
+      "answer": "ШАМАНКА",
+      "clue": "Женщина по отношению к понятию «шаман».",
+      "category": "geography",
+      "startX": -12,
+      "startY": 59,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w436",
+      "answer": "ШАМАНСТВО",
+      "clue": "Культ духов, магия у некоторых племен Северной и Средней Азии, Индонезии, Америки, Океании, Африки.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 92,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w437",
+      "answer": "ЭСТРАДА",
+      "clue": "Возвышение, сценическая площадка для артистов, чтецов и тому подобное, выступающих перед публикой.",
+      "category": "cinema",
+      "startX": -24,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w438",
+      "answer": "ВОЗВРАЩЕНИЕ",
+      "clue": "Действие или процесс: отдавать обратно что-либо взятое, отнятое и тому подобное у кого-либо.",
+      "category": "general",
+      "startX": 29,
+      "startY": -26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w439",
+      "answer": "ПАВИЛЬОН",
+      "clue": "Беседка или лёгкая постройка в саду, парке.",
+      "category": "cinema",
+      "startX": 59,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w440",
+      "answer": "ПРОВОДНИК",
+      "clue": "Провожатый, указывающий путь.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 72,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w441",
+      "answer": "КУЛИСА",
+      "clue": "Плоская часть театральной декорации в боковой части сцены.",
+      "category": "cinema",
+      "startX": 35,
+      "startY": 2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w442",
+      "answer": "ОБЪЯВЛЕНИЕ",
+      "clue": "Официальное извещение о чём-нибудь.",
+      "category": "general",
+      "startX": 35,
+      "startY": 92,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w443",
+      "answer": "БЛЕСК",
+      "clue": "Яркий искрящийся свет, отсвет.",
+      "category": "general",
+      "startX": 55,
+      "startY": 48,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w444",
+      "answer": "ПОБЕРЕЖЬЕ",
+      "clue": "Полоса земли вдоль морского берега.",
+      "category": "history",
+      "startX": 18,
+      "startY": -28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w445",
+      "answer": "СОВРЕМЕННИК",
+      "clue": "Человек, который живёт в одно время с кем-чем-нибудь.",
+      "category": "general",
+      "startX": 20,
+      "startY": -27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w446",
+      "answer": "ВОССТАНИЕ",
+      "clue": "Массовое вооружённое выступление против существующей власти.",
+      "category": "history",
+      "startX": -36,
+      "startY": 51,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w447",
+      "answer": "ВСТУПЛЕНИЕ",
+      "clue": "Начальная часть чего-нибудь, введение к чему-нибудь.",
+      "category": "general",
+      "startX": 70,
+      "startY": 34,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w448",
+      "answer": "РАСПОЛОЖЕНИЕ",
+      "clue": "Место, занимаемое войсками, лагерем.",
+      "category": "general",
+      "startX": 27,
+      "startY": -15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w449",
+      "answer": "ФИГУРКА",
+      "clue": "Маленькая вещичка законченной формы различного назначения; миниатюрная скульптурка.",
+      "category": "cinema",
+      "startX": -24,
+      "startY": 66,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w450",
+      "answer": "ПЕРЕВОЗКА",
+      "clue": "Действие или процесс: везя, доставлять из одного места в другое.",
+      "category": "general",
+      "startX": 16,
+      "startY": 76,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w451",
+      "answer": "ХОЛОДИЛЬНИК",
+      "clue": "Шкаф с холодильным устройством.",
+      "category": "general",
+      "startX": -31,
+      "startY": 67,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w452",
+      "answer": "ОТРЫВОК",
+      "clue": "Часть, выделенная из какого-нибудь произведения, из повествования.",
+      "category": "cinema",
+      "startX": 10,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w453",
+      "answer": "ЭКСПЕРТИЗА",
+      "clue": "Рассмотрение, исследование чего-либо специалистами для правильной оценки чего-либо, заключения и тому подобное.",
+      "category": "general",
+      "startX": 34,
+      "startY": 2,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w454",
+      "answer": "КАТАЛОГ",
+      "clue": "Составленный в определённом порядке перечень каких-нибудь однородных предметов (книг, экспонатов, товаров).",
+      "category": "cinema",
+      "startX": 26,
+      "startY": -14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w455",
+      "answer": "БИБЛИЯ",
+      "clue": "Канонизированное собрание священных книг иудейской и христианской религий.",
+      "category": "cinema",
+      "startX": -51,
+      "startY": 58,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w456",
+      "answer": "ИЗБИРАТЕЛЬ",
+      "clue": "Тот, кто участвует в выборах или имеет на это право.",
+      "category": "general",
+      "startX": 35,
+      "startY": 100,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w457",
+      "answer": "ПОСОБИЕ",
+      "clue": "Помощь, денежная.",
+      "category": "cinema",
+      "startX": 37,
+      "startY": 96,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w458",
+      "answer": "СКУЛЬПТОР",
+      "clue": "Художник, занимающийся скульптурой.",
+      "category": "cinema",
+      "startX": 20,
+      "startY": -27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w459",
+      "answer": "ДРАМАТУРГ",
+      "clue": "Писатель автор драматических произведений.",
+      "category": "cinema",
+      "startX": -19,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w460",
+      "answer": "КОНСУЛЬТАНТ",
+      "clue": "Специалист, дающий консультации.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 63,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w461",
+      "answer": "ПОДОЗРЕНИЕ",
+      "clue": "Предположение, основанное на сомнении в правильности, законности чьих-нибудь поступков, в правдивости чьих-нибудь слов.",
+      "category": "general",
+      "startX": 16,
+      "startY": 76,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w462",
+      "answer": "ПРИЛОЖЕНИЕ",
+      "clue": "То, что является добавлением к чему-нибудь, что приложено к чему-нибудь.",
+      "category": "general",
+      "startX": 72,
+      "startY": 30,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w463",
+      "answer": "ТЕРРОРИЗМ",
+      "clue": "Политика и практика террора.",
+      "category": "general",
+      "startX": 6,
+      "startY": -29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w464",
+      "answer": "ТРАМВАЙ",
+      "clue": "Городская наземная электрическая железная дорога, а также её вагон или поезд.",
+      "category": "tech",
+      "startX": 5,
+      "startY": -26,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w465",
+      "answer": "ПОЛЬЗОВАНИЕ",
+      "clue": "Владение, хозяйственное использование.",
+      "category": "history",
+      "startX": 57,
+      "startY": 84,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w466",
+      "answer": "ЭНЦИКЛОПЕДИЯ",
+      "clue": "Научно-справочное издание - обычно в форме словаря - по всем или отдельным отраслям знания.",
+      "category": "history",
+      "startX": 58,
+      "startY": 22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w467",
+      "answer": "ПЕРЕЖИВАНИЕ",
+      "clue": "Душевное состояние, вызванное какими-нибудь сильными ощущениями, впечатлениями.",
+      "category": "general",
+      "startX": 27,
+      "startY": -12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w468",
+      "answer": "ПРОСМОТР",
+      "clue": "Показ кому-нибудь представления, фильма перед его выпуском.",
+      "category": "cinema",
+      "startX": 28,
+      "startY": -22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w469",
+      "answer": "СЕРИАЛ",
+      "clue": "На телевидении, в кино: многосерийный фильм с несколькими сюжетными линиями, а также вообще многосерийная программа.",
+      "category": "cinema",
+      "startX": 3,
+      "startY": 47,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w470",
+      "answer": "АРСЕНАЛ",
+      "clue": "Склад оружия и военного снаряжения.",
+      "category": "history",
+      "startX": 13,
+      "startY": 82,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w471",
+      "answer": "КУПЮРА",
+      "clue": "Сокращение, пропуск в литературном, научном, музыкальном произведении.",
+      "category": "cinema",
+      "startX": -7,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w472",
+      "answer": "ЛИКВИДАЦИЯ",
+      "clue": "Прекращение деятельности чего-нибудь (предприятия, учреждения).",
+      "category": "general",
+      "startX": 27,
+      "startY": -10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w473",
+      "answer": "ПОЛИКЛИНИКА",
+      "clue": "Лечебное учреждение с врачами разных специальностей для приходящих больных или помощи на дому.",
+      "category": "nature",
+      "startX": -36,
+      "startY": 73,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w474",
+      "answer": "ПОСТУПЛЕНИЕ",
+      "clue": "То, что поступило куда-нибудь, поступившая сумма, материалы.",
+      "category": "general",
+      "startX": 56,
+      "startY": 89,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w475",
+      "answer": "КОРОЛЕВА",
+      "clue": "Жена короля.",
+      "category": "history",
+      "startX": -27,
+      "startY": 73,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w476",
+      "answer": "КОМАНДИРОВКА",
+      "clue": "Служебное поручение, связанное с выездом куда-нибудь.",
+      "category": "general",
+      "startX": 28,
+      "startY": 84,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w477",
+      "answer": "ПЕРЕЛОМ",
+      "clue": "Место, по которому что-нибудь переломлено.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w478",
+      "answer": "КОМАНДОВАНИЕ",
+      "clue": "Лица руководящего офицерского состава, стоящие во главе воинских формирований, учреждений.",
+      "category": "general",
+      "startX": 54,
+      "startY": 91,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w479",
+      "answer": "РЕГИСТРАЦИЯ",
+      "clue": "Запись лиц, фактов или явлений с целью учета, систематизации или придания им законности.",
+      "category": "general",
+      "startX": 5,
+      "startY": 74,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w480",
+      "answer": "РАССУЖДЕНИЕ",
+      "clue": "Умозаключение, ряд мыслей, изложенных в логически последовательной форме.",
+      "category": "general",
+      "startX": 1,
+      "startY": 76,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w481",
+      "answer": "КОМПОЗИЦИЯ",
+      "clue": "Строение, соотношение и взаимное расположение частей.",
+      "category": "general",
+      "startX": -10,
+      "startY": 57,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w482",
+      "answer": "СТОЛКНОВЕНИЕ",
+      "clue": "Стычка, бой.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 62,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w483",
+      "answer": "ТРЕНИРОВКА",
+      "clue": "Занятие, упражнение, служащее для совершенствования навыков, умения.",
+      "category": "general",
+      "startX": -29,
+      "startY": 70,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w484",
+      "answer": "УСТАНОВЛЕНИЕ",
+      "clue": "Закон, устав.",
+      "category": "general",
+      "startX": 43,
+      "startY": 93,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w485",
+      "answer": "ЭВАКУАЦИЯ",
+      "clue": "Организованный вывоз населения, учреждений, имущества, оборудования и тому подобное из местности, находящейся под угрозой неприятельского нападения, стихийного бедствия или подвергшейся стихийному бедствию, в другое место для сохранения от опасности.",
+      "category": "cinema",
+      "startX": 69,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w486",
+      "answer": "РЕФЕРЕНДУМ",
+      "clue": "Всенародный опрос, голосование для решения важного государственного вопроса.",
+      "category": "general",
+      "startX": 6,
+      "startY": 72,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w487",
+      "answer": "ОБСУЖДЕНИЕ",
+      "clue": "Действие или процесс: рассматривать, анализировать, обдумывая, высказывая мнение.",
+      "category": "general",
+      "startX": 41,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w488",
+      "answer": "РАЗМЕЩЕНИЕ",
+      "clue": "Порядок, система в расположении чего-нибудь.",
+      "category": "general",
+      "startX": 66,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w489",
+      "answer": "РОМАНС",
+      "clue": "Небольшое лирическое музыкально-поэтическое произведение для голоса с музыкальным сопровождением.",
+      "category": "cinema",
+      "startX": 23,
+      "startY": 86,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w490",
+      "answer": "АКЦЕНТ",
+      "clue": "Ударение в слове, а также знак ударения.",
+      "category": "general",
+      "startX": 43,
+      "startY": 96,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w491",
+      "answer": "ПОДБОРОДОК",
+      "clue": "Округлость, закрывающая на лице переднюю часть нижней челюсти.",
+      "category": "general",
+      "startX": 38,
+      "startY": -5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w492",
+      "answer": "ОБЛЕГЧЕНИЕ",
+      "clue": "Состояние лёгкости, освобождения от чего-нибудь.",
+      "category": "general",
+      "startX": 37,
+      "startY": 82,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w493",
+      "answer": "ПРИТЧА",
+      "clue": "В религиозной и старой дидактической литературе: краткий иносказательный поучительный рассказ.",
+      "category": "cinema",
+      "startX": 14,
+      "startY": 81,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w494",
+      "answer": "РЕЗЕРВ",
+      "clue": "Запас, откуда черпаются новые силы, ресурсы.",
+      "category": "general",
+      "startX": 27,
+      "startY": -24,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w495",
+      "answer": "ДИВИЗИОН",
+      "clue": "Воинское подразделение в артиллерийских, ракетных частях.",
+      "category": "history",
+      "startX": 53,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w496",
+      "answer": "РЕВОЛЬВЕР",
+      "clue": "Многозарядное ручное огнестрельное оружие с магазином в виде вращающегося барабана.",
+      "category": "history",
+      "startX": -38,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w497",
+      "answer": "МОНОГРАФИЯ",
+      "clue": "Научное исследование, книга, посвящённая одному вопросу, теме.",
+      "category": "cinema",
+      "startX": 41,
+      "startY": 102,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w498",
+      "answer": "ПРЕДАНИЕ",
+      "clue": "Переходящий из уст в уста, от поколения к поколению рассказ о былом, легенда.",
+      "category": "cinema",
+      "startX": -8,
+      "startY": 63,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w499",
+      "answer": "АРХИЕПИСКОП",
+      "clue": "Епископ, надзирающий над несколькими епархиями; вообще почётный титул епископа, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 69,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w500",
+      "answer": "МИТРОПОЛИТ",
+      "clue": "Высшее почётное звание (духовный сан) архиерея, а также архиерей, имеющий это звание.",
+      "category": "general",
+      "startX": 41,
+      "startY": 102,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w501",
+      "answer": "СИМФОНИЯ",
+      "clue": "Большое (обычно из четырёх частей) музыкальное произведение для оркестра.",
+      "category": "cinema",
+      "startX": 4,
+      "startY": 76,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w502",
+      "answer": "НАИМЕНОВАНИЕ",
+      "clue": "Вид, разновидность.",
+      "category": "history",
+      "startX": 28,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w503",
+      "answer": "ПАТРОН",
+      "clue": "Пуля (или дробь) с зарядом и капсюлем, заключённые в гильзе.",
+      "category": "tech",
+      "startX": -28,
+      "startY": 80,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w504",
+      "answer": "ПИАНИСТ",
+      "clue": "Музыкант, играющий на пианино, рояле.",
+      "category": "cinema",
+      "startX": 74,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w505",
+      "answer": "ЧИСЛЕННОСТЬ",
+      "clue": "Численный состав.",
+      "category": "general",
+      "startX": 51,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w506",
+      "answer": "РАЗДРАЖЕНИЕ",
+      "clue": "Вызванное чем-нибудь состояние досады, недовольства.",
+      "category": "general",
+      "startX": 20,
+      "startY": 59,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w507",
+      "answer": "МАСТЕРСТВО",
+      "clue": "Умение, владение профессией, трудовыми навыками.",
+      "category": "general",
+      "startX": -25,
+      "startY": 75,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w508",
+      "answer": "ПОЛНОТА",
+      "clue": "Наличие чего-нибудь в достаточной степени, высшая степень насыщенности чем-нибудь или (от избытка чувств, как бы наполняющих всего человека).",
+      "category": "general",
+      "startX": 24,
+      "startY": 97,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w509",
+      "answer": "ВОСПИТАТЕЛЬ",
+      "clue": "Человек, который воспитывает или воспитал кого-нибудь.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 107,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w510",
+      "answer": "РЕЛЬЕФ",
+      "clue": "Строение земной поверхности, совокупность неровностей суши, океанского и морского дна.",
+      "category": "cinema",
+      "startX": 48,
+      "startY": 104,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w511",
+      "answer": "ГОТОВНОСТЬ",
+      "clue": "Согласие сделать что-нибудь.",
+      "category": "general",
+      "startX": -38,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w512",
+      "answer": "ПРЕПЯТСТВИЕ",
+      "clue": "Помеха, задерживающая какие-нибудь действия или развитие чего-нибудь, стоящая на пути осуществления чего-нибудь.",
+      "category": "general",
+      "startX": -28,
+      "startY": 80,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w513",
+      "answer": "ПСЕВДОНИМ",
+      "clue": "Вымышленное имя писателя, артиста, политического деятеля.",
+      "category": "cinema",
+      "startX": 74,
+      "startY": 19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w514",
+      "answer": "НАСЛАЖДЕНИЕ",
+      "clue": "Высшая степень удовольствия.",
+      "category": "general",
+      "startX": -3,
+      "startY": 63,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w515",
+      "answer": "ОТСЕК",
+      "clue": "Изолированная или отделённая от других часть специального помещения (на корабле, летательном аппарате).",
+      "category": "history",
+      "startX": 69,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w516",
+      "answer": "РАЗДЕЛЕНИЕ",
+      "clue": "Действие или процесс: присоединиться к чьему-нибудь мнению, обнаружить солидарность, согласие с кем-чем-нибудь.",
+      "category": "general",
+      "startX": -64,
+      "startY": 57,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w517",
+      "answer": "ТРИУМФ",
+      "clue": "Блестящий успех, торжество.",
+      "category": "history",
+      "startX": 43,
+      "startY": 107,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w518",
+      "answer": "УПРАЖНЕНИЕ",
+      "clue": "Занятие для приобретения, усовершенствования каких-нибудь навыков; задание, выполняемое тем, кто упражняется в чём-нибудь.",
+      "category": "general",
+      "startX": 54,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w519",
+      "answer": "РЕСТАВРАЦИЯ",
+      "clue": "Восстановление обветшалых или разрушенных памятников старины, искусства в прежнем, первоначальном виде.",
+      "category": "history",
+      "startX": 58,
+      "startY": 61,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_america_andes_w520",
+      "answer": "БРИГАДИР",
+      "clue": "Руководитель бригады.",
+      "category": "history",
+      "startX": 36,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    }
+  ],
+  "sampleWords": [
+    "КАНИКУЛЫ",
+    "ОБРЫВ",
+    "ГОНОРАР",
+    "ПРОКАТ",
+    "КАЗНА"
+  ]
+}

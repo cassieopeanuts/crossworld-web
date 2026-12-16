@@ -1,0 +1,5124 @@
+{
+  "regionId": "region_africa_cape",
+  "regionName": "Берег Первооткрывателей",
+  "continentName": "Африка",
+  "difficulty": 3,
+  "wordsCount": 510,
+  "lettersCount": 2848,
+  "intersectionsCount": 533,
+  "boundingBox": {
+    "minX": -28,
+    "maxX": 77,
+    "minY": -17,
+    "maxY": 98
+  },
+  "words": [
+    {
+      "id": "region_africa_cape_w1",
+      "answer": "ЗАЩИТА",
+      "clue": "Ограждение от нападения, опасности или отстаивание интересов в суде",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w2",
+      "answer": "ЖИЗНЬ",
+      "clue": "Высшая форма движения материи, совокупность физиологических процессов",
+      "category": "science",
+      "startX": 3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w3",
+      "answer": "ДЕНЬ",
+      "clue": "Светлая часть суток между восходом и закатом солнца",
+      "category": "general",
+      "startX": 1,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w4",
+      "answer": "ДРУГ",
+      "clue": "Человек, связанный с кем-либо искренней дружбой и взаимным доверием",
+      "category": "general",
+      "startX": 1,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w5",
+      "answer": "ВЕЧЕР",
+      "clue": "Время суток, переходный период от заката солнца к ночи",
+      "category": "general",
+      "startX": -3,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w6",
+      "answer": "УПРАВЛЕНИЕ",
+      "clue": "Деятельность органов власти.",
+      "category": "tech",
+      "startX": -3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w7",
+      "answer": "ХУДОЖНИК",
+      "clue": "Мастер изобразительного искусства, создающий полотна красками",
+      "category": "cinema",
+      "startX": -8,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w8",
+      "answer": "ВОЛОС",
+      "clue": "Тонкая роговая нить, растущая на кожном покрове млекопитающих",
+      "category": "nature",
+      "startX": -5,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w9",
+      "answer": "КОЛИЧЕСТВО",
+      "clue": "Степень выраженности измеряемых свойств предметов, явлений, их мерные характеристики.",
+      "category": "general",
+      "startX": -1,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w10",
+      "answer": "ЗНАЧЕНИЕ",
+      "clue": "Смысл, то, что данное явление, понятие, предмет значит, обозначает.",
+      "category": "general",
+      "startX": -4,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w11",
+      "answer": "ПРИНЦИП",
+      "clue": "Основное, исходное положение какой-нибудь теории, учения, мировоззрения, теоретической программы.",
+      "category": "general",
+      "startX": 2,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w12",
+      "answer": "ТЕРРИТОРИЯ",
+      "clue": "Ограниченное земельное пространство.",
+      "category": "general",
+      "startX": -6,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w13",
+      "answer": "СПЕЦИАЛИСТ",
+      "clue": "Работник в области какой-нибудь определённой специальности.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w14",
+      "answer": "ПРАКТИКА",
+      "clue": "Деятельность людей, в ходе которой они, воздействуя на материальный мир и общество, преобразуют их; деятельность по применению чего-нибудь в жизни, опыт.",
+      "category": "geography",
+      "startX": -4,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w15",
+      "answer": "ЛИТЕРАТУРА",
+      "clue": "Произведения письменности, имеющие общественное, познавательное значение.",
+      "category": "cinema",
+      "startX": 7,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w16",
+      "answer": "ЭНЕРГИЯ",
+      "clue": "Скалярная физическая мера различных форм движения и взаимодействия материи",
+      "category": "science",
+      "startX": 5,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w17",
+      "answer": "ФОТОГРАФИЯ",
+      "clue": "Искусство фиксации световых изображений фотокамерой",
+      "category": "cinema",
+      "startX": -6,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w18",
+      "answer": "ТРЕБОВАНИЕ",
+      "clue": "Выраженная в решительной, категорической форме просьба, распоряжение.",
+      "category": "general",
+      "startX": 6,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w19",
+      "answer": "АВТОМОБИЛЬ",
+      "clue": "Транспортное средство на колёсном (реже полугусеничном или другом) ходу с собственным двигателем для перевозок по безрельсовым путям.",
+      "category": "tech",
+      "startX": 11,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w20",
+      "answer": "МУЗЕЙ",
+      "clue": "Хранилище памятников материальной и духовной культуры для экспозиции",
+      "category": "history",
+      "startX": 11,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w21",
+      "answer": "ЭКСПЕДИЦИЯ",
+      "clue": "Организованная научная или исследовательская поездка в неизведанные земли",
+      "category": "geography",
+      "startX": -15,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w22",
+      "answer": "ПОБЕДА",
+      "clue": "Успех в битве, войне при полном поражении противника.",
+      "category": "history",
+      "startX": -12,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w23",
+      "answer": "ПОРТ",
+      "clue": "Прибрежный комплекс сооружений для швартовки и разгрузки судов",
+      "category": "geography",
+      "startX": -2,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w24",
+      "answer": "ИНСТРУМЕНТ",
+      "clue": "Орудие для выполнения механических точных ручных или станочных работ",
+      "category": "tech",
+      "startX": -9,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w25",
+      "answer": "ТЕХНОЛОГИЯ",
+      "clue": "Совокупность производственных методов и процессов в определённой отрасли производства, а также научное описание способов производства.",
+      "category": "general",
+      "startX": 14,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w26",
+      "answer": "ОТСУТСТВИЕ",
+      "clue": "Положение, когда нет в наличии кого-чего-нибудь, когда кто-что-нибудь отсутствует.",
+      "category": "general",
+      "startX": 14,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w27",
+      "answer": "ПРОСТОР",
+      "clue": "Свободное бескрайнее пространство, открывающееся взору",
+      "category": "geography",
+      "startX": -2,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w28",
+      "answer": "КОМПЬЮТЕР",
+      "clue": "Электронное устройство для скоростной автоматической обработки информации",
+      "category": "tech",
+      "startX": -14,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w29",
+      "answer": "ПОДГОТОВКА",
+      "clue": "Запас знаний, полученный кем-нибудь.",
+      "category": "general",
+      "startX": 18,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w30",
+      "answer": "РЕСПУБЛИКА",
+      "clue": "Форма государственного правления, при которой верховная власть принадлежит выборным представительным органам.",
+      "category": "general",
+      "startX": -9,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w31",
+      "answer": "ИСТОЧНИК",
+      "clue": "Водная струя, выходящая на поверхность из-под земли.",
+      "category": "general",
+      "startX": -2,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w32",
+      "answer": "БИБЛИОТЕКА",
+      "clue": "Учреждение, собирающее и выдающее книги для чтения",
+      "category": "general",
+      "startX": 9,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w33",
+      "answer": "ПОЛЮС",
+      "clue": "Географическая предельная точка пересечения оси вращения Земли с поверхностью",
+      "category": "geography",
+      "startX": -6,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w34",
+      "answer": "ГУБЕРНАТОР",
+      "clue": "Начальник какой-нибудь большой административно-территориальной федеративной единицы, а также глава исполнительной власти крупного города.",
+      "category": "geography",
+      "startX": 1,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w35",
+      "answer": "ВОДОЕМ",
+      "clue": "Постоянное или временное скопление стоячей или текучей воды",
+      "category": "geography",
+      "startX": 21,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w36",
+      "answer": "ОЩУЩЕНИЕ",
+      "clue": "Непосредственное чувственное восприятие свойств объективной реальности, возникающее в результате их воздействия на органы чувств и нервные центры.",
+      "category": "science",
+      "startX": 21,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w37",
+      "answer": "УЩЕЛЬЕ",
+      "clue": "Глубокая узкая горная расщелина с обрывистыми скалами",
+      "category": "geography",
+      "startX": 24,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w38",
+      "answer": "ВОКЗАЛ",
+      "clue": "Здание на железнодорожной станции для обслуживания пассажиров",
+      "category": "general",
+      "startX": -4,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w39",
+      "answer": "ПРИСТАНЬ",
+      "clue": "Береговое сооружение для безопасной стоянки и швартовки речных судов",
+      "category": "geography",
+      "startX": 18,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w40",
+      "answer": "РАЗРАБОТКА",
+      "clue": "Способ добычи ископаемых, а также место такой добычи.",
+      "category": "general",
+      "startX": -2,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w41",
+      "answer": "БУГОР",
+      "clue": "Небольшой пологий земляной холмик на равнине",
+      "category": "geography",
+      "startX": -4,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w42",
+      "answer": "АЛЬПЫ",
+      "clue": "Самый высокий и протяженный горный массив Западной Европы",
+      "category": "geography",
+      "startX": 7,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w43",
+      "answer": "АМАЗОНКА",
+      "clue": "Самая длинная и полноводная река на планете в Южной Америке",
+      "category": "geography",
+      "startX": 5,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w44",
+      "answer": "АНТАРКТИДА",
+      "clue": "Южнейший континент Земли, полностью покрытый ледниковым щитом",
+      "category": "geography",
+      "startX": 0,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w45",
+      "answer": "БАЙКАЛ",
+      "clue": "Глубочайшее пресноводное озеро мира в Восточной Сибири",
+      "category": "geography",
+      "startX": 2,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w46",
+      "answer": "БОСФОР",
+      "clue": "Пролив, соединяющий Черное море с Мраморным и разделяющий Европу и Азию",
+      "category": "geography",
+      "startX": 9,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w47",
+      "answer": "МОСКВА",
+      "clue": "Столица Российской Федерации, крупнейший мегаполис страны",
+      "category": "geography",
+      "startX": 4,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w48",
+      "answer": "ПАРИЖ",
+      "clue": "Столица Франции, город Эйфелевой башни и Лувра",
+      "category": "geography",
+      "startX": 23,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w49",
+      "answer": "САХАРА",
+      "clue": "Крупнейшая знойная пустыня мира, покрывающая север Африки",
+      "category": "geography",
+      "startX": 16,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w50",
+      "answer": "СИБИРЬ",
+      "clue": "Огромный историко-географический регион Евразии к востоку от Урала",
+      "category": "geography",
+      "startX": -2,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w51",
+      "answer": "ТУНДРА",
+      "clue": "Безлесная субарктическая природная зона с мхами, лишайниками и мерзлотой",
+      "category": "geography",
+      "startX": 0,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w52",
+      "answer": "УРАЛ",
+      "clue": "Старейший горный хребет России, естественная граница Европы и Азии",
+      "category": "geography",
+      "startX": -15,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w53",
+      "answer": "ЭВЕРЕСТ",
+      "clue": "Высочайшая горная вершина планеты в Гималаях высотой 8848 метров",
+      "category": "geography",
+      "startX": -20,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w54",
+      "answer": "ВОЛГА",
+      "clue": "Крупнейшая река Европы, впадающая в Каспийское море",
+      "category": "geography",
+      "startX": -19,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w55",
+      "answer": "КИТАЙ",
+      "clue": "Древнейшее государство Восточной Азии, родина шелка, бумаги и компаса",
+      "category": "geography",
+      "startX": 20,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w56",
+      "answer": "ЗАПОВЕДНИК",
+      "clue": "Охраняемая государством природная территория, где запрещена любая хозяйственная деятельность",
+      "category": "geography",
+      "startX": 5,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w57",
+      "answer": "МАЯК",
+      "clue": "Береговая башня с мощным источником света для ориентирования кораблей ночью",
+      "category": "geography",
+      "startX": 6,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w58",
+      "answer": "БУХТА",
+      "clue": "Небольшой морской залив, защищенный от штормовых волн",
+      "category": "geography",
+      "startX": -8,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w59",
+      "answer": "ПОКАЗАТЕЛЬ",
+      "clue": "Признак, свидетельство чего-либо.",
+      "category": "general",
+      "startX": 5,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w60",
+      "answer": "ВОДОПАД",
+      "clue": "Стремительное падение водного потока реки с крутого скального обрыва",
+      "category": "geography",
+      "startX": -4,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w61",
+      "answer": "СИГНАЛ",
+      "clue": "Условный знак для передачи на расстояние каких-нибудь сведений, сообщений.",
+      "category": "geography",
+      "startX": -9,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w62",
+      "answer": "ВУЛКАН",
+      "clue": "Коническая гора с отверстием на вершине, извергающая лаву и газы",
+      "category": "geography",
+      "startX": 13,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w63",
+      "answer": "КОМАНДИР",
+      "clue": "Начальник воинской части, подразделения, военного корабля, а также военизированной организации, стройотряда.",
+      "category": "general",
+      "startX": 1,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w64",
+      "answer": "АТЛАС",
+      "clue": "Сборник географических карт или таблиц анатомических рисунков в виде альбома",
+      "category": "geography",
+      "startX": 0,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w65",
+      "answer": "АРХИПЕЛАГ",
+      "clue": "Группа морских островов, расположенных близко друг к другу",
+      "category": "geography",
+      "startX": -17,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w66",
+      "answer": "ГЛОБУС",
+      "clue": "Трехмерная уменьшенная шарообразная модель планеты Земля",
+      "category": "geography",
+      "startX": -17,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w67",
+      "answer": "ГРАНИТ",
+      "clue": "Твердая магматическая глубинная горная порода из кварца и шпата",
+      "category": "geography",
+      "startX": -2,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w68",
+      "answer": "СТАТУС",
+      "clue": "Сложившееся состояние, положение.",
+      "category": "geography",
+      "startX": 10,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w69",
+      "answer": "ЛАВИНА",
+      "clue": "Стремительный сокрушительный обвал снежных масс с горных склонов",
+      "category": "geography",
+      "startX": -17,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w70",
+      "answer": "ГАЛЬКА",
+      "clue": "Окатанные морским прибоем или речным потоком гладкие камешки",
+      "category": "geography",
+      "startX": -2,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w71",
+      "answer": "АССОЦИАЦИЯ",
+      "clue": "Связь между отдельными представлениями в памяти и мышлении",
+      "category": "science",
+      "startX": 6,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w72",
+      "answer": "ОЗЕРО",
+      "clue": "Замкнутый в берегах большой естественный водоём.",
+      "category": "geography",
+      "startX": -15,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w73",
+      "answer": "КОМПАС",
+      "clue": "Навигационный магнитный прибор со стрелкой, указывающей на северный полюс",
+      "category": "geography",
+      "startX": 1,
+      "startY": 43,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w74",
+      "answer": "ГАВАНЬ",
+      "clue": "Естественно защищенная прибрежная часть моря для стоянки судов",
+      "category": "geography",
+      "startX": 25,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w75",
+      "answer": "ЗАЯВЛЕНИЕ",
+      "clue": "Официальное сообщение в устной или письменной форме.",
+      "category": "general",
+      "startX": 24,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w76",
+      "answer": "АЙСБЕРГ",
+      "clue": "Огромная плавучая ледяная гора, отколовшаяся от полярного ледника",
+      "category": "geography",
+      "startX": 8,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w77",
+      "answer": "МОНАСТЫРЬ",
+      "clue": "Религиозная община монахов или монахинь, представляющая собой отдельную церковно-хозяйственную организацию.",
+      "category": "geography",
+      "startX": 3,
+      "startY": 43,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w78",
+      "answer": "АМЕРИКАНЕЦ",
+      "clue": "Гражданин, житель или уроженец США.",
+      "category": "geography",
+      "startX": 25,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w79",
+      "answer": "ОАЗИС",
+      "clue": "Благодатное место с естественной растительностью и водой посреди знойной пустыни",
+      "category": "geography",
+      "startX": 11,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w80",
+      "answer": "ГРОТ",
+      "clue": "Неглубокая естественная пещера с широким входом на морском берегу",
+      "category": "geography",
+      "startX": 9,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w81",
+      "answer": "МЕРИДИАН",
+      "clue": "Воображаемая линия на земном шаре, соединяющая Северный и Южный полюса",
+      "category": "geography",
+      "startX": -16,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w82",
+      "answer": "ПЛАТА",
+      "clue": "Денежное вознаграждение, возмещение за что-нибудь.",
+      "category": "geography",
+      "startX": 3,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w83",
+      "answer": "КАНЬОН",
+      "clue": "Глубокая узкая долина реки с крутыми отвесными скальными стенками",
+      "category": "geography",
+      "startX": 0,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w84",
+      "answer": "СВЕДЕНИЕ",
+      "clue": "Познания в какой-нибудь области.",
+      "category": "science",
+      "startX": 12,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w85",
+      "answer": "КРАТЕР",
+      "clue": "Чашеобразное углубление на вершине вулкана или воронка от метеорита",
+      "category": "geography",
+      "startX": -10,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w86",
+      "answer": "ДЮНА",
+      "clue": "Песчаный ветровой холм на побережье морей и рек",
+      "category": "geography",
+      "startX": 0,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w87",
+      "answer": "ПОГОДА",
+      "clue": "Состояние атмосферы в данном месте, в данное время.",
+      "category": "geography",
+      "startX": 3,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w88",
+      "answer": "ВЫРАЖЕНИЕ",
+      "clue": "То, в чём проявляется, выражается что-нибудь.",
+      "category": "general",
+      "startX": 2,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w89",
+      "answer": "БАРХАН",
+      "clue": "Подвижный холм сыпучего песка в пустыне, созданный ветром",
+      "category": "geography",
+      "startX": 12,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w90",
+      "answer": "ГЕЙЗЕР",
+      "clue": "Горячий источник в вулканических районах, периодически фонтанирующий паром",
+      "category": "geography",
+      "startX": 10,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w91",
+      "answer": "ФИЗИКА",
+      "clue": "Фундаментальная естественная наука о свойствах материи и законах природы",
+      "category": "science",
+      "startX": 14,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w92",
+      "answer": "ОХРАНА",
+      "clue": "Группа (людей, кораблей, машин), охраняющая кого-что-нибудь.",
+      "category": "science",
+      "startX": 15,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w93",
+      "answer": "ДЕСЯТОК",
+      "clue": "Счётная единица, равная десяти, а также десять одинаковых предметов.",
+      "category": "general",
+      "startX": 23,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w94",
+      "answer": "РАСХОД",
+      "clue": "Обычно Затрата, издержки.",
+      "category": "cinema",
+      "startX": 28,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w95",
+      "answer": "ВЕДОМСТВО",
+      "clue": "Учреждение или совокупность учреждений, обслуживающих какую-нибудь область государственного управления.",
+      "category": "geography",
+      "startX": 26,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w96",
+      "answer": "ВЕРТОЛЕТ",
+      "clue": "Летательный аппарат тяжелее воздуха с несущими вращающимися винтами",
+      "category": "tech",
+      "startX": 6,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w97",
+      "answer": "УЧЕНИЕ",
+      "clue": "Совокупность теоретических положений о какой-нибудь области явлений действительности.",
+      "category": "geography",
+      "startX": 8,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w98",
+      "answer": "ПОБЕДИТЕЛЬ",
+      "clue": "Человек или воин, одержавший триумфальную победу в состязании или битве",
+      "category": "general",
+      "startX": 19,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w99",
+      "answer": "КАПЛЯ",
+      "clue": "Маленькая округлая частица жидкости.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w100",
+      "answer": "ОПЕРА",
+      "clue": "Музыкально-драматическое сценическое произведение с пением под оркестр",
+      "category": "cinema",
+      "startX": 34,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w101",
+      "answer": "ПОТЕНЦИАЛ",
+      "clue": "Физическая величина, характеризующая силовое поле в данной точке.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w102",
+      "answer": "СУЩЕСТВО",
+      "clue": "Сущность, внутреннее содержание чего-нибудь, суть.",
+      "category": "general",
+      "startX": 25,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w103",
+      "answer": "ПРОВЕДЕНИЕ",
+      "clue": "Действие или процесс: отправить куда-нибудь.",
+      "category": "tech",
+      "startX": 33,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w104",
+      "answer": "УЧРЕЖДЕНИЕ",
+      "clue": "Организация, ведающая какой-нибудь отраслью работы, деятельности.",
+      "category": "science",
+      "startX": -11,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w105",
+      "answer": "КРЕПОСТЬ",
+      "clue": "Укрепленное оборонительное военное сооружение с мощными стенами",
+      "category": "history",
+      "startX": 5,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w106",
+      "answer": "ПРИМЕНЕНИЕ",
+      "clue": "Действие или процесс: употреблять, использовать на деле каким-либо образом.",
+      "category": "general",
+      "startX": 37,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w107",
+      "answer": "ЗАКЛЮЧЕНИЕ",
+      "clue": "Состояние того, кто лишён свободы, заключён под стражу.",
+      "category": "cinema",
+      "startX": 29,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w108",
+      "answer": "РЕМЕНЬ",
+      "clue": "Кожаная полоса с пряжкой для опоясывания и поддержки одежды",
+      "category": "general",
+      "startX": 30,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w109",
+      "answer": "СОБОР",
+      "clue": "Собрание, съезд (и).",
+      "category": "geography",
+      "startX": 10,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w110",
+      "answer": "ДУМА",
+      "clue": "Мысль, размышление.",
+      "category": "cinema",
+      "startX": -4,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w111",
+      "answer": "ИНОСТРАНЕЦ",
+      "clue": "Гражданин какой-нибудь страны по отношению к другой стране.",
+      "category": "geography",
+      "startX": -13,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w112",
+      "answer": "ИЛЛЮЗИЯ",
+      "clue": "Обман чувств или искаженное восприятие действительности",
+      "category": "science",
+      "startX": 37,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w113",
+      "answer": "АКТИВНОСТЬ",
+      "clue": "Свойство или качество: деятельный, энергичный.",
+      "category": "geography",
+      "startX": 0,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w114",
+      "answer": "ТРАКТОР",
+      "clue": "Самоходная мощная колесная или гусеничная машина для вспашки полей",
+      "category": "tech",
+      "startX": 27,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w115",
+      "answer": "ГРОХОТ",
+      "clue": "Оглушительный раскатистый низкий шум от обвала или взрыва",
+      "category": "nature",
+      "startX": -4,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w116",
+      "answer": "КОСТЮМ",
+      "clue": "Одежда, платье.",
+      "category": "cinema",
+      "startX": -4,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w117",
+      "answer": "ЦАРСТВО",
+      "clue": "Государство во главе с царём (и).",
+      "category": "geography",
+      "startX": -13,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w118",
+      "answer": "ДИСТАНЦИЯ",
+      "clue": "Расстояние или промежуток между двумя движущимися телами или объектами",
+      "category": "science",
+      "startX": 23,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w119",
+      "answer": "ГНЕЗДО",
+      "clue": "Убежище, свитое птицей из веток и травы для откладывания яиц",
+      "category": "nature",
+      "startX": -14,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w120",
+      "answer": "БУКЕТ",
+      "clue": "Красиво подобранная и связанная охапка срезанных цветов",
+      "category": "nature",
+      "startX": 16,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w121",
+      "answer": "ФОРУМ",
+      "clue": "Массовое собрание, съезд.",
+      "category": "geography",
+      "startX": 13,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w122",
+      "answer": "НАСТРОЕНИЕ",
+      "clue": "Внутреннее, душевное состояние.",
+      "category": "general",
+      "startX": 11,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w123",
+      "answer": "КОСА",
+      "clue": "Заплетенные длинные волосы, изогнутое орудие для покоса трав или песчаная отмель",
+      "category": "general",
+      "startX": -4,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w124",
+      "answer": "ДЕЛЕГАЦИЯ",
+      "clue": "Группа делегатов, представляющих какое-нибудь государство, коллектив.",
+      "category": "geography",
+      "startX": 34,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w125",
+      "answer": "СКРИПКА",
+      "clue": "Четырехструнный смычковый деревянный инструмент певучего благородного тембра",
+      "category": "cinema",
+      "startX": -6,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w126",
+      "answer": "ГЛИНА",
+      "clue": "Мелкозернистая осадочная порода, пластичная при увлажнении и прочная при обжиге",
+      "category": "nature",
+      "startX": 33,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w127",
+      "answer": "НЕДРА",
+      "clue": "Глубины земли, места под земной поверхностью.",
+      "category": "geography",
+      "startX": 16,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w128",
+      "answer": "ОБРАЗЕЦ",
+      "clue": "Показательное или пробное изделие; проба.",
+      "category": "general",
+      "startX": 37,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w129",
+      "answer": "МЫЛО",
+      "clue": "Растворимое в воде моющее гигиеническое средство",
+      "category": "general",
+      "startX": -7,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w130",
+      "answer": "РЕЛЬС",
+      "clue": "Стальная балка специального сечения, по которой катятся колеса поезда",
+      "category": "tech",
+      "startX": 37,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w131",
+      "answer": "МИКРОФОН",
+      "clue": "Устройство, преобразующее звуковые колебания в электрический аудиосигнал",
+      "category": "tech",
+      "startX": -7,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w132",
+      "answer": "СКЛОН",
+      "clue": "Наклонная поверхность (горы, холма, берега).",
+      "category": "geography",
+      "startX": -10,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w133",
+      "answer": "ЖЕСТОКОСТЬ",
+      "clue": "Крайняя бессердечность, причинение боли и страданий другим",
+      "category": "general",
+      "startX": -3,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w134",
+      "answer": "ОТЕЧЕСТВО",
+      "clue": "Страна, где человек родился и к гражданам которой он принадлежит.",
+      "category": "geography",
+      "startX": 3,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w135",
+      "answer": "ШИНА",
+      "clue": "Упругая резиновая оболочка обода колеса автомобиля для сцепления с дорогой",
+      "category": "tech",
+      "startX": 22,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w136",
+      "answer": "ПАРУС",
+      "clue": "Полотнище плотной парусины на мачте, улавливающее силу ветра",
+      "category": "history",
+      "startX": 35,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w137",
+      "answer": "ОТКРЫТИЕ",
+      "clue": "То, что открыто, вновь установлено, найдено.",
+      "category": "general",
+      "startX": 37,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w138",
+      "answer": "ПАЛЬМА",
+      "clue": "Тропическое южное дерево с длинным прямым стволом и перистыми листьями на макушке",
+      "category": "nature",
+      "startX": 16,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w139",
+      "answer": "ВЕСЫ",
+      "clue": "Прибор для измерения массы и тяжести тел",
+      "category": "science",
+      "startX": 6,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w140",
+      "answer": "СПОР",
+      "clue": "Словесное состязание, обсуждение чего-нибудь, в котором каждый отстаивает своё мнение.",
+      "category": "general",
+      "startX": -4,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w141",
+      "answer": "ГОЛУБЬ",
+      "clue": "Городская птица, символ мира и согласия",
+      "category": "nature",
+      "startX": 10,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w142",
+      "answer": "ЕМКОСТЬ",
+      "clue": "Сосуд или объем внутреннего пространства резервуара",
+      "category": "tech",
+      "startX": 10,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w143",
+      "answer": "ИСКЛЮЧЕНИЕ",
+      "clue": "То, что не подходит под общее правило, отступление от него.",
+      "category": "general",
+      "startX": 14,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w144",
+      "answer": "НОРА",
+      "clue": "Подземное жилище животного, вырытое в грунте",
+      "category": "nature",
+      "startX": -10,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w145",
+      "answer": "УТКА",
+      "clue": "Водоплавающая птица с широким уплощенным клювом и перепончатыми лапами",
+      "category": "nature",
+      "startX": -11,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w146",
+      "answer": "ГИГАНТ",
+      "clue": "Существо или предмет чрезвычайно огромных, исполинских размеров",
+      "category": "general",
+      "startX": -3,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w147",
+      "answer": "ВЫПУСК",
+      "clue": "Группа учащихся, окончивших курс.",
+      "category": "cinema",
+      "startX": 39,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w148",
+      "answer": "ЗООПАРК",
+      "clue": "Научно-просветительное учреждение, где содержатся дикие животные в вольерах",
+      "category": "nature",
+      "startX": 37,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w149",
+      "answer": "ИНДУСТРИЯ",
+      "clue": "Крупное высокомеханизированное фабрично-заводское производство",
+      "category": "tech",
+      "startX": -19,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w150",
+      "answer": "ПЕРЕВОД",
+      "clue": "Текст, переведённый с одного языка на другой.",
+      "category": "general",
+      "startX": 2,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w151",
+      "answer": "КОМФОРТ",
+      "clue": "Удобство, уют и благоустроенность бытовой обстановки",
+      "category": "general",
+      "startX": -9,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w152",
+      "answer": "ЛИМОН",
+      "clue": "Желтый цитрусовый кислый плод, богатый аскорбиновой кислотой",
+      "category": "nature",
+      "startX": -10,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w153",
+      "answer": "БЕЛКА",
+      "clue": "Шустрый древесный грызун с пушистым хвостом, делающий запасы орехов",
+      "category": "nature",
+      "startX": 5,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w154",
+      "answer": "МЯСО",
+      "clue": "Обиходное название мышц.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w155",
+      "answer": "ОКРАИНА",
+      "clue": "Край, крайняя часть какой-нибудь местности.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w156",
+      "answer": "БЕТОН",
+      "clue": "Искусственный каменный строительный материал из цемента, щебня и песка",
+      "category": "tech",
+      "startX": 44,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w157",
+      "answer": "ВЕРБЛЮД",
+      "clue": "Двугорбое или одногорбое животное пустынь, выдерживающее долгую жажду",
+      "category": "nature",
+      "startX": 2,
+      "startY": 62,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w158",
+      "answer": "ЭЛЕКТРОН",
+      "clue": "Стабильная отрицательно заряженная субатомная частица атома",
+      "category": "science",
+      "startX": -18,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w159",
+      "answer": "ОБСТАНОВКА",
+      "clue": "Мебель, убранство помещения.",
+      "category": "general",
+      "startX": -3,
+      "startY": 66,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w160",
+      "answer": "МЕШОК",
+      "clue": "Сделанное из мягкого материала вместилище для чего-нибудь сыпучего, для различных мелких предметов.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w161",
+      "answer": "АФИША",
+      "clue": "Настенное рекламное объявление о предстоящем спектакле или концерте",
+      "category": "cinema",
+      "startX": 15,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w162",
+      "answer": "ВАХТА",
+      "clue": "Дежурство на корабле или период работы сменных рабочих на удаленном объекте",
+      "category": "general",
+      "startX": 32,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w163",
+      "answer": "ШОКОЛАД",
+      "clue": "Кондитерское изделие на основе какао-масла и тертого какао",
+      "category": "general",
+      "startX": 18,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w164",
+      "answer": "ЛАУРЕАТ",
+      "clue": "Человек, удостоенный особой премии за выдающиеся заслуги в области науки, искусства, за достижения в труде.",
+      "category": "geography",
+      "startX": 39,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w165",
+      "answer": "КРОКОДИЛ",
+      "clue": "Крупное водное тропическое пресмыкающееся с мощными зубастыми челюстями",
+      "category": "nature",
+      "startX": 42,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w166",
+      "answer": "ГУСЕНИЦА",
+      "clue": "Личинка бабочки с членистым телом или замкнутая стальная лента трактора",
+      "category": "nature",
+      "startX": 36,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w167",
+      "answer": "СКРИП",
+      "clue": "Глухой прерывистый резкий звук от трения несмазанных деталей или снега",
+      "category": "nature",
+      "startX": 35,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w168",
+      "answer": "РЕДАКТОР",
+      "clue": "Человек, который редактирует что-нибудь; специалист по редактированию.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w169",
+      "answer": "ВИНОГРАД",
+      "clue": "Южное вьющееся растение со сладкими сочными гроздьями ягод",
+      "category": "nature",
+      "startX": 23,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w170",
+      "answer": "ПШЕНИЦА",
+      "clue": "Ведущая зерновая хлебная культура планеты с золотистыми колосьями",
+      "category": "nature",
+      "startX": -18,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w171",
+      "answer": "КОДЕКС",
+      "clue": "Свод законов.",
+      "category": "general",
+      "startX": 19,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w172",
+      "answer": "ПЧЕЛА",
+      "clue": "Медоносное летающее общественное насекомое, собирающее пыльцу и нектар",
+      "category": "nature",
+      "startX": 17,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w173",
+      "answer": "ПИВО",
+      "clue": "Пенистый напиток из ячменного солода и хмеля с небольшим содержанием алкоголя.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w174",
+      "answer": "ВОЛШЕБНИК",
+      "clue": "Сказочный кудесник и чародей, совершающий чудеса",
+      "category": "cinema",
+      "startX": -2,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w175",
+      "answer": "БИТКОИН",
+      "clue": "Первая в мире децентрализованная одноранговая криптовалюта",
+      "category": "tech",
+      "startX": 5,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w176",
+      "answer": "БОБР",
+      "clue": "Водный грызун с плоским чешуйчатым хвостом, возводящий плотины",
+      "category": "nature",
+      "startX": -14,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w177",
+      "answer": "МАРС",
+      "clue": "Четвертая планета Солнечной системы, названная в честь бога войны",
+      "category": "science",
+      "startX": 22,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w178",
+      "answer": "САТУРН",
+      "clue": "Шестая планета от Солнца, окруженная гигантской системой ледяных колец",
+      "category": "science",
+      "startX": 21,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w179",
+      "answer": "ТИРАМИСУ",
+      "clue": "Популярный итальянский многослойный кофейный десерт с маскарпоне",
+      "category": "general",
+      "startX": 41,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w180",
+      "answer": "ЮПИТЕР",
+      "clue": "Крупнейшая планета-гигант Солнечной системы с Большим красным пятном",
+      "category": "science",
+      "startX": 29,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w181",
+      "answer": "АУДИО",
+      "clue": "Запись, воспроизведение или передача звуковых сигналов",
+      "category": "tech",
+      "startX": 43,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w182",
+      "answer": "БЕЛЕЦ",
+      "clue": "Лиственничная белка светлого окраса",
+      "category": "nature",
+      "startX": 44,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w183",
+      "answer": "ВАЛЕРЬЯНА",
+      "clue": "Многолетнее лекарственное травянистое растение с успокаивающим действием",
+      "category": "nature",
+      "startX": 0,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w184",
+      "answer": "ВАСИЛЕК",
+      "clue": "Полевой дикорастущий цветок ярко-синего лазурного цвета в колосьях ржи",
+      "category": "nature",
+      "startX": 31,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w185",
+      "answer": "ГАЛО",
+      "clue": "Оптический светящийся круг вокруг Солнца или Луны при морозном воздухе",
+      "category": "science",
+      "startX": 12,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w186",
+      "answer": "ГАЛТЕЛЬ",
+      "clue": "Декоративная фигурная планка, прикрывающая стык стены и потолка",
+      "category": "tech",
+      "startX": 36,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w187",
+      "answer": "ГИГРОМЕТР",
+      "clue": "Метеорологический измерительный прибор для определения влажности воздуха",
+      "category": "science",
+      "startX": 42,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w188",
+      "answer": "КОПЬЕ",
+      "clue": "Древнее колющее оружие с длинным древком и острым стальным наконечником",
+      "category": "history",
+      "startX": 19,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w189",
+      "answer": "СТОЛИК",
+      "clue": "Небольшой стол для посетителей в ресторане, столовой, для служебных надобностей.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 68,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w190",
+      "answer": "ПАУК",
+      "clue": "Восьминогое членистоногое, плетущее ловчую паутину для насекомых",
+      "category": "nature",
+      "startX": 17,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w191",
+      "answer": "ЛЮСТРА",
+      "clue": "Подвесной многоламповый потолочный осветительный прибор для залов",
+      "category": "general",
+      "startX": 36,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w192",
+      "answer": "АВАНГАРД",
+      "clue": "Передовая руководящая часть движения или передовой отряд войска",
+      "category": "history",
+      "startX": 38,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w193",
+      "answer": "ТРАП",
+      "clue": "Судовая или самолетная посадочная лестница для пассажиров",
+      "category": "tech",
+      "startX": 3,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w194",
+      "answer": "БРИЛЛИАНТ",
+      "clue": "Драгоценный камень, искусно ограненный природный алмаз",
+      "category": "general",
+      "startX": 46,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w195",
+      "answer": "ВОДОРОД",
+      "clue": "Первый и самый распространенный элемент Вселенной",
+      "category": "science",
+      "startX": 39,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w196",
+      "answer": "ГЕОМЕТРИЯ",
+      "clue": "Раздел математики о пространственных структурах, формах и фигурах",
+      "category": "science",
+      "startX": 7,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w197",
+      "answer": "ИСПОЛНЕНИЕ",
+      "clue": "Способ, характер, качество и тому подобное изготовления чего-либо.",
+      "category": "general",
+      "startX": 20,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w198",
+      "answer": "СООБЩЕНИЕ",
+      "clue": "То, что сообщается, известие, информация.",
+      "category": "general",
+      "startX": -6,
+      "startY": 68,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w199",
+      "answer": "УГРОЗА",
+      "clue": "Запугивание, обещание причинить кому-нибудь вред, зло.",
+      "category": "general",
+      "startX": -16,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w200",
+      "answer": "ВИНТ",
+      "clue": "Крепежная деталь со спиральной резьбой или лопастной движитель судна",
+      "category": "tech",
+      "startX": -8,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w201",
+      "answer": "ИГОЛКА",
+      "clue": "Тонкая швейная стальная игла или хвоинка сосны",
+      "category": "nature",
+      "startX": 41,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w202",
+      "answer": "АКУЛА",
+      "clue": "Крупная морская хищная рыба с хрящевым скелетом и острыми зубами",
+      "category": "nature",
+      "startX": 0,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w203",
+      "answer": "АРБУЗ",
+      "clue": "Крупная бахчевая культура с сочной сладкой красной мякотью и семечками",
+      "category": "nature",
+      "startX": 17,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w204",
+      "answer": "ВЕНОК",
+      "clue": "Кольцо из сплетенных полевых цветов, веток и листьев",
+      "category": "general",
+      "startX": 27,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w205",
+      "answer": "КОЛОНИЯ",
+      "clue": "Страна, лишённая самостоятельности, находящаяся под властью иностранного государства (метрополии).",
+      "category": "geography",
+      "startX": 27,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w206",
+      "answer": "БРЫЗГИ",
+      "clue": "Мелкие капельки жидкости, разлетающиеся при ударе или волнении",
+      "category": "nature",
+      "startX": 10,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w207",
+      "answer": "РУБИН",
+      "clue": "Драгоценный прозрачный минерал корунд огненно-красного цвета",
+      "category": "nature",
+      "startX": 5,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w208",
+      "answer": "ХОЛСТ",
+      "clue": "Льняная ткань с полотняным переплетением нитей, основа для картины маслом",
+      "category": "cinema",
+      "startX": -5,
+      "startY": 64,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w209",
+      "answer": "РОСА",
+      "clue": "Капли атмосферной влаги, осаждающиеся на траве в предутренние часы",
+      "category": "nature",
+      "startX": -8,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w210",
+      "answer": "ЛИСА",
+      "clue": "Хитрая рыжая пушистая лесная хищница с пушистым хвостом",
+      "category": "nature",
+      "startX": 36,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w211",
+      "answer": "РОБОТ",
+      "clue": "Автоматическое управляемое устройство, заменяющее труд человека",
+      "category": "tech",
+      "startX": -16,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w212",
+      "answer": "ДОСТИЖЕНИЕ",
+      "clue": "Положительный результат каких-нибудь усилий, успех.",
+      "category": "general",
+      "startX": 23,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w213",
+      "answer": "НАЗНАЧЕНИЕ",
+      "clue": "Область, сфера применения кого-чего-нибудь.",
+      "category": "general",
+      "startX": 46,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w214",
+      "answer": "РЕКЛАМА",
+      "clue": "Оповещение различными способами для создания широкой известности, привлечения потребителей, зрителей.",
+      "category": "general",
+      "startX": 34,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w215",
+      "answer": "АНТЕННА",
+      "clue": "Устройство для излучения и улавливания электромагнитных радиоволн",
+      "category": "tech",
+      "startX": 21,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w216",
+      "answer": "КОСТЬ",
+      "clue": "Твердый элемент скелета позвоночных животных и человека.",
+      "category": "science",
+      "startX": -8,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w217",
+      "answer": "АКВАРИУМ",
+      "clue": "Стеклянная емкость с водой для содержания рыбок и водных растений",
+      "category": "nature",
+      "startX": 54,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w218",
+      "answer": "ПРОСВЕТ",
+      "clue": "Узкая светлая полоса ясного неба среди темных грозовых туч",
+      "category": "nature",
+      "startX": 35,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w219",
+      "answer": "ВЫЕЗД",
+      "clue": "Место, через которое выезжают.",
+      "category": "geography",
+      "startX": 54,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w220",
+      "answer": "ВАЛЬС",
+      "clue": "Плавный бальный танец на три четверти такта",
+      "category": "cinema",
+      "startX": 14,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w221",
+      "answer": "ЛИРИКА",
+      "clue": "Род художественной литературы, отражающий личные переживания автора",
+      "category": "cinema",
+      "startX": 42,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w222",
+      "answer": "СОКОЛ",
+      "clue": "Быстрая хищная птица, пикирующая на добычу с колоссальной скоростью",
+      "category": "nature",
+      "startX": 25,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w223",
+      "answer": "РЕЧКА",
+      "clue": "Небольшая река.",
+      "category": "geography",
+      "startX": 28,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w224",
+      "answer": "РАДУГА",
+      "clue": "Семицветная небесная дуга от преломления солнечных лучей в каплях дождя",
+      "category": "nature",
+      "startX": 28,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w225",
+      "answer": "ЦВЕТЕНИЕ",
+      "clue": "Пора массового раскрытия душистых бутонов на весенних яблонях",
+      "category": "nature",
+      "startX": 52,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w226",
+      "answer": "МЕТЕЛЬ",
+      "clue": "Снежная буря при сильном зимнем порывистом ветре",
+      "category": "nature",
+      "startX": 11,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w227",
+      "answer": "ТЕПЛОТА",
+      "clue": "Форма энергии, передаваемая между телами при разности их температур",
+      "category": "science",
+      "startX": -10,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w228",
+      "answer": "АПЕЛЬСИН",
+      "clue": "Цитрусовое дерево с сочными круглыми оранжевыми плодами",
+      "category": "nature",
+      "startX": -17,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w229",
+      "answer": "ДЕЛЬФИН",
+      "clue": "Морское зубатое млекопитающее с высоким интеллектом и дружелюбием",
+      "category": "nature",
+      "startX": 25,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w230",
+      "answer": "ВИШНЯ",
+      "clue": "Садовое дерево с кислыми или кисло-сладкими круглыми костянками",
+      "category": "nature",
+      "startX": 33,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w231",
+      "answer": "ВИДЕО",
+      "clue": "Электронная технология захвата, обработки и отображения движущихся картинок",
+      "category": "tech",
+      "startX": 33,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w232",
+      "answer": "КЕРОСИН",
+      "clue": "Горючая прозрачная жидкость, продукт перегонки нефти для ламп и двигателей",
+      "category": "tech",
+      "startX": -11,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w233",
+      "answer": "КЛАД",
+      "clue": "Спрятанные в земле сокровища, деньги или драгоценности",
+      "category": "history",
+      "startX": 45,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w234",
+      "answer": "СМОЛА",
+      "clue": "Густое липкое вещество, выделяющееся при повреждении коры хвойных деревьев",
+      "category": "nature",
+      "startX": 53,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w235",
+      "answer": "БУЛЬДОЗЕР",
+      "clue": "Гусеничный колесный трактор с мощным навесным отвалом для перемещения грунта",
+      "category": "tech",
+      "startX": 23,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w236",
+      "answer": "БАНАН",
+      "clue": "Тропическое многолетнее растение со связками продолговатых сладких плодов",
+      "category": "nature",
+      "startX": -19,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w237",
+      "answer": "БУМАЖНИК",
+      "clue": "Небольшой кожаный кошелек с отделениями для бумажных денег и карточек",
+      "category": "general",
+      "startX": 23,
+      "startY": 56,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w238",
+      "answer": "ЗЕНИТ",
+      "clue": "Наивысшая воображаемая точка небесной сферы прямо над головой наблюдателя",
+      "category": "science",
+      "startX": 48,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w239",
+      "answer": "СОЕДИНЕНИЕ",
+      "clue": "Место, где что-нибудь соединено.",
+      "category": "science",
+      "startX": -7,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w240",
+      "answer": "ТВОРЧЕСТВО",
+      "clue": "Создание новых по замыслу культурных или материальных ценностей.",
+      "category": "general",
+      "startX": -8,
+      "startY": 73,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w241",
+      "answer": "МАЛИНА",
+      "clue": "Кустарник с ароматными сладкими красными сборными костянками",
+      "category": "nature",
+      "startX": 23,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w242",
+      "answer": "ШТОРМ",
+      "clue": "Сильная морская буря с высокими штормовыми волнами и ураганным ветром",
+      "category": "nature",
+      "startX": 33,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w243",
+      "answer": "КРАСКА",
+      "clue": "Состав, придающий тот или иной цвет предметам, которые им покрываются или пропитываются.",
+      "category": "cinema",
+      "startX": 43,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w244",
+      "answer": "АККОРД",
+      "clue": "Одновременное гармоничное звучание трех или более звуков разной высоты",
+      "category": "cinema",
+      "startX": 54,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w245",
+      "answer": "ГЕНЕТИКА",
+      "clue": "Наука о законах наследственности и изменчивости живых организмов",
+      "category": "science",
+      "startX": -24,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w246",
+      "answer": "ЭМИГРАЦИЯ",
+      "clue": "Переселение - вынужденное или добровольное - из своего отечества в другую страну.",
+      "category": "geography",
+      "startX": 11,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w247",
+      "answer": "РОДНИК",
+      "clue": "Бьющий из-под земли природный ключ студеной кристальной воды",
+      "category": "nature",
+      "startX": -22,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w248",
+      "answer": "ПЛАСТИК",
+      "clue": "Искусственный синтетический полимерный материал широкого применения",
+      "category": "tech",
+      "startX": -11,
+      "startY": 79,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w249",
+      "answer": "ДРОБЬ",
+      "clue": "Число, состоящее из частей единицы, или мелкие свинцовые шарики для охоты",
+      "category": "science",
+      "startX": -9,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w250",
+      "answer": "ЖЕМЧУЖИНА",
+      "clue": "Драгоценное перламутровое круглое зерно, выросшее в раковине",
+      "category": "nature",
+      "startX": 23,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w251",
+      "answer": "МИРАЖ",
+      "clue": "Оптическое явление в пустыне, при котором видны мнимые изображения оазиса",
+      "category": "nature",
+      "startX": 47,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w252",
+      "answer": "НАРУШЕНИЕ",
+      "clue": "Действие или процесс: не соблюдать общественный порядок.",
+      "category": "general",
+      "startX": -24,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w253",
+      "answer": "УПЛАТА",
+      "clue": "Плата, денежное возмещение за что-либо.",
+      "category": "geography",
+      "startX": 43,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w254",
+      "answer": "АРИЯ",
+      "clue": "Законченный музыкальный эпизод для сольного голоса в составе оперы",
+      "category": "cinema",
+      "startX": 31,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w255",
+      "answer": "ГУБКА",
+      "clue": "Простейшее многоклеточное неподвижное морское животное или пористый поролон",
+      "category": "nature",
+      "startX": 44,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w256",
+      "answer": "РЕЗОНАНС",
+      "clue": "Резкое возрастание амплитуды колебаний при совпадении внешней частоты с собственной",
+      "category": "science",
+      "startX": -13,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w257",
+      "answer": "КОЛДУН",
+      "clue": "Человек, по народным поверьям обладающий магической сверхъестественной силой",
+      "category": "cinema",
+      "startX": 31,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w258",
+      "answer": "ИНФЛЯЦИЯ",
+      "clue": "Чрезмерное (по отношению к государственному золотому запасу) увеличение количества обращающихся в стране бумажных денег, вызывающее их обесценивание.",
+      "category": "geography",
+      "startX": 31,
+      "startY": 57,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w259",
+      "answer": "ЛОСЬ",
+      "clue": "Самый крупный представитель семейства оленей с широкими лопатообразными рогами",
+      "category": "nature",
+      "startX": 27,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w260",
+      "answer": "ГРИФ",
+      "clue": "Хищная птица-падальщик с голой шеей или деталь струнного инструмента",
+      "category": "nature",
+      "startX": 33,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w261",
+      "answer": "ИЗОЛЯТОР",
+      "clue": "Материал или вещество, не проводящее электрический ток или тепло",
+      "category": "science",
+      "startX": 23,
+      "startY": 62,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w262",
+      "answer": "ГОРОХ",
+      "clue": "Бобовое травянистое растение со сладкими зелеными круглыми зернами в стручке",
+      "category": "nature",
+      "startX": 33,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w263",
+      "answer": "РОМАШКА",
+      "clue": "Полевой цветок с желтой серединкой и лучистыми белыми лепестками",
+      "category": "nature",
+      "startX": 46,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w264",
+      "answer": "КАРЛИК",
+      "clue": "Человек или растение необычайно малого, низкорослого размера",
+      "category": "nature",
+      "startX": 42,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w265",
+      "answer": "ЛАСТОЧКА",
+      "clue": "Быстрокрылая перелетная птичка, строящая глиняные гнезда под крышами",
+      "category": "nature",
+      "startX": 56,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w266",
+      "answer": "ЧЕРЕПАХА",
+      "clue": "Древнее пресмыкающееся, защищенное прочным костным панцирем",
+      "category": "nature",
+      "startX": -11,
+      "startY": 75,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w267",
+      "answer": "ПРОЦЕССОР",
+      "clue": "Главный кремниевый микрочип компьютера, выполняющий логические вычисления",
+      "category": "tech",
+      "startX": -13,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w268",
+      "answer": "БАЛЛОН",
+      "clue": "Толстостенный металлический сосуд для хранения сжатых газов",
+      "category": "tech",
+      "startX": 52,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w269",
+      "answer": "НИША",
+      "clue": "Углубление в стене для помещения украшений (статуй, ваз), предметов мебели.",
+      "category": "geography",
+      "startX": -19,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w270",
+      "answer": "ПОЧВА",
+      "clue": "Верхний слой земной коры.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w271",
+      "answer": "ЦЕННОСТЬ",
+      "clue": "Цена, стоимость.",
+      "category": "general",
+      "startX": 23,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w272",
+      "answer": "КРАПИВА",
+      "clue": "Травянистое растение со жгучими волосками на листьях и стебле",
+      "category": "nature",
+      "startX": 43,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w273",
+      "answer": "КОНФЛИКТ",
+      "clue": "Столкновение, серьёзное разногласие, спор.",
+      "category": "general",
+      "startX": -15,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w274",
+      "answer": "ЛИНЗА",
+      "clue": "Оптическая прозрачная деталь со сферическими поверхностями",
+      "category": "science",
+      "startX": 7,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w275",
+      "answer": "МИКРОСКОП",
+      "clue": "Оптический прибор для получения сильно увеличенных изображений микромира",
+      "category": "science",
+      "startX": 54,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w276",
+      "answer": "ГРАФИКА",
+      "clue": "Вид изобразительного искусства рисунка линиями, штрихами и пятнами",
+      "category": "cinema",
+      "startX": 17,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w277",
+      "answer": "АРИСТОКРАТ",
+      "clue": "Представитель высшего привилегированного дворянского сословия",
+      "category": "history",
+      "startX": 39,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w278",
+      "answer": "АЛФАВИТ",
+      "clue": "Принятый в языке порядок расположения букв национальной письменности",
+      "category": "general",
+      "startX": 49,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w279",
+      "answer": "ВИТОК",
+      "clue": "Один полный оборот спирали, резьбы или спутника вокруг планеты",
+      "category": "science",
+      "startX": -8,
+      "startY": 65,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w280",
+      "answer": "ТРЮМ",
+      "clue": "Нижняя внутренняя часть корпуса корабля для размещения судового груза",
+      "category": "history",
+      "startX": 9,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w281",
+      "answer": "ВЕНТИЛЯТОР",
+      "clue": "Механическое устройство с вращающимися лопастями для нагнетания воздуха",
+      "category": "tech",
+      "startX": 49,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w282",
+      "answer": "ПЛОЩАДКА",
+      "clue": "Специально оборудованный ровный участок земли (или особое место в помещении), отведённый для определённой цели.",
+      "category": "general",
+      "startX": 35,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w283",
+      "answer": "ГИПС",
+      "clue": "Белый порошкообразный минерал, затвердевающий при смешивании с водой",
+      "category": "science",
+      "startX": -24,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w284",
+      "answer": "РЫСЬ",
+      "clue": "Дикая северная лесная кошка с пушистыми кисточками на ушах",
+      "category": "nature",
+      "startX": -22,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w285",
+      "answer": "КОНТИНЕНТ",
+      "clue": "Одна из основных крупных частей суши, омываемая океанами и морями; материк.",
+      "category": "geography",
+      "startX": 41,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w286",
+      "answer": "АГРОНОМ",
+      "clue": "Специалист сельского хозяйства в области полеводства и растениеводства",
+      "category": "nature",
+      "startX": -13,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w287",
+      "answer": "БАРХАТ",
+      "clue": "Ткань с мягким густым невысоким ворсом на лицевой стороне",
+      "category": "general",
+      "startX": 44,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w288",
+      "answer": "БЛИК",
+      "clue": "Светлое пятно отраженного света на блестящей поверхности",
+      "category": "nature",
+      "startX": 15,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w289",
+      "answer": "САДОВНИК",
+      "clue": "Специалист по уходу за садом, обрезке яблонь и посадке цветов",
+      "category": "nature",
+      "startX": 16,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w290",
+      "answer": "КРАСАВЕЦ",
+      "clue": "Человек с красивой внешностью.",
+      "category": "geography",
+      "startX": 16,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w291",
+      "answer": "ЩУКА",
+      "clue": "Пресноводная хищная рыба рек с вытянутой пятнистой пастью с острыми зубами",
+      "category": "nature",
+      "startX": -6,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w292",
+      "answer": "АНТРАКТ",
+      "clue": "Перерыв между действиями спектакля или отделениями концерта",
+      "category": "cinema",
+      "startX": 51,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w293",
+      "answer": "ГАЛКА",
+      "clue": "Небольшая черная птица семейства врановых с серым затылком",
+      "category": "nature",
+      "startX": -3,
+      "startY": 71,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w294",
+      "answer": "ГРИВА",
+      "clue": "Длинные пышные волосы на шее и загривке лошади или льва",
+      "category": "nature",
+      "startX": 39,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w295",
+      "answer": "КАБАН",
+      "clue": "Дикая свинья с крепкими острыми клыками, обитатель дубрав",
+      "category": "nature",
+      "startX": 25,
+      "startY": 54,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w296",
+      "answer": "КАМЫШ",
+      "clue": "Высокое многолетнее околоводное травянистое растение с гибким стеблем",
+      "category": "nature",
+      "startX": 46,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w297",
+      "answer": "АКАДЕМИЯ",
+      "clue": "Высшее научное или художественное учреждение.",
+      "category": "general",
+      "startX": 50,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w298",
+      "answer": "ГАЙКА",
+      "clue": "Крепежная металлическая деталь с резьбовым отверстием в центре",
+      "category": "tech",
+      "startX": 10,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w299",
+      "answer": "ЖУРАВЛЬ",
+      "clue": "Крупная перелетная птица с длинными ногами и клювом, курлычущая в небе",
+      "category": "nature",
+      "startX": 12,
+      "startY": 65,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w300",
+      "answer": "ОСИНА",
+      "clue": "Лиственное дерево тайги с дрожащими на малейшем ветру листьями",
+      "category": "nature",
+      "startX": 42,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w301",
+      "answer": "ПАЛАТА",
+      "clue": "Большое богатое здание, помещение.",
+      "category": "general",
+      "startX": 19,
+      "startY": 54,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w302",
+      "answer": "ЖЕМЧУГ",
+      "clue": "Твердое округлое перламутровое образование внутри раковин моллюсков",
+      "category": "nature",
+      "startX": 12,
+      "startY": 65,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w303",
+      "answer": "ЗОНТ",
+      "clue": "Складной купол на стержне для укрытия от струй дождя или лучей солнца",
+      "category": "general",
+      "startX": -11,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w304",
+      "answer": "БАЛЛАДА",
+      "clue": "Лиро-эпическое стихотворное произведение на историческую тему",
+      "category": "cinema",
+      "startX": 54,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w305",
+      "answer": "ВДОХ",
+      "clue": "Втягивание порции свежего воздуха в легкие при дыхании",
+      "category": "nature",
+      "startX": 37,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w306",
+      "answer": "НОЯБРЬ",
+      "clue": "Одиннадцатый месяц календарного года.",
+      "category": "general",
+      "startX": -17,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w307",
+      "answer": "КОРАБЛИК",
+      "clue": "Маленькое игрушечное суденышко, пускаемое детьми по весенним ручьям",
+      "category": "general",
+      "startX": -7,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w308",
+      "answer": "ЩЕДРОСТЬ",
+      "clue": "Готовность бескорыстно делиться своим имуществом и благами с другими",
+      "category": "general",
+      "startX": 58,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w309",
+      "answer": "ЧЕРТА",
+      "clue": "Узкая полоса.",
+      "category": "general",
+      "startX": 14,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w310",
+      "answer": "ТИТАН",
+      "clue": "Прочнейший легкий серебристый конструкционный металл космонавтики",
+      "category": "science",
+      "startX": 37,
+      "startY": 56,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w311",
+      "answer": "АНАТОМИЯ",
+      "clue": "Наука о внутреннем и внешнем строении человеческого и животного тела",
+      "category": "science",
+      "startX": -18,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w312",
+      "answer": "КЛАВИАТУРА",
+      "clue": "Комплект клавиш для ввода символов и команд в компьютер",
+      "category": "tech",
+      "startX": 43,
+      "startY": -2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w313",
+      "answer": "ЛАЗЕР",
+      "clue": "Генератор когерентного узконаправленного оптического светового луча",
+      "category": "science",
+      "startX": 17,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w314",
+      "answer": "БУЛКА",
+      "clue": "Круглый или продолговатый белый хлеб из пшеничной муки высшего сорта",
+      "category": "general",
+      "startX": 52,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w315",
+      "answer": "ДРОЖЖИ",
+      "clue": "Особые одноклеточные грибы, вызывающие брожение теста при выпечке хлеба",
+      "category": "nature",
+      "startX": -18,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w316",
+      "answer": "ЕСТЕСТВО",
+      "clue": "Природная сущность вещей и явлений, сама природа",
+      "category": "science",
+      "startX": 39,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w317",
+      "answer": "КУЗНЕЧИК",
+      "clue": "Прыгающее прямокрылое зеленое насекомое, стрекочущее в траве",
+      "category": "nature",
+      "startX": 5,
+      "startY": 66,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w318",
+      "answer": "ПИОНЕР",
+      "clue": "Человек, который одним из первых пришёл и поселился в новой неисследованной стране, местности.",
+      "category": "geography",
+      "startX": -17,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w319",
+      "answer": "ПОЕЗДКА",
+      "clue": "Путешествие (обычно короткое); пребывание в езде.",
+      "category": "tech",
+      "startX": 39,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w320",
+      "answer": "ДЖИП",
+      "clue": "Автомобиль двойного назначения (для перевозки грузов и пассажиров) с высокой проходимостью.",
+      "category": "geography",
+      "startX": 8,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w321",
+      "answer": "ПОТЕРЯ",
+      "clue": "То, что потеряно, утрачено.",
+      "category": "general",
+      "startX": 46,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w322",
+      "answer": "ФЕВРАЛЬ",
+      "clue": "Второй месяц календарного года.",
+      "category": "general",
+      "startX": 25,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w323",
+      "answer": "КАКТУС",
+      "clue": "Суккулентное засухоустойчивое растение пустынь с мясистым колючим стеблем",
+      "category": "nature",
+      "startX": 8,
+      "startY": 69,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w324",
+      "answer": "КИПЕНИЕ",
+      "clue": "Интенсивный процесс парообразования во всем объеме прогретой жидкости",
+      "category": "science",
+      "startX": -5,
+      "startY": 79,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w325",
+      "answer": "БУТОН",
+      "clue": "Нераспустившийся еще цветок растения в плотных чашелистиках",
+      "category": "nature",
+      "startX": 30,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w326",
+      "answer": "КАШТАН",
+      "clue": "Дерево с красивыми свечевидными соцветиями и колючими коробочками плодов",
+      "category": "nature",
+      "startX": 5,
+      "startY": 73,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w327",
+      "answer": "УСТРОЙСТВО",
+      "clue": "Расположение, соотношение частей, конструкция чего-нибудь.",
+      "category": "tech",
+      "startX": 56,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w328",
+      "answer": "ОПТИКА",
+      "clue": "Раздел физики, изучающий закономерности распространения света",
+      "category": "science",
+      "startX": 62,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w329",
+      "answer": "ЭРУДИЦИЯ",
+      "clue": "Глубокая, всесторонняя начитанность и широкие познания во многих областях",
+      "category": "general",
+      "startX": -11,
+      "startY": 84,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w330",
+      "answer": "ГИРЯ",
+      "clue": "Металлический калиброванный груз определенного веса для взвешивания или спорта",
+      "category": "general",
+      "startX": 41,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w331",
+      "answer": "ВЕРСИЯ",
+      "clue": "Разновидность, вариант в изложении, толковании чего-нибудь, в рассказе о чём-нибудь (одно из предположений относительно характера и связей фактов, установленных следствием;).",
+      "category": "cinema",
+      "startX": -15,
+      "startY": 68,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w332",
+      "answer": "БУСЫ",
+      "clue": "Женское шейное украшение из нанизанных на нить шариков или камней",
+      "category": "general",
+      "startX": 50,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w333",
+      "answer": "ВАРЕЖКА",
+      "clue": "Вязаная рукавица с отделением только для большого пальца руки",
+      "category": "general",
+      "startX": 52,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w334",
+      "answer": "КАТЕГОРИЯ",
+      "clue": "В философии: общее понятие, отражающее наиболее существенные связи и отношения реальной действительности и познания.",
+      "category": "general",
+      "startX": 63,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w335",
+      "answer": "СЕЗОН",
+      "clue": "Одно из времён года, характеризующееся какими-нибудь климатическими признаками.",
+      "category": "general",
+      "startX": -19,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w336",
+      "answer": "БУРАН",
+      "clue": "Снежная метель в степи при сильном морозном ветре",
+      "category": "nature",
+      "startX": -24,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w337",
+      "answer": "АТЕЛЬЕ",
+      "clue": "Мастерская художника, скульптора или пошива одежды",
+      "category": "cinema",
+      "startX": 44,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w338",
+      "answer": "СНЕЖИНКА",
+      "clue": "Ледяной кристалл удивительно симметричной шестилучевой формы",
+      "category": "nature",
+      "startX": -14,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w339",
+      "answer": "СТРЕКОЗА",
+      "clue": "Насекомое с четырьмя сетчатыми прозрачными крыльями и огромными фасеточными глазами",
+      "category": "nature",
+      "startX": 56,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w340",
+      "answer": "СЛИЯНИЕ",
+      "clue": "Место, где сливаются реки, потоки.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w341",
+      "answer": "ДЕСЕРТ",
+      "clue": "Сладкое завершающее блюдо обеденного стола",
+      "category": "general",
+      "startX": -13,
+      "startY": 73,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w342",
+      "answer": "БАКЛАЖАН",
+      "clue": "Огородное травянистое растение с крупными фиолетовыми плодами",
+      "category": "nature",
+      "startX": 1,
+      "startY": 65,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w343",
+      "answer": "ДИВЕРСАНТ",
+      "clue": "Специалист по скрытному проникновению во вражеский тыл для вывода из строя объектов",
+      "category": "history",
+      "startX": -7,
+      "startY": 83,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w344",
+      "answer": "ГИРЛЯНДА",
+      "clue": "Цепь из соединенных между собой цветных лампочек или флажков",
+      "category": "general",
+      "startX": 59,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w345",
+      "answer": "ПИНГВИН",
+      "clue": "Нелетающая водоплавающая птица Антарктиды во фрачном оперении",
+      "category": "nature",
+      "startX": -5,
+      "startY": 81,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w346",
+      "answer": "КОЛОС",
+      "clue": "Соцветие злаковых культур с рядами зерен пшеницы или ржи",
+      "category": "nature",
+      "startX": -3,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w347",
+      "answer": "ГОСТИНИЦА",
+      "clue": "Дом для временного проживания приезжающих с одноместными или неодноместными номерами, с обслуживанием.",
+      "category": "general",
+      "startX": 54,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w348",
+      "answer": "АСТРА",
+      "clue": "Садовый осенний цветок с лучевидным соцветием-корзинкой",
+      "category": "nature",
+      "startX": 13,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w349",
+      "answer": "ЗАСУХА",
+      "clue": "Длительный период жаркой бездождной погоды, приводящий к высыханию почвы",
+      "category": "nature",
+      "startX": -9,
+      "startY": 88,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w350",
+      "answer": "ЗЕМЛЯНИКА",
+      "clue": "Многолетнее травянистое лесное растение с ароматными красными сладкими ягодами",
+      "category": "nature",
+      "startX": -11,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w351",
+      "answer": "ДАМБА",
+      "clue": "Гидротехническая насыпь для защиты берегов от наводнений",
+      "category": "tech",
+      "startX": 12,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w352",
+      "answer": "АМУЛЕТ",
+      "clue": "Предмет, носимый на теле и призванный защищать от бед и болезней",
+      "category": "history",
+      "startX": 66,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w353",
+      "answer": "АНАНАС",
+      "clue": "Тропическое травянистое растение с крупным золотистым соплодием с хохолком",
+      "category": "nature",
+      "startX": -18,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w354",
+      "answer": "КОМЕТА",
+      "clue": "Небольшое ледяное небесное тело, образующее сияющий газовый хвост у Солнца",
+      "category": "science",
+      "startX": 65,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w355",
+      "answer": "ЯСТРЕБ",
+      "clue": "Хищная стремительная птица с короткими закругленными крыльями для маневров в лесу",
+      "category": "nature",
+      "startX": 27,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w356",
+      "answer": "ЯЩЕРИЦА",
+      "clue": "Небольшое сухопутное пресмыкающееся, способное отбрасывать хвост при опасности",
+      "category": "nature",
+      "startX": 57,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w357",
+      "answer": "БУБЛИК",
+      "clue": "Хлебобулочное изделие в форме толстого кольца из крутого заварного теста",
+      "category": "general",
+      "startX": 16,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w358",
+      "answer": "ТАКСА",
+      "clue": "Охотничья порода собак с длинным туловищем и короткими лапами",
+      "category": "nature",
+      "startX": 27,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w359",
+      "answer": "ЗАГЛАВИЕ",
+      "clue": "Название литературного или научного сочинения",
+      "category": "cinema",
+      "startX": -15,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w360",
+      "answer": "ВИРАЖ",
+      "clue": "Крутой криволинейный поворот трассы, дороги или самолета в полете",
+      "category": "tech",
+      "startX": 47,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w361",
+      "answer": "ВИТРАЖ",
+      "clue": "Картина или орнамент из цветных стекол в оконном проеме собора",
+      "category": "cinema",
+      "startX": 0,
+      "startY": 80,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w362",
+      "answer": "ЗАТМЕНИЕ",
+      "clue": "Астрономическое явление, когда одно небесное тело заслоняет свет другого",
+      "category": "science",
+      "startX": 29,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w363",
+      "answer": "КЛЮКВА",
+      "clue": "Стелющийся болотный кустарничек с кислыми ярко-красными целебными ягодами",
+      "category": "nature",
+      "startX": 45,
+      "startY": -7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w364",
+      "answer": "ПЫЛЬ",
+      "clue": "Мельчайшие сухие частицы, носящиеся в воздухе или скапливающиеся на поверхности чего-нибудь (частицы твёрдого вещества в космосе).",
+      "category": "science",
+      "startX": 45,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w365",
+      "answer": "ИЗЮМ",
+      "clue": "Сушеные на солнце ягоды бессемянного винограда",
+      "category": "general",
+      "startX": 28,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w366",
+      "answer": "ЗАГОН",
+      "clue": "Огороженный участок для содержания скота на пастбище",
+      "category": "general",
+      "startX": 6,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w367",
+      "answer": "ИЗУМРУД",
+      "clue": "Драгоценный прозрачный минерал насыщенного бархатисто-зеленого цвета",
+      "category": "nature",
+      "startX": 60,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w368",
+      "answer": "СЛИТОК",
+      "clue": "Массивный брусок застывшего очищенного золота или серебра",
+      "category": "science",
+      "startX": 60,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w369",
+      "answer": "ОПАСНОСТЬ",
+      "clue": "Возможность, угроза чего-нибудь очень плохого, какого-нибудь несчастья.",
+      "category": "general",
+      "startX": 55,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w370",
+      "answer": "БАРД",
+      "clue": "Певец и поэт, автор-исполнитель собственных песен под гитару",
+      "category": "cinema",
+      "startX": 8,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w371",
+      "answer": "РАЗРЕШЕНИЕ",
+      "clue": "Право на совершение чего-нибудь, а также документ, удостоверяющий такое право.",
+      "category": "general",
+      "startX": -3,
+      "startY": 83,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w372",
+      "answer": "СТАЖ",
+      "clue": "Продолжительность деятельности в какой-нибудь области.",
+      "category": "geography",
+      "startX": -12,
+      "startY": 68,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w373",
+      "answer": "БИСЕР",
+      "clue": "Мелкие стеклянные или пластиковые бусинки со сквозными отверстиями",
+      "category": "general",
+      "startX": 32,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w374",
+      "answer": "ИЗВЕСТЬ",
+      "clue": "Белое минеральное вяжущее вещество, получаемое обжигом известняка",
+      "category": "nature",
+      "startX": -28,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w375",
+      "answer": "БЕРЛОГА",
+      "clue": "Зимнее укрытие медведя под корнями упавших деревьев в глуши",
+      "category": "nature",
+      "startX": -21,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w376",
+      "answer": "ДИНОЗАВР",
+      "clue": "Вымершее гигантское пресмыкающееся мезозойской эры",
+      "category": "science",
+      "startX": -13,
+      "startY": 73,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w377",
+      "answer": "ДЯТЕЛ",
+      "clue": "Лесная птица с крепким долотообразным клювом, лечащая деревья от личинок",
+      "category": "nature",
+      "startX": 58,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w378",
+      "answer": "МЕТЕОРИТ",
+      "clue": "Тело космического происхождения, упавшее на поверхность Земли",
+      "category": "science",
+      "startX": 65,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w379",
+      "answer": "ЛИМОНАД",
+      "clue": "Освежающий безалкогольный газированный напиток на основе лимонного сока",
+      "category": "general",
+      "startX": 58,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w380",
+      "answer": "СОСУЛЬКА",
+      "clue": "Заостренный ледяной сталактит, намерзший при стекании талой воды с крыши",
+      "category": "nature",
+      "startX": -17,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w381",
+      "answer": "БЕГЕМОТ",
+      "clue": "Крупное африканское травоядное полуводное животное с массивной пастью",
+      "category": "nature",
+      "startX": 6,
+      "startY": 80,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w382",
+      "answer": "МАРАФОН",
+      "clue": "Забег на сверхдлинную классическую дистанцию сорок два километра",
+      "category": "general",
+      "startX": -4,
+      "startY": 87,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w383",
+      "answer": "БАЛЬЗАМ",
+      "clue": "Густая ароматическая смолистая смесь растительного происхождения",
+      "category": "nature",
+      "startX": 52,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w384",
+      "answer": "ГУСТОТА",
+      "clue": "Степень плотности расположения деревьев в чаще или вязкости жидкости",
+      "category": "nature",
+      "startX": 6,
+      "startY": 82,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w385",
+      "answer": "ЖАВОРОНОК",
+      "clue": "Небольшая полевая птичка, звонко поющая высоко в поднебесье над полями",
+      "category": "nature",
+      "startX": 52,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w386",
+      "answer": "КОЛЛЕКТИВ",
+      "clue": "Группа лиц, объединённых общей работой, учёбой, общими интересами.",
+      "category": "general",
+      "startX": 68,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w387",
+      "answer": "ЦЕНЗУРА",
+      "clue": "Система государственного надзора за печатью и средствами массовой информации.",
+      "category": "geography",
+      "startX": 61,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w388",
+      "answer": "ГАМАК",
+      "clue": "Подвесная сетчатая койка для отдыха, натянутая между деревьями",
+      "category": "general",
+      "startX": 12,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w389",
+      "answer": "БУБЕН",
+      "clue": "Ударный инструмент в виде деревянного обруча с натянутой кожей и тарелочками",
+      "category": "cinema",
+      "startX": 27,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w390",
+      "answer": "БРУС",
+      "clue": "Отесанное с четырех сторон бревно прямоугольного сечения",
+      "category": "tech",
+      "startX": 6,
+      "startY": 80,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w391",
+      "answer": "КАРАСЬ",
+      "clue": "Неприхотливая пресноводная рыба илистых прудов с золотистой или серебристой чешуей",
+      "category": "nature",
+      "startX": 65,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w392",
+      "answer": "КВАРЦ",
+      "clue": "Один из самых распространенных минералов земной коры, основа песка",
+      "category": "nature",
+      "startX": 62,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w393",
+      "answer": "КУРОРТ",
+      "clue": "Местность с природными лечебными, укрепляющими здоровье средствами и учреждениями для лечения, отдыха.",
+      "category": "geography",
+      "startX": 59,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w394",
+      "answer": "ПЕПЕЛ",
+      "clue": "Пылевидная серая масса, остающаяся от чего-нибудь сгоревшего.",
+      "category": "geography",
+      "startX": 46,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w395",
+      "answer": "СЛЕДСТВИЕ",
+      "clue": "То, что следует, вытекает из чего-нибудь, результат чего-нибудь, вывод.",
+      "category": "general",
+      "startX": -26,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w396",
+      "answer": "ГРАВИТАЦИЯ",
+      "clue": "Фундаментальное универсальное взаимодействие между любыми телами с массой",
+      "category": "science",
+      "startX": 70,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w397",
+      "answer": "РАДАР",
+      "clue": "Радиолокационная станция обнаружения воздушных и морских объектов",
+      "category": "tech",
+      "startX": 38,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w398",
+      "answer": "ДРОЗД",
+      "clue": "Певчая лесная птица отряда воробьинообразных с красивыми переливчатыми трелями",
+      "category": "nature",
+      "startX": 46,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w399",
+      "answer": "СТОЛЯР",
+      "clue": "Мастер по изготовлению красивой деревянной мебели, дверей и рам",
+      "category": "general",
+      "startX": 58,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w400",
+      "answer": "ТРЕЛЬ",
+      "clue": "Быстрое волнообразное чередование двух соседних музыкальных звуков птичьего пения",
+      "category": "cinema",
+      "startX": 11,
+      "startY": 82,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w401",
+      "answer": "АРФА",
+      "clue": "Древний струнный щипковый инструмент с педалями треугольной формы",
+      "category": "cinema",
+      "startX": 67,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w402",
+      "answer": "БАМБУК",
+      "clue": "Быстрорастущее злаковое растение тропиков с высоким полым стеблем",
+      "category": "nature",
+      "startX": 52,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w403",
+      "answer": "ЖИРАФ",
+      "clue": "Самое высокое млекопитающее суши с длинной шеей и пятнистой шкурой",
+      "category": "nature",
+      "startX": 8,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w404",
+      "answer": "КАВАЛЕРИСТ",
+      "clue": "Воин конного рода войск, сражающийся верхом на боевом коне",
+      "category": "history",
+      "startX": -19,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w405",
+      "answer": "АКРОБАТ",
+      "clue": "Цирковой или спортивный артист, выполняющий сложные упражнения на ловкость",
+      "category": "cinema",
+      "startX": 33,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w406",
+      "answer": "ГАЛОП",
+      "clue": "Самый стремительный трехтактный аллюр скачущей лошади",
+      "category": "nature",
+      "startX": 3,
+      "startY": 85,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w407",
+      "answer": "БОТАНИКА",
+      "clue": "Наука о растениях, их разнообразии и строении",
+      "category": "science",
+      "startX": 60,
+      "startY": 10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w408",
+      "answer": "ГРАДУСНИК",
+      "clue": "Бытовой прибор для измерения температуры тела или наружного воздуха",
+      "category": "science",
+      "startX": -2,
+      "startY": 81,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w409",
+      "answer": "ПАВЛИН",
+      "clue": "Птица отряда курообразных с роскошным веерным надхвостьем с глазками",
+      "category": "nature",
+      "startX": 60,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w410",
+      "answer": "АПОГЕЙ",
+      "clue": "Наиболее удаленная от центра Земли точка орбиты Луны или расцвет",
+      "category": "science",
+      "startX": 33,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w411",
+      "answer": "ВОЛЬТ",
+      "clue": "Единица электрического напряжения и разности потенциалов в системе СИ",
+      "category": "science",
+      "startX": -1,
+      "startY": 72,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w412",
+      "answer": "НЕКТАР",
+      "clue": "Сладкий сахаристый сок, выделяемый медовыми желёзками цветков для пчел",
+      "category": "nature",
+      "startX": 50,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w413",
+      "answer": "КАНДИДАТ",
+      "clue": "Лицо, которое предполагается к избранию, назначению или к приёму куда-нибудь.",
+      "category": "general",
+      "startX": -16,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w414",
+      "answer": "ЛАЙКА",
+      "clue": "Охотничья северная порода собак с густой шерстью и закрученным хвостом",
+      "category": "nature",
+      "startX": 11,
+      "startY": 85,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w415",
+      "answer": "СМЕЛЬЧАК",
+      "clue": "Храбрый, решительный и отважный человек, не боящийся опасности",
+      "category": "general",
+      "startX": 42,
+      "startY": -6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w416",
+      "answer": "СКАНЕР",
+      "clue": "Аппарат для оптического оцифровывания бумажных документов в графику",
+      "category": "tech",
+      "startX": -18,
+      "startY": 80,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w417",
+      "answer": "ЕЖЕВИКА",
+      "clue": "Колючий кустарник с темно-фиолетовыми, почти черными сладкими лесными ягодами",
+      "category": "nature",
+      "startX": -28,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w418",
+      "answer": "ДАВЛЕНИЕ",
+      "clue": "Сила действия одного тела на поверхность другого.",
+      "category": "general",
+      "startX": 47,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w419",
+      "answer": "ПРАВИТЕЛЬ",
+      "clue": "Лицо, которое правит страной, государством.",
+      "category": "geography",
+      "startX": 66,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w420",
+      "answer": "КЕНГУРУ",
+      "clue": "Австралийское сумчатое травоядное млекопитающее с мощными задними лапами для прыжков",
+      "category": "nature",
+      "startX": 55,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w421",
+      "answer": "СВЕРЧОК",
+      "clue": "Насекомое, издающее стрекочущие звуки трением надкрылий в теплом доме",
+      "category": "nature",
+      "startX": 47,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w422",
+      "answer": "ОСНОВАТЕЛЬ",
+      "clue": "Тот, кто основал, основывает что-нибудь.",
+      "category": "geography",
+      "startX": 72,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w423",
+      "answer": "КАКАО",
+      "clue": "Порошок из тертых шоколадных бобов для приготовления горячего напитка",
+      "category": "general",
+      "startX": 29,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w424",
+      "answer": "ПЕРЕМЫЧКА",
+      "clue": "Конструктивный элемент, перекрывающий проем окна или двери в стене",
+      "category": "tech",
+      "startX": 66,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w425",
+      "answer": "ДВИГАТЕЛЬ",
+      "clue": "Машина, преобразующая какой-нибудь вид энергии в механическую работу.",
+      "category": "tech",
+      "startX": 12,
+      "startY": -10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w426",
+      "answer": "ЗЕБРА",
+      "clue": "Африканская дикая полосатая лошадь саванн",
+      "category": "nature",
+      "startX": -21,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w427",
+      "answer": "ФОТОН",
+      "clue": "Безмассовая нейтральная элементарная частица, переносчик света",
+      "category": "science",
+      "startX": -13,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w428",
+      "answer": "БАРОМЕТР",
+      "clue": "Метеорологический прибор для измерения атмосферного давления воздуха",
+      "category": "science",
+      "startX": 36,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w429",
+      "answer": "КВОТА",
+      "clue": "Доля, норма чего-нибудь допускаемого в системе налогов, производства, сбыта, въезда в страну.",
+      "category": "geography",
+      "startX": -3,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w430",
+      "answer": "ВЕРБА",
+      "clue": "Ива с пушистыми белыми почками, распускающимися ранней весной",
+      "category": "nature",
+      "startX": -25,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w431",
+      "answer": "ВОЙЛОК",
+      "clue": "Плотный нетканый текстильный материал из сбитой овечьей шерсти",
+      "category": "general",
+      "startX": 52,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w432",
+      "answer": "ГОНДОЛА",
+      "clue": "Традиционная венецианская гребная плоскодонная лодка с загнутым носом",
+      "category": "history",
+      "startX": 68,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w433",
+      "answer": "ГРЕХ",
+      "clue": "У верующих: нарушение религиозных предписаний, правил.",
+      "category": "general",
+      "startX": 15,
+      "startY": -10,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w434",
+      "answer": "СЪЕЗД",
+      "clue": "Собрание представителей каких-нибудь организаций, групп населения.",
+      "category": "science",
+      "startX": 26,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w435",
+      "answer": "БУКВАРЬ",
+      "clue": "Первая учебная книга для обучения детей грамоте и чтению",
+      "category": "general",
+      "startX": 60,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w436",
+      "answer": "ПЕНАЛ",
+      "clue": "Коробочка для ношения ручек, карандашей и ластика в школу",
+      "category": "general",
+      "startX": -10,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w437",
+      "answer": "ЗОДИАК",
+      "clue": "Пояс на небесной сфере вдоль эклиптики, по которому проходит видимый путь Солнца",
+      "category": "science",
+      "startX": -9,
+      "startY": 88,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w438",
+      "answer": "ТОПЬ",
+      "clue": "Непроходимое вязкое болотистое место, затягивающее в глубину",
+      "category": "nature",
+      "startX": 51,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w439",
+      "answer": "ВВЕДЕНИЕ",
+      "clue": "Вступительная, начальная часть чего-нибудь (изложения, книги, учебного курса).",
+      "category": "cinema",
+      "startX": 46,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w440",
+      "answer": "ХАМЕЛЕОН",
+      "clue": "Ящерица, обладающая способностью менять окрас кожи под фон среды",
+      "category": "nature",
+      "startX": 19,
+      "startY": -14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w441",
+      "answer": "БАЙДАРКА",
+      "clue": "Узкая легкая спортивная гребная лодка с двухлопастным веслом",
+      "category": "general",
+      "startX": 13,
+      "startY": 83,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w442",
+      "answer": "ВАФЛЯ",
+      "clue": "Тонкое сухое хрустящее печенье с рельефным клетчатым рисунком на поверхности",
+      "category": "general",
+      "startX": 54,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w443",
+      "answer": "СТРАСТЬ",
+      "clue": "Сильное, всепоглощающее чувство, увлечение или пылкий порыв.",
+      "category": "general",
+      "startX": 42,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w444",
+      "answer": "ЛОТО",
+      "clue": "Настольная игра с карточками и бочонками с номерами",
+      "category": "general",
+      "startX": 36,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w445",
+      "answer": "БРЕЛОК",
+      "clue": "Небольшая подвеска на связке ключей или цепочке карманных часов",
+      "category": "general",
+      "startX": -15,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w446",
+      "answer": "ВЕРЕСК",
+      "clue": "Низкорослый вечнозеленый кустарничек торфяных болот и пустошей с лиловыми цветками",
+      "category": "nature",
+      "startX": 72,
+      "startY": 57,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w447",
+      "answer": "ГРИБНИК",
+      "clue": "Любитель походов в лес за съедобными белыми грибами и подосиновиками",
+      "category": "nature",
+      "startX": 17,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w448",
+      "answer": "ДИКТАНТ",
+      "clue": "Письменная учебная работа под диктовку учителя для проверки орфографии",
+      "category": "general",
+      "startX": -16,
+      "startY": 76,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w449",
+      "answer": "ПАХОТА",
+      "clue": "Рыхление верхнего пласта почвы плугом перед весенним посевом",
+      "category": "nature",
+      "startX": 17,
+      "startY": -14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w450",
+      "answer": "ГАНТЕЛЬ",
+      "clue": "Спортивный снаряд из двух металлических шаров на рукоятке для мышц",
+      "category": "general",
+      "startX": 21,
+      "startY": -17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w451",
+      "answer": "НАКОВАЛЬНЯ",
+      "clue": "Массивная стальная опора, на которой кузнец кует раскаленный металл",
+      "category": "history",
+      "startX": 41,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w452",
+      "answer": "ГЕПАРД",
+      "clue": "Самое быстрое наземное млекопитающее на планете",
+      "category": "nature",
+      "startX": 20,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w453",
+      "answer": "БРИГАНТИНА",
+      "clue": "Двухмачтовое легкое парусное судно с прямыми и косыми парусами",
+      "category": "history",
+      "startX": 65,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w454",
+      "answer": "БРИЗ",
+      "clue": "Местный легкий ветер на побережье, меняющий направление дважды в сутки",
+      "category": "nature",
+      "startX": 0,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w455",
+      "answer": "ВАНИЛЬ",
+      "clue": "Пряность из высушенных стручков тропической лианы с тонким сладким ароматом",
+      "category": "nature",
+      "startX": -26,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w456",
+      "answer": "КОВЫЛЬ",
+      "clue": "Степная злаковая трава с длинной серебристой пушистой остью",
+      "category": "nature",
+      "startX": -5,
+      "startY": 92,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w457",
+      "answer": "СУРОК",
+      "clue": "Степной грызун, свистящий у своей глубокой норы при приближении хищника",
+      "category": "nature",
+      "startX": 68,
+      "startY": 62,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w458",
+      "answer": "ПАНДА",
+      "clue": "Бамбуковый пятнистый черно-белый медведь лесов Китая",
+      "category": "nature",
+      "startX": 74,
+      "startY": 44,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w459",
+      "answer": "ВАЗОН",
+      "clue": "Большая декоративная каменная или керамическая ваза в саду или на террасе",
+      "category": "general",
+      "startX": -3,
+      "startY": 77,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w460",
+      "answer": "ДОЖДЕВИК",
+      "clue": "Непромокаемый легкий плащ с капюшоном для защиты от струй дождя",
+      "category": "general",
+      "startX": -16,
+      "startY": 93,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w461",
+      "answer": "КАПЕЛЬ",
+      "clue": "Падение подтаявших водяных бусин с крыш и сосулек в весенние солнечные дни",
+      "category": "nature",
+      "startX": -14,
+      "startY": 57,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w462",
+      "answer": "МАГНИТОЛА",
+      "clue": "Бытовой радиоприемник, объединенный в одном корпусе с плеером",
+      "category": "tech",
+      "startX": -26,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w463",
+      "answer": "ИСТИНА",
+      "clue": "В философии: адекватное отображение в сознании воспринимающего того, что существует объективно.",
+      "category": "general",
+      "startX": 27,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w464",
+      "answer": "ПИТОН",
+      "clue": "Крупная неядовитая тропическая змея или язык программирования",
+      "category": "tech",
+      "startX": 40,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w465",
+      "answer": "БАЙТ",
+      "clue": "Единица измерения объема цифровой информации из восьми бит",
+      "category": "tech",
+      "startX": 53,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w466",
+      "answer": "ГРЕБЛЯ",
+      "clue": "Способ передвижения гребного судна взмахами весел по воде",
+      "category": "general",
+      "startX": 70,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w467",
+      "answer": "ГИБЕЛЬ",
+      "clue": "Уничтожение, разрушение, смерть (от катастрофы, стихийного бедствия, насилия).",
+      "category": "cinema",
+      "startX": 68,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w468",
+      "answer": "ОПЛАТА",
+      "clue": "Выплачиваемые за что-нибудь деньги, плата.",
+      "category": "general",
+      "startX": 50,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w469",
+      "answer": "ЕНОТ",
+      "clue": "Американский пушной зверек с полосатым хвостом, полощущий еду в воде",
+      "category": "nature",
+      "startX": -9,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w470",
+      "answer": "БОМБАРДИР",
+      "clue": "Артиллерист или результативный нападающий в футболе",
+      "category": "general",
+      "startX": 55,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w471",
+      "answer": "СЕННИК",
+      "clue": "Навес или помещение для длительного хранения сухого покошенного сена",
+      "category": "general",
+      "startX": 49,
+      "startY": 59,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w472",
+      "answer": "ГАРПУН",
+      "clue": "Метательное охотничье копье на прочном лине для морского промысла китов",
+      "category": "history",
+      "startX": -19,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w473",
+      "answer": "ЛУКОШКО",
+      "clue": "Небольшая плетеная корзинка из ивовых прутьев или бересты для ягод",
+      "category": "general",
+      "startX": -11,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w474",
+      "answer": "ГИДРАВЛИКА",
+      "clue": "Раздел науки о законах движения и равновесия жидкостей",
+      "category": "science",
+      "startX": 3,
+      "startY": 85,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w475",
+      "answer": "РЕВЮ",
+      "clue": "Эстрадное театральное представление из ярких отдельных номеров",
+      "category": "cinema",
+      "startX": 21,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w476",
+      "answer": "ГРЕЧИХА",
+      "clue": "Полезная крупяная медоносная культура с трехгранными коричневыми зернами",
+      "category": "nature",
+      "startX": 7,
+      "startY": 90,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w477",
+      "answer": "ЭХОЛОТ",
+      "clue": "Гидроакустический навигационный прибор для измерения глубины дна по отражению ультразвука",
+      "category": "science",
+      "startX": -11,
+      "startY": 84,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w478",
+      "answer": "АНЧОУС",
+      "clue": "Мелкая стайная морская промысловая рыба отряда сельдеобразных",
+      "category": "nature",
+      "startX": 60,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w479",
+      "answer": "ЗЯБЛИК",
+      "clue": "Одна из самых многочисленных певчих лесных птиц средней полосы",
+      "category": "nature",
+      "startX": 58,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w480",
+      "answer": "ВЕЛЬВЕТ",
+      "clue": "Плотная хлопчатобумажная ткань с продольными рубчиками из ворса",
+      "category": "general",
+      "startX": 70,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w481",
+      "answer": "ГНЕЗДОВЬЕ",
+      "clue": "Место массового гнездования птиц на скалах или в зарослях тростника",
+      "category": "nature",
+      "startX": -1,
+      "startY": -8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w482",
+      "answer": "СКВЕР",
+      "clue": "Небольшой общественный сад в городе.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w483",
+      "answer": "ВИСМУТ",
+      "clue": "Тяжелый серебристый металл с розоватым отливом",
+      "category": "science",
+      "startX": -23,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w484",
+      "answer": "ГЛОБУЛА",
+      "clue": "Плотное темное газопылевое облако в космосе, место рождения новых звезд",
+      "category": "science",
+      "startX": 68,
+      "startY": 64,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w485",
+      "answer": "КОШКА",
+      "clue": "Хищное млекопитающее кошачьих.",
+      "category": "nature",
+      "startX": 62,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w486",
+      "answer": "ЭФФЕКТ",
+      "clue": "Результат действия кого-либо, чего-либо или следствие каких-либо причин.",
+      "category": "general",
+      "startX": -21,
+      "startY": 82,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w487",
+      "answer": "РАДИУС",
+      "clue": "В математике: отрезок прямой, соединяющий центр шара или круга с любой точкой сферы или окружности, а также длина этого отрезка.",
+      "category": "geography",
+      "startX": -18,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w488",
+      "answer": "СМЕНА",
+      "clue": "Промежуток времени, по истечении которого сменяются работающие, какие-нибудь группы людей.",
+      "category": "general",
+      "startX": 60,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w489",
+      "answer": "УБИЙСТВО",
+      "clue": "Преступное, умышленное или по неосторожности, лишение жизни.",
+      "category": "general",
+      "startX": 55,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w490",
+      "answer": "ГРОБ",
+      "clue": "Специальный длинный ящик с крышкой, в котором хоронят умершего.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w491",
+      "answer": "ПЛАТЬЕ",
+      "clue": "Одежда, носимая поверх белья.",
+      "category": "general",
+      "startX": -1,
+      "startY": 91,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w492",
+      "answer": "ТЕТЯ",
+      "clue": "В сочетании с именем собственным: уважительно о простой немолодой женщине.",
+      "category": "general",
+      "startX": 65,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w493",
+      "answer": "ОБЩЕНИЕ",
+      "clue": "Взаимные сношения, деловая или дружеская связь.",
+      "category": "general",
+      "startX": 29,
+      "startY": 66,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w494",
+      "answer": "ПСИХОЛОГИЯ",
+      "clue": "Наука, изучающая процессы и закономерности психической деятельности.",
+      "category": "general",
+      "startX": -15,
+      "startY": 87,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w495",
+      "answer": "НАРУШИТЕЛЬ",
+      "clue": "Тот, кто нарушил какие-нибудь правила, закон, обычай.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w496",
+      "answer": "АКАДЕМИК",
+      "clue": "Член академии, а также звание члена академии.",
+      "category": "cinema",
+      "startX": 46,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w497",
+      "answer": "МИЛЯ",
+      "clue": "Путевая мера длины, различная в разных странах.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 92,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w498",
+      "answer": "ПОРОГ",
+      "clue": "Поперечный брусок, закрывающий проём между дверью и полом.",
+      "category": "general",
+      "startX": -1,
+      "startY": -12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w499",
+      "answer": "ПРОЦЕДУРА",
+      "clue": "Официальный порядок действий, выполнения, обсуждения чего-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": 86,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w500",
+      "answer": "РАБОЧИЙ",
+      "clue": "Человек, принадлежащий к классу наёмных работников, занятых производительным или подсобным трудом на фабрично-заводском, строительном, сельскохозяйственном или другом специализированном предприятии.",
+      "category": "general",
+      "startX": 54,
+      "startY": -9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w501",
+      "answer": "ОБРАЩЕНИЕ",
+      "clue": "Проявление отношения к кому-чему-нибудь в поведении, в поступках.",
+      "category": "general",
+      "startX": 53,
+      "startY": -7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w502",
+      "answer": "ОЖИДАНИЕ",
+      "clue": "Надежды на что-нибудь, предположения.",
+      "category": "general",
+      "startX": 1,
+      "startY": -15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w503",
+      "answer": "СЕКРЕТ",
+      "clue": "То, что держится в тайне, скрывается от других.",
+      "category": "science",
+      "startX": 76,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w504",
+      "answer": "ВОЕВОДА",
+      "clue": "В Древней Руси и в некоторых славянских государствах: начальник войска, а также области, округа.",
+      "category": "geography",
+      "startX": 27,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w505",
+      "answer": "ПОЛУОСТРОВ",
+      "clue": "Примыкающий к материку или острову участок суши, с трёх сторон омываемый водой.",
+      "category": "geography",
+      "startX": 39,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w506",
+      "answer": "ЗАРАБОТОК",
+      "clue": "Плата за работу.",
+      "category": "geography",
+      "startX": 62,
+      "startY": 2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w507",
+      "answer": "БУКВА",
+      "clue": "Графический знак, входящий в азбуку.",
+      "category": "general",
+      "startX": 52,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w508",
+      "answer": "ИЗГИБ",
+      "clue": "Дугообразное искривление.",
+      "category": "geography",
+      "startX": -24,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w509",
+      "answer": "ПРИЗНАНИЕ",
+      "clue": "Открытое и откровенное сообщение о своих действиях, поступках.",
+      "category": "general",
+      "startX": 53,
+      "startY": -9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_africa_cape_w510",
+      "answer": "ВЛАДЕЛЕЦ",
+      "clue": "Человек, владеющий чем-нибудь.",
+      "category": "general",
+      "startX": -13,
+      "startY": 90,
+      "direction": "V",
+      "tier": 3
+    }
+  ],
+  "sampleWords": [
+    "ЗАЩИТА",
+    "ЖИЗНЬ",
+    "ВЕЧЕР",
+    "ХУДОЖНИК",
+    "ВОЛОС"
+  ]
+}

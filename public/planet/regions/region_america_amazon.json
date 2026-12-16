@@ -1,0 +1,5324 @@
+{
+  "regionId": "region_america_amazon",
+  "regionName": "Амазонская Сельва",
+  "continentName": "Южная Америка",
+  "difficulty": 2,
+  "wordsCount": 530,
+  "lettersCount": 2994,
+  "intersectionsCount": 549,
+  "boundingBox": {
+    "minX": -43,
+    "maxX": 71,
+    "minY": -41,
+    "maxY": 72
+  },
+  "words": [
+    {
+      "id": "region_america_amazon_w1",
+      "answer": "СТАТУЯ",
+      "clue": "Скульптурное (обычно в полный рост или более) изображение человека, животного, реже фантастического существа.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w2",
+      "answer": "БАШКА",
+      "clue": "Голова как часть тела человека или животного.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w3",
+      "answer": "ПАЗУХА",
+      "clue": "Пространство между грудью и прилегающей одеждой.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w4",
+      "answer": "КРЫСА",
+      "clue": "Вредный грызун мышей.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w5",
+      "answer": "КЛЕН",
+      "clue": "Дерево с широкими, у большинства видов резными листьями.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w6",
+      "answer": "ОРНАМЕНТ",
+      "clue": "Живописное, графическое или скульптурное украшение, узор из сочетания геометрических, растительных или животных элементов.",
+      "category": "nature",
+      "startX": 3,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w7",
+      "answer": "АБОРИГЕН",
+      "clue": "Коренной житель страны, местности.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w8",
+      "answer": "ДЕТИЩЕ",
+      "clue": "О том, что создано собственными трудами, заботами.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w9",
+      "answer": "ПРОХОДНАЯ",
+      "clue": "Специальное служебное помещение, через которое проходят на завод, стройку, в учреждение.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w10",
+      "answer": "СОРОКА",
+      "clue": "Птица вороновых с белыми перьями в крыльях.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w11",
+      "answer": "МЯКИШ",
+      "clue": "Мягкая (под коркой) часть печёного хлеба.",
+      "category": "nature",
+      "startX": 3,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w12",
+      "answer": "ПОВОЗКА",
+      "clue": "Перевозочное средство, в которое запрягается животное.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w13",
+      "answer": "УГОЩЕНИЕ",
+      "clue": "Пища, питьё, которым угощают.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w14",
+      "answer": "ШВЕЙЦАР",
+      "clue": "Сторож при подъезде (в учреждении, гостинице, ресторане, богатом доме).",
+      "category": "nature",
+      "startX": 7,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w15",
+      "answer": "БОЛВАН",
+      "clue": "Грубо обтёсанный обрубок дерева, чурка.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w16",
+      "answer": "ВОШЬ",
+      "clue": "Мелкое бескрылое кровососущее насекомое, паразит на теле животного, человека.",
+      "category": "nature",
+      "startX": 7,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w17",
+      "answer": "ВЫРУБКА",
+      "clue": "Место, где вырублен, повален лес.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w18",
+      "answer": "РОЖОК",
+      "clue": "Название различных изделий, предметов в форме рога, расширяющейся трубки.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w19",
+      "answer": "ТРАКТИР",
+      "clue": "Недорогая столовая (также с подачей вина, закусок) для приезжих, для широкой публики.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w20",
+      "answer": "ТЮЛЬПАН",
+      "clue": "Луковичное растение лилейных с крупными яркими цветками.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w21",
+      "answer": "ДЕТКА",
+      "clue": "Ребёнок, дитя (обычно в обращении).",
+      "category": "nature",
+      "startX": 10,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w22",
+      "answer": "КУКОЛКА",
+      "clue": "Насекомое в стадии развития от личинки к полной зрелости.",
+      "category": "nature",
+      "startX": 19,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w23",
+      "answer": "ПОРТНОЙ",
+      "clue": "Мастер, специалист по шитью одежды.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w24",
+      "answer": "СУЧОК",
+      "clue": "Боковой отросток от ствола дерева, от сука.",
+      "category": "nature",
+      "startX": 18,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w25",
+      "answer": "БУХАНКА",
+      "clue": "Формовой, обычно чёрный хлеб.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w26",
+      "answer": "ДЫНЯ",
+      "clue": "Бахчевое растение тыквенных с крупным сладким плодом, а также самый плод его.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w27",
+      "answer": "ТЕХНОЛОГ",
+      "clue": "Специалист по технологии.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w28",
+      "answer": "БАРС",
+      "clue": "Крупное хищное животное кошачьих с пятнистой шерстью, леопард.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w29",
+      "answer": "ГРОЗДЬ",
+      "clue": "Кисть цветов, ягод или других мелких плодов.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w30",
+      "answer": "МАЙОНЕЗ",
+      "clue": "Соус из растительного масла, уксуса, яичного желтка и различных приправ.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w31",
+      "answer": "ЛОЗА",
+      "clue": "Кустарник некоторых пород ив.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w32",
+      "answer": "МОЛОДНЯК",
+      "clue": "Молодые животные, приплод.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w33",
+      "answer": "БРУСОК",
+      "clue": "Специальный камень для шлифовки и точки.",
+      "category": "nature",
+      "startX": 6,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w34",
+      "answer": "СНОП",
+      "clue": "Связка срезанных стеблей с колосьями (хлебных злаков и некоторых других растений).",
+      "category": "nature",
+      "startX": 6,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w35",
+      "answer": "МАНДАРИН",
+      "clue": "В феодальном Китае: крупный чиновник.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w36",
+      "answer": "ПРОСЕКА",
+      "clue": "Полоса в лесу, лесопарке, очищенная от деревьев.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w37",
+      "answer": "СТРАУС",
+      "clue": "Самая крупная бегающая (не летающая) птица жарких стран с красивым оперением.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w38",
+      "answer": "АТТАШЕ",
+      "clue": "Должностное лицо при дипломатическом представительстве, являющееся специалистом-консультантом в какой-нибудь области.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w39",
+      "answer": "НАТЮРМОРТ",
+      "clue": "Картина с изображением крупным планом предметов: цветов, битой дичи, рыбы, утвари.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w40",
+      "answer": "ЧЕРЕМУХА",
+      "clue": "Дерево или кустарник розоцветных с белыми душистыми цветками, собранными в кисти, а также чёрные, терпкого вкуса ягоды этого дерева.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w41",
+      "answer": "ЛАМА",
+      "clue": "Южноамериканское вьючное животное верблюдовых с ценной шерстью.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w42",
+      "answer": "КОБРА",
+      "clue": "Ядовитая змея жарких стран аспидов, с пятнами ниже головы.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w43",
+      "answer": "ЛАКОМСТВО",
+      "clue": "Сласти, а также вообще лакомое блюдо.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w44",
+      "answer": "САЧОК",
+      "clue": "Конусообразный сетчатый мешок на ручке для ловли рыб, летающих насекомых.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w45",
+      "answer": "БРУСНИКА",
+      "clue": "Лесное растение кустарничек с кожистыми вечнозелёными листиками, а также съедобные красные кисловатые ягоды его.",
+      "category": "nature",
+      "startX": -6,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w46",
+      "answer": "КУРОЧКА",
+      "clue": "Обиходное название самок некоторых птиц отряда куриных.",
+      "category": "nature",
+      "startX": -4,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w47",
+      "answer": "ТЕРАПЕВТ",
+      "clue": "Врач специалист по терапии.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w48",
+      "answer": "ВЕНЧИК",
+      "clue": "Часть цветка, состоящая из отдельных или сросшихся лепестков.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w49",
+      "answer": "ГОРТЕНЗИЯ",
+      "clue": "Декоративное травянистое растение с крупными светлыми соцветиями.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w50",
+      "answer": "ПОРОСЛЬ",
+      "clue": "Молодые побеги растений от корней, пней или из семян.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w51",
+      "answer": "ТРОСТНИК",
+      "clue": "Водяное или болотное злаковое растение с коленчатым твёрдым стволом.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w52",
+      "answer": "ГАДЮКА",
+      "clue": "Ядовитая змея с плоской треугольной головой.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w53",
+      "answer": "ГОРБУШКА",
+      "clue": "Кусок хлеба, отрезанный от непочатого края.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w54",
+      "answer": "ЗАРОСЛЬ",
+      "clue": "И ЗАРОСЛИ, -ей.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w55",
+      "answer": "КОЛОБОК",
+      "clue": "Небольшой круглый хлебец.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w56",
+      "answer": "ПОДАЧКА",
+      "clue": "Кусок еды, брошенный животному (обычно собаке).",
+      "category": "nature",
+      "startX": 2,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w57",
+      "answer": "ПОДРОСТ",
+      "clue": "Молодые деревья в лесу, относящиеся к его основной породе.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w58",
+      "answer": "КУЛИНАРИЯ",
+      "clue": "Искусство приготовления пищи.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w59",
+      "answer": "ПРОЖИЛКА",
+      "clue": "Маленький кровеносный сосуд, жилка, просвечивающая сквозь кожу.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w60",
+      "answer": "ПРОТИВЕНЬ",
+      "clue": "Металлический лист с загнутыми краями для жарения, печения в духовой печи.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w61",
+      "answer": "ГЕРАНЬ",
+      "clue": "Травянистое растение с пахучими листьями, разводимое как декоративное или как промысловое для получения эфирного масла.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w62",
+      "answer": "ЧАЙНАЯ",
+      "clue": "Род столовой, где подается горячий чай, закуски.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w63",
+      "answer": "МАРГАРИН",
+      "clue": "Пищевой жир, имеющий вид сливочного масла смесь растительных масел с животными жирами.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w64",
+      "answer": "ДЕКОРАТОР",
+      "clue": "Художник, пишущий декорации, оформляющий сцену, съёмочную площадку.",
+      "category": "nature",
+      "startX": 10,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w65",
+      "answer": "ПЛЮЩ",
+      "clue": "Лиановое растение, вьющееся по опорам.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w66",
+      "answer": "СОЛЯНКА",
+      "clue": "Густой суп из рыбы или мяса с острыми приправами.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w67",
+      "answer": "УГОРЬ",
+      "clue": "Рыба со змеевидным телом.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w68",
+      "answer": "ЩАВЕЛЬ",
+      "clue": "Травянистое растение гречишных с продолговатыми съедобными кислыми листьями.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w69",
+      "answer": "КОНОПЛЯ",
+      "clue": "Травянистое растение, стебли которого идут на изготовление пеньки, а семенана масло.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w70",
+      "answer": "КРЫЖОВНИК",
+      "clue": "Колючий садовый кустарник с кисло-сладкими ягодами, а также его ягоды.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w71",
+      "answer": "РЯБЧИК",
+      "clue": "Лесная птица тетеревиных с пёстрым оперением.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w72",
+      "answer": "КАСКАДЕР",
+      "clue": "Артистспециалист по каскадам.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w73",
+      "answer": "ОРЕШНИК",
+      "clue": "Ореховый кустарник, а также заросль такого кустарника.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w74",
+      "answer": "ПТИЦЕЛОВ",
+      "clue": "Человек, который занимается ловлей птиц (певчих).",
+      "category": "nature",
+      "startX": 23,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w75",
+      "answer": "СЧЕТОВОД",
+      "clue": "Специалист по счетоводству.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w76",
+      "answer": "КРЕНДЕЛЬ",
+      "clue": "Витое хлебное изделие, напоминающее по форме восьмёрку.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w77",
+      "answer": "СИНОПТИК",
+      "clue": "Специалист по синоптике, по прогнозированию погоды.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w78",
+      "answer": "ЧАСОВЩИК",
+      "clue": "Специалист по производству часов, а также мастер, занимающийся ремонтом часов.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w79",
+      "answer": "БОЯРЫШНИК",
+      "clue": "Растение розоцветных колючий кустарник или деревце, разводимые как живая изгородь и как декоративные растения.",
+      "category": "nature",
+      "startX": -6,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w80",
+      "answer": "ЗМИЙ",
+      "clue": "Дьявол-искуситель, представший перед Евой в образе змеи (в библейской мифологии).",
+      "category": "nature",
+      "startX": 0,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w81",
+      "answer": "ЛИНЬ",
+      "clue": "Пресноводная рыба карповых с широким и толстым слизистым телом.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w82",
+      "answer": "ШТАКЕТНИК",
+      "clue": "Специальные узкие планки для садовой ограды, палисадника, а также сама такая ограда.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w83",
+      "answer": "КУЛИЧ",
+      "clue": "Сладкий, очень сдобный высокий белый хлеб, приготовленный к Пасхе.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w84",
+      "answer": "МОРМЫШКА",
+      "clue": "Искусственная приманка для рыбы, разновидность блесны.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w85",
+      "answer": "МЫЛЬНИЦА",
+      "clue": "Коробочка или специальное блюдечко для мыла.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w86",
+      "answer": "ОВСЯНКА",
+      "clue": "Овсяная крупа, а также каша.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w87",
+      "answer": "ПЫЖИК",
+      "clue": "Телёнок северного оленя в возрасте до одного месяца, а также мех его.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w88",
+      "answer": "ТАЙМЕНЬ",
+      "clue": "Крупная хищная рыба лососёвых.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w89",
+      "answer": "ТЕХНАРЬ",
+      "clue": "Специалист, работающий в области техники, технического обслуживания чего-нибудь, а также вообще человек, который знает и любит технику.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w90",
+      "answer": "ЧЕЛН",
+      "clue": "Выдолбленная из дерева лодка.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w91",
+      "answer": "АВРАЛ",
+      "clue": "Спешная работа на судне всей командой.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w92",
+      "answer": "ВКЛАДЫШ",
+      "clue": "То, что вложено во что-нибудь (вкладной лист, вкладная деталь).",
+      "category": "nature",
+      "startX": -9,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w93",
+      "answer": "ВЫКИДЫШ",
+      "clue": "Прерывание беременности с рождением (извлечением) нежизнеспособного плода.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w94",
+      "answer": "ГНУС",
+      "clue": "Мелкие летающие кровососущие насекомые, мошкара.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w95",
+      "answer": "ДЕРН",
+      "clue": "Густо заросший травой, скреплённый корнями многолетних растений верхний слой почвы, а также вырезанные пласты из этого слоя.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w96",
+      "answer": "ЖИМОЛОСТЬ",
+      "clue": "Кустарниковое, иногда вьющееся, растение с душистыми цветками.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w97",
+      "answer": "КАМЕЛИЯ",
+      "clue": "Декоративное растение чайных с вечнозелёными листьями и крупными красивыми цветками, а также цветок этого растения.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w98",
+      "answer": "КОФЕИН",
+      "clue": "Возбуждающее средство, получаемое из кофейных зёрен, чайных листьев и некоторых других растений.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w99",
+      "answer": "ЛАВАНДА",
+      "clue": "Пахучее эфироносное травянистое или кустарниковое растение с голубыми или синими цветками.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w100",
+      "answer": "ЛАРЬ",
+      "clue": "Большой деревянный ящик к крышкой для хранения зерна, муки.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w101",
+      "answer": "МАСЛЕНОК",
+      "clue": "Съедобный трубчатый гриб со слизистой кожицей на жёлто-коричневой шляпке.",
+      "category": "nature",
+      "startX": -5,
+      "startY": -13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w102",
+      "answer": "МИРО",
+      "clue": "Деревянное масло с красным вином и благовониями, в христианских обрядах.",
+      "category": "nature",
+      "startX": -11,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w103",
+      "answer": "НАСТУРЦИЯ",
+      "clue": "Однолетнее садовое травянистое растение с яркими красно-жёлтыми цветками.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w104",
+      "answer": "ПУСТОШЬ",
+      "clue": "Невозделанный участок земли, заросший травами, мелким кустарником.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w105",
+      "answer": "РЯСКА",
+      "clue": "Водяное травянистое растение, имеющее форму мельчайших зелёных пластинок и образующее сплошной слой на поверхности стоячей воды.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w106",
+      "answer": "СПИННИНГ",
+      "clue": "Рыболовная снасть, состоящая из удилища с катушкой и блесны.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w107",
+      "answer": "ХАЛВА",
+      "clue": "Кондитерское изделие из растёртых орехов, семян, смешанных с карамельной массой.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w108",
+      "answer": "ХЕРЕС",
+      "clue": "Сорт крепкого виноградного вина.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w109",
+      "answer": "ЧАРКА",
+      "clue": "Небольшой сосуд для питья вина.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w110",
+      "answer": "ЭТНОГРАФ",
+      "clue": "Специалист в области этнографии.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w111",
+      "answer": "АЗАЛИЯ",
+      "clue": "Декоративное кустарниковое растение вересковых с розовыми, белыми, жёлтыми или красными цветками.",
+      "category": "nature",
+      "startX": -4,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w112",
+      "answer": "АЛЬБАТРОС",
+      "clue": "Большая океаническая птица отряда буревестников.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w113",
+      "answer": "БЕРКУТ",
+      "clue": "Крупная хищная птица ястребиных.",
+      "category": "nature",
+      "startX": -3,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w114",
+      "answer": "ГИДРА",
+      "clue": "В греческой мифологии: многоголовая змея, у которой на месте отрубленных голов вырастают новые.",
+      "category": "nature",
+      "startX": -5,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w115",
+      "answer": "ГИЕНА",
+      "clue": "Хищное млекопитающее южных стран, питающееся падалью.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w116",
+      "answer": "ГУМНО",
+      "clue": "Площадка для молотьбы сжатого хлеба, ток.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w117",
+      "answer": "ДЕРМАТИН",
+      "clue": "Ткань со специальным покрытием, выработанная под кожу.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w118",
+      "answer": "КОНДОР",
+      "clue": "Родственная грифу крупная хищная птица с голой головой и шеей.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w119",
+      "answer": "ЛАБАЗ",
+      "clue": "Помещение для торговли зерном, мукой, а также для хранения зерна, муки.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w120",
+      "answer": "МАРАБУ",
+      "clue": "Большая птица аистов с неоперённой головой и длинным клювом.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w121",
+      "answer": "ПЛЕВА",
+      "clue": "Тонкая кожица, перепонка в животном или растительном организме.",
+      "category": "nature",
+      "startX": -8,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w122",
+      "answer": "СПЕЦКОР",
+      "clue": "Специальный корреспондент.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w123",
+      "answer": "СУГЛИНОК",
+      "clue": "Почва, содержащая глину и песок, с преобладанием глины.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w124",
+      "answer": "СЫРОЕЖКА",
+      "clue": "Съедобный пластинчатый гриб, обычно с ярко окрашенной шляпкой.",
+      "category": "nature",
+      "startX": 22,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w125",
+      "answer": "ЧЕЧЕТКА",
+      "clue": "Небольшая птица вьюрковых.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w126",
+      "answer": "ШИННИК",
+      "clue": "Работник шинного завода, специалист по производству шин.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w127",
+      "answer": "ЭВКАЛИПТ",
+      "clue": "Южное дерево семейства миртовых, отличающееся необычайно быстрым ростом.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w128",
+      "answer": "ЯРМО",
+      "clue": "Деревянный хомут для рабочего рогатого скота.",
+      "category": "nature",
+      "startX": 6,
+      "startY": -23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w129",
+      "answer": "ВОДОКАЧКА",
+      "clue": "Специальное здание с насосами для подачи воды.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w130",
+      "answer": "КАМБАЛА",
+      "clue": "Морская промысловая рыба с плоским телом и асимметричным строением черепа.",
+      "category": "nature",
+      "startX": -7,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w131",
+      "answer": "КАРДИОЛОГ",
+      "clue": "Врачспециалист по кардиологии.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w132",
+      "answer": "КЕКС",
+      "clue": "Сдобное сладкое мучное изделие в виде хлеба, хлебца.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w133",
+      "answer": "КЛЕСТ",
+      "clue": "Небольшая лесная птица вьюрковых с перекрещивающимися концами клюва.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w134",
+      "answer": "КОБЫЛКА",
+      "clue": "Также Саранчовое насекомое.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w135",
+      "answer": "КОНДИТЕР",
+      "clue": "Работник, изготовляющий кондитерские изделия, а также торговец такими изделиями.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w136",
+      "answer": "КОСИЦА",
+      "clue": "Отдельная небольшая прядь волос.",
+      "category": "nature",
+      "startX": 20,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w137",
+      "answer": "МАНГО",
+      "clue": "Тропическое плодовое дерево, а также душистый сладкий плод его.",
+      "category": "nature",
+      "startX": 25,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w138",
+      "answer": "МОРС",
+      "clue": "Прохладительный сладкий напиток из разбавленного водой сока ягод или плодов.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w139",
+      "answer": "МОТЫЛЬ",
+      "clue": "Личинка комара, служащая наживкой при ловле рыбы на удочку или для кормления аквариумных рыб.",
+      "category": "nature",
+      "startX": 25,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w140",
+      "answer": "НАЛИВКА",
+      "clue": "Род вина сладкая настойка на фруктах, ягодах.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w141",
+      "answer": "НАЛИМ",
+      "clue": "Хищная пресноводная рыба тресковых.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w142",
+      "answer": "НАРКОЛОГ",
+      "clue": "Врач специалист по наркологии.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w143",
+      "answer": "НЕУРОЖАЙ",
+      "clue": "Низкий, плохой сбор уродившихся хлебов, плодов.",
+      "category": "nature",
+      "startX": 25,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w144",
+      "answer": "ОРУЖЕЙНИК",
+      "clue": "Оружейный мастер, специалист по изготовлению оружия.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w145",
+      "answer": "ПЕЧАТНИК",
+      "clue": "Работник полиграфической промышленности, специалист по печатному делу.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w146",
+      "answer": "РЕЗЧИК",
+      "clue": "Мастер по резьбе; художник, занимающийся резьбой.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w147",
+      "answer": "САФАРИ",
+      "clue": "Заповедник в Африке, где разрешена охота на диких зверей.",
+      "category": "nature",
+      "startX": 9,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w148",
+      "answer": "СВИРЕЛЬ",
+      "clue": "Народный музыкальный инструмент в виде дудки (чаще спаренных дудок) из дерева, тростника.",
+      "category": "nature",
+      "startX": 16,
+      "startY": -13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w149",
+      "answer": "СТЛАНИК",
+      "clue": "Низкорослые, стелющиеся по земле деревья, кустарники.",
+      "category": "nature",
+      "startX": 14,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w150",
+      "answer": "ТЕТЕРЕВ",
+      "clue": "Крупная птица отряда куриных.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w151",
+      "answer": "УДИЛИЩЕ",
+      "clue": "Часть удочки длинная гибкая палка, к которой прикреплена леса.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w152",
+      "answer": "ХОМЯК",
+      "clue": "Грызун, вредитель хлебных злаков и огородных растений.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w153",
+      "answer": "ШКАЛИК",
+      "clue": "Старая русская мера вина, равная/200 ведра; винная посуда такой меры.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w154",
+      "answer": "ШПИНАТ",
+      "clue": "Огородное травянистое растение с узкими съедобными листьями.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w155",
+      "answer": "АЛОЭ",
+      "clue": "Южное растение лилейных с толстыми мясистыми листьями, разводимое у нас в комнатных условиях как лекарственное или декоративное.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w156",
+      "answer": "ВЕГЕТАЦИЯ",
+      "clue": "Рост и развитие растений.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w157",
+      "answer": "ВКЛАДКА",
+      "clue": "Вложенный в книгу отдельный дополнительный лист.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w158",
+      "answer": "ВОЗЛИЯНИЕ",
+      "clue": "В античном мире: принесение вина в жертву богам в начале трапезы.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w159",
+      "answer": "ВЫХУХОЛЬ",
+      "clue": "Небольшое насекомоядное животное, родственное кроту, а также ценный мех его тёмно-бурого цвета.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w160",
+      "answer": "ГЕРБАРИЙ",
+      "clue": "Коллекция засушенных растений.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w161",
+      "answer": "ГОРЧИЧНИК",
+      "clue": "Пластырь, лист плотной бумаги, покрытый слоем горчичного порошка, вызывающий прилив крови и оказывающий противовоспалительное и обезболивающее действие.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w162",
+      "answer": "ДУШКА",
+      "clue": "Деревянная деталь струнных смычковых музыкальных инструментов скрипичного семейства в виде стержня со срезанными под углом торцами, находящаяся внутри корпуса.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w163",
+      "answer": "ЛИСТОПАД",
+      "clue": "Опадание листьев у деревьев, кустарников.",
+      "category": "nature",
+      "startX": 16,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w164",
+      "answer": "МАЗАНКА",
+      "clue": "Дом, хата из глины или обмазанного глиной дерева, самана, кирпича.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w165",
+      "answer": "ОБЪЕЗДЧИК",
+      "clue": "Работник, постоянно объезжающий большой участок территории с целью охраны и наблюдения.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w166",
+      "answer": "ПАРНИК",
+      "clue": "Род теплицы в виде гряд, покрытых застеклёнными рамами или прозрачной плёнкой, для выращивания овощей, плодов и ранней зелени.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w167",
+      "answer": "ПЕЛИКАН",
+      "clue": "Крупная водоплавающая птица с длинным клювом и мешком под ним.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w168",
+      "answer": "ПЕРЕГНОЙ",
+      "clue": "Составная часть почвы из перегнивших растительных и животных остатков.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w169",
+      "answer": "ПОСОШОК",
+      "clue": "Последняя рюмка вина, выпиваемая перед уходом.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w170",
+      "answer": "ПУГАЛО",
+      "clue": "Чучело на огороде, устанавливаемое для отпугивания птиц от посевов.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w171",
+      "answer": "УДИЛА",
+      "clue": "Прикрепляемое к ремням узды железо, состоящее из двух звеньев, вкладываемых в рот лошади при взнуздывании.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w172",
+      "answer": "ХУРМА",
+      "clue": "Южное дерево эбеновых с оранжево-красными сладкими плодами, а также сами плоды.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w173",
+      "answer": "ЦАРИЦА",
+      "clue": "Жена царя.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w174",
+      "answer": "ЧУРБАК",
+      "clue": "Обрубок дерева, короткое бревно.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w175",
+      "answer": "АЙВА",
+      "clue": "Южное дерево розоцветных с твёрдыми ароматными плодами, похожими по форме на яблоко или грушу, а также плод его.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w176",
+      "answer": "БАКЛАН",
+      "clue": "Родственная пеликану водоплавающая птица, обычно с чёрным оперением.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w177",
+      "answer": "БОНДАРЬ",
+      "clue": "Мастер, изготовляющий из деревянных планок крупную посуду (бочки, кадки, лоханки).",
+      "category": "nature",
+      "startX": -16,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w178",
+      "answer": "ВАТРУШКА",
+      "clue": "Род открытого пирога, пирожка с творожной начинкой.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w179",
+      "answer": "ВОЛНУШКА",
+      "clue": "Съедобный пластинчатый гриб со светлой шляпкой.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w180",
+      "answer": "ВОЛЬЕРА",
+      "clue": "Площадка для содержания животных, ограждённая металлической сеткой (в зоопарке).",
+      "category": "nature",
+      "startX": 9,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w181",
+      "answer": "ГЛАДИОЛУС",
+      "clue": "Декоративное травянистое растение ирисовых с высоким стеблем и крупными яркими цветками.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w182",
+      "answer": "ГОЛОВНЯ",
+      "clue": "Тлеющее или обгорелое полено, кусок обуглившегося дерева, бревна.",
+      "category": "nature",
+      "startX": -11,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w183",
+      "answer": "ДОРОЖНИК",
+      "clue": "Специалист по строительству, ремонту и эксплуатации дорог, городских улиц; рабочий, занимающийся строительством, ремонтом дорог.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w184",
+      "answer": "ЗАВЯЗЬ",
+      "clue": "Нижняя расширенная часть пестика в цветке, по опылении образующая плод.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w185",
+      "answer": "КОЛОК",
+      "clue": "Деревянная заострённая палочка, укреплённая в чём-нибудь (стерженьки для натяжения струн).",
+      "category": "nature",
+      "startX": 46,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w186",
+      "answer": "КОМЕЛЬ",
+      "clue": "Прилегающая к корню часть дерева (также волоса, рога, пера).",
+      "category": "nature",
+      "startX": 21,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w187",
+      "answer": "КРОКУС",
+      "clue": "Южное травянистое растение семейства касатиковых; шафран.",
+      "category": "nature",
+      "startX": -13,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w188",
+      "answer": "ЛАНЬ",
+      "clue": "Животное оленей, отличающееся быстротой бега и стройностью.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w189",
+      "answer": "МИМОЗА",
+      "clue": "Южное растение, некоторые виды которого известны тем, что свёртывают листья при прикосновении к ним.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w190",
+      "answer": "МИНЕР",
+      "clue": "Военнослужащий сапёрных частей специалист по минированию и разминированию.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w191",
+      "answer": "НАЛАДЧИК",
+      "clue": "Специалист по наладке, настройке станков, механизмов.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w192",
+      "answer": "ОКРОШКА",
+      "clue": "Холодное кушанье из кваса с разной зеленью и мелко нарубленным мясом или рыбой.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w193",
+      "answer": "ПЕКАРЬ",
+      "clue": "Специалист по выпечке хлеба.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w194",
+      "answer": "ПЕРЕПЕЛ",
+      "clue": "Маленькая полевая птица фазановых.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 39,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w195",
+      "answer": "ПОДВОЙ",
+      "clue": "Растение, которому прививается привой.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w196",
+      "answer": "ПОЧАТОК",
+      "clue": "Соцветие с утолщённой осью, на которой плотно сидят цветки, семена.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w197",
+      "answer": "САЗАН",
+      "clue": "Промысловая рыба карповых с крупной чешуёй.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w198",
+      "answer": "САКСАУЛ",
+      "clue": "Небольшое, с крепкой древесиной дерево азиатских пустынь и полупустынь.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w199",
+      "answer": "САМОЛОВ",
+      "clue": "Ловушка для зверей и птиц, а также род рыболовной снасти.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w200",
+      "answer": "СВЕТОТЕНЬ",
+      "clue": "В живописи и графике: распределение различных по яркости цветов и оттенков, светлых и тёмных штрихов.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w201",
+      "answer": "СЕКВОЙЯ",
+      "clue": "Гигантское реликтовое хвойное дерево, произрастающее в Калифорнии.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w202",
+      "answer": "СКУМБРИЯ",
+      "clue": "Небольшая морская промысловая рыба, макрель.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w203",
+      "answer": "СПАРЖА",
+      "clue": "Травянистое растение лилейных с тонкими чешуйчатыми листьями, толстые беловатые молодые побеги которого, выросшие под землей, употребляются в пищу.",
+      "category": "nature",
+      "startX": 14,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w204",
+      "answer": "СПОРА",
+      "clue": "Служащий для размножения и выживания в неблагоприятных условиях зачаток растительного организма, гриба, а также некоторых простейших животных.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w205",
+      "answer": "СУХОСТОЙ",
+      "clue": "Засохшие на корню деревья.",
+      "category": "nature",
+      "startX": 32,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w206",
+      "answer": "ТЕОЛОГ",
+      "clue": "Специалист по теологии, богослов.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w207",
+      "answer": "ТЕСАК",
+      "clue": "Рубящее и колющее оружие с широким коротким обоюдоострым клинком на крестообразной рукояти.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w208",
+      "answer": "ХЛЕБОРОБ",
+      "clue": "Крестьянин, выращивающий хлеб, земледелец.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w209",
+      "answer": "АКУШЕР",
+      "clue": "Врач специалист по акушерству.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w210",
+      "answer": "АЛЫЧА",
+      "clue": "Южное плодовое дерево, родственное сливе, а также плод его.",
+      "category": "nature",
+      "startX": 16,
+      "startY": -24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w211",
+      "answer": "ВАЛОК",
+      "clue": "Скошенная трава или скошенный хлеб, лежащие ровным рядом.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w212",
+      "answer": "ВАЛЬДШНЕП",
+      "clue": "Крупная лесная птица, родственная бекасу и кулику.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w213",
+      "answer": "ВЗРЫВНИК",
+      "clue": "Специалист по взрывным работам.",
+      "category": "nature",
+      "startX": -26,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w214",
+      "answer": "ВИНОКУР",
+      "clue": "Человек, занимающийся винокурением.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w215",
+      "answer": "ГУРТ",
+      "clue": "Большая группа домашних животных, перегоняемая с одного места на другое.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w216",
+      "answer": "ЗАКАЗНИК",
+      "clue": "Род заповедника, где находятся под особой охраной растения и животные.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w217",
+      "answer": "ЗАКУСЬ",
+      "clue": "З’АКУСЬ, -и, ж. То же, что закуска.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w218",
+      "answer": "ЗМЕЕВИК",
+      "clue": "Трубка, обычно изогнутая спиралью, при перегонке жидкостей, в различных тепловых установках.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w219",
+      "answer": "ИНЖИР",
+      "clue": "Южное дерево тутовых с сочными сладкими плодами, смоковница, а также самый плод его (винная ягода).",
+      "category": "nature",
+      "startX": 24,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w220",
+      "answer": "КОЛЕНКОР",
+      "clue": "Сильно накрахмаленная или пропитанная специальным составом хлопчатобумажная ткань.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w221",
+      "answer": "КОСТЮМЕР",
+      "clue": "Специалист по театральным костюмам; работник костюмерной.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w222",
+      "answer": "ЛАВАШ",
+      "clue": "На юге, в Средней Азии: белый хлеб в виде большой плоской лепёшки.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w223",
+      "answer": "ЛАКТАЦИЯ",
+      "clue": "Образование и выделение молока у женщин, у самок млекопитающих.",
+      "category": "nature",
+      "startX": 6,
+      "startY": -30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w224",
+      "answer": "ЛЕСОВОЗ",
+      "clue": "Судно или грузовой автомобиль для перевозки леса.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w225",
+      "answer": "ЛЕТНИК",
+      "clue": "Однолетнее садовое растение.",
+      "category": "nature",
+      "startX": 14,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w226",
+      "answer": "МАДЕРА",
+      "clue": "Сорт креплёного виноградного вина.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w227",
+      "answer": "МЕЛЮЗГА",
+      "clue": "О живых существах: то же, что мелкота.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w228",
+      "answer": "МИРРА",
+      "clue": "Ароматическая смола из коры некоторых тропических деревьев.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w229",
+      "answer": "МОРОШКА",
+      "clue": "Болотное травянистое растение розоцветных со съедобными рыжевато-жёлтыми душистыми ягодами, а также ягоды его.",
+      "category": "nature",
+      "startX": 22,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w230",
+      "answer": "ОЛИВА",
+      "clue": "Вечнозеленое южное дерево семейства масличных с мелкими душистыми цветками и съедобными, видом напоминающими сливу, плодами.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w231",
+      "answer": "ОТЪЕМ",
+      "clue": "Отнятие, присвоение чужого.",
+      "category": "nature",
+      "startX": 32,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w232",
+      "answer": "ПЛАНКТОН",
+      "clue": "Совокупность животных и растительных организмов, живущих в толще воды и переносимых силой течения.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w233",
+      "answer": "ПЛЕВЕЛ",
+      "clue": "Сорная полевая трава злаков.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w234",
+      "answer": "ПОИСКОВИК",
+      "clue": "Специалист, занимающийся поиском.",
+      "category": "nature",
+      "startX": -22,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w235",
+      "answer": "ПОПОНА",
+      "clue": "Покрывало для лошадей (а также собак и некоторых других домашних животных), закрывающее спину, туловище.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w236",
+      "answer": "ПТИЧНИК",
+      "clue": "Помещение для домашней птицы.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w237",
+      "answer": "ПЧЕЛОВОД",
+      "clue": "Специалист по пчеловодству; человек, занимающийся разведением пчёл.",
+      "category": "nature",
+      "startX": -24,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w238",
+      "answer": "ПЫЛЬНИК",
+      "clue": "Верхняя часть тычинки цветка, содержащая пыльцу.",
+      "category": "nature",
+      "startX": 15,
+      "startY": -22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w239",
+      "answer": "РИСЛИНГ",
+      "clue": "Сорт белого столового виноградного вина.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w240",
+      "answer": "САДОК",
+      "clue": "Помещение или водоём для содержания и разведения животных.",
+      "category": "nature",
+      "startX": 14,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w241",
+      "answer": "САХАРОЗА",
+      "clue": "Тростниковый или свекловичный сахар, образуемый остатками глюкозы и фруктозы.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w242",
+      "answer": "СОЙКА",
+      "clue": "Пёстрая лесная птица вороновых.",
+      "category": "nature",
+      "startX": 20,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w243",
+      "answer": "ТЕРЬЕР",
+      "clue": "Общее название пород собак, используемых для охоты на мелких животных в норах.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w244",
+      "answer": "УРОЛОГ",
+      "clue": "Врач специалист по урологии.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w245",
+      "answer": "ШТУКАТУР",
+      "clue": "Рабочий, специалист по штукатурным работам.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w246",
+      "answer": "БАЛЫК",
+      "clue": "Солёная и провяленная хребтовая часть красной рыбы.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w247",
+      "answer": "БУРАК",
+      "clue": "Цилиндрический сосуд из бересты с деревянным дном и крышкой.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w248",
+      "answer": "БУРУНДУК",
+      "clue": "Небольшой грызун беличьих, а также мех его.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w249",
+      "answer": "ВАЛУЙ",
+      "clue": "Съедобный пластинчатый гриб с желтовато-белой, липкой, слегка вогнутой шляпкой.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w250",
+      "answer": "ВОНЮЧКА",
+      "clue": "Название различных растений с неприятным запахом.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w251",
+      "answer": "ГНИЛУШКА",
+      "clue": "Обломок гнилого дерева, гнилой предмет.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w252",
+      "answer": "ГРАБ",
+      "clue": "Дерево лещиновых с гладким серым стволом.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w253",
+      "answer": "ГРИФЕЛЬ",
+      "clue": "Палочка из особой породы сланца для писания на грифельной доске.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w254",
+      "answer": "ДЗОТ",
+      "clue": "Укреплённая оборонительная огневая точка.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w255",
+      "answer": "ДИЕТОЛОГ",
+      "clue": "Врач специалист по диетологии.",
+      "category": "nature",
+      "startX": 1,
+      "startY": -30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w256",
+      "answer": "ЖЕНЬШЕНЬ",
+      "clue": "Дальневосточное многолетнее травянистое растение, корень которого применяется в медицине как лечебное и тонизирующее средство.",
+      "category": "nature",
+      "startX": 30,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w257",
+      "answer": "ЖОКЕЙ",
+      "clue": "Профессиональный наездник на скачках; специалист по подготовке и испытаниям верховых лошадей.",
+      "category": "nature",
+      "startX": 27,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w258",
+      "answer": "КУМЫС",
+      "clue": "Кислый напиток из кобыльего молока.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w259",
+      "answer": "КУПИНА",
+      "clue": "Куст или группа кустов, деревьев.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w260",
+      "answer": "ЛЕЩИНА",
+      "clue": "Лесной кустарник берёзовых, дающий орехи со съедобным ядром, орешник.",
+      "category": "nature",
+      "startX": -21,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w261",
+      "answer": "ЛУЧОК",
+      "clue": "Дугообразное приспособление для ловли птиц сетью.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w262",
+      "answer": "ЛЮЦЕРНА",
+      "clue": "Кормовое травянистое растение бобовых.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w263",
+      "answer": "МАСТОДОНТ",
+      "clue": "Крупное ископаемое млекопитающее отряда хоботных.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w264",
+      "answer": "МОКРИЦА",
+      "clue": "Живущее в сырых местах мелкое ракообразное животное с большим количеством ножек.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w265",
+      "answer": "ОМЕЛА",
+      "clue": "Вечнозелёный кустарник с белыми ягодами, растущий паразитом на деревьях.",
+      "category": "nature",
+      "startX": 1,
+      "startY": -34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w266",
+      "answer": "ОРНИТОЛОГ",
+      "clue": "Специалист по орнитологии.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w267",
+      "answer": "ОХОТОВЕД",
+      "clue": "Специалист по охотоведению.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w268",
+      "answer": "ПАСТИЛА",
+      "clue": "Кондитерское изделие из фруктовой массы и сахара, обычно с добавлением яичных белков.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w269",
+      "answer": "ПЛОТВА",
+      "clue": "Небольшая пресноводная рыба карповых.",
+      "category": "nature",
+      "startX": 28,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w270",
+      "answer": "ПОДРЫВНИК",
+      "clue": "Специалист по взрывным, подрывным работам.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w271",
+      "answer": "ПРИКОРМ",
+      "clue": "Корм для прикармливания, приманивания.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w272",
+      "answer": "ПРОКАТЧИК",
+      "clue": "Специалист по обработке металлов прокаткой.",
+      "category": "nature",
+      "startX": -22,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w273",
+      "answer": "ПУНШ",
+      "clue": "Напиток из рома, вскипячённого с сахаром, водой, фруктовыми приправами, соком.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w274",
+      "answer": "РАКИТА",
+      "clue": "Дерево или кустарник ивовых, растущие обычно по берегам рек.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 54,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w275",
+      "answer": "РОГАТИНА",
+      "clue": "В старину: ручное оружие в виде копья с длинным древком (позднее такое оружие для охоты на медведей, с перекладиной перед остриём).",
+      "category": "nature",
+      "startX": -14,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w276",
+      "answer": "СЛЕПЕНЬ",
+      "clue": "Двукрылое насекомое кровососущих.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w277",
+      "answer": "СОБАКОВОД",
+      "clue": "Специалист по собаководству.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w278",
+      "answer": "СОСОЧЕК",
+      "clue": "Небольшой вырост на поверхности кожи, слизистой оболочки, на растении.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w279",
+      "answer": "СТЕПНЯК",
+      "clue": "Степная выносливая лошадь или иное степное животное.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w280",
+      "answer": "ТЕРРАРИУМ",
+      "clue": "Специальное помещение для содержания некрупных пресмыкающихся и земноводных.",
+      "category": "nature",
+      "startX": -16,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w281",
+      "answer": "ТМИН",
+      "clue": "Травянистое растение зонтичных, а также семена его, как пряность.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w282",
+      "answer": "ТРЕБУХА",
+      "clue": "Внутренности (кишки, желудок) убитого животного.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w283",
+      "answer": "ТУНЕЦ",
+      "clue": "Морская промысловая рыба скумбриевых.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w284",
+      "answer": "ФЛОРИСТ",
+      "clue": "Художник, создающий свои произведения из засушенных растений (цветов, веток, мха).",
+      "category": "nature",
+      "startX": 12,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w285",
+      "answer": "ШИХТА",
+      "clue": "Смесь сырых материалов (а иногда, при выплавке чугуна, также и топлива), предназначенная для переработки в специальных агрегатах.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w286",
+      "answer": "ЭКСТЕРЬЕР",
+      "clue": "Внешние формы телосложения животного.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w287",
+      "answer": "БЕГОНИЯ",
+      "clue": "Декоративное растение с красивыми пёстрыми листьями разной формы, с мелкими цветками.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w288",
+      "answer": "БОЛТУШКА",
+      "clue": "Род похлёбки из муки, разболтанной на воде, молоке, квасе.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w289",
+      "answer": "БОРМОТУХА",
+      "clue": "Дешёвое плодово-ягодное вино.",
+      "category": "nature",
+      "startX": -27,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w290",
+      "answer": "БРЕДЕНЬ",
+      "clue": "Небольшой невод, которым ловят рыбу вдвоём, идя бродом.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w291",
+      "answer": "БРЫНЗА",
+      "clue": "Сыр из овечьего (или смешанного с козьим) молока.",
+      "category": "nature",
+      "startX": 19,
+      "startY": -25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w292",
+      "answer": "БУРДЮК",
+      "clue": "Мешок из цельной шкуры животного (для хранения вина, кумыса и других жидкостей).",
+      "category": "nature",
+      "startX": 49,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w293",
+      "answer": "ВИВАРИЙ",
+      "clue": "Помещение для подопытных животных.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w294",
+      "answer": "ВИНОДЕЛИЕ",
+      "clue": "Производство виноградных и плодово-ягодных вин.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w295",
+      "answer": "ГОЛЛАНДКА",
+      "clue": "Комнатная печь, облицованная изразцами.",
+      "category": "nature",
+      "startX": -26,
+      "startY": 47,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w296",
+      "answer": "ГОЛУБИКА",
+      "clue": "Кустарничек брусничных со съедобными сизо-голубыми ягодами, а также сами ягоды его.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w297",
+      "answer": "ГОРБУША",
+      "clue": "Промысловая дальневосточная рыба лососевых.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w298",
+      "answer": "ГРИФОН",
+      "clue": "Фантастическое крылатое животное с туловищем льва и головой орла или льва (в древневосточной мифологии).",
+      "category": "nature",
+      "startX": 8,
+      "startY": -30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w299",
+      "answer": "ГУЛЯШ",
+      "clue": "Кушанье из кусочков мяса в соусе.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w300",
+      "answer": "ДРАНКА",
+      "clue": "Также Тонкая деревянная планка для покрытия крыш и для обрешётки стен под штукатурку.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w301",
+      "answer": "ЖИВЕЦ",
+      "clue": "Маленькая живая рыбка, насаживаемая на крючок для ловли крупной рыбы.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w302",
+      "answer": "КАРТОГРАФ",
+      "clue": "Специалист по картографии.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w303",
+      "answer": "КАШПО",
+      "clue": "Декоративная ваза для цветочного горшка.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w304",
+      "answer": "КЕДРОВНИК",
+      "clue": "Кустарник или небольшое дерево сосновых.",
+      "category": "nature",
+      "startX": 34,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w305",
+      "answer": "КИНОВЕД",
+      "clue": "Специалист по киноведению.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w306",
+      "answer": "КОЧЕРЫЖКА",
+      "clue": "Твёрдый утолщённый стебель капусты.",
+      "category": "nature",
+      "startX": -24,
+      "startY": 51,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w307",
+      "answer": "КУЛЕБЯКА",
+      "clue": "Большой продолговатый пирог с начинкой из мяса или рыбы, капусты, каши.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w308",
+      "answer": "МАЛЯВКА",
+      "clue": "Маленький ребенок или детеныш животного.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w309",
+      "answer": "МАМАЛЫГА",
+      "clue": "Густая каша из кукурузной муки или крупы.",
+      "category": "nature",
+      "startX": -19,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w310",
+      "answer": "НАБОРЩИК",
+      "clue": "Рабочий, специалист по типографскому набору.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w311",
+      "answer": "НАГРУДНИК",
+      "clue": "Небольшой передник или часть передника, закрывающая грудь.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w312",
+      "answer": "НЕЛЬМА",
+      "clue": "Крупная северная рыба лососёвых.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w313",
+      "answer": "ОНКОЛОГ",
+      "clue": "Врач специалист по онкологии.",
+      "category": "nature",
+      "startX": -11,
+      "startY": 47,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w314",
+      "answer": "ОСТРОГА",
+      "clue": "Рыболовная снасть в виде вил.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w315",
+      "answer": "ОСТЬ",
+      "clue": "Тонкий длинный отросток на колосе у злаков.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w316",
+      "answer": "ПЛАШКА",
+      "clue": "Плоский кусок дерева, а также вообще пластина, пластинка, деревянная или металлическая.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w317",
+      "answer": "ПОДЛИВКА",
+      "clue": "Жидкая приправа, которой поливают кушанье.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w318",
+      "answer": "ПРИВОЙ",
+      "clue": "Растение, часть которого (черенок, почка) прививается другому (подвою) для придания ему новых свойств.",
+      "category": "nature",
+      "startX": 28,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w319",
+      "answer": "ПРИМУЛА",
+      "clue": "Небольшое декоративное и дикорастущее травянистое растение первоцветных с трубчатыми цветками, первоцвет.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w320",
+      "answer": "ПРОВИЗОР",
+      "clue": "Аптечный работник специалист с высшим фармацевтическим образованием.",
+      "category": "nature",
+      "startX": 28,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w321",
+      "answer": "РАГУ",
+      "clue": "Кушанье из мелких тушёных кусочков мяса, рыбы или овощей.",
+      "category": "nature",
+      "startX": -18,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w322",
+      "answer": "РОСОМАХА",
+      "clue": "Хищное млекопитающее куньих с ценным мехом, а также самый мех его.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w323",
+      "answer": "САМШИТ",
+      "clue": "Небольшое южное вечнозелёное дерево или кустарник с очень плотной и тяжёлой древесиной.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w324",
+      "answer": "САНДВИЧ",
+      "clue": "Бутерброд, покрытый ломтиком хлеба.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w325",
+      "answer": "СЕЛЬЦО",
+      "clue": "В старину: небольшая деревня при помещичьей усадьбе; сейчас вообще небольшая деревня.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w326",
+      "answer": "СКИРД",
+      "clue": "Большой, обычно продолговатый стог сена (соломы) или сложенные по особому способу снопы хлеба для хранения под открытым небом.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w327",
+      "answer": "СТЕТОСКОП",
+      "clue": "Деревянная или пластмассовая трубка для выслушивания сердца, сосудов, лёгких.",
+      "category": "nature",
+      "startX": 55,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w328",
+      "answer": "ФРУКТОЗА",
+      "clue": "Плодовый сахар, содержащийся в растениях, мёде.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w329",
+      "answer": "ФУРАЖ",
+      "clue": "Корм для сельскохозяйственных животных, птицы.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w330",
+      "answer": "ХВОЩ",
+      "clue": "Споровое травянистое растение с мелкими чешуйчатыми листьями, сросшимися в трубку.",
+      "category": "nature",
+      "startX": -25,
+      "startY": 43,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w331",
+      "answer": "ЭДЕЛЬВЕЙС",
+      "clue": "Горное травянистое растение семейства сложноцветных, соцветие которого похоже на белую бархатную звезду.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w332",
+      "answer": "ЭТЮДНИК",
+      "clue": "Специальный плоский ящик для хранения этюдов и принадлежностей живописи.",
+      "category": "nature",
+      "startX": 31,
+      "startY": -23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w333",
+      "answer": "АМБРОЗИЯ",
+      "clue": "В греческой мифологии: пища богов.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w334",
+      "answer": "АРХИВИСТ",
+      "clue": "Специалист по архивному делу.",
+      "category": "nature",
+      "startX": -12,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w335",
+      "answer": "БАГУЛЬНИК",
+      "clue": "Вечнозелёный болотный с одурманивающим запахом кустарничек вересковых.",
+      "category": "nature",
+      "startX": 19,
+      "startY": -25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w336",
+      "answer": "БАОБАБ",
+      "clue": "Тропическое дерево с очень толстым стволом.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w337",
+      "answer": "ВЕНЕРОЛОГ",
+      "clue": "Врач специалист по венерологии.",
+      "category": "nature",
+      "startX": 21,
+      "startY": -33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w338",
+      "answer": "ГЛИНТВЕЙН",
+      "clue": "Горячий напиток из красного вина с сахаром и пряностями.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w339",
+      "answer": "ГОРНОСТАЙ",
+      "clue": "Небольшой хищный зверёк куньих с белым (в зимнее время) ценным мехом и чёрным кончиком хвоста, а также мех его.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w340",
+      "answer": "ГРУЗИЛО",
+      "clue": "Небольшой груз, подвешиваемый к чему-нибудь погружаемому в воду (к концу лесы удочки, к сети, к лоту).",
+      "category": "nature",
+      "startX": 39,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w341",
+      "answer": "ДЕНАТУРАТ",
+      "clue": "Употребляемый для технических целей этиловый спирт-сырец со специальными добавками.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w342",
+      "answer": "ДИКОБРАЗ",
+      "clue": "Млекопитающее отряда грызунов, спина и бока которого покрыты длинными иглами.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w343",
+      "answer": "ЖЕРЕХ",
+      "clue": "Пресноводная хищная рыба карповых с красноватыми нижними плавниками.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w344",
+      "answer": "ЖИТНИЦА",
+      "clue": "Амбар, помещение для хлеба, зерна.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w345",
+      "answer": "ЖИТО",
+      "clue": "Всякий хлеб в зерне или на корню.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w346",
+      "answer": "ЖМЫХ",
+      "clue": "Остатки семян масличных растений после выжимания из них масла.",
+      "category": "nature",
+      "startX": 2,
+      "startY": -25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w347",
+      "answer": "ЗЕМЛЕМЕР",
+      "clue": "Специалист по межеванию и землеустройству.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w348",
+      "answer": "КАПЕРС",
+      "clue": "Южное полукустарниковое стелющееся растение.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w349",
+      "answer": "КЕМПИНГ",
+      "clue": "Специально оборудованный летний лагерь для автотуристов.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w350",
+      "answer": "КЕФАЛЬ",
+      "clue": "Морская промысловая рыба с удлинённым и сжатым с боков телом.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 43,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w351",
+      "answer": "КОВРИГА",
+      "clue": "Хлеб округлой формы; каравай.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w352",
+      "answer": "КОЙОТ",
+      "clue": "Североамериканский луговой волк.",
+      "category": "nature",
+      "startX": 34,
+      "startY": -21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w353",
+      "answer": "КРОКЕТ",
+      "clue": "Игра, в которой деревянные шары прогоняются деревянными молотками через проволочные воротца.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w354",
+      "answer": "КУНИЦА",
+      "clue": "Небольшой хищный зверёк с ценным светло-коричневым пушистым мехом, а также мех его.",
+      "category": "nature",
+      "startX": 27,
+      "startY": -25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w355",
+      "answer": "ЛЕСА",
+      "clue": "Нить, прикрепляемая к удилищу.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w356",
+      "answer": "ЛИВЕР",
+      "clue": "Продукт из печени, лёгкого, сердца, селезёнки убойных животных.",
+      "category": "nature",
+      "startX": -27,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w357",
+      "answer": "ЛОШАК",
+      "clue": "Домашнее животное помесь ослицы и жеребца.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w358",
+      "answer": "МАЛИНОВКА",
+      "clue": "Небольшая певчая птица дроздовых.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w359",
+      "answer": "МАРЦИПАН",
+      "clue": "Кондитерское изделие из миндального теста.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w360",
+      "answer": "МИРТ",
+      "clue": "Южный вечнозелёный кустарник или дерево с белыми душистыми цветками.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w361",
+      "answer": "МОЛОДЬ",
+      "clue": "Молодые рыбы, а также вообще молодые животные, ещё не достигшие нормальной величины.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w362",
+      "answer": "МОНТАЖЕР",
+      "clue": "Специалист по монтажу (в кинематографии, фотографии).",
+      "category": "nature",
+      "startX": 25,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w363",
+      "answer": "МОРИЛКА",
+      "clue": "Тёмная жидкость для пропитывания поверхности дерева с целью окраски.",
+      "category": "nature",
+      "startX": 17,
+      "startY": -27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w364",
+      "answer": "МУРАВЬЕД",
+      "clue": "Беззубое млекопитающее тропической Америки, питающееся образом муравьями и термитами.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w365",
+      "answer": "МУСС",
+      "clue": "Сладкое кушанье из фруктовой, ягодной, молочной или шоколадной массы, сбитой с манной крупой или желатином.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w366",
+      "answer": "НУТРИЯ",
+      "clue": "Болотный бобр, грызун с остистой шерстью, а также мех его.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w367",
+      "answer": "ОВЦЕБЫК",
+      "clue": "Парнокопытное полорогое млекопитающее, мускусный бык.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w368",
+      "answer": "ПАРША",
+      "clue": "Грибковая болезнь кожи, а также струпья, появляющиеся при этой болезни на коже под волосами.",
+      "category": "nature",
+      "startX": -34,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w369",
+      "answer": "ПОДПАЛИНА",
+      "clue": "Рыжеватое или белёсое пятно на шерсти животного.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w370",
+      "answer": "ПОИЛКА",
+      "clue": "Специальная посуда, приспособление для поения скота и птицы.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w371",
+      "answer": "ПРИВАРОК",
+      "clue": "Пищевое горячее довольствие.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w372",
+      "answer": "ПРИПЕКА",
+      "clue": "То, что припеклось, пристало при печении.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w373",
+      "answer": "ПРИСОСОК",
+      "clue": "Орган, с помощью которого растение или животный организм присасываются к чему-нибудь.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w374",
+      "answer": "ПРОСТРЕЛ",
+      "clue": "Острая боль, ломота и колотьё в пояснице (реже о других частях тела), обычно в результате простуды.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w375",
+      "answer": "РОГОЗ",
+      "clue": "Многолетняя высокая болотная трава, копьевидный тростник.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w376",
+      "answer": "САБО",
+      "clue": "Обувь на деревянной подошве.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w377",
+      "answer": "САМОСЕВ",
+      "clue": "Естественный посев растений осыпающимися семенами.",
+      "category": "nature",
+      "startX": -33,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w378",
+      "answer": "САФЬЯН",
+      "clue": "Тонкая и мягкая козья или овечья кожа, специально выделанная и окрашенная в яркий цвет.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w379",
+      "answer": "СКУНС",
+      "clue": "Хищный зверёк куньих с ценным длинным коричневым или чёрным мехом (вонючка), а также мех этого зверька.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w380",
+      "answer": "СУПНИЦА",
+      "clue": "Столовая посуда, из которой суп разливается по тарелкам.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w381",
+      "answer": "ТОВАРОВЕД",
+      "clue": "Специалист по товароведению.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 51,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w382",
+      "answer": "ТОПОГРАФ",
+      "clue": "Специалист по топографии, топографической съёмке.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w383",
+      "answer": "ТОТЕМ",
+      "clue": "У первобытных народов: обожествляемое животное (иногда явление природы, растение, предмет), считающееся предком рода.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w384",
+      "answer": "ФИСТАШКА",
+      "clue": "Южное дерево, дающее плоды в виде зеленоватых съедобных орешков, а также сам такой орешек.",
+      "category": "nature",
+      "startX": -21,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w385",
+      "answer": "ФЛАМИНГО",
+      "clue": "Южная водяная птица с нежно-розовым оперением, длинной шеей и длинными ногами.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 51,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w386",
+      "answer": "ХЛЕБНИЦА",
+      "clue": "Тарелка или коробка для печёного хлеба.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w387",
+      "answer": "ЦУКАТ",
+      "clue": "Сваренный в сахарном сиропе и подсушенный плод или часть его (чаще цитрусовый или его корка).",
+      "category": "nature",
+      "startX": -18,
+      "startY": 56,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w388",
+      "answer": "ЧЕРНУШКА",
+      "clue": "Смуглая черноволосая женщина или девочка.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w389",
+      "answer": "ЧЕЧЕВИЦА",
+      "clue": "Растение бобовых, а также его круглые, с двух сторон выпуклые зёрна.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w390",
+      "answer": "ЧУМАК",
+      "clue": "В старое время на Украине: крестьянин, занимающийся перевозкой и продажей соли, рыбы, хлеба и других товаров.",
+      "category": "nature",
+      "startX": -1,
+      "startY": -28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w391",
+      "answer": "ШАФРАН",
+      "clue": "Южное травянистое луковичное растение, а также рыльца его цветков, высушенные и измельчённые в порошок, как пряность и красящее вещество.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w392",
+      "answer": "АНАКОНДА",
+      "clue": "Очень крупная змея удавов, обитающая по берегам рек, озёр.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w393",
+      "answer": "АНЧАР",
+      "clue": "Тропическое южноазиатское дерево тутовых, один из видов которого содержит ядовитый млечный сок.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w394",
+      "answer": "АЭРАЦИЯ",
+      "clue": "Вентиляция, воздухообмен.",
+      "category": "nature",
+      "startX": -27,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w395",
+      "answer": "БЕЗРЫБЬЕ",
+      "clue": "Отсутствие или недостаток рыбы.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w396",
+      "answer": "БУРТ",
+      "clue": "Сложенные в виде вала и укрытые для хранения овощи, корнеплоды.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w397",
+      "answer": "ВАКХАНКА",
+      "clue": "В античном мире: жрица Вакха бога вина и веселья.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w398",
+      "answer": "ВОЕНСПЕЦ",
+      "clue": "Военный специалист в первые годы Советской власти: военный специалист старой русской армии, состоящий на службе в Красной армии.",
+      "category": "nature",
+      "startX": 35,
+      "startY": -28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w399",
+      "answer": "ВЬЮК",
+      "clue": "Упакованная поклажа, перевозимая на спине животных, а также сумка для такой поклажи.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w400",
+      "answer": "ВЬЮНОК",
+      "clue": "Вьющаяся трава или кустарничек сорное растение с бело-розовыми цветками.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w401",
+      "answer": "ГОЛЕЦ",
+      "clue": "Небольшая речная рыбка вьюновых.",
+      "category": "nature",
+      "startX": -36,
+      "startY": 34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w402",
+      "answer": "ДРОК",
+      "clue": "Кустарниковое степное растение бобовых с жёлтыми цветками.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w403",
+      "answer": "ДРОФА",
+      "clue": "Родственная журавлю крупная степная птица с длинной шеей и сильными ногами.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w404",
+      "answer": "ЗАСЕЧКА",
+      "clue": "Рана на ноге у лошади, образовавшаяся от удара одной ноги о другую.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w405",
+      "answer": "ЗМЕЕНЫШ",
+      "clue": "Недавно вылупившаяся змея.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w406",
+      "answer": "ИХТИОЛОГ",
+      "clue": "Специалист по ихтиологии.",
+      "category": "nature",
+      "startX": -36,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w407",
+      "answer": "КАСАТКА",
+      "clue": "Вид ласточки, а также ласточка вообще.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w408",
+      "answer": "КАЮР",
+      "clue": "Погонщик собак или оленей, запряжённых в нарты.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w409",
+      "answer": "КОЛОНОК",
+      "clue": "Хищный пушной зверёк куньих, а также его мех.",
+      "category": "nature",
+      "startX": 66,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w410",
+      "answer": "КОПТИЛЬНЯ",
+      "clue": "Помещение или небольшое предприятие для копчения мяса, рыбы.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w411",
+      "answer": "КОСЬБА",
+      "clue": "Время, когда косят хлеба, травы.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w412",
+      "answer": "КРАСАВКА",
+      "clue": "Травянистое ядовитое растение семейства пасленовых с черными блестящими ягодами, используемое в фармакологии; белладонна.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w413",
+      "answer": "КРУШИНА",
+      "clue": "Кустарник с чёрными несъедобными плодами, а также слабительное средство из коры этого кустарника.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w414",
+      "answer": "КРЮШОН",
+      "clue": "Смесь из белого вина и рома или коньяка с фруктами, а также вообще прохладительный фруктовый напиток.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w415",
+      "answer": "ЛЕНИВЕЦ",
+      "clue": "Медленно передвигающееся южноамериканское млекопитающее, живущее на деревьях.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w416",
+      "answer": "МАНИКЮРША",
+      "clue": "Специалистка по маникюру.",
+      "category": "nature",
+      "startX": 15,
+      "startY": -35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w417",
+      "answer": "МАНОК",
+      "clue": "Свисток, дудочка для подманивания зверей, птиц.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w418",
+      "answer": "МОСКИТ",
+      "clue": "Мелкое двукрылое насекомое южных стран, причиняющее болезненные укусы.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w419",
+      "answer": "НАЛИВ",
+      "clue": "Степень зрелости (плода, зерна).",
+      "category": "nature",
+      "startX": -25,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w420",
+      "answer": "ОБЛУЧОК",
+      "clue": "Толстая деревянная скрепа, идущая по краям телеги, повозки или огибающая верхнюю часть саней.",
+      "category": "nature",
+      "startX": 26,
+      "startY": -19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w421",
+      "answer": "ОЛЕАНДР",
+      "clue": "Южный вечнозелёный кустарник с удлинёнными кожистыми листьями и с красными, розовыми или белыми цветками.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w422",
+      "answer": "ОПОССУМ",
+      "clue": "Сумчатое млекопитающее, родственное крысе.",
+      "category": "nature",
+      "startX": 64,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w423",
+      "answer": "ПАДУБ",
+      "clue": "Род вечнозелёных, реже листопадных деревьев или кустарников с колючими листьями.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w424",
+      "answer": "ПЕНОЧКА",
+      "clue": "Маленькая певчая птичка славковых с бурым оперением.",
+      "category": "nature",
+      "startX": 45,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w425",
+      "answer": "ПЕРЕМЕТ",
+      "clue": "Рыболовная снасть бечева с крючками или крупноячеистая сеть на кольях, устанавливаемая поперёк течения.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w426",
+      "answer": "ПОМЕРАНЕЦ",
+      "clue": "Цитрусовое дерево, а также сочный ароматный кисловато-горький плод его с твёрдой кожурой.",
+      "category": "nature",
+      "startX": -30,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w427",
+      "answer": "РЕЗЕДА",
+      "clue": "Садовое травянистое растение с конусообразными пахучими соцветиями.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w428",
+      "answer": "РЮМОЧНАЯ",
+      "clue": "Торговое заведение с распивочной продажей вина рюмками.",
+      "category": "nature",
+      "startX": 5,
+      "startY": -40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w429",
+      "answer": "САЙГАК",
+      "clue": "Степное парнокопытное полорогое животное, родственное антилопе.",
+      "category": "nature",
+      "startX": -26,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w430",
+      "answer": "САЙРА",
+      "clue": "Тихоокеанская промысловая рыба.",
+      "category": "nature",
+      "startX": 18,
+      "startY": -29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w431",
+      "answer": "СЕВРЮГА",
+      "clue": "Крупная промысловая рыба осетровых.",
+      "category": "nature",
+      "startX": -24,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w432",
+      "answer": "СЕМЕННИК",
+      "clue": "Растение, посаженное или оставленное на корню для получения семян.",
+      "category": "nature",
+      "startX": -27,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w433",
+      "answer": "СИВКА",
+      "clue": "Лошадь сивой масти; также распространённая кличка деревенской лошадки.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w434",
+      "answer": "СУФЛЕ",
+      "clue": "Кушанье из пюре со взбитыми белками.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w435",
+      "answer": "ТРАВЕРЗ",
+      "clue": "Направление, перпендикулярное курсу судна, самолёта.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w436",
+      "answer": "ТРОСТИНКА",
+      "clue": "Тонкий стебель тростника, камыша; вообще стебелёк, травинка.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 57,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w437",
+      "answer": "УКЛЕЙКА",
+      "clue": "Небольшая речная рыба карповых.",
+      "category": "nature",
+      "startX": -32,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w438",
+      "answer": "ЦВЕТОВОД",
+      "clue": "Специалист по цветоводству; человек, выращивающий цветы.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w439",
+      "answer": "ЦИКОРИЙ",
+      "clue": "Травянистое растение сложноцветных, сушёный корень которого как добавка к натуральному кофе.",
+      "category": "nature",
+      "startX": -32,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w440",
+      "answer": "ЧАГА",
+      "clue": "Чёрный гриб в виде нароста на стволе берёзы.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w441",
+      "answer": "ЧЕКАН",
+      "clue": "Штемпель для выдавливания изображений на поверхности металлических изделий (монет), а также само изображение.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w442",
+      "answer": "ЧИБИС",
+      "clue": "Небольшая птица, родственная кулику.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w443",
+      "answer": "ШЕЛКОВИЦА",
+      "clue": "Южное плодовое дерево семейства тутовых, листья которого служат кормом тутового шелкопряда; тутовое дерево.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w444",
+      "answer": "ШИНШИЛЛА",
+      "clue": "Животное из отряда грызунов с ценным мягким густым и длинным мехом.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w445",
+      "answer": "ШОРНИК",
+      "clue": "Специалист по шорным изделиям.",
+      "category": "nature",
+      "startX": -34,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w446",
+      "answer": "ЭНТОМОЛОГ",
+      "clue": "Специалист в области энтомологии.",
+      "category": "nature",
+      "startX": -26,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w447",
+      "answer": "ЯЗЫКОВЕД",
+      "clue": "Специалист по языкознанию, лингвист.",
+      "category": "nature",
+      "startX": 12,
+      "startY": -40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w448",
+      "answer": "АГАВА",
+      "clue": "Тропическое травянистое растение, разводимое как декоративное и для добывания волокна.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w449",
+      "answer": "АГРОХИМИЯ",
+      "clue": "Наука о химических процессах в почве и растениях, питании растений, применении удобрений.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w450",
+      "answer": "АЙБОЛИТ",
+      "clue": "Человек, который лечит животных.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 62,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w451",
+      "answer": "АКВАНАВТ",
+      "clue": "Исследователь, совершающий в специальном аппарате плавание под водой на больших глубинах.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 65,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w452",
+      "answer": "АНИМИЗМ",
+      "clue": "Религиозное представление о независимом существовании духа, души у каждого человека, животного, растения (в первобытных религиях также у каждой вещи) и о возможности свободного общения человека со своим духом, душой.",
+      "category": "nature",
+      "startX": -32,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w453",
+      "answer": "АРАБИСТ",
+      "clue": "Учёный специалист по арабистике.",
+      "category": "nature",
+      "startX": 36,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w454",
+      "answer": "АРХЕОГРАФ",
+      "clue": "Специалист по археографии.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w455",
+      "answer": "БАЙБАК",
+      "clue": "Степной грызун из рода сурков, осенью и зимой впадающий в спячку.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w456",
+      "answer": "БАРВИНОК",
+      "clue": "Вечнозелёное травянистое растение обычно с голубоватыми цветками.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w457",
+      "answer": "БАХЧЕВОД",
+      "clue": "Специалист по бахчеводству.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w458",
+      "answer": "БЕКАС",
+      "clue": "Родственная кулику болотная птица с длинным клювом.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w459",
+      "answer": "БЕЛАДОННА",
+      "clue": "Ядовитое растение семейства пасленовых, употребляемое в медицине и косметике, красавка.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w460",
+      "answer": "БЕЛЕНА",
+      "clue": "Ядовитое сорное растение паслёновых с лилово-жёлтыми цветками и одуряющим запахом, в медицине.",
+      "category": "nature",
+      "startX": -28,
+      "startY": 57,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w461",
+      "answer": "БЕРЕЙТОР",
+      "clue": "Объездчик верховых лошадей.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w462",
+      "answer": "БОРЩОК",
+      "clue": "Суп из свекольного отвара.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 62,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w463",
+      "answer": "БОТВИНЬЯ",
+      "clue": "Холодное кушанье из кваса с отварной свекольной ботвой, луком и рыбой.",
+      "category": "nature",
+      "startX": -35,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w464",
+      "answer": "БРАКЕР",
+      "clue": "Работник торговли, чаще всего товаровед, определяющий качество товара, соответствие стандарту и условиям договора поставки.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w465",
+      "answer": "БРАТИНА",
+      "clue": "В старину: большая чаша для вина, а также для еды.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 57,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w466",
+      "answer": "БУРИЛЬЩИК",
+      "clue": "Рабочий, производящий бурение, специалист по бурению.",
+      "category": "nature",
+      "startX": -43,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w467",
+      "answer": "БУРОВИК",
+      "clue": "Специалист по буровым работам.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w468",
+      "answer": "ВАЖЕНКА",
+      "clue": "Взрослая самка оленя, а также стельная самка оленя.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 67,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w469",
+      "answer": "ВАЛЬЩИК",
+      "clue": "Рабочий, занимающийся валкой леса.",
+      "category": "nature",
+      "startX": 40,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w470",
+      "answer": "ВЕНТЕРЬ",
+      "clue": "Рыболовная снасть в виде суживающейся книзу сети на обручах, мережа.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w471",
+      "answer": "ВЕРБЕНА",
+      "clue": "Травянистое дикорастущее душистое растение, разводимое как декоративное.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w472",
+      "answer": "ВЕРХОЛАЗ",
+      "clue": "Рабочий, специалист по работам на большой высоте.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 62,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w473",
+      "answer": "ВЕРША",
+      "clue": "Плетёная рыболовная снасть конической формы.",
+      "category": "nature",
+      "startX": -16,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w474",
+      "answer": "ВЗВАР",
+      "clue": "Отвар с варившимися в нём сухими фруктами, ягодами.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w475",
+      "answer": "ВИГОНЬ",
+      "clue": "Южноамериканское животное, родственное ламе, а также шерсть этого животного и ткань из неё.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w476",
+      "answer": "ВИКТОРИЯ",
+      "clue": "Экзотическое водное растение кувшинковых с крупными ароматными цветками и большими твёрдыми круглыми листьями.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 39,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w477",
+      "answer": "ВОРОНОЙ",
+      "clue": "Конь сплошной иссиня-черной масти.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 62,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w478",
+      "answer": "ВЫВОДКА",
+      "clue": "Вывод животных из помещения для прогулки, осмотра.",
+      "category": "nature",
+      "startX": 11,
+      "startY": -38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w479",
+      "answer": "ВЫНОСКА",
+      "clue": "Примечание к тексту, а также сноска.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w480",
+      "answer": "ВЫПОЛЗОК",
+      "clue": "Наружный покров насекомого, гусеницы или наружный ороговевший слой кожи змеи, сброшенный во время линьки.",
+      "category": "nature",
+      "startX": 0,
+      "startY": -24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w481",
+      "answer": "ВЫПОРОТОК",
+      "clue": "Шкурка недоношенного животного, извлечённого из живота самки.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w482",
+      "answer": "ВЫПЬ",
+      "clue": "Ночная болотная птица цапель.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w483",
+      "answer": "ВЫСОТНИК",
+      "clue": "Строитель высотных сооружений; специалист, работающий на большой высоте.",
+      "category": "nature",
+      "startX": -14,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w484",
+      "answer": "ВЬЮРОК",
+      "clue": "Небольшая северная лесная птица отряда воробьиных.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w485",
+      "answer": "ГАЗОВЩИК",
+      "clue": "Специалист по газификации, а также по обслуживанию газовых установок.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w486",
+      "answer": "ГАОЛЯН",
+      "clue": "Хлебный злак рода сорго с высоким стеблем, покрытым листвой.",
+      "category": "nature",
+      "startX": 37,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w487",
+      "answer": "ГЕРМАНИСТ",
+      "clue": "Специалист по германистике.",
+      "category": "nature",
+      "startX": -19,
+      "startY": -21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w488",
+      "answer": "ГЛИЦИНИЯ",
+      "clue": "Вьющееся декоративное растение лиана бобовых с кистями душистых цветков.",
+      "category": "nature",
+      "startX": 62,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w489",
+      "answer": "ГЛЯЦИОЛОГ",
+      "clue": "Специалист по гляциологии.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w490",
+      "answer": "ГОЛОВИЗНА",
+      "clue": "Голова и части хребта красной рыбы как пища.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w491",
+      "answer": "ГОРЛИНКА",
+      "clue": "Небольшая птица голубиных.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w492",
+      "answer": "ГРАФОЛОГ",
+      "clue": "Специалист по графологии.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w493",
+      "answer": "ГРОГ",
+      "clue": "Горячий напиток из рома или коньяка, смешанных с водой и сахаром.",
+      "category": "nature",
+      "startX": -20,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w494",
+      "answer": "ДЕНДРАРИЙ",
+      "clue": "Ботанический сад (или часть его), в котором с научно-опытными целями выращиваются различные деревья и кустарники.",
+      "category": "nature",
+      "startX": -31,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w495",
+      "answer": "ДЕННИК",
+      "clue": "Стойло для коня, а также вообще для крупного домашнего скота.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w496",
+      "answer": "ДЕТВА",
+      "clue": "Личинки пчёл, а также молодые пчёлы.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w497",
+      "answer": "ДЖУТ",
+      "clue": "Травянистое растение, разводимое в Индии, волокна которого для изготовления грубых тканей, верёвок, канатов.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 66,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w498",
+      "answer": "ДИАГНОСТ",
+      "clue": "Специалист по диагностике; врач, устанавливающий диагноз.",
+      "category": "nature",
+      "startX": -40,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w499",
+      "answer": "ДОМЕНЩИК",
+      "clue": "Специалист по доменной плавке; доменный мастер, рабочий.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w500",
+      "answer": "ДОННИК",
+      "clue": "Медоносное душистое растение бобовых с белыми или жёлтыми цветками.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w501",
+      "answer": "ДУРАНДА",
+      "clue": "Остатки семян масличных растений после выжимания из них масла; жмых.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w502",
+      "answer": "ДЯГИЛЬ",
+      "clue": "Высокое травянистое медоносное растение зонтичных с зеленовато-белыми цветками.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w503",
+      "answer": "ЕНДОВА",
+      "clue": "В старину: большая открытая округлая посуда для вина, пива или браги, металлическая или деревянная, с широким рыльцем.",
+      "category": "nature",
+      "startX": 38,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w504",
+      "answer": "ЕХИДНА",
+      "clue": "Небольшое млекопитающее семейства однопроходных, спина которого покрыта острыми иглами, распространенное в Австралии, Новой Гвинее и Тасмании.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w505",
+      "answer": "ЖАРОК",
+      "clue": "Травянистое растение лютиковых с яркими жёлтыми цветками.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 67,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w506",
+      "answer": "ЖЖЕНКА",
+      "clue": "Напиток, приготовляемый из рома или коньяка, пережигаемого с сахаром.",
+      "category": "nature",
+      "startX": 59,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w507",
+      "answer": "ЗАГОНЩИК",
+      "clue": "Тот, кто загоняет куда-нибудь скот, стадо.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w508",
+      "answer": "ЗАМОР",
+      "clue": "Массовая гибель рыбы и других водных животных, вызываемая резким уменьшением растворенного в воде кислорода.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w509",
+      "answer": "ЗАПАНЬ",
+      "clue": "Ограждение на воде для хранения и сортировки леса; плавучая преграда поперёк реки при молевом сплаве леса.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w510",
+      "answer": "ЗАПРЯЖКА",
+      "clue": "Способ, которым запряжены упряжные животные.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w511",
+      "answer": "ЗАСЕКА",
+      "clue": "Преграда из срубленных и наваленных крест-накрест деревьев.",
+      "category": "nature",
+      "startX": 68,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w512",
+      "answer": "ЗАСОЛЕНИЕ",
+      "clue": "Повышение содержания минеральных солей в почве, препятствующее земледелию.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w513",
+      "answer": "ЗВЕРОВОД",
+      "clue": "Специалист по звероводству.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w514",
+      "answer": "ЗМЕЕЛОВ",
+      "clue": "Человек, который ловит змей.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w515",
+      "answer": "ЗООСАД",
+      "clue": "Парк живой природы с вольерами для зверей и птиц.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 62,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w516",
+      "answer": "ЗООТЕХНИЯ",
+      "clue": "Наука о разведении, содержании и использовании сельскохозяйственных животных.",
+      "category": "nature",
+      "startX": 52,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w517",
+      "answer": "ЗЫБУН",
+      "clue": "Зыбучая почва, трясинное, зыбучее место.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w518",
+      "answer": "ИБИС",
+      "clue": "Птица южных стран отряда голенастых с оголёнными местами на голове и горле.",
+      "category": "nature",
+      "startX": -29,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w519",
+      "answer": "ИЗЮБР",
+      "clue": "Крупный восточносибирский олень.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w520",
+      "answer": "ИЛЬМ",
+      "clue": "Лиственное дерево с прочной древесиной, род вяза.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w521",
+      "answer": "ИММОРТЕЛЬ",
+      "clue": "Растение семейства сложноцветных с ярко окрашенными и не меняющимися при высыхании кожистыми листочками; бессмертник.",
+      "category": "nature",
+      "startX": 14,
+      "startY": -35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w522",
+      "answer": "ИРБИС",
+      "clue": "Крупное млекопитающее кошачьих, снежный барс.",
+      "category": "nature",
+      "startX": -31,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w523",
+      "answer": "КАБАРГА",
+      "clue": "Сибирское и азиатское безрогое горное парнокопытное животное, сходное с косулей.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w524",
+      "answer": "КАМЕДЬ",
+      "clue": "Застывший клейкий сок некоторых растений, используемый в промышленности и медицине.",
+      "category": "nature",
+      "startX": 8,
+      "startY": -33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w525",
+      "answer": "КАМСА",
+      "clue": "Мелкая морская промысловая рыба семейства анчоусов; хамса.",
+      "category": "nature",
+      "startX": 55,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w526",
+      "answer": "КАНЮК",
+      "clue": "Хищная птица ястребиных, крик которой напоминает плач, мяуканье, сарыч.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w527",
+      "answer": "КАРДАМОН",
+      "clue": "Тропическое растение имбирных, а также семена его, как пряность.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 67,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w528",
+      "answer": "КАРСТ",
+      "clue": "Состояние земной поверхности в областях, почва которых образована из растворимых природными водами осадочных крупнозернистых пород.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w529",
+      "answer": "КАСАТИК",
+      "clue": "Ласковое обращение к кому-нибудь.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_america_amazon_w530",
+      "answer": "КЕНАФ",
+      "clue": "Однолетнее травянистое растение мальвовых, лубяное волокно которого для изготовления текстильного сырья.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    }
+  ],
+  "sampleWords": [
+    "СТАТУЯ",
+    "БАШКА",
+    "ПАЗУХА",
+    "КРЫСА",
+    "ОРНАМЕНТ"
+  ]
+}

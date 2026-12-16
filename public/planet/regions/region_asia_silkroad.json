@@ -1,0 +1,5594 @@
+{
+  "regionId": "region_asia_silkroad",
+  "regionName": "Шелковый Путь Знаний",
+  "continentName": "Азия",
+  "difficulty": 2,
+  "wordsCount": 557,
+  "lettersCount": 3201,
+  "intersectionsCount": 578,
+  "boundingBox": {
+    "minX": -45,
+    "maxX": 81,
+    "minY": -34,
+    "maxY": 84
+  },
+  "words": [
+    {
+      "id": "region_asia_silkroad_w1",
+      "answer": "ПРОКУРОР",
+      "clue": "Должностное лицо органов прокуратуры.",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w2",
+      "answer": "РИСК",
+      "clue": "Возможность опасности, неудачи.",
+      "category": "general",
+      "startX": 1,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w3",
+      "answer": "СВИДЕТЕЛЬ",
+      "clue": "Тот, кто лично присутствовал, присутствует при каком-нибудь событии, очевидец.",
+      "category": "general",
+      "startX": 1,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w4",
+      "answer": "ТЕНДЕНЦИЯ",
+      "clue": "Направление развития, склонность, стремление.",
+      "category": "general",
+      "startX": 6,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w5",
+      "answer": "КОММУНИСТ",
+      "clue": "Член коммунистической партии.",
+      "category": "general",
+      "startX": 1,
+      "startY": 7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w6",
+      "answer": "ПРИЯТЕЛЬ",
+      "clue": "Близкий и дружески расположенный знакомый.",
+      "category": "general",
+      "startX": 4,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w7",
+      "answer": "НАБОР",
+      "clue": "Совокупность предметов, образующих нечто целое, подбор.",
+      "category": "general",
+      "startX": 6,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w8",
+      "answer": "ФИЛОСОФИЯ",
+      "clue": "Наука о наиболее общих законах развития природы, общества и мышления.",
+      "category": "general",
+      "startX": 2,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w9",
+      "answer": "УКАЗАНИЕ",
+      "clue": "Наставление, разъяснение, указывающее, как действовать.",
+      "category": "general",
+      "startX": -4,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w10",
+      "answer": "СДЕЛКА",
+      "clue": "Договор о выполнении чего-нибудь.",
+      "category": "general",
+      "startX": -3,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w11",
+      "answer": "СОЧИНЕНИЕ",
+      "clue": "То, что сочинено, художественное, научное произведение.",
+      "category": "general",
+      "startX": -5,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w12",
+      "answer": "ЧЕМПИОНАТ",
+      "clue": "Состязание, соревнование на звание чемпиона.",
+      "category": "general",
+      "startX": -3,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w13",
+      "answer": "ПОЛК",
+      "clue": "Воинская часть, обычно входящая в состав дивизии или бригады.",
+      "category": "general",
+      "startX": -3,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w14",
+      "answer": "СЦЕНАРИЙ",
+      "clue": "Драматическое произведение с подробным описанием действия и реплик, предназначенное для создания кино- или телефильма, а также краткая сюжетная схема театрального представления, спектакля.",
+      "category": "general",
+      "startX": -5,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w15",
+      "answer": "ИЗУЧЕНИЕ",
+      "clue": "Действие или процесс: постигать в процессе обучения.",
+      "category": "general",
+      "startX": -10,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w16",
+      "answer": "УВАЖЕНИЕ",
+      "clue": "Почтительное отношение, основанное на признании чьих-нибудь достоинств.",
+      "category": "general",
+      "startX": -8,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w17",
+      "answer": "ПОСТУПОК",
+      "clue": "Совершённое кем-нибудь действие.",
+      "category": "general",
+      "startX": 3,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w18",
+      "answer": "КАМПАНИЯ",
+      "clue": "Совокупность военных операций, объединённых общим стратегическим замыслом и осуществляемых на определённом этапе войны на одном театре военных действий.",
+      "category": "general",
+      "startX": 0,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w19",
+      "answer": "ТЕМП",
+      "clue": "Степень быстроты в исполнении музыкального произведения, а также в движениях, в исполнении чего-нибудь, в чтении.",
+      "category": "general",
+      "startX": 8,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w20",
+      "answer": "ФЕСТИВАЛЬ",
+      "clue": "Широкая общественная праздничная встреча, сопровождающаяся смотром достижений каких-нибудь видов искусства.",
+      "category": "general",
+      "startX": 1,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w21",
+      "answer": "ПРОТОКОЛ",
+      "clue": "Документ с записью всего происходящего на заседании, собрании, допросе.",
+      "category": "general",
+      "startX": 3,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w22",
+      "answer": "ПРИВЫЧКА",
+      "clue": "Поведение, образ действий, склонность, ставшие для кого-нибудь в жизни обычными, постоянными.",
+      "category": "general",
+      "startX": -2,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w23",
+      "answer": "ТРУДНОСТЬ",
+      "clue": "Обычно Затруднение, препятствие.",
+      "category": "general",
+      "startX": 1,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w24",
+      "answer": "СТАНДАРТ",
+      "clue": "Образец, которому должно соответствовать, удовлетворять что-нибудь по своим признакам, свойствам, качествам, а также документ, содержащий в себе соответствующие сведения.",
+      "category": "general",
+      "startX": -11,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w25",
+      "answer": "НАКАЗАНИЕ",
+      "clue": "Мера воздействия на того, кто совершил проступок, преступление.",
+      "category": "general",
+      "startX": -1,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w26",
+      "answer": "СИГАРЕТА",
+      "clue": "Папироса без мундштука.",
+      "category": "general",
+      "startX": -11,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w27",
+      "answer": "МОДА",
+      "clue": "Совокупность вкусов и взглядов, господствующих в определённой общественной среде в определённое, обычно недолгое время.",
+      "category": "general",
+      "startX": 0,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w28",
+      "answer": "ПОРАЖЕНИЕ",
+      "clue": "Неудача в войне, борьбе, разгром.",
+      "category": "general",
+      "startX": 8,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w29",
+      "answer": "ЭКЗАМЕН",
+      "clue": "Проверочное испытание чьих-либо знаний по какому-либо учебному предмету, проводящееся по установленным правилам.",
+      "category": "general",
+      "startX": -1,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w30",
+      "answer": "ДОБЫЧА",
+      "clue": "То, что добыто, приобретено.",
+      "category": "general",
+      "startX": -13,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w31",
+      "answer": "ПОВОРОТ",
+      "clue": "Место, где поворачивают.",
+      "category": "general",
+      "startX": -12,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w32",
+      "answer": "ОТПУСК",
+      "clue": "Временное освобождение от работы для отдыха.",
+      "category": "general",
+      "startX": 9,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w33",
+      "answer": "ПРИНЯТИЕ",
+      "clue": "Действие или процесс: встретив, оказать противодействие при помощи чего-нибудь.",
+      "category": "general",
+      "startX": -12,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w34",
+      "answer": "ПОСТАВКА",
+      "clue": "Обычно Доставка, снабжение продукцией по специальному договору.",
+      "category": "general",
+      "startX": 7,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w35",
+      "answer": "МИЛЛИАРД",
+      "clue": "Число и количество, равное тысяче миллионов.",
+      "category": "general",
+      "startX": 15,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w36",
+      "answer": "ВЗРОСЛЫЙ",
+      "clue": "Тот, кто вышел из детских и отроческих лет, достиг возмужалости, зрелости.",
+      "category": "general",
+      "startX": 12,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w37",
+      "answer": "ОБИДА",
+      "clue": "Несправедливо причинённое огорчение, оскорбление, а также вызванное этим чувство.",
+      "category": "general",
+      "startX": -9,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w38",
+      "answer": "НЕНАВИСТЬ",
+      "clue": "Чувство сильной вражды, злобы.",
+      "category": "general",
+      "startX": -7,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w39",
+      "answer": "РЕЛИГИЯ",
+      "clue": "Одна из форм общественного сознания совокупность духовных представлений, основывающихся на вере в сверхъестественные силы и существа (богов, духов), которые являются предметом поклонения.",
+      "category": "general",
+      "startX": -8,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w40",
+      "answer": "МОЛОДОСТЬ",
+      "clue": "Возраст между отрочеством и зрелостью; период жизни в таком возрасте.",
+      "category": "general",
+      "startX": 15,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w41",
+      "answer": "РАЗЛИЧИЕ",
+      "clue": "Разница, несходство между кем-чем-нибудь (не учитывая разницы, несходства).",
+      "category": "general",
+      "startX": 15,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w42",
+      "answer": "СЛОЖНОСТЬ",
+      "clue": "Обычно Трудность, осложняющее обстоятельство.",
+      "category": "general",
+      "startX": 12,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w43",
+      "answer": "ГАРАНТИЯ",
+      "clue": "Ручательство, порука в чём-нибудь, обеспечение.",
+      "category": "general",
+      "startX": 22,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w44",
+      "answer": "МИНА",
+      "clue": "Средство заграждения взрывной снаряд, помещаемый обычно под водой или под землёй.",
+      "category": "general",
+      "startX": 3,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w45",
+      "answer": "БАБКА",
+      "clue": "У животных: надкопытный сустав ноги.",
+      "category": "general",
+      "startX": -8,
+      "startY": 15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w46",
+      "answer": "ПАДЕНИЕ",
+      "clue": "Нравственное разложение, упадок, забвение моральных устоев.",
+      "category": "general",
+      "startX": -14,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w47",
+      "answer": "ВЕДЕНИЕ",
+      "clue": "Сфера деятельности, управления.",
+      "category": "general",
+      "startX": -7,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w48",
+      "answer": "ЕДИНСТВО",
+      "clue": "Общность, полное сходство.",
+      "category": "general",
+      "startX": -19,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w49",
+      "answer": "ОПЕРАТОР",
+      "clue": "Врач-хирург, производящий операции.",
+      "category": "general",
+      "startX": 19,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w50",
+      "answer": "МЫШЛЕНИЕ",
+      "clue": "Высшая ступень познания процесс отражения объективной действительности в представлениях, суждениях, понятиях.",
+      "category": "general",
+      "startX": 11,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w51",
+      "answer": "СНИЖЕНИЕ",
+      "clue": "Уменьшение высоты полета, уровня, скорости или интенсивности чего-либо.",
+      "category": "general",
+      "startX": -19,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w52",
+      "answer": "ШАПКА",
+      "clue": "Головной убор (тёплый, мягкий).",
+      "category": "general",
+      "startX": 4,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w53",
+      "answer": "ОСТАНОВКА",
+      "clue": "Перерыв (в речи, в действиях).",
+      "category": "general",
+      "startX": -15,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w54",
+      "answer": "МЕТОДИКА",
+      "clue": "Наука о методах преподавания.",
+      "category": "general",
+      "startX": -17,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w55",
+      "answer": "ГЛУПОСТЬ",
+      "clue": "Глупый поступок, глупые слова.",
+      "category": "general",
+      "startX": 22,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w56",
+      "answer": "ПЕРЕУЛОК",
+      "clue": "Небольшая, обычно узкая улица, соединяющая собою две другие.",
+      "category": "general",
+      "startX": -14,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w57",
+      "answer": "СТРАДАНИЕ",
+      "clue": "Физическая или нравственная боль, мучение.",
+      "category": "general",
+      "startX": 10,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w58",
+      "answer": "ЗАКАЗЧИК",
+      "clue": "Тот, кто делает заказ, заказывает что-нибудь.",
+      "category": "general",
+      "startX": -21,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w59",
+      "answer": "СВЯЩЕННИК",
+      "clue": "Служитель церкви, исполняющий церковные службы и требы (в православии: иерей; в других христианских религиях: ксёндз, кюре, пастор, патер).",
+      "category": "general",
+      "startX": 20,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w60",
+      "answer": "ЛЕКАРСТВО",
+      "clue": "Природное или синтетическое лечебное средство.",
+      "category": "general",
+      "startX": 14,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w61",
+      "answer": "СПРАВКА",
+      "clue": "Сведение о чём-нибудь, полученное кем-нибудь после поисков, в ответ на запрос.",
+      "category": "general",
+      "startX": 12,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w62",
+      "answer": "КОНТРАКТ",
+      "clue": "Договор, соглашение.",
+      "category": "general",
+      "startX": 14,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w63",
+      "answer": "НАГРУЗКА",
+      "clue": "То, что нагружено, погружено куда-нибудь.",
+      "category": "general",
+      "startX": 26,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w64",
+      "answer": "НАМЕРЕНИЕ",
+      "clue": "Предположение сделать что-нибудь, желание, замысел.",
+      "category": "general",
+      "startX": -3,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w65",
+      "answer": "ПРОВЕРКА",
+      "clue": "Действие или процесс: устанавливать правильность или ошибочность чего-либо.",
+      "category": "general",
+      "startX": -2,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w66",
+      "answer": "МОЛОДЕЦ",
+      "clue": "В народной словесности: удалец, храбрец.",
+      "category": "general",
+      "startX": -3,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w67",
+      "answer": "ПРИГОВОР",
+      "clue": "Решение суда после слушания уголовного дела.",
+      "category": "general",
+      "startX": 23,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w68",
+      "answer": "СОЧЕТАНИЕ",
+      "clue": "Соединение, расположение чего-нибудь, образующее единство, целое.",
+      "category": "general",
+      "startX": 29,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w69",
+      "answer": "ВОЛНЕНИЕ",
+      "clue": "Движение волн на водной поверхности.",
+      "category": "general",
+      "startX": 16,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w70",
+      "answer": "ПОЛИЦИЯ",
+      "clue": "В царской России и в некоторых других странах: административный орган охраны государственной безопасности, общественного порядка.",
+      "category": "general",
+      "startX": -16,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w71",
+      "answer": "ОТЧАЯНИЕ",
+      "clue": "Состояние крайней безнадёжности, ощущение безвыходности.",
+      "category": "general",
+      "startX": -18,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w72",
+      "answer": "СТОЛЕТИЕ",
+      "clue": "Годовщина события, бывшего сто лет тому назад.",
+      "category": "general",
+      "startX": 21,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w73",
+      "answer": "ТОЧНОСТЬ",
+      "clue": "Степень истинного соответствия чему-нибудь.",
+      "category": "general",
+      "startX": 28,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w74",
+      "answer": "КОЛЛЕКЦИЯ",
+      "clue": "Систематизированное собрание каких-нибудь предметов.",
+      "category": "general",
+      "startX": -2,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w75",
+      "answer": "СВИДАНИЕ",
+      "clue": "Встреча, условленная, двух или нескольких лиц.",
+      "category": "general",
+      "startX": 21,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w76",
+      "answer": "РАЗУМ",
+      "clue": "Способность человека логически и творчески мыслить, обобщать результаты познания, ум, интеллект.",
+      "category": "general",
+      "startX": 24,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w77",
+      "answer": "ДИНАМИКА",
+      "clue": "Раздел механики, изучающий движение тел под действием приложенных к ним сил.",
+      "category": "general",
+      "startX": 27,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w78",
+      "answer": "СТУДИЯ",
+      "clue": "Мастерская живописца или скульптора.",
+      "category": "general",
+      "startX": 12,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w79",
+      "answer": "СУББОТА",
+      "clue": "Шестой день недели, перед воскресеньем.",
+      "category": "general",
+      "startX": 0,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w80",
+      "answer": "БРЮКИ",
+      "clue": "Верхняя одежда, покрывающая ноги и нижнюю часть туловища до пояса.",
+      "category": "general",
+      "startX": 0,
+      "startY": -13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w81",
+      "answer": "КРИТЕРИЙ",
+      "clue": "Мерило оценки, суждения.",
+      "category": "general",
+      "startX": 12,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w82",
+      "answer": "ОКРУЖЕНИЕ",
+      "clue": "Полная изоляция группировки противника от его остальных войск в целях уничтожения или пленения.",
+      "category": "general",
+      "startX": 28,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w83",
+      "answer": "ЗАМЕЧАНИЕ",
+      "clue": "Краткое суждение по поводу чего-нибудь.",
+      "category": "general",
+      "startX": -20,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w84",
+      "answer": "ПРОДАВЕЦ",
+      "clue": "Работник магазина, лавки, отпускающий товар покупателям.",
+      "category": "general",
+      "startX": -4,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w85",
+      "answer": "КАРТОЧКА",
+      "clue": "Небольшой прямоугольный кусок бумаги, картона.",
+      "category": "general",
+      "startX": 27,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w86",
+      "answer": "СТОЛОВАЯ",
+      "clue": "Комната в квартире, в доме с обеденным столом, где едят и пьют.",
+      "category": "general",
+      "startX": -7,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w87",
+      "answer": "ШОССЕ",
+      "clue": "Дорога, замощённая щебнем, а также всякая дорога с твёрдым покрытием.",
+      "category": "general",
+      "startX": -7,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w88",
+      "answer": "АКЦИОНЕР",
+      "clue": "Владелец акций, совладелец акционерного предприятия.",
+      "category": "general",
+      "startX": -12,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w89",
+      "answer": "ИДЕАЛ",
+      "clue": "То, что составляет высшую цель деятельности, стремлений.",
+      "category": "general",
+      "startX": 21,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w90",
+      "answer": "ПОПРАВКА",
+      "clue": "Дополнение, изменяющее что-нибудь, исправление.",
+      "category": "general",
+      "startX": 33,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w91",
+      "answer": "ЛЕНТА",
+      "clue": "Узкая полоса ткани, по продольным краям закреплённая тонкой кромкой.",
+      "category": "general",
+      "startX": 21,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w92",
+      "answer": "ПАЦИЕНТ",
+      "clue": "Больной, лечащийся у врача.",
+      "category": "general",
+      "startX": 33,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w93",
+      "answer": "ТЯЖЕСТЬ",
+      "clue": "Сила притяжения тела к Земле или к другому небесному телу.",
+      "category": "general",
+      "startX": 28,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w94",
+      "answer": "ПРИЕЗД",
+      "clue": "Приезжающие, приехавшие куда-либо люди.",
+      "category": "general",
+      "startX": 35,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w95",
+      "answer": "АСПЕКТ",
+      "clue": "Точка зрения, взгляд на что-нибудь.",
+      "category": "general",
+      "startX": 29,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w96",
+      "answer": "ВОЕННЫЙ",
+      "clue": "Тот, кто состоит на службе в армии.",
+      "category": "general",
+      "startX": -22,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w97",
+      "answer": "ИДЕОЛОГИЯ",
+      "clue": "Система взглядов, идей, характеризующих какую-нибудь социальную группу, класс, политическую партию, общество.",
+      "category": "general",
+      "startX": 34,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w98",
+      "answer": "ПОДРОСТОК",
+      "clue": "Мальчик или девочка в отроческом возрасте.",
+      "category": "general",
+      "startX": 33,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w99",
+      "answer": "ПРАВЛЕНИЕ",
+      "clue": "Орган, управляющий каким-нибудь учреждением, организацией.",
+      "category": "general",
+      "startX": 35,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w100",
+      "answer": "ДИСКУССИЯ",
+      "clue": "Спор, обсуждение какого-нибудь вопроса на собрании, в печати, в беседе.",
+      "category": "general",
+      "startX": 24,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w101",
+      "answer": "ОТРАЖЕНИЕ",
+      "clue": "Изображение предмета, возникающее на гладкой и воспринимающей свет поверхности.",
+      "category": "general",
+      "startX": 37,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w102",
+      "answer": "ЭКИПАЖ",
+      "clue": "Общее название рессорных пассажирских повозок.",
+      "category": "general",
+      "startX": -24,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w103",
+      "answer": "ПРЕТЕНЗИЯ",
+      "clue": "Притязание, заявление права на обладание кем-чем-нибудь, получение чего-нибудь.",
+      "category": "general",
+      "startX": 7,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w104",
+      "answer": "ЭКЗЕМПЛЯР",
+      "clue": "Отдельный предмет из ряда подобных.",
+      "category": "general",
+      "startX": -24,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w105",
+      "answer": "БЕЛЬЕ",
+      "clue": "Предметы нижней одежды, а также тканевые изделия для домашних, хозяйственных надобностей.",
+      "category": "general",
+      "startX": 28,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w106",
+      "answer": "УБИЙЦА",
+      "clue": "Тот, кто совершил убийство.",
+      "category": "general",
+      "startX": 19,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w107",
+      "answer": "ФАНТАЗИЯ",
+      "clue": "Способность к творческому воображению; само такое воображение.",
+      "category": "general",
+      "startX": 35,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w108",
+      "answer": "ЛЮБИТЕЛЬ",
+      "clue": "И с Человек, который имеет склонность, пристрастие к чему-нибудь.",
+      "category": "general",
+      "startX": 30,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w109",
+      "answer": "МАЛЫШ",
+      "clue": "Ребёнок, маленький мальчик.",
+      "category": "general",
+      "startX": 3,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w110",
+      "answer": "КОПИЯ",
+      "clue": "Точный список, точное воспроизведение, повторение чего-нибудь или.",
+      "category": "general",
+      "startX": 18,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w111",
+      "answer": "СОВА",
+      "clue": "Ночная хищная птица с бесшумным полетом и круглыми глазами",
+      "category": "nature",
+      "startX": 10,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w112",
+      "answer": "ДОСТУП",
+      "clue": "Проход, возможность проникновения куда-нибудь.",
+      "category": "general",
+      "startX": -5,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w113",
+      "answer": "ИНСТАНЦИЯ",
+      "clue": "Одна из ступеней в системе подчинённых друг другу органов, учреждений (в суде).",
+      "category": "general",
+      "startX": 41,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w114",
+      "answer": "ОХРАННИК",
+      "clue": "Сторож или стрелок охраны.",
+      "category": "general",
+      "startX": 41,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w115",
+      "answer": "ГОНКА",
+      "clue": "Быстрое движение, езда.",
+      "category": "general",
+      "startX": 40,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w116",
+      "answer": "БОЛЬШЕВИК",
+      "clue": "Член большевистской партии.",
+      "category": "general",
+      "startX": 1,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w117",
+      "answer": "ОТСТАВКА",
+      "clue": "Окончательное увольнение с военной службы, а также увольнение с государственной службы.",
+      "category": "general",
+      "startX": -22,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w118",
+      "answer": "СОРТ",
+      "clue": "Категория, разряд товара, продукции.",
+      "category": "general",
+      "startX": 41,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w119",
+      "answer": "ТЕРРОРИСТ",
+      "clue": "Участник или сторонник актов индивидуального террора.",
+      "category": "general",
+      "startX": -30,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w120",
+      "answer": "УГОЛОК",
+      "clue": "Помещение в учреждении, место, специально отведённое для каких-нибудь занятий, для просветительных целей.",
+      "category": "general",
+      "startX": -27,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w121",
+      "answer": "ЭМОЦИЯ",
+      "clue": "Душевное переживание, чувство.",
+      "category": "general",
+      "startX": 38,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w122",
+      "answer": "АУДИТОРИЯ",
+      "clue": "Помещение для чтения лекций.",
+      "category": "general",
+      "startX": 19,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w123",
+      "answer": "МЫШКА",
+      "clue": "Мышца под плечевым сгибом.",
+      "category": "general",
+      "startX": -17,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w124",
+      "answer": "ДИТЯ",
+      "clue": "Маленький ребёнок.",
+      "category": "general",
+      "startX": 34,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w125",
+      "answer": "СТУПЕНЬ",
+      "clue": "Один из выступов, составляющих лестницу, а также поперечная плита, доска, на которую ступают при подъёме или спуске.",
+      "category": "general",
+      "startX": -3,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w126",
+      "answer": "НЕВЕСТА",
+      "clue": "Девушка или женщина, вступающая в брак, а также девушка, достигшая брачного возраста.",
+      "category": "general",
+      "startX": -27,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w127",
+      "answer": "ГРАНЬ",
+      "clue": "Плоская часть поверхности геометрического тела.",
+      "category": "general",
+      "startX": -26,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w128",
+      "answer": "ПАРЛАМЕНТ",
+      "clue": "Высшее государственное законодательное представительное собрание.",
+      "category": "general",
+      "startX": 37,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w129",
+      "answer": "ЭКСПОРТ",
+      "clue": "Вывоз чего-либо из страны с целью продажи или использования в других целях (противоп.: импорт).",
+      "category": "general",
+      "startX": -18,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w130",
+      "answer": "БОЕВИК",
+      "clue": "Остросюжетный кинофильм, представление, пользующиеся шумным успехом.",
+      "category": "general",
+      "startX": 38,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w131",
+      "answer": "ПОЛГОДА",
+      "clue": "Половина года.",
+      "category": "general",
+      "startX": 31,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w132",
+      "answer": "СТОРОННИК",
+      "clue": "Последователь каких-нибудь взглядов, учения, чей-нибудь приверженец.",
+      "category": "general",
+      "startX": 23,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w133",
+      "answer": "МАЛЬЧИШКА",
+      "clue": "Ребенок или подросток мужского пола (обычно с оттенком пренебрежительности).",
+      "category": "general",
+      "startX": -29,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w134",
+      "answer": "ПЕРСОНАЛ",
+      "clue": "Личный состав или работники учреждения, предприятия, составляющие группу по профессиональным или служебным признакам.",
+      "category": "general",
+      "startX": -29,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w135",
+      "answer": "ПРОФИЛЬ",
+      "clue": "Вид сбоку (лица, предмета).",
+      "category": "general",
+      "startX": 13,
+      "startY": 32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w136",
+      "answer": "БЫТИЕ",
+      "clue": "Жизнь, существование.",
+      "category": "general",
+      "startX": 1,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w137",
+      "answer": "ИГРУШКА",
+      "clue": "Тот, кто слепо действует по чужой воле, послушное орудие чужой воли, внешних сил.",
+      "category": "general",
+      "startX": 31,
+      "startY": 7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w138",
+      "answer": "КРЫШКА",
+      "clue": "Верхняя, закрывающая часть какого-нибудь сосуда, вместилища.",
+      "category": "general",
+      "startX": -22,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w139",
+      "answer": "КОНКУРЕНТ",
+      "clue": "Человек, который конкурирует с кем-нибудь.",
+      "category": "general",
+      "startX": 23,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w140",
+      "answer": "ЛОЖЬ",
+      "clue": "Намеренное искажение истины, неправда, обман.",
+      "category": "general",
+      "startX": 5,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w141",
+      "answer": "ПЕРЕЧЕНЬ",
+      "clue": "Перечисление кого-чего-нибудь по порядку, а также список с таким перечислением.",
+      "category": "general",
+      "startX": -25,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w142",
+      "answer": "УЛУЧШЕНИЕ",
+      "clue": "Изменение, перемена к лучшему.",
+      "category": "general",
+      "startX": 27,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w143",
+      "answer": "ФИЛОСОФ",
+      "clue": "Специалист по философии, а также создатель какой-нибудь философской системы.",
+      "category": "general",
+      "startX": 20,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w144",
+      "answer": "ПОДПИСЬ",
+      "clue": "Надпись под чем-нибудь.",
+      "category": "general",
+      "startX": 31,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w145",
+      "answer": "СТРОЧКА",
+      "clue": "Сплошной шов на поверхности материала.",
+      "category": "general",
+      "startX": 24,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w146",
+      "answer": "ПРОСПЕКТ",
+      "clue": "Большая широкая и прямая улица.",
+      "category": "general",
+      "startX": 29,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w147",
+      "answer": "СБОРНАЯ",
+      "clue": "Спортивный коллектив, составленный из лучших спортсменов, отобранных из различных команд, обществ на период соревнований.",
+      "category": "general",
+      "startX": 0,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w148",
+      "answer": "КАФЕДРА",
+      "clue": "Возвышение для оратора, лектора.",
+      "category": "general",
+      "startX": 41,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w149",
+      "answer": "ЛИЦЕНЗИЯ",
+      "clue": "Разрешение на ввоз или вывоз какого-нибудь товара, на использование изобретения, ведение какой-нибудь деятельности.",
+      "category": "general",
+      "startX": 24,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w150",
+      "answer": "РОТА",
+      "clue": "Воинское подразделение, входящее обычно в состав батальона.",
+      "category": "general",
+      "startX": 29,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w151",
+      "answer": "СЕМЕЙСТВО",
+      "clue": "В систематике животных и растений: группа из нескольких родов, сходных по строению и близких по происхождению.",
+      "category": "general",
+      "startX": 29,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w152",
+      "answer": "УБЕЖДЕНИЕ",
+      "clue": "Прочно сложившееся мнение, уверенный взгляд на что-нибудь, точка зрения.",
+      "category": "general",
+      "startX": -1,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w153",
+      "answer": "ОТТЕНОК",
+      "clue": "Разновидность одного и того же цвета.",
+      "category": "general",
+      "startX": 45,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w154",
+      "answer": "КАРТОШКА",
+      "clue": "Картофель, картофелина.",
+      "category": "general",
+      "startX": 41,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w155",
+      "answer": "ЗАВЕДЕНИЕ",
+      "clue": "Предприятие, учреждение.",
+      "category": "general",
+      "startX": 29,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w156",
+      "answer": "СЕКС",
+      "clue": "Всё то, что относится к сфере половых отношений.",
+      "category": "general",
+      "startX": 36,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w157",
+      "answer": "БИЗНЕСМЕН",
+      "clue": "Человек, занимающийся бизнесом, предприниматель; тот, кто делает бизнес на чём-нибудь.",
+      "category": "general",
+      "startX": 26,
+      "startY": 56,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w158",
+      "answer": "СТРЕЛЬБА",
+      "clue": "Учебные занятия по ведению огня из различных видов оружия.",
+      "category": "general",
+      "startX": 33,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w159",
+      "answer": "ВЕРХ",
+      "clue": "Наиболее высокая, расположенная над другими часть чего-нибудь и.",
+      "category": "general",
+      "startX": 25,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w160",
+      "answer": "ВНЕДРЕНИЕ",
+      "clue": "Использование в производстве, в практике результатов каких-нибудь исследований, экспериментов.",
+      "category": "general",
+      "startX": 39,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w161",
+      "answer": "РАНА",
+      "clue": "Открытое повреждение в тканях тела от внешнего воздействия, поражения.",
+      "category": "general",
+      "startX": 41,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w162",
+      "answer": "ТРЕТЬ",
+      "clue": "Одна из трёх равных частей, на которые делится что-нибудь.",
+      "category": "general",
+      "startX": 28,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w163",
+      "answer": "ЧИСТОТА",
+      "clue": "Чистое состояние, вид чего-нибудь.",
+      "category": "general",
+      "startX": 34,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w164",
+      "answer": "ПСИХОЛОГ",
+      "clue": "Учёный специалист по психологии.",
+      "category": "general",
+      "startX": -15,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w165",
+      "answer": "СТОЙКА",
+      "clue": "В спорте, в строю: положение тела стоящего.",
+      "category": "general",
+      "startX": -17,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w166",
+      "answer": "ВЕТЕРАН",
+      "clue": "Старый, опытный воин; участник прошедшей войны.",
+      "category": "general",
+      "startX": 21,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w167",
+      "answer": "ЛИСТОК",
+      "clue": "Бланк для официальных записей.",
+      "category": "general",
+      "startX": 12,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w168",
+      "answer": "СКАМЕЙКА",
+      "clue": "Предмет мебели в виде доски, плиты на ножках, стойках.",
+      "category": "general",
+      "startX": 31,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w169",
+      "answer": "ТОРЖЕСТВО",
+      "clue": "Большое празднество в ознаменование какого-нибудь события.",
+      "category": "general",
+      "startX": 40,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w170",
+      "answer": "ТУРНИР",
+      "clue": "В Западной Европе в средние века: состязание рыцарей.",
+      "category": "general",
+      "startX": 34,
+      "startY": 43,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w171",
+      "answer": "ЩЕЛЬ",
+      "clue": "Узкое продольное отверстие, скважина.",
+      "category": "general",
+      "startX": 22,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w172",
+      "answer": "ГНЕВ",
+      "clue": "Чувство сильного возмущения, негодования.",
+      "category": "general",
+      "startX": 44,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w173",
+      "answer": "ЛЬГОТА",
+      "clue": "Преимущественное право, облегчение, предоставляемое кому-нибудь как исключение из общих правил.",
+      "category": "general",
+      "startX": 12,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w174",
+      "answer": "КОНТЕКСТ",
+      "clue": "Относительно законченная в смысловом отношении часть текста, высказывания.",
+      "category": "general",
+      "startX": 16,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w175",
+      "answer": "ПОЗНАНИЕ",
+      "clue": "Приобретение знания, постижение закономерностей объективного мира.",
+      "category": "general",
+      "startX": -26,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w176",
+      "answer": "ДВЕРЦА",
+      "clue": "Створка, закрывающая какое-нибудь отверстие.",
+      "category": "general",
+      "startX": 31,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w177",
+      "answer": "ПРОГРЕСС",
+      "clue": "Поступательное движение, улучшение в процессе развития; регресс.",
+      "category": "general",
+      "startX": -18,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w178",
+      "answer": "СОПЕРНИК",
+      "clue": "Человек, который соперничает с кем-нибудь в чём-нибудь (нет равных).",
+      "category": "general",
+      "startX": -4,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w179",
+      "answer": "ЗАСЛУГА",
+      "clue": "Общепризнанная полезность чьих-нибудь поступков, деятельности, а также сами такие поступки, деятельность.",
+      "category": "general",
+      "startX": 36,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w180",
+      "answer": "СОЦИАЛИЗМ",
+      "clue": "Социальный строй, в котором основой производственных отношений является общественная собственность на средства производства и провозглашаются принципы социальной справедливости, свободы и равенства.",
+      "category": "general",
+      "startX": 27,
+      "startY": 63,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w181",
+      "answer": "ФИНАЛ",
+      "clue": "Завершение, конец, заключительная часть чего-нибудь.",
+      "category": "general",
+      "startX": 20,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w182",
+      "answer": "ПАТРИАРХ",
+      "clue": "Старейшина рода, родовой общины.",
+      "category": "general",
+      "startX": -18,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w183",
+      "answer": "БАЛАНС",
+      "clue": "Соотношение взаимно связанных показателей какой-нибудь деятельности, процесса.",
+      "category": "general",
+      "startX": 44,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w184",
+      "answer": "БУМАЖКА",
+      "clue": "Листок бумаги.",
+      "category": "general",
+      "startX": 26,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w185",
+      "answer": "ДЕВКА",
+      "clue": "Развратная женщина, проститутка.",
+      "category": "general",
+      "startX": 33,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w186",
+      "answer": "ЮБИЛЕЙ",
+      "clue": "Годовщина какого-либо знаменательного события, жизни или деятельности какого-либо лица (обычно исчисляемая в круглых и крупных числах).",
+      "category": "general",
+      "startX": 44,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w187",
+      "answer": "ПЛАЩ",
+      "clue": "Лёгкое, обычно непромокаемое пальто.",
+      "category": "general",
+      "startX": -20,
+      "startY": 41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w188",
+      "answer": "ПОХОРОНЫ",
+      "clue": "Обряд погребения умершего.",
+      "category": "general",
+      "startX": -2,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w189",
+      "answer": "ОБОЛОЧКА",
+      "clue": "Поверхностный слой, обтягивающий, покрывающий что-нибудь (роговица).",
+      "category": "general",
+      "startX": -2,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w190",
+      "answer": "УСТАЛОСТЬ",
+      "clue": "Чувство утомления, состояние того, кто устал.",
+      "category": "general",
+      "startX": 24,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w191",
+      "answer": "КОМБИНАТ",
+      "clue": "Объединение промышленных предприятий разных производственных отраслей, а также объединение мелких производств.",
+      "category": "general",
+      "startX": 41,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w192",
+      "answer": "МЕСТНОСТЬ",
+      "clue": "Какое-либо определённое место, пространство, участок на земной поверхности.",
+      "category": "general",
+      "startX": -13,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w193",
+      "answer": "НАПАДЕНИЕ",
+      "clue": "Часть спортивной команды, имеющая задачу забить (забросить) мяч, шайбу в ворота (на площадку, в корзину) соперника.",
+      "category": "general",
+      "startX": -13,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w194",
+      "answer": "БИОГРАФИЯ",
+      "clue": "Описание чьей-нибудь жизни.",
+      "category": "general",
+      "startX": 44,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w195",
+      "answer": "ДОПРОС",
+      "clue": "Опрос на следствии или суде (подозреваемого, обвиняемого, свидетеля, потерпевшего) для выяснения обстоятельств дела, преступления.",
+      "category": "general",
+      "startX": -15,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w196",
+      "answer": "ГРИПП",
+      "clue": "Острое вирусное заболевание, характеризующееся воспалением дыхательных путей и лихорадочным состоянием.",
+      "category": "general",
+      "startX": 32,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w197",
+      "answer": "ЗАПРЕТ",
+      "clue": "Требование не совершать какое-либо действие.",
+      "category": "general",
+      "startX": 43,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w198",
+      "answer": "ПРОТЕСТ",
+      "clue": "Решительное возражение против чего-нибудь.",
+      "category": "general",
+      "startX": 48,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w199",
+      "answer": "ВИДЕНИЕ",
+      "clue": "Способность воспринимать окружающее.",
+      "category": "general",
+      "startX": -7,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w200",
+      "answer": "ОБЩЕЖИТИЕ",
+      "clue": "Оборудованное для жилья помещение, предоставляемое предприятием, учебным заведением для проживания рабочих этого предприятия, учащихся.",
+      "category": "general",
+      "startX": 45,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w201",
+      "answer": "СЕМИНАР",
+      "clue": "Групповые практические занятия под руководством преподавателя в высшем учебном заведении.",
+      "category": "general",
+      "startX": -10,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w202",
+      "answer": "СПЕКТР",
+      "clue": "Совокупность всех значений какой-нибудь величины, характеризующей систему или процесс.",
+      "category": "general",
+      "startX": -3,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w203",
+      "answer": "ШЕПОТ",
+      "clue": "Тихая речь, при которой звуки произносятся без голоса.",
+      "category": "general",
+      "startX": -27,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w204",
+      "answer": "ОХОТНИК",
+      "clue": "Человек, который занимается охотой; любитель охотиться; тот, кто охотится.",
+      "category": "general",
+      "startX": 48,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w205",
+      "answer": "ПЛОТЬ",
+      "clue": "Конкретное материальное содержание чего-либо.",
+      "category": "general",
+      "startX": 21,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w206",
+      "answer": "ФРАКЦИЯ",
+      "clue": "Группа членов какой-нибудь партии в парламенте, общественной организации или обособленная группировка внутри организации, партии.",
+      "category": "general",
+      "startX": 41,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w207",
+      "answer": "ЧЕРЕП",
+      "clue": "У позвоночных животных и человека: кости образующие твёрдую основу головы.",
+      "category": "general",
+      "startX": 34,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w208",
+      "answer": "ПОДАЧА",
+      "clue": "В спортивных играх: удар, которым мяч (шайба, волан) вводятся в игру или направляются партнёру.",
+      "category": "general",
+      "startX": -26,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w209",
+      "answer": "КОММУНИЗМ",
+      "clue": "Общественно-экономическая формация, основанная на общественной собственности на средства производства, при которой ставится целью построение бесклассового общества, полное социальное равенство всех членов общества и осуществление принципа «От каждогопо способностям, каждомупо потребностям».",
+      "category": "general",
+      "startX": 33,
+      "startY": 34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w210",
+      "answer": "НОСИТЕЛЬ",
+      "clue": "Тот, кто наделён чем-нибудь, может служить выразителем, представителем чего-нибудь.",
+      "category": "general",
+      "startX": 53,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w211",
+      "answer": "АЛГОРИТМ",
+      "clue": "Совокупность действий, правил для решения данной задачи.",
+      "category": "general",
+      "startX": 51,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w212",
+      "answer": "ГЛАЗОК",
+      "clue": "Небольшое круглое отверстие в чём-нибудь (для надзора, наблюдения, обзора).",
+      "category": "general",
+      "startX": 40,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w213",
+      "answer": "НАСИЛИЕ",
+      "clue": "Применение физической силы к кому-нибудь.",
+      "category": "general",
+      "startX": -1,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w214",
+      "answer": "ПРЕЗИДИУМ",
+      "clue": "Руководящий орган выборной организации, общества или научного учреждения.",
+      "category": "general",
+      "startX": 48,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w215",
+      "answer": "СОСУД",
+      "clue": "Вместилище для жидких и сыпучих тел.",
+      "category": "general",
+      "startX": 28,
+      "startY": 62,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w216",
+      "answer": "ЮБКА",
+      "clue": "Женская одежда от талии книзу (прямая, суженная в подоле, расширяющаяся свободными складками и тому подобное).",
+      "category": "general",
+      "startX": 29,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w217",
+      "answer": "ВАННАЯ",
+      "clue": "Комната, в которой находится ванна, принимаются ванны.",
+      "category": "general",
+      "startX": 25,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w218",
+      "answer": "ФИНАНСЫ",
+      "clue": "Совокупность всех денежных средств, находящихся в распоряжении предприятия, государства.",
+      "category": "general",
+      "startX": 50,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w219",
+      "answer": "ЦЕПОЧКА",
+      "clue": "Маленькая тонкая цепь, а также вообще изделие, имеющее вид цепи.",
+      "category": "general",
+      "startX": 5,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w220",
+      "answer": "ИДИОТ",
+      "clue": "Человек, который страдает врождённым слабоумием.",
+      "category": "general",
+      "startX": 25,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w221",
+      "answer": "КИЛОГРАММ",
+      "clue": "Основная единица массы в Международной системе единиц, равная 1000 году.",
+      "category": "general",
+      "startX": 1,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w222",
+      "answer": "КОЙКА",
+      "clue": "Подвесная постель на судне.",
+      "category": "general",
+      "startX": 54,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w223",
+      "answer": "ЗАЯВКА",
+      "clue": "Заявление о своих правах или о предоставлении прав на что-нибудь, а также о своих потребностях в чём-нибудь.",
+      "category": "general",
+      "startX": -26,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w224",
+      "answer": "ОБЫЧАЙ",
+      "clue": "Традиционно установившиеся правила общественного поведения.",
+      "category": "general",
+      "startX": 0,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w225",
+      "answer": "ВОРОТ",
+      "clue": "На одежде: вырез вокруг шеи.",
+      "category": "general",
+      "startX": 2,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w226",
+      "answer": "ЗАМЕТКА",
+      "clue": "Знак, сделанный на чём-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w227",
+      "answer": "ОКОШКО",
+      "clue": "Уменьшительно-ласковая форма к слову «окно».",
+      "category": "general",
+      "startX": 46,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w228",
+      "answer": "ОПОРА",
+      "clue": "Место, на котором можно утвердить, укрепить что-нибудь для придания прочного, постоянного положения, а также предмет, служащий для поддержки чего-нибудь, подпорка.",
+      "category": "general",
+      "startX": -21,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w229",
+      "answer": "ШИНЕЛЬ",
+      "clue": "Форменное пальто со складкой на спине и хлястиком.",
+      "category": "general",
+      "startX": 38,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w230",
+      "answer": "ФИЛИАЛ",
+      "clue": "Самостоятельное отделение какого-нибудь учреждения.",
+      "category": "general",
+      "startX": 2,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w231",
+      "answer": "ПЛЯЖ",
+      "clue": "Отлогий, намывной берег, удобный для купальщиков и для принятия солнечных ванн.",
+      "category": "general",
+      "startX": 22,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w232",
+      "answer": "СПОРТСМЕН",
+      "clue": "Атлет, систематически тренирующийся и выступающий на турнирах.",
+      "category": "general",
+      "startX": -11,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w233",
+      "answer": "ТЕСТ",
+      "clue": "Пробное задание, исследование, испытание.",
+      "category": "general",
+      "startX": 51,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w234",
+      "answer": "БАРАК",
+      "clue": "Здание лёгкой постройки, предназначенное для временного жилья.",
+      "category": "general",
+      "startX": 33,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w235",
+      "answer": "ЭВОЛЮЦИЯ",
+      "clue": "Процесс постепенного изменения, развития.",
+      "category": "general",
+      "startX": -10,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w236",
+      "answer": "ЖЕНИХ",
+      "clue": "Мужчина, вступающий в брак или намеревающийся жениться.",
+      "category": "general",
+      "startX": 47,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w237",
+      "answer": "ЛОЗУНГ",
+      "clue": "Обращение в лаконичной форме, выражающее руководящую идею, требование.",
+      "category": "general",
+      "startX": 12,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w238",
+      "answer": "НОСОК",
+      "clue": "Передний конец обуви или чулка.",
+      "category": "general",
+      "startX": 32,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w239",
+      "answer": "ПОРУЧЕНИЕ",
+      "clue": "Порученное кому-нибудь дело.",
+      "category": "general",
+      "startX": 13,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w240",
+      "answer": "СЫВОРОТКА",
+      "clue": "Жидкий отстой свернувшегося молока.",
+      "category": "general",
+      "startX": -8,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w241",
+      "answer": "НЕУДАЧА",
+      "clue": "Отсутствие удачи, неуспех.",
+      "category": "general",
+      "startX": 25,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w242",
+      "answer": "ОБУВЬ",
+      "clue": "Предмет одежды для ног: изделие из кожи или других плотных материалов.",
+      "category": "general",
+      "startX": 34,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w243",
+      "answer": "ШИРИНА",
+      "clue": "Величина, протяжённость чего-нибудь в том направлении, в котором две крайние точки плоскости, тела лежат, в отличие от длины, на наименьшем расстоянии друг от друга.",
+      "category": "general",
+      "startX": -15,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w244",
+      "answer": "НАМЕК",
+      "clue": "Слова (а также жест, поступок), предполагающие понимание по догадке.",
+      "category": "general",
+      "startX": -28,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w245",
+      "answer": "РАНЕНЫЙ",
+      "clue": "Тот, кто получил ранение.",
+      "category": "general",
+      "startX": 39,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w246",
+      "answer": "КОТЕЛ",
+      "clue": "Большой металлический круглый сосуд для нагревания воды, варки пищи.",
+      "category": "general",
+      "startX": 5,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w247",
+      "answer": "ЗЕЛЕНЬ",
+      "clue": "Зелёный цвет, зелёная краска, нечто зелёное.",
+      "category": "general",
+      "startX": 34,
+      "startY": 63,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w248",
+      "answer": "РОССИЯНИН",
+      "clue": "Гражданин России.",
+      "category": "general",
+      "startX": 36,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w249",
+      "answer": "ЗВОН",
+      "clue": "Звук, производимый ударами, колебаниями чего-нибудь металлического, стеклянного.",
+      "category": "general",
+      "startX": 36,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w250",
+      "answer": "ОБЕЩАНИЕ",
+      "clue": "Добровольное обязательство сделать что-нибудь (очень редко;).",
+      "category": "general",
+      "startX": -5,
+      "startY": 46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w251",
+      "answer": "СЛУШАТЕЛЬ",
+      "clue": "Тот, кто слушает кого-что-нибудь.",
+      "category": "general",
+      "startX": -15,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w252",
+      "answer": "ЧЕТВЕРТЬ",
+      "clue": "Четвёртая часть целого.",
+      "category": "general",
+      "startX": 0,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w253",
+      "answer": "ГОСПИТАЛЬ",
+      "clue": "Больница, военная.",
+      "category": "general",
+      "startX": -35,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w254",
+      "answer": "ГОСТИНАЯ",
+      "clue": "Комната для приёма гостей.",
+      "category": "general",
+      "startX": 14,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w255",
+      "answer": "ПОРЫВ",
+      "clue": "Внезапное резкое усиление ветра.",
+      "category": "general",
+      "startX": 13,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w256",
+      "answer": "СОЮЗНИК",
+      "clue": "Тот, кто находится в союзе, в тесном единении с кем-нибудь.",
+      "category": "general",
+      "startX": 33,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w257",
+      "answer": "ПРОХОД",
+      "clue": "Место, по которому можно пройти или проплыть через что-нибудь, между чем-нибудь.",
+      "category": "general",
+      "startX": 46,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w258",
+      "answer": "СОВЕТНИК",
+      "clue": "Название некоторых должностных лиц, а также (в царской России) некоторых гражданских чинов и лиц, имеющих такие чины.",
+      "category": "general",
+      "startX": 7,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w259",
+      "answer": "ПЕНСИОНЕР",
+      "clue": "Человек, который получает пенсию.",
+      "category": "general",
+      "startX": -8,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w260",
+      "answer": "РЕПЛИКА",
+      "clue": "Ответ, возражение, замечание на слова собеседника, говорящего.",
+      "category": "general",
+      "startX": 5,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w261",
+      "answer": "САРАЙ",
+      "clue": "Крытое нежилое строение, обычно без потолочных перекрытий.",
+      "category": "general",
+      "startX": 13,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w262",
+      "answer": "СЛОВАРЬ",
+      "clue": "Собрание слов (обычно в алфавитном порядке), устойчивых выражений с пояснениями, толкованиями или с переводом на другой язык.",
+      "category": "general",
+      "startX": -10,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w263",
+      "answer": "ДЕДУШКА",
+      "clue": "Старый человек, старик (с оттенком уважительности, доброжелательности).",
+      "category": "general",
+      "startX": 35,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w264",
+      "answer": "МУДРОСТЬ",
+      "clue": "Глубокий ум, опирающийся на жизненный опыт.",
+      "category": "general",
+      "startX": 56,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w265",
+      "answer": "ОПРОС",
+      "clue": "Метод сбора первичной информации со слов опрашиваемого.",
+      "category": "general",
+      "startX": -3,
+      "startY": 46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w266",
+      "answer": "СТАРТ",
+      "clue": "Начальный момент спортивного состязания, момент взлёта летательного аппарата, а также вообще начальный момент какой-нибудь деятельности.",
+      "category": "general",
+      "startX": 10,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w267",
+      "answer": "ШКУРА",
+      "clue": "Снятая с убитого животного кожа вместе с наружным покровом.",
+      "category": "general",
+      "startX": 34,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w268",
+      "answer": "ВЗОР",
+      "clue": "Направленность, устремленность глаз в сторону кого-либо, чего-либо.",
+      "category": "general",
+      "startX": 6,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w269",
+      "answer": "ЖАЛОСТЬ",
+      "clue": "Сострадание, соболезнование.",
+      "category": "general",
+      "startX": 47,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w270",
+      "answer": "ЗАЩИТНИК",
+      "clue": "Тот, кто защищает, охраняет, оберегает кого-что-нибудь.",
+      "category": "general",
+      "startX": 4,
+      "startY": 51,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w271",
+      "answer": "ПОСТРОЙКА",
+      "clue": "То, что построено, здание (обычно небольшое).",
+      "category": "general",
+      "startX": -20,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w272",
+      "answer": "СНИМОК",
+      "clue": "Фотографическое изображение кого-чего-нибудь.",
+      "category": "general",
+      "startX": -33,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w273",
+      "answer": "СТУК",
+      "clue": "Звук, шум от удара, ударов, от падения твёрдого предмета.",
+      "category": "general",
+      "startX": 44,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w274",
+      "answer": "ОТЪЕЗД",
+      "clue": "Отправление в путь.",
+      "category": "general",
+      "startX": 36,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w275",
+      "answer": "ДЕФИЦИТ",
+      "clue": "Убыток, превышение расхода над приходом.",
+      "category": "general",
+      "startX": 56,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w276",
+      "answer": "СПАСИБО",
+      "clue": "Слова благодарности, признательности за что-либо.",
+      "category": "general",
+      "startX": 10,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w277",
+      "answer": "ЗАВИСТЬ",
+      "clue": "Чувство досады, вызванное благополучием, успехом другого.",
+      "category": "general",
+      "startX": 31,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w278",
+      "answer": "ВЕЧНОСТЬ",
+      "clue": "Очень долгое время, бесконечность.",
+      "category": "general",
+      "startX": 46,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w279",
+      "answer": "ЕРУНДА",
+      "clue": "Вздор, пустяки, нелепость.",
+      "category": "general",
+      "startX": 38,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w280",
+      "answer": "ИНСПЕКТОР",
+      "clue": "Должностное лицо, занятое инспектированием чего-нибудь.",
+      "category": "general",
+      "startX": -9,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w281",
+      "answer": "МАДАМ",
+      "clue": "Во Франции и в некоторых других странах: вежливое обращение к замужней женщине (обычно перед именем, фамилией), госпожа.",
+      "category": "general",
+      "startX": 42,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w282",
+      "answer": "ПЛЕМЯ",
+      "clue": "Этническая и социальная общность людей, связанных родовыми отношениями, территорией, культурой, языком и самоназванием.",
+      "category": "general",
+      "startX": -36,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w283",
+      "answer": "КОРРУПЦИЯ",
+      "clue": "Моральное разложение должностных лиц и политиков, выражающееся в незаконном обогащении, взяточничестве, хищении и срастании с мафиозными структурами.",
+      "category": "general",
+      "startX": 60,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w284",
+      "answer": "КУБОК",
+      "clue": "Сосуд в виде чаши, бокала (обычно массивный, из ценного материала).",
+      "category": "general",
+      "startX": -4,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w285",
+      "answer": "СТРЕЛКА",
+      "clue": "Тонкая и узкая, вращающаяся на оси пластинка, служащая указателем в различных измерительных приборах, часах.",
+      "category": "general",
+      "startX": 20,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w286",
+      "answer": "АРОМАТ",
+      "clue": "Душистый, приятный запах.",
+      "category": "general",
+      "startX": -4,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w287",
+      "answer": "ПОКЛОННИК",
+      "clue": "Человек, который поклоняется какому-нибудь божеству, святыне.",
+      "category": "general",
+      "startX": 4,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w288",
+      "answer": "ГОЛОВКА",
+      "clue": "Утолщённая или выступающая вперёд оконечность чего-нибудь (боеголовка).",
+      "category": "general",
+      "startX": -20,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w289",
+      "answer": "ЗРЕЛИЩЕ",
+      "clue": "То, что представляется взору, привлекает взор (явление, происшествие, пейзаж).",
+      "category": "general",
+      "startX": 2,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w290",
+      "answer": "МОНАХ",
+      "clue": "Член религиозной общины, давший обет вести аскетическую жизнь.",
+      "category": "general",
+      "startX": 45,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w291",
+      "answer": "ПРИОРИТЕТ",
+      "clue": "Первенство по времени в открытии, изобретении чего-нибудь; вообще первенствующее положение.",
+      "category": "general",
+      "startX": -6,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w292",
+      "answer": "ГРАММ",
+      "clue": "Единица массы в десятичной системе мер, одна тысячная доля килограмма.",
+      "category": "general",
+      "startX": 22,
+      "startY": 58,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w293",
+      "answer": "НАСЛЕДНИК",
+      "clue": "Лицо, которое получает наследство, наследует кому-нибудь.",
+      "category": "general",
+      "startX": 24,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w294",
+      "answer": "СПИНКА",
+      "clue": "У предметов мебели: верхняя опорная часть, а также тыльная сторона.",
+      "category": "general",
+      "startX": 20,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w295",
+      "answer": "ДОЛЖНИК",
+      "clue": "Тот, кто взял в долг у кого-нибудь, должен или обязан кому-нибудь чем-нибудь (я вам очень обязан).",
+      "category": "general",
+      "startX": 49,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w296",
+      "answer": "ПЛОД",
+      "clue": "Часть растения, развивающаяся из завязи цветка и содержащая семена.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w297",
+      "answer": "СТЫД",
+      "clue": "Чувство сильного смущения от сознания предосудительности поступка, вины.",
+      "category": "general",
+      "startX": -12,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w298",
+      "answer": "ГРАФИК",
+      "clue": "Диаграмма, изображающая при помощи кривых количественные показатели движения, состояния чего-нибудь.",
+      "category": "general",
+      "startX": -31,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w299",
+      "answer": "ДОЗА",
+      "clue": "Точно отмеренное количество, мера чего-нибудь (количество энергии ионизирующего излучения; характеристика радиационной опасности).",
+      "category": "general",
+      "startX": -12,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w300",
+      "answer": "ОТБОР",
+      "clue": "Выделение кого-чего-нибудь из какой-нибудь среды.",
+      "category": "general",
+      "startX": -11,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w301",
+      "answer": "ПРИЗ",
+      "clue": "Награда победителю в состязании.",
+      "category": "general",
+      "startX": 40,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w302",
+      "answer": "КЛИНИКА",
+      "clue": "Стационарное лечебное учреждение, при котором ведётся научная и учебная работа.",
+      "category": "general",
+      "startX": 3,
+      "startY": -17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w303",
+      "answer": "ЧАСТОТА",
+      "clue": "Величина, выражающая число повторений чего-нибудь в единицу времени.",
+      "category": "general",
+      "startX": -25,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w304",
+      "answer": "ФОТО",
+      "clue": "Фотографический снимок.",
+      "category": "general",
+      "startX": 58,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w305",
+      "answer": "КУЗОВ",
+      "clue": "Короб из лыка или бересты.",
+      "category": "general",
+      "startX": 17,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w306",
+      "answer": "РАЗВОД",
+      "clue": "Проверка готовности караулов перед отправлением их на смену, на посты.",
+      "category": "general",
+      "startX": 9,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w307",
+      "answer": "МИССИЯ",
+      "clue": "Ответственное задание, роль, поручение.",
+      "category": "general",
+      "startX": -17,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w308",
+      "answer": "КАНОН",
+      "clue": "Правило, непреложное положение какого-нибудь направления, учения.",
+      "category": "general",
+      "startX": 60,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w309",
+      "answer": "РЕПУТАЦИЯ",
+      "clue": "Приобретаемая кем-чем-нибудь общественная оценка, общее мнение о качествах, достоинствах и недостатках кого-чего-нибудь.",
+      "category": "general",
+      "startX": 33,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w310",
+      "answer": "КОМИССАР",
+      "clue": "Руководящее лицо с общественно-политическими или административными обязанностями.",
+      "category": "general",
+      "startX": -4,
+      "startY": 57,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w311",
+      "answer": "РЕБРО",
+      "clue": "Одна из нескольких парных дугообразных плоских костей, идущих от позвоночника к грудной кости и составляющих грудную клетку.",
+      "category": "general",
+      "startX": 17,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w312",
+      "answer": "ВЗЯТКА",
+      "clue": "Деньги или материальные ценности, даваемые должностному лицу как подкуп, как оплата караемых законом действий.",
+      "category": "general",
+      "startX": 2,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w313",
+      "answer": "ОБЩИНА",
+      "clue": "При первобытнообщинном строе: форма организации общества, характеризующаяся коллективным владением средствами производства, совместным ведением хозяйства, полным или частичным самоуправлением.",
+      "category": "general",
+      "startX": -25,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w314",
+      "answer": "ЦИТАТА",
+      "clue": "Точная дословная выдержка из какого-нибудь текста, высказывания.",
+      "category": "general",
+      "startX": 39,
+      "startY": 66,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w315",
+      "answer": "ЧАЙНИК",
+      "clue": "Сосуд с ручкой и носиком для кипячения воды или для заварки чая.",
+      "category": "general",
+      "startX": -22,
+      "startY": 47,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w316",
+      "answer": "КАЗНЬ",
+      "clue": "Лишение жизни как высшая карающая мера.",
+      "category": "general",
+      "startX": 45,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w317",
+      "answer": "ПРОРОК",
+      "clue": "В религии: избранник Бога на земле, открывающий его волю и смысл истории прошедшее, настоящее и будущее.",
+      "category": "general",
+      "startX": 2,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w318",
+      "answer": "СПАСИТЕЛЬ",
+      "clue": "Тот, кто спас, спасает кого-что-нибудь.",
+      "category": "general",
+      "startX": 37,
+      "startY": 69,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w319",
+      "answer": "НАВЫК",
+      "clue": "Умение, выработанное упражнениями, привычкой.",
+      "category": "general",
+      "startX": 50,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w320",
+      "answer": "ПЕНИЕ",
+      "clue": "Исполнение песен, арий и тому подобное как искусство, занятие.",
+      "category": "general",
+      "startX": -9,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w321",
+      "answer": "ПОЦЕЛУЙ",
+      "clue": "Прикосновение губами к кому-чему-нибудь как выражение привета, любви, ласки, уважения.",
+      "category": "general",
+      "startX": 10,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w322",
+      "answer": "ПРИХОЖАЯ",
+      "clue": "Первая - нежилая - комната при входе в квартиру; передняя.",
+      "category": "general",
+      "startX": 52,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w323",
+      "answer": "СУПРУГ",
+      "clue": "Муж и жена.",
+      "category": "general",
+      "startX": 15,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w324",
+      "answer": "УВЛЕЧЕНИЕ",
+      "clue": "Одушевление, воодушевление.",
+      "category": "general",
+      "startX": 40,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w325",
+      "answer": "ЛЕЧЕНИЕ",
+      "clue": "Действие или процесс: применять медицинские средства для восстановления здоровья, принимать меры к прекращению болезни.",
+      "category": "general",
+      "startX": 26,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w326",
+      "answer": "ПОКАЗАНИЕ",
+      "clue": "Свидетельство, рассказ.",
+      "category": "general",
+      "startX": -36,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w327",
+      "answer": "СУМЕРКИ",
+      "clue": "Полутьма, наступающая после захода солнца.",
+      "category": "general",
+      "startX": 18,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w328",
+      "answer": "КАССА",
+      "clue": "Ящик, шкаф для хранения денег и ценных бумаг.",
+      "category": "general",
+      "startX": 4,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w329",
+      "answer": "ПРЫЖОК",
+      "clue": "Быстрое, с отталкиванием, перемещение тела.",
+      "category": "general",
+      "startX": 52,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w330",
+      "answer": "ТРОЙКА",
+      "clue": "Цифра, а также (о сходных или однородных предметах) количество три.",
+      "category": "general",
+      "startX": 31,
+      "startY": 70,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w331",
+      "answer": "ФЕНОМЕН",
+      "clue": "Явление, в котором обнаруживается сущность чего-нибудь.",
+      "category": "general",
+      "startX": -9,
+      "startY": -13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w332",
+      "answer": "ИРОНИЯ",
+      "clue": "Тонкая, скрытая насмешка.",
+      "category": "general",
+      "startX": 56,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w333",
+      "answer": "ОФИЦИАНТ",
+      "clue": "В богатом доме: слуга, прислуживающий за столом.",
+      "category": "general",
+      "startX": -7,
+      "startY": -19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w334",
+      "answer": "ШАХТА",
+      "clue": "Вертикальная или наклонная горная выработка, имеющая непосредственный выход на поверхность, ствол.",
+      "category": "general",
+      "startX": 2,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w335",
+      "answer": "ДИЗАЙН",
+      "clue": "Конструирование вещей, машин, интерьеров, основанное на принципах сочетания удобства, экономичности и красоты.",
+      "category": "general",
+      "startX": -18,
+      "startY": 46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w336",
+      "answer": "МИЛОСТЬ",
+      "clue": "Доброе, человеколюбивое отношение.",
+      "category": "general",
+      "startX": 20,
+      "startY": 54,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w337",
+      "answer": "ОЧКО",
+      "clue": "Значок на игральной карте или кости, обозначающий её достоинство в игре.",
+      "category": "general",
+      "startX": 10,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w338",
+      "answer": "ПОТОМОК",
+      "clue": "Человек по отношению к своим предкам.",
+      "category": "general",
+      "startX": -9,
+      "startY": 58,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w339",
+      "answer": "РЕЦЕПТ",
+      "clue": "Предписание врача о составе лекарства, об изготовлении какого-нибудь лечебного средства и о способе применения его больным.",
+      "category": "general",
+      "startX": 43,
+      "startY": 68,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w340",
+      "answer": "МОРАЛЬ",
+      "clue": "Нравственные нормы поведения, отношений с людьми, а также сама нравственность.",
+      "category": "general",
+      "startX": 17,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w341",
+      "answer": "ПОЛОТЕНЦЕ",
+      "clue": "Бельевое изделие в виде удлинённого полотнища для вытирания, обтирания.",
+      "category": "general",
+      "startX": 50,
+      "startY": -22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w342",
+      "answer": "СУЖДЕНИЕ",
+      "clue": "В логике: форма мышления, представляющая собой сочетание понятий, из которых одно (субъект) определяется и раскрывается через другое (предикат).",
+      "category": "general",
+      "startX": 59,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w343",
+      "answer": "ТИРАЖ",
+      "clue": "Розыгрыш выигрышей в займе, лотерее.",
+      "category": "general",
+      "startX": 39,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w344",
+      "answer": "ШПИОН",
+      "clue": "Тайный агент, занимающийся шпионажем.",
+      "category": "general",
+      "startX": 27,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w345",
+      "answer": "ЖИЛЕЦ",
+      "clue": "Тот, кто занимает жилое помещение по найму.",
+      "category": "general",
+      "startX": 32,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w346",
+      "answer": "ОСКОЛОК",
+      "clue": "Отколовшийся кусок, часть расколовшегося предмета.",
+      "category": "general",
+      "startX": 32,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w347",
+      "answer": "ТЕЗИС",
+      "clue": "В логике: положение, требующее доказательства.",
+      "category": "general",
+      "startX": 33,
+      "startY": -11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w348",
+      "answer": "ВАЖНОСТЬ",
+      "clue": "Гордое поведение, гордый вид.",
+      "category": "general",
+      "startX": 52,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w349",
+      "answer": "ЗАЛОГ",
+      "clue": "Отдача (имущества) в обеспечение обязательств, под ссуду.",
+      "category": "general",
+      "startX": -18,
+      "startY": 7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w350",
+      "answer": "ПЛАТЕЖ",
+      "clue": "Уплачиваемая сумма.",
+      "category": "general",
+      "startX": 49,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w351",
+      "answer": "ТАКТИКА",
+      "clue": "Составная часть военного искусства теория и практика подготовки и ведения боя.",
+      "category": "general",
+      "startX": 48,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w352",
+      "answer": "ВРЕД",
+      "clue": "Ущерб, порча.",
+      "category": "general",
+      "startX": 25,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w353",
+      "answer": "МУЖЕСТВО",
+      "clue": "Храбрость, присутствие духа в опасности.",
+      "category": "general",
+      "startX": 54,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w354",
+      "answer": "ПСИХИКА",
+      "clue": "Совокупность ощущений, представлений, чувств, мыслей как отражение в сознании объективной действительности; душевный склад человека.",
+      "category": "general",
+      "startX": 21,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w355",
+      "answer": "ПЯТНИЦА",
+      "clue": "Пятый день недели.",
+      "category": "general",
+      "startX": 50,
+      "startY": -22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w356",
+      "answer": "ЦЕРЕМОНИЯ",
+      "clue": "Установленный торжественный обряд, порядок совершения чего-нибудь.",
+      "category": "general",
+      "startX": 45,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w357",
+      "answer": "СДАЧА",
+      "clue": "Излишек денег, возвращаемый при расчёте.",
+      "category": "general",
+      "startX": 0,
+      "startY": 57,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w358",
+      "answer": "ГИПОТЕЗА",
+      "clue": "Научное предположение, выдвигаемое для объяснения каких-нибудь явлений; вообще предположение, требующее подтверждения.",
+      "category": "general",
+      "startX": 27,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w359",
+      "answer": "ЗАЛОЖНИК",
+      "clue": "Человек, насильственно задержанный в обеспечение выполнения каких-нибудь требований (предъявляемых к тем, кто заинтересован в освобождении).",
+      "category": "general",
+      "startX": 9,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w360",
+      "answer": "ИНСТИНКТ",
+      "clue": "Врождённая способность совершать целесообразные действия по непосредственному, безотчётному побуждению.",
+      "category": "general",
+      "startX": 64,
+      "startY": -23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w361",
+      "answer": "КРУЖОК",
+      "clue": "Группа лиц с общими интересами, объединившихся для постоянных совместных занятий чем-нибудь, а также само такое объединение, организация.",
+      "category": "general",
+      "startX": 35,
+      "startY": 70,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w362",
+      "answer": "ПОЛДЕНЬ",
+      "clue": "Середина дня, время высшего стояния солнца над горизонтом, соответствующее обычно 12 часам.",
+      "category": "general",
+      "startX": 49,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w363",
+      "answer": "КОНГРЕСС",
+      "clue": "Большой съезд, собрание (обычно по вопросам международного значения).",
+      "category": "general",
+      "startX": -9,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w364",
+      "answer": "КОНЧИК",
+      "clue": "Конечная, крайняя часть какого-нибудь предмета.",
+      "category": "general",
+      "startX": 37,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w365",
+      "answer": "ПОЗА",
+      "clue": "Положение тела.",
+      "category": "general",
+      "startX": -23,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w366",
+      "answer": "ПУГОВИЦА",
+      "clue": "Застёжка (обычно в виде твёрдого кружка), продеваемая в петлю.",
+      "category": "general",
+      "startX": 61,
+      "startY": -25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w367",
+      "answer": "ТОЛЩИНА",
+      "clue": "Величина, протяжённость чего-нибудь в поперечнике.",
+      "category": "general",
+      "startX": 62,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w368",
+      "answer": "ДЕВЧОНКА",
+      "clue": "Ребенок или подросток женского пола (обычно с оттенком ласковой фамильярности).",
+      "category": "general",
+      "startX": -42,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w369",
+      "answer": "ДИАПАЗОН",
+      "clue": "Интервал между самым низким и самым высоким звуками певческого голоса, мелодии или музыкального инструмента.",
+      "category": "general",
+      "startX": -35,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w370",
+      "answer": "ПРОВОЛОКА",
+      "clue": "Металлическое изделие в виде нити.",
+      "category": "general",
+      "startX": 10,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w371",
+      "answer": "УКРАШЕНИЕ",
+      "clue": "Предмет, украшающий собой кого-что-нибудь.",
+      "category": "general",
+      "startX": 45,
+      "startY": -17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w372",
+      "answer": "ДУРА",
+      "clue": "Глупая женщина (обычно).",
+      "category": "general",
+      "startX": 23,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w373",
+      "answer": "КОЗЕЛ",
+      "clue": "Жвачное парнокопытное животное полорогих с длинной шерстью.",
+      "category": "general",
+      "startX": 18,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w374",
+      "answer": "ПУСТЯК",
+      "clue": "Мелкое, ничтожное обстоятельство, безделица.",
+      "category": "general",
+      "startX": 61,
+      "startY": -25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w375",
+      "answer": "ВЫПУСКНИК",
+      "clue": "Учащийся, оканчивающий учебное заведение, находящийся в последнем классе, на последнем курсе; вообще тот, кто окончил данное учебное заведение.",
+      "category": "general",
+      "startX": -40,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w376",
+      "answer": "ДЖИНСЫ",
+      "clue": "Брюки из прочной плотной хлопчатобумажной ткани, простроченные нитками обычно контрастного цвета.",
+      "category": "general",
+      "startX": 13,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w377",
+      "answer": "КОРЗИНА",
+      "clue": "Плетёное изделие, служащее вместилищем для хранения вещей, для упаковки, переноски.",
+      "category": "general",
+      "startX": 66,
+      "startY": -25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w378",
+      "answer": "ПЕТЛЯ",
+      "clue": "Сложенный и завязанный кольцом конец веревки, шнура, а также согнутая кольцом часть нити при плетении, вязании.",
+      "category": "general",
+      "startX": -4,
+      "startY": 63,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w379",
+      "answer": "ПЕЧАЛЬ",
+      "clue": "Чувство грусти, скорби, состояние душевной горечи.",
+      "category": "general",
+      "startX": 66,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w380",
+      "answer": "УПОР",
+      "clue": "Предмет, место, в которое упираются, подпорка.",
+      "category": "general",
+      "startX": 26,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w381",
+      "answer": "ДЬЯВОЛ",
+      "clue": "В религиозной мифологии: злой дух, противостоящий Богу, сатана, как бранное слово, а также в некоторых выражениях.",
+      "category": "general",
+      "startX": 48,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w382",
+      "answer": "ЕПИСКОП",
+      "clue": "Высшее духовное лицо в православной, англиканской, католической церквах, глава церковного округа.",
+      "category": "general",
+      "startX": 40,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w383",
+      "answer": "ПЛАСТ",
+      "clue": "Плотный, плоский слой чего-нибудь.",
+      "category": "general",
+      "startX": -23,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w384",
+      "answer": "ПРОПУСК",
+      "clue": "Документ на право входа, въезда куда-нибудь.",
+      "category": "general",
+      "startX": 29,
+      "startY": 75,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w385",
+      "answer": "ОБМАН",
+      "clue": "Ложное представление о чём-нибудь, заблуждение.",
+      "category": "general",
+      "startX": -3,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w386",
+      "answer": "ОТКРЫТКА",
+      "clue": "Почтовая карточка для открытого (без конверта) письма.",
+      "category": "general",
+      "startX": -34,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w387",
+      "answer": "ПРОЩЕНИЕ",
+      "clue": "Помилование, отмена наказания за какую-либо вину, за какой-либо поступок.",
+      "category": "general",
+      "startX": -41,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w388",
+      "answer": "РЫЧАГ",
+      "clue": "Устройство, имеющее точку опоры и служащее для уравновешивания большей силы при помощи меньшей, а также для совершения какой-нибудь работы.",
+      "category": "general",
+      "startX": 27,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w389",
+      "answer": "СИМПАТИЯ",
+      "clue": "Влечение, внутреннее расположение к кому-чему-нибудь.",
+      "category": "general",
+      "startX": 29,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w390",
+      "answer": "СТУПЕНЬКА",
+      "clue": "Небольшая ступень.",
+      "category": "general",
+      "startX": 18,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w391",
+      "answer": "ЗЛОБА",
+      "clue": "Чувство злости, недоброжелательства к кому-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w392",
+      "answer": "ТРЕЩИНА",
+      "clue": "Щель, узкое углубление на поверхности.",
+      "category": "general",
+      "startX": -21,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w393",
+      "answer": "МАРШ",
+      "clue": "Способ строго размеренной ходьбы в строю.",
+      "category": "general",
+      "startX": 49,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w394",
+      "answer": "ОГРАДА",
+      "clue": "Ограждение, забор, решётка.",
+      "category": "general",
+      "startX": -7,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w395",
+      "answer": "ПОЛИТБЮРО",
+      "clue": "Политическое бюро Центрального Комитета коммунистической партии и некоторых других партий.",
+      "category": "general",
+      "startX": 66,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w396",
+      "answer": "ШУБА",
+      "clue": "Зимняя верхняя одежда меховая или на вате, ватине.",
+      "category": "general",
+      "startX": -7,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w397",
+      "answer": "КОМПОНЕНТ",
+      "clue": "Составная часть чего-нибудь.",
+      "category": "general",
+      "startX": 8,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w398",
+      "answer": "НЕПРАВДА",
+      "clue": "Несправедливость, зло, неправое дело (и).",
+      "category": "general",
+      "startX": 23,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w399",
+      "answer": "ПРОЩАНИЕ",
+      "clue": "Момент расставания; слова приветствия в этот момент.",
+      "category": "general",
+      "startX": 17,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w400",
+      "answer": "ТОЛЧОК",
+      "clue": "Резкий, короткий толкающий удар.",
+      "category": "general",
+      "startX": 36,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w401",
+      "answer": "АРГУМЕНТ",
+      "clue": "Довод, доказательство.",
+      "category": "general",
+      "startX": 2,
+      "startY": 60,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w402",
+      "answer": "КАЛИТКА",
+      "clue": "Дверца в заборе, в воротах.",
+      "category": "general",
+      "startX": 8,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w403",
+      "answer": "ПРОСТЫНЯ",
+      "clue": "Предмет постельного белья длинное полотнище в ширину постели, одеяла.",
+      "category": "general",
+      "startX": 9,
+      "startY": 56,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w404",
+      "answer": "АНАЛИТИК",
+      "clue": "Человек, умеющий хорошо анализировать, склонный к аналитическому мышлению.",
+      "category": "general",
+      "startX": 47,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w405",
+      "answer": "ВИСОК",
+      "clue": "Часть черепа от уха до лба.",
+      "category": "general",
+      "startX": -15,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w406",
+      "answer": "КЛАССИК",
+      "clue": "Художник или деятель науки, произведения, труды которого имеют непреходящую ценность.",
+      "category": "general",
+      "startX": 68,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w407",
+      "answer": "МАРШАЛ",
+      "clue": "Воинское звание выше генеральского, присваиваемое за выдающиеся заслуги в руководстве войсками, а также лицо, имеющее это звание.",
+      "category": "general",
+      "startX": 15,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w408",
+      "answer": "ОБЗОР",
+      "clue": "Возможность охватить взором какое-нибудь пространство.",
+      "category": "general",
+      "startX": -8,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w409",
+      "answer": "ВЗНОС",
+      "clue": "Внесённые в уплату чего-нибудь деньги.",
+      "category": "general",
+      "startX": 13,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w410",
+      "answer": "НРАВ",
+      "clue": "Обычай, уклад общественной жизни.",
+      "category": "general",
+      "startX": -9,
+      "startY": 68,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w411",
+      "answer": "ОДИНОЧКА",
+      "clue": "Гоночная лодка для одного гребца.",
+      "category": "general",
+      "startX": -32,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w412",
+      "answer": "ПРОФСОЮЗ",
+      "clue": "Профессиональный союз - объединение людей, связанных по профессии, по характеру деятельности.",
+      "category": "general",
+      "startX": -13,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w413",
+      "answer": "КРЮЧОК",
+      "clue": "Металлический или из другого твёрдого материала стерженёк с загнутым концом.",
+      "category": "general",
+      "startX": 72,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w414",
+      "answer": "КУЛЬТ",
+      "clue": "В религии: служение божеству и связанные с этим действия, обряды.",
+      "category": "general",
+      "startX": 5,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w415",
+      "answer": "ОБЪЯТИЕ",
+      "clue": "Движение или положение рук, охватывающих кого-нибудь для ласки, выражения дружеских чувств.",
+      "category": "general",
+      "startX": -27,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w416",
+      "answer": "СЫНОК",
+      "clue": "Ласковое обращение пожилого человека к мальчику, молодому мужчине.",
+      "category": "general",
+      "startX": -42,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w417",
+      "answer": "ДЕЯНИЕ",
+      "clue": "Действие, поступок, свершение.",
+      "category": "general",
+      "startX": 16,
+      "startY": 72,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w418",
+      "answer": "ДОВОД",
+      "clue": "Мысль, суждение, приводимые в доказательство чего-нибудь, аргумент.",
+      "category": "general",
+      "startX": -42,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w419",
+      "answer": "ИСХОД",
+      "clue": "Выход откуда-нибудь.",
+      "category": "general",
+      "startX": -21,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w420",
+      "answer": "КОМПЛЕКТ",
+      "clue": "Полный набор, состав кого-чего-нибудь (в полном составе).",
+      "category": "general",
+      "startX": 64,
+      "startY": -32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w421",
+      "answer": "СОЛНЫШКО",
+      "clue": "Ласково о человеке (обычно в обращении).",
+      "category": "general",
+      "startX": -14,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w422",
+      "answer": "СПУСК",
+      "clue": "Место, по которому спускаются.",
+      "category": "general",
+      "startX": 36,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w423",
+      "answer": "ШКОЛЬНИК",
+      "clue": "Ученик школы.",
+      "category": "general",
+      "startX": 50,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w424",
+      "answer": "ГРОМ",
+      "clue": "Сильный грохот, раскаты, сопровождающие молнию во время грозы.",
+      "category": "general",
+      "startX": 11,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w425",
+      "answer": "ГРУНТ",
+      "clue": "Почва, образующая дно водоёма, водного потока; твёрдое дно.",
+      "category": "general",
+      "startX": -7,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w426",
+      "answer": "ОБЫСК",
+      "clue": "Официальный осмотр кого-чего-нибудь с целью найти и изъять предметы, документы, которые могут иметь значение для следствия.",
+      "category": "general",
+      "startX": 19,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w427",
+      "answer": "ОСОБНЯК",
+      "clue": "Благоустроенный дом городского типа, предназначенный для одной семьи и для отдельного учреждения.",
+      "category": "general",
+      "startX": 52,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w428",
+      "answer": "СТОЯНКА",
+      "clue": "Остановка во время движения.",
+      "category": "general",
+      "startX": 9,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w429",
+      "answer": "ТРУП",
+      "clue": "Мёртвое тело человека или животного.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w430",
+      "answer": "ДЕСЯТКА",
+      "clue": "Цифра 10, а также (о сходных или однородных предметах) количество десять.",
+      "category": "general",
+      "startX": 48,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w431",
+      "answer": "ЗЛОСТЬ",
+      "clue": "Злое, раздражённо-враждебное чувство, настроение.",
+      "category": "general",
+      "startX": 15,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w432",
+      "answer": "КОШМАР",
+      "clue": "Тяжёлое, гнетущее сновидение.",
+      "category": "general",
+      "startX": -19,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w433",
+      "answer": "ЛИШЕНИЕ",
+      "clue": "Утрата, потеря.",
+      "category": "general",
+      "startX": -45,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w434",
+      "answer": "НАСЛЕДИЕ",
+      "clue": "Явление духовной жизни, быта, уклада, унаследованное, воспринятое от прежних поколений, от предшественников.",
+      "category": "general",
+      "startX": -3,
+      "startY": -24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w435",
+      "answer": "ОБЕЗЬЯНА",
+      "clue": "Млекопитающее отряда приматов.",
+      "category": "general",
+      "startX": -21,
+      "startY": 51,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w436",
+      "answer": "ОЛИМПИАДА",
+      "clue": "В Древней Греции: промежуток в 4 года между олимпийскими играми.",
+      "category": "general",
+      "startX": 63,
+      "startY": -28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w437",
+      "answer": "ОЧАГ",
+      "clue": "Устройство для разведения и поддержания огня.",
+      "category": "general",
+      "startX": 36,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w438",
+      "answer": "ПАПИРОСА",
+      "clue": "Гильза с табаком для курения.",
+      "category": "general",
+      "startX": -37,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w439",
+      "answer": "ЭНТУЗИАЗМ",
+      "clue": "Высокая степень воодушевления, душевный подъем.",
+      "category": "general",
+      "startX": 71,
+      "startY": -34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w440",
+      "answer": "ФУНДАМЕНТ",
+      "clue": "Основание, служащее опорой для стен здания, для машин, сооружений.",
+      "category": "general",
+      "startX": 7,
+      "startY": 62,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w441",
+      "answer": "ЖИЛИЩЕ",
+      "clue": "Помещение, в котором живут, можно жить.",
+      "category": "general",
+      "startX": 52,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w442",
+      "answer": "ОСВЕЩЕНИЕ",
+      "clue": "Свет от какого-нибудь источника.",
+      "category": "general",
+      "startX": 56,
+      "startY": 28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w443",
+      "answer": "ПЛАВАНИЕ",
+      "clue": "Передвижение по поверхности воды, умение, способность так передвигаться.",
+      "category": "general",
+      "startX": -23,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w444",
+      "answer": "ПОЗОР",
+      "clue": "Бесчестье, постыдное, унизительное положение.",
+      "category": "general",
+      "startX": 51,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w445",
+      "answer": "СТРОЙКА",
+      "clue": "Место, где производится постройка, а также само строящееся сооружение.",
+      "category": "general",
+      "startX": -43,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w446",
+      "answer": "АУКЦИОН",
+      "clue": "Публичная распродажа, при которой покупателем становится тот, кто предложит более высокую цену.",
+      "category": "general",
+      "startX": 50,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w447",
+      "answer": "ВОПЛЬ",
+      "clue": "Громкий и протяжный крик, плач.",
+      "category": "general",
+      "startX": 54,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w448",
+      "answer": "ОПАСЕНИЕ",
+      "clue": "Чувство тревоги, беспокойство, предчувствие опасности.",
+      "category": "general",
+      "startX": -5,
+      "startY": -23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w449",
+      "answer": "ПОЛНОЧЬ",
+      "clue": "Середина ночи, соответствующая 24 часам (двенадцати часам ночи).",
+      "category": "general",
+      "startX": -27,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w450",
+      "answer": "ПРИЛАВОК",
+      "clue": "Род узкого, закрытого спереди стола в магазине, отделяющего полки с товарами и продавцов от покупателей, а также стол для продажи товаров на рынке.",
+      "category": "general",
+      "startX": 30,
+      "startY": 74,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w451",
+      "answer": "ЧЕРТЕЖ",
+      "clue": "Изображение чего-нибудь чертами, линиями на плоскости.",
+      "category": "general",
+      "startX": -5,
+      "startY": -21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w452",
+      "answer": "ЭШЕЛОН",
+      "clue": "Боевой порядок воинских частей, при котором расположение подразделений произведено в глубину или уступами, а не по фронту.",
+      "category": "general",
+      "startX": 71,
+      "startY": -34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w453",
+      "answer": "КВАДРАТ",
+      "clue": "Равносторонний прямоугольник, а также предмет или участок такой формы.",
+      "category": "general",
+      "startX": -33,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w454",
+      "answer": "ОБИТАТЕЛЬ",
+      "clue": "Тот, кто живёт, обитает где-нибудь (о животных).",
+      "category": "general",
+      "startX": -24,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w455",
+      "answer": "СТАРЕЦ",
+      "clue": "Старик (обычно о человеке уважаемом, почитаемом;).",
+      "category": "general",
+      "startX": -10,
+      "startY": 60,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w456",
+      "answer": "ЗАНЯТОСТЬ",
+      "clue": "Наличие работы, обеспеченность работой.",
+      "category": "general",
+      "startX": 11,
+      "startY": 61,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w457",
+      "answer": "КОЛЯСКА",
+      "clue": "Рессорный четырёхколёсный экипаж с откидным верхом.",
+      "category": "general",
+      "startX": 44,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w458",
+      "answer": "РАЗМАХ",
+      "clue": "Расстояние между крайними точками чего-нибудь распростёртого, расставленного, раскрытого.",
+      "category": "general",
+      "startX": 69,
+      "startY": -30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w459",
+      "answer": "РАССТРЕЛ",
+      "clue": "Смертная казнь посредством выстрела (выстрелов).",
+      "category": "general",
+      "startX": -33,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w460",
+      "answer": "ФАШИСТ",
+      "clue": "Сторонник и последователь фашизма, член фашистской партии.",
+      "category": "general",
+      "startX": 70,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w461",
+      "answer": "ИНТЕРВАЛ",
+      "clue": "Промежуток, расстояние между чем-нибудь; перерыв.",
+      "category": "general",
+      "startX": 41,
+      "startY": 69,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w462",
+      "answer": "КУПЕ",
+      "clue": "Закрывающееся дверью отделение в пассажирском вагоне, а также вообще отделение в таком вагоне.",
+      "category": "general",
+      "startX": -11,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w463",
+      "answer": "ОБРЯД",
+      "clue": "Совокупность действий (установленных обычаем или ритуалом), в которых воплощаются какие-нибудь религиозные представления, бытовые традиции.",
+      "category": "general",
+      "startX": -23,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w464",
+      "answer": "ПЕРЕВОРОТ",
+      "clue": "Резкий поворот, перелом в развитии чего-нибудь.",
+      "category": "general",
+      "startX": 32,
+      "startY": 75,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w465",
+      "answer": "ТУПИК",
+      "clue": "Улица, не имеющая сквозного прохода и проезда.",
+      "category": "general",
+      "startX": 56,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w466",
+      "answer": "УПАКОВКА",
+      "clue": "Материал, которым пакуют.",
+      "category": "general",
+      "startX": -23,
+      "startY": 57,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w467",
+      "answer": "ИМПОРТ",
+      "clue": "Ввоз товаров, капиталов, технологии из-за границы; экспорт.",
+      "category": "general",
+      "startX": 70,
+      "startY": -26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w468",
+      "answer": "НЕДОВЕРИЕ",
+      "clue": "Сомнение в правдивости, подозрительность, отсутствие доверия.",
+      "category": "general",
+      "startX": 56,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w469",
+      "answer": "БЕЖЕНЕЦ",
+      "clue": "Человек, оставивший место своего жительства вследствие какого-нибудь бедствия.",
+      "category": "general",
+      "startX": -13,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w470",
+      "answer": "ЛЮБОВНИЦА",
+      "clue": "Женщина, которая находится в связи с мужчиной, не состоя с ним в официальном браке.",
+      "category": "general",
+      "startX": 45,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w471",
+      "answer": "ПОДОБИЕ",
+      "clue": "Что-нибудь сходное с чем-нибудь другим, содержащее образ, вид чего-нибудь.",
+      "category": "general",
+      "startX": -18,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w472",
+      "answer": "ПОЕДИНОК",
+      "clue": "В дворянском обществе: способ защиты личной чести вооруженная борьба двух противников по вызову одного из них, в присутствии секундантов, дуэль.",
+      "category": "general",
+      "startX": 74,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w473",
+      "answer": "МИТИНГ",
+      "clue": "Массовое собрание для обсуждения политических, злободневных вопросов.",
+      "category": "general",
+      "startX": 55,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w474",
+      "answer": "ПАРАДОКС",
+      "clue": "Странное, расходящееся с общепринятым мнением, высказывание, а также мнение, противоречащее (иногда только на первый взгляд) здравому смыслу.",
+      "category": "general",
+      "startX": 9,
+      "startY": 56,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w475",
+      "answer": "РОЖДЕСТВО",
+      "clue": "Один из христианских (у православных один из двенадцати основных) праздников в память рождения Иисуса Христа (25 декабря/7 января).",
+      "category": "general",
+      "startX": -24,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w476",
+      "answer": "ФЕРМА",
+      "clue": "Животноводческое подразделение в хозяйстве совхоза или колхоза, а также специализированное звероводческое хозяйство.",
+      "category": "general",
+      "startX": -9,
+      "startY": -13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w477",
+      "answer": "ГОРКА",
+      "clue": "Застеклённый шкафчик для красивой посуды, фарфора.",
+      "category": "general",
+      "startX": 58,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w478",
+      "answer": "ГОРШОК",
+      "clue": "Округлый глиняный сосуд для приготовления и хранения пищи.",
+      "category": "general",
+      "startX": -34,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w479",
+      "answer": "КАССЕТА",
+      "clue": "Стандартное по форме устройство, в которое вмещаются какие-нибудь детали, предметы, материалы.",
+      "category": "general",
+      "startX": -37,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w480",
+      "answer": "ОСМОТР",
+      "clue": "Контрольное обследование.",
+      "category": "general",
+      "startX": 53,
+      "startY": 28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w481",
+      "answer": "ПАНИКА",
+      "clue": "Крайний, неудержимый страх, сразу охватывающий человека или многих людей.",
+      "category": "general",
+      "startX": 22,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w482",
+      "answer": "ПОЖЕЛАНИЕ",
+      "clue": "Мнение о желательности осуществления чего-нибудь.",
+      "category": "general",
+      "startX": -19,
+      "startY": -13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w483",
+      "answer": "ПОЧЕРК",
+      "clue": "Манера писать, характер начертаний букв в письме.",
+      "category": "general",
+      "startX": 39,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w484",
+      "answer": "РАВЕНСТВО",
+      "clue": "Полное сходство, подобие (по величине, качеству, достоинству).",
+      "category": "general",
+      "startX": 3,
+      "startY": 60,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w485",
+      "answer": "МОНОЛОГ",
+      "clue": "Речь одного лица, обращённая к слушателям или к самому себе.",
+      "category": "general",
+      "startX": 37,
+      "startY": 76,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w486",
+      "answer": "ПЯТЕРКА",
+      "clue": "Цифра, а также (о сходных или однородных предметах) количество пять.",
+      "category": "general",
+      "startX": -27,
+      "startY": 31,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w487",
+      "answer": "СВОД",
+      "clue": "Сведённые в одно целое и расположенные в известном порядке сведения, материалы, тексты.",
+      "category": "general",
+      "startX": 34,
+      "startY": 75,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w488",
+      "answer": "ТВАРЬ",
+      "clue": "Также Всякое живое существо.",
+      "category": "general",
+      "startX": 53,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w489",
+      "answer": "ЗАГОТОВКА",
+      "clue": "Закупка сельскохозяйственных продуктов государственными или кооперативными организациями.",
+      "category": "general",
+      "startX": -21,
+      "startY": 54,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w490",
+      "answer": "ИСПУГ",
+      "clue": "Внезапное чувство страха, состояние испугавшегося.",
+      "category": "general",
+      "startX": 32,
+      "startY": 72,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w491",
+      "answer": "МРАК",
+      "clue": "Глубокая, непроглядная тьма.",
+      "category": "general",
+      "startX": -9,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w492",
+      "answer": "МУНДИР",
+      "clue": "Военная или гражданская форменная одежда.",
+      "category": "general",
+      "startX": -25,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w493",
+      "answer": "ПУЗЫРЬ",
+      "clue": "Наполненный воздухом прозрачный шарик в жидкости, жидкой массе.",
+      "category": "general",
+      "startX": 57,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w494",
+      "answer": "БЕЗДНА",
+      "clue": "Глубокая пропасть, пучина.",
+      "category": "general",
+      "startX": -4,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w495",
+      "answer": "ИЕРАРХИЯ",
+      "clue": "Порядок подчинения низших (чинов, должностей) высшим; вообще расположение от низшего к высшему или от высшего к низшему.",
+      "category": "general",
+      "startX": 62,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w496",
+      "answer": "МАТУШКА",
+      "clue": "Обращение к женщине, обычно пожилой.",
+      "category": "general",
+      "startX": -25,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w497",
+      "answer": "ОЧКИ",
+      "clue": "Оптический прибор из двух стекол на дужках для исправления недостатков зрения или защиты глаз от повреждений.",
+      "category": "tech",
+      "startX": -11,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w498",
+      "answer": "ПОКОЙНИК",
+      "clue": "Умерший, мёртвый человек, мертвец.",
+      "category": "general",
+      "startX": 58,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w499",
+      "answer": "СВЯЗКА",
+      "clue": "Несколько однородных предметов, связанных вместе.",
+      "category": "general",
+      "startX": 56,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w500",
+      "answer": "ТРИБУНА",
+      "clue": "Возвышение для оратора.",
+      "category": "general",
+      "startX": 24,
+      "startY": 78,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w501",
+      "answer": "АНАЛОГ",
+      "clue": "Нечто сходное, подобное чему-нибудь.",
+      "category": "general",
+      "startX": 0,
+      "startY": -24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w502",
+      "answer": "ЗНАТОК",
+      "clue": "Человек, обладающий большими знаниями в чём-нибудь, тонким пониманием чего-нибудь (о рассуждающем самоуверенно по поводу того, в чём мало сведущ;).",
+      "category": "general",
+      "startX": 66,
+      "startY": -22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w503",
+      "answer": "ПОКАЗ",
+      "clue": "Публичная демонстрация чего-либо.",
+      "category": "general",
+      "startX": 39,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w504",
+      "answer": "ТВОРЕЦ",
+      "clue": "Человек, который создает, создал что-нибудь творчески.",
+      "category": "general",
+      "startX": 58,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w505",
+      "answer": "ГЛОТОК",
+      "clue": "Количество жидкости, выпиваемое при одном глотательном движении.",
+      "category": "general",
+      "startX": -5,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w506",
+      "answer": "ОВРАГ",
+      "clue": "Глубокая длинная с крутыми склонами впадина на поверхности земли.",
+      "category": "general",
+      "startX": 57,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w507",
+      "answer": "ВИЗА",
+      "clue": "Пометка должностного лица на документе.",
+      "category": "general",
+      "startX": -6,
+      "startY": 68,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w508",
+      "answer": "ГОНЩИК",
+      "clue": "Спортсмен участник гонок.",
+      "category": "general",
+      "startX": -16,
+      "startY": 60,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w509",
+      "answer": "ЗАНАВЕСКА",
+      "clue": "Полотнище, отрезок ткани для закрывания, отгораживания чего-нибудь.",
+      "category": "general",
+      "startX": -6,
+      "startY": 70,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w510",
+      "answer": "ПРОЕЗД",
+      "clue": "Место, где можно проехать.",
+      "category": "general",
+      "startX": 52,
+      "startY": -24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w511",
+      "answer": "УТРАТА",
+      "clue": "Потеря, урон (о чьей-нибудь смерти;).",
+      "category": "general",
+      "startX": 57,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w512",
+      "answer": "УЧЕБА",
+      "clue": "Учение, обучение.",
+      "category": "general",
+      "startX": 45,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w513",
+      "answer": "ВЕРСТА",
+      "clue": "Старая русская мера длины, равная,06 км.",
+      "category": "general",
+      "startX": 16,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w514",
+      "answer": "ЗАГОВОР",
+      "clue": "Тайное соглашение о совместных действиях против кого-нибудь в политических и других целях.",
+      "category": "general",
+      "startX": 60,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w515",
+      "answer": "ПИСАНИЕ",
+      "clue": "То, что написано, письмо, сочинение.",
+      "category": "general",
+      "startX": 44,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w516",
+      "answer": "ПРОЗВИЩЕ",
+      "clue": "Название, даваемое человеку по какой-нибудь характерной его черте, свойству.",
+      "category": "general",
+      "startX": 38,
+      "startY": 74,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w517",
+      "answer": "ДОГАДКА",
+      "clue": "Предположение о вероятности, возможности чего-нибудь (недоумевая, не находить объяснения чему-нибудь).",
+      "category": "general",
+      "startX": 73,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w518",
+      "answer": "ТРУСЫ",
+      "clue": "Короткие спортивные штаны.",
+      "category": "general",
+      "startX": 23,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w519",
+      "answer": "ВЛАДЫКА",
+      "clue": "Титулование архиерея.",
+      "category": "general",
+      "startX": -15,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w520",
+      "answer": "НОВИНКА",
+      "clue": "Что-либо новое, впервые изготовленное, недавно появившееся.",
+      "category": "general",
+      "startX": 19,
+      "startY": 72,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w521",
+      "answer": "ЭКОНОМИЯ",
+      "clue": "Бережливость, расчетливость при расходовании чего-либо.",
+      "category": "general",
+      "startX": 29,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w522",
+      "answer": "БАНДА",
+      "clue": "Разбойная, преступная группа, шайка.",
+      "category": "general",
+      "startX": 47,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w523",
+      "answer": "БОРЕЦ",
+      "clue": "Человек, который борется во имя защиты, осуществления чего-нибудь (обычно передового, прогрессивного).",
+      "category": "general",
+      "startX": 52,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w524",
+      "answer": "ИНТУИЦИЯ",
+      "clue": "Чутьё, тонкое понимание, проникновение в самую суть чего-нибудь.",
+      "category": "general",
+      "startX": -30,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w525",
+      "answer": "КОНТУР",
+      "clue": "Внешнее очертание чего-нибудь.",
+      "category": "general",
+      "startX": 55,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w526",
+      "answer": "ОТМЕТКА",
+      "clue": "Знак, сделанный на чём-нибудь.",
+      "category": "general",
+      "startX": 14,
+      "startY": 77,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w527",
+      "answer": "РЕВНОСТЬ",
+      "clue": "Мучительное сомнение в чьей-нибудь верности, любви.",
+      "category": "general",
+      "startX": -28,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w528",
+      "answer": "ФУРАЖКА",
+      "clue": "Мужской головной убор с жёстким околышем и козырьком.",
+      "category": "general",
+      "startX": 7,
+      "startY": 62,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w529",
+      "answer": "ЗАПОВЕДЬ",
+      "clue": "Нравственное предписание, религиозный завет или нерушимое правило.",
+      "category": "general",
+      "startX": 60,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w530",
+      "answer": "МАЙКА",
+      "clue": "Трикотажная, обычно нижняя, рубашка без рукавов и воротника.",
+      "category": "general",
+      "startX": 60,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w531",
+      "answer": "МУКА",
+      "clue": "Сильное физическое или нравственное страдание.",
+      "category": "science",
+      "startX": -26,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w532",
+      "answer": "НАРЫ",
+      "clue": "Приспособление в виде настила из досок, предназначенное для того, чтобы спать.",
+      "category": "general",
+      "startX": -8,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w533",
+      "answer": "ИСЛАМ",
+      "clue": "Распространившаяся во многих странах Востока одна из трёх мировых религий, возникшая в Аравии в 7 веке.",
+      "category": "general",
+      "startX": 56,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w534",
+      "answer": "МУЗЫКАНТ",
+      "clue": "Артист, играющий на музыкальном инструменте, а также вообще человек, занимающийся такой игрой.",
+      "category": "cinema",
+      "startX": 60,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w535",
+      "answer": "САНКЦИЯ",
+      "clue": "Утверждение чего-нибудь высшей инстанцией, разрешение.",
+      "category": "general",
+      "startX": -28,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w536",
+      "answer": "ОЧИСТКА",
+      "clue": "Снятие с кого-либо вины; оправдание.",
+      "category": "general",
+      "startX": 21,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w537",
+      "answer": "ТЕРРАСА",
+      "clue": "Летняя открытая (без стен) пристройка к дому, зданию.",
+      "category": "general",
+      "startX": -43,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w538",
+      "answer": "УПРЕК",
+      "clue": "Выражение неудовольствия, неодобрения, обвинение.",
+      "category": "general",
+      "startX": -45,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w539",
+      "answer": "СХВАТКА",
+      "clue": "Столкновение в бою, борьбе, а также вообще состязание, спор.",
+      "category": "general",
+      "startX": 67,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w540",
+      "answer": "ТЕРРОР",
+      "clue": "Устрашение своих политических противников, выражающееся в физическом насилии, вплоть до уничтожения.",
+      "category": "general",
+      "startX": -30,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w541",
+      "answer": "ХУТОР",
+      "clue": "Обособленный земельный участок с усадьбой владельца.",
+      "category": "general",
+      "startX": 30,
+      "startY": 83,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w542",
+      "answer": "БИРЖА",
+      "clue": "Учреждение, в котором осуществляются финансовые, коммерческие операции с ценными бумагами, валютой или массовыми товарами, продаваемыми по стандартам или образцам.",
+      "category": "general",
+      "startX": -11,
+      "startY": 26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w543",
+      "answer": "ВЗЫСКАНИЕ",
+      "clue": "Наказание, мера воздействия.",
+      "category": "general",
+      "startX": -38,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w544",
+      "answer": "ДОМИК",
+      "clue": "Жилище животных, птиц, насекомых.",
+      "category": "general",
+      "startX": 66,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w545",
+      "answer": "НАЛЕТ",
+      "clue": "Стремительное и внезапное нападение.",
+      "category": "general",
+      "startX": 60,
+      "startY": 41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w546",
+      "answer": "ИНСПЕКЦИЯ",
+      "clue": "Организация, осуществляющая инспектирование чего-нибудь.",
+      "category": "general",
+      "startX": -30,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w547",
+      "answer": "НОВИЧОК",
+      "clue": "Новый ученик, поступивший в класс позже других.",
+      "category": "general",
+      "startX": -2,
+      "startY": 68,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w548",
+      "answer": "ОБОЧИНА",
+      "clue": "Боковая часть, край (дороги, пути).",
+      "category": "general",
+      "startX": 9,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w549",
+      "answer": "ПАРАМЕТР",
+      "clue": "Величина, характеризующая какое-нибудь основное свойство машины, устройства, системы или явления, процесса.",
+      "category": "tech",
+      "startX": -31,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w550",
+      "answer": "ПРОРЫВ",
+      "clue": "Место, где что-нибудь прорвано или где прорвалось, прорвались.",
+      "category": "general",
+      "startX": -36,
+      "startY": 15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w551",
+      "answer": "ФАСАД",
+      "clue": "Передняя сторона здания, сооружения.",
+      "category": "general",
+      "startX": 64,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w552",
+      "answer": "АНАЛОГИЯ",
+      "clue": "Сходство в каком-нибудь отношении между явлениями, предметами, понятиями.",
+      "category": "general",
+      "startX": 73,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w553",
+      "answer": "ДЕРЬМО",
+      "clue": "О ком-чём-нибудь негодном, гадком.",
+      "category": "general",
+      "startX": -16,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w554",
+      "answer": "СЕРВИС",
+      "clue": "Оказание услуг, удовлетворение бытовых потребностей населения.",
+      "category": "general",
+      "startX": -34,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w555",
+      "answer": "СМЕЛОСТЬ",
+      "clue": "Смелое поведение, решимость.",
+      "category": "general",
+      "startX": 16,
+      "startY": 76,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w556",
+      "answer": "ХЛОПОТЫ",
+      "clue": "Действия, связанные с ходатайствовать за кого-что-нибудь, с просьбами.",
+      "category": "general",
+      "startX": -14,
+      "startY": 56,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_asia_silkroad_w557",
+      "answer": "МИСТЕР",
+      "clue": "В англоговорящих странах: вежливое обращение к мужчине (обычно перед именем, фамилией).",
+      "category": "general",
+      "startX": 26,
+      "startY": 77,
+      "direction": "V",
+      "tier": 2
+    }
+  ],
+  "sampleWords": [
+    "ПРОКУРОР",
+    "ПРИЯТЕЛЬ",
+    "НАБОР",
+    "УКАЗАНИЕ",
+    "СДЕЛКА"
+  ]
+}

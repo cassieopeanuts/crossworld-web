@@ -1,0 +1,5324 @@
+{
+  "regionId": "region_africa_sahara",
+  "regionName": "Сахара Древней Мудрости",
+  "continentName": "Африка",
+  "difficulty": 2,
+  "wordsCount": 530,
+  "lettersCount": 2801,
+  "intersectionsCount": 551,
+  "boundingBox": {
+    "minX": -16,
+    "maxX": 88,
+    "minY": -49,
+    "maxY": 88
+  },
+  "words": [
+    {
+      "id": "region_africa_sahara_w1",
+      "answer": "РАБОТА",
+      "clue": "Трудовая деятельность человека, направленная на созидание ценностей",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w2",
+      "answer": "РУКА",
+      "clue": "Верхняя конечность человека от плеча до кончиков пальцев",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w3",
+      "answer": "ГЛАЗ",
+      "clue": "Орган зрительного восприятия света, формы и цвета предметов",
+      "category": "nature",
+      "startX": 5,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w4",
+      "answer": "ВОПРОС",
+      "clue": "Обращение, направленное на получение каких-нибудь сведений, требующее ответа.",
+      "category": "general",
+      "startX": 3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w5",
+      "answer": "СТРАНА",
+      "clue": "Определенная географическая территория, составляющая политическое государство",
+      "category": "geography",
+      "startX": 3,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w6",
+      "answer": "ГОЛОВА",
+      "clue": "Верхняя часть тела человека или животного, вмещающая головной мозг",
+      "category": "general",
+      "startX": 5,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w7",
+      "answer": "СТОРОНА",
+      "clue": "Направление, а также пространство, место, расположенное в каком-нибудь направлении от кого-чего-нибудь и (дать полную свободу идти куда угодно;).",
+      "category": "general",
+      "startX": 8,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w8",
+      "answer": "ГОРОД",
+      "clue": "Крупный населенный пункт, жители которого заняты вне сельского хозяйства",
+      "category": "geography",
+      "startX": 7,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w9",
+      "answer": "ИСТОРИЯ",
+      "clue": "Наука о прошлом человечества и закономерностях развития общества",
+      "category": "history",
+      "startX": 7,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w10",
+      "answer": "ПРОБЛЕМА",
+      "clue": "Сложный вопрос, задача, требующие разрешения, исследования.",
+      "category": "general",
+      "startX": 5,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w11",
+      "answer": "РЕЗУЛЬТАТ",
+      "clue": "То, что получено в завершение какой-нибудь деятельности, работы, итог.",
+      "category": "general",
+      "startX": 4,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w12",
+      "answer": "СТАТЬЯ",
+      "clue": "Научное или публицистическое сочинение небольшого размера.",
+      "category": "general",
+      "startX": 10,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w13",
+      "answer": "КОМПАНИЯ",
+      "clue": "Общество, группа лиц, проводящих вместе время.",
+      "category": "general",
+      "startX": 1,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w14",
+      "answer": "ЯЗЫК",
+      "clue": "Сложная система знаков и звуков, главное средство общения людей",
+      "category": "general",
+      "startX": 13,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w15",
+      "answer": "РАЗВИТИЕ",
+      "clue": "Степень сознательности, просвещённости, культурности.",
+      "category": "general",
+      "startX": 7,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w16",
+      "answer": "СРЕДСТВО",
+      "clue": "Приём, способ действия для достижения чего-нибудь (ничем не брезгует кто-нибудь для достижения своих целей, успеха;).",
+      "category": "general",
+      "startX": 14,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w17",
+      "answer": "КВАРТИРА",
+      "clue": "Отдельное изолированное жилое помещение из комнат в многоквартирном доме",
+      "category": "general",
+      "startX": 1,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w18",
+      "answer": "РУБЛЬ",
+      "clue": "Основная денежная единица России, равная 100 копейкам.",
+      "category": "history",
+      "startX": 1,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w19",
+      "answer": "ВНИМАНИЕ",
+      "clue": "Сосредоточенность познавательной деятельности на определенном объекте",
+      "category": "science",
+      "startX": 14,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w20",
+      "answer": "ПРОГРАММА",
+      "clue": "Последовательность машинных инструкций для исполнения компьютером",
+      "category": "tech",
+      "startX": 0,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w21",
+      "answer": "КАЧЕСТВО",
+      "clue": "Совокупность существенных признаков, свойств, особенностей, отличающих предмет или явление от других и придающих ему определённость.",
+      "category": "general",
+      "startX": 8,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w22",
+      "answer": "МЫСЛЬ",
+      "clue": "Мыслительный процесс, мышление.",
+      "category": "general",
+      "startX": 17,
+      "startY": 6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w23",
+      "answer": "ДЕЙСТВИЕ",
+      "clue": "Проявление какой-нибудь энергии, деятельности, а также сама сила, деятельность, функционирование чего-нибудь.",
+      "category": "general",
+      "startX": 14,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w24",
+      "answer": "АВТОР",
+      "clue": "Создатель литературного произведения, картины или научного труда",
+      "category": "cinema",
+      "startX": 7,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w25",
+      "answer": "ОБЩЕСТВО",
+      "clue": "Совокупность людей, объединённых исторически обусловленными социальными формами совместной жизни и деятельности.",
+      "category": "general",
+      "startX": 10,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w26",
+      "answer": "ПРЕЗИДЕНТ",
+      "clue": "В странах с республиканской формой правления: глава государства.",
+      "category": "general",
+      "startX": 4,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w27",
+      "answer": "ПОМОЩЬ",
+      "clue": "Содействие кому-нибудь в чём-нибудь, участие в чём-нибудь, приносящее облегчение.",
+      "category": "general",
+      "startX": 4,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w28",
+      "answer": "СМЕРТЬ",
+      "clue": "Естественное прекращение жизнедеятельности организма.",
+      "category": "science",
+      "startX": 17,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w29",
+      "answer": "СИТУАЦИЯ",
+      "clue": "Совокупность обстоятельств, положение, обстановка.",
+      "category": "general",
+      "startX": 8,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w30",
+      "answer": "СОСТОЯНИЕ",
+      "clue": "Положение, внешние или внутренние обстоятельства, в которых находится кто-что-нибудь.",
+      "category": "general",
+      "startX": 14,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w31",
+      "answer": "ИНСТИТУТ",
+      "clue": "Высшее учебное или научно-исследовательское специализированное заведение",
+      "category": "science",
+      "startX": 12,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w32",
+      "answer": "АРМИЯ",
+      "clue": "Совокупность вооруженных сухопутных и морских сил государства",
+      "category": "history",
+      "startX": 2,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w33",
+      "answer": "ГЕРОЙ",
+      "clue": "Человек, совершивший подвиг мужества, доблести и самоотверженности",
+      "category": "history",
+      "startX": 18,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w34",
+      "answer": "ДИРЕКТОР",
+      "clue": "Руководитель предприятия, организации или образовательного учреждения",
+      "category": "general",
+      "startX": 15,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w35",
+      "answer": "ДОКУМЕНТ",
+      "clue": "Деловая бумага, подтверждающая какой-нибудь факт или право на что-нибудь.",
+      "category": "history",
+      "startX": 9,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w36",
+      "answer": "РАЗГОВОР",
+      "clue": "Словесный обмен сведениями, мнениями, беседа.",
+      "category": "general",
+      "startX": 20,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w37",
+      "answer": "ПОЛОЖЕНИЕ",
+      "clue": "Местонахождение в пространстве.",
+      "category": "general",
+      "startX": 19,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w38",
+      "answer": "ИСКУССТВО",
+      "clue": "Образное творческое осмысление и отражение действительности человеком",
+      "category": "cinema",
+      "startX": 10,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w39",
+      "answer": "ФИЛЬМ",
+      "clue": "Кинематографическое аудиовизуальное произведение на экране",
+      "category": "cinema",
+      "startX": 14,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w40",
+      "answer": "ВОЗДУХ",
+      "clue": "Естественная смесь газов атмосферы, главным образом азота и кислорода",
+      "category": "science",
+      "startX": 6,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w41",
+      "answer": "МУЖЧИНА",
+      "clue": "Лицо, противоположное женщине по полу.",
+      "category": "general",
+      "startX": 13,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w42",
+      "answer": "ПАРТИЯ",
+      "clue": "Политическая организация какого-нибудь общественного слоя, выражающая и защищающая его интересы, руководящая им для достижения определённых целей и имеющая свою программу.",
+      "category": "general",
+      "startX": 14,
+      "startY": 12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w43",
+      "answer": "ПЛАН",
+      "clue": "Чертёж, изображающий на плоскости какую-нибудь местность, сооружение.",
+      "category": "geography",
+      "startX": 14,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w44",
+      "answer": "ПОЛЕ",
+      "clue": "Обширный безлесный ровный земельный участок, распаханный под посевы",
+      "category": "geography",
+      "startX": 7,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w45",
+      "answer": "ДВИЖЕНИЕ",
+      "clue": "Форма существования материи, непрерывный процесс развития материального мира.",
+      "category": "general",
+      "startX": 9,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w46",
+      "answer": "РИСУНОК",
+      "clue": "Изображение на плоскости, выполненное линиями и штрихами от руки",
+      "category": "cinema",
+      "startX": 9,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w47",
+      "answer": "ВЕЩЬ",
+      "clue": "Отдельный предмет, изделие.",
+      "category": "general",
+      "startX": 8,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w48",
+      "answer": "МАТЕРИАЛ",
+      "clue": "Предметы, вещества, идущие на изготовление чего-нибудь.",
+      "category": "general",
+      "startX": 24,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w49",
+      "answer": "НЕДЕЛЯ",
+      "clue": "Единица исчисления времени, равная семи дням, вообще срок в семь дней.",
+      "category": "general",
+      "startX": 13,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w50",
+      "answer": "МУЗЫКА",
+      "clue": "Искусство сочетания и организации звуков во времени",
+      "category": "cinema",
+      "startX": 24,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w51",
+      "answer": "САМОЛЕТ",
+      "clue": "Летательный аппарат тяжелее воздуха с крылом и тягой реактивных двигателей",
+      "category": "tech",
+      "startX": 29,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w52",
+      "answer": "КУЛЬТУРА",
+      "clue": "Совокупность производственных, общественных и духовных достижений людей.",
+      "category": "general",
+      "startX": 15,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w53",
+      "answer": "ЖУРНАЛ",
+      "clue": "Периодическое многостраничное печатное издание со статьями и иллюстрациями",
+      "category": "general",
+      "startX": 13,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w54",
+      "answer": "МОРЕ",
+      "clue": "Крупный водоем с соленой водой, соединенный проливами с океаном",
+      "category": "geography",
+      "startX": 28,
+      "startY": 13,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w55",
+      "answer": "ГРАНИЦА",
+      "clue": "Линия раздела между территориями смежных государств",
+      "category": "geography",
+      "startX": 2,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w56",
+      "answer": "СЧАСТЬЕ",
+      "clue": "Состояние глубокого душевного восторга, радости и удовлетворенности",
+      "category": "general",
+      "startX": 22,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w57",
+      "answer": "ОБЪЕКТ",
+      "clue": "В философии: то, что существует вне нас и независимо от нашего сознания, явление внешнего мира.",
+      "category": "general",
+      "startX": 4,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w58",
+      "answer": "СОЗДАНИЕ",
+      "clue": "То, что создано, произведение.",
+      "category": "general",
+      "startX": 22,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w59",
+      "answer": "ВЕТЕР",
+      "clue": "Горизонтальное перемещение масс воздуха из зон высокого давления в низкое",
+      "category": "nature",
+      "startX": 31,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w60",
+      "answer": "КРОВЬ",
+      "clue": "У человека и позвоночных животных: обращающаяся в кровеносной системе красная жидкость (жидкая ткань), обеспечивающая питание и обмен веществ всех клеток.",
+      "category": "science",
+      "startX": 14,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w61",
+      "answer": "РАЙОН",
+      "clue": "Местность, выделяющаяся по каким-нибудь признакам, особенностям.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w62",
+      "answer": "СТРУКТУРА",
+      "clue": "Строение, внутреннее устройство.",
+      "category": "tech",
+      "startX": 9,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w63",
+      "answer": "ГРАЖДАНИН",
+      "clue": "Лицо, принадлежащее к постоянному населению данного государства, пользующееся его защитой и наделённое совокупностью прав и обязанностей.",
+      "category": "general",
+      "startX": 18,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w64",
+      "answer": "НАЧАЛЬНИК",
+      "clue": "Должностное лицо, руководящее, заведующее чем-нибудь.",
+      "category": "general",
+      "startX": 13,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w65",
+      "answer": "МЕТОД",
+      "clue": "Способ теоретического исследования или практического осуществления чего-нибудь.",
+      "category": "general",
+      "startX": 8,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w66",
+      "answer": "НАСЕЛЕНИЕ",
+      "clue": "Жители какого-нибудь места, местности.",
+      "category": "nature",
+      "startX": 13,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w67",
+      "answer": "ХАРАКТЕР",
+      "clue": "Совокупность психических, духовных свойств человека, обнаруживающихся в его поведении.",
+      "category": "general",
+      "startX": -4,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w68",
+      "answer": "СНЕГ",
+      "clue": "Твердые зимние осадки в виде кружевных ледяных кристаллов-снежинок",
+      "category": "nature",
+      "startX": 15,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w69",
+      "answer": "ПОЛИТИКА",
+      "clue": "Деятельность органов государственной власти и государственного управления, отражающая общественный строй и экономическую структуру страны, а также деятельность партий и других организаций, общественных группировок, определяемая их интересами и целями.",
+      "category": "general",
+      "startX": 17,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w70",
+      "answer": "УГОЛ",
+      "clue": "В геометрии: плоская фигура, образованная двумя лучами, исходящими из одной точки.",
+      "category": "science",
+      "startX": 15,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w71",
+      "answer": "ПИСАТЕЛЬ",
+      "clue": "Человек, который занимается литературным трудом, пишет художественные литературные произведения.",
+      "category": "cinema",
+      "startX": 17,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w72",
+      "answer": "ПРАЗДНИК",
+      "clue": "Особый торжественный день, посвященный памятной дате или обычаю",
+      "category": "general",
+      "startX": 3,
+      "startY": 31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w73",
+      "answer": "ИЗМЕНЕНИЕ",
+      "clue": "Поправка, перемена, изменяющая что-нибудь прежнее.",
+      "category": "general",
+      "startX": 6,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w74",
+      "answer": "ЧИТАТЕЛЬ",
+      "clue": "Человек, увлеченный чтением художественных или научных книг",
+      "category": "general",
+      "startX": 5,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w75",
+      "answer": "СПЕКТАКЛЬ",
+      "clue": "Театральное представление.",
+      "category": "cinema",
+      "startX": 3,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w76",
+      "answer": "ТЕЧЕНИЕ",
+      "clue": "Поток воды, воздуха; направление такого потока.",
+      "category": "general",
+      "startX": 31,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w77",
+      "answer": "СОЮЗ",
+      "clue": "Тесное единение, связь классов, групп, отдельных лиц.",
+      "category": "general",
+      "startX": 19,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w78",
+      "answer": "ЗНАК",
+      "clue": "Материальный предмет или графический символ, несущий условное значение",
+      "category": "general",
+      "startX": 26,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w79",
+      "answer": "ХЛЕБ",
+      "clue": "Главный продукт питания из запеченного мучного теста, всему голова",
+      "category": "general",
+      "startX": -4,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w80",
+      "answer": "СКОРОСТЬ",
+      "clue": "Быстрота перемещения тела, отношение пройденного пути ко времени",
+      "category": "science",
+      "startX": 16,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w81",
+      "answer": "ПАМЯТНИК",
+      "clue": "Архитектурное или скульптурное сооружение в память о выдающейся личности",
+      "category": "history",
+      "startX": 35,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w82",
+      "answer": "ОПЕРАЦИЯ",
+      "clue": "Лечебная помощь, выражающаяся в непосредственном механическом воздействии на ткани, органы (обработка ран, удаление, вскрытие патологического очага).",
+      "category": "science",
+      "startX": 10,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w83",
+      "answer": "НАЗВАНИЕ",
+      "clue": "Словесное обозначение вещи, явления.",
+      "category": "cinema",
+      "startX": 31,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w84",
+      "answer": "ДОЛЯ",
+      "clue": "Часть чего-нибудь (большая и лучшая часть чего-нибудь).",
+      "category": "history",
+      "startX": 9,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w85",
+      "answer": "ДВОРЕЦ",
+      "clue": "Монументальное парадное здание, резиденция царствующих особ",
+      "category": "history",
+      "startX": 15,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w86",
+      "answer": "АРТИСТ",
+      "clue": "Человек, профессионально занимающийся сценическим искусством",
+      "category": "cinema",
+      "startX": 20,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w87",
+      "answer": "ОЦЕНКА",
+      "clue": "Мнение о ценности, уровне или значении кого-чего-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w88",
+      "answer": "ВОЛНА",
+      "clue": "Колебательное движение, распространяющееся в водной или иной среде",
+      "category": "science",
+      "startX": 23,
+      "startY": -22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w89",
+      "answer": "РАСТЕНИЕ",
+      "clue": "Организм, способный вырабатывать органические вещества фотосинтезом",
+      "category": "nature",
+      "startX": -2,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w90",
+      "answer": "ТЕНЬ",
+      "clue": "Темная область пространства, куда не проникают прямые световые лучи от источника",
+      "category": "nature",
+      "startX": 16,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w91",
+      "answer": "УЧАСТНИК",
+      "clue": "Тот, кто участвует, участвовал в чём-нибудь.",
+      "category": "geography",
+      "startX": 33,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w92",
+      "answer": "ОСНОВАНИЕ",
+      "clue": "Опорная часть предмета, сооружения, основа.",
+      "category": "general",
+      "startX": 19,
+      "startY": -22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w93",
+      "answer": "ПОЛОВИНА",
+      "clue": "Одна из двух равных частей, вместе составляющих целое.",
+      "category": "general",
+      "startX": 37,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w94",
+      "answer": "ПОЗИЦИЯ",
+      "clue": "Положение, расположение.",
+      "category": "general",
+      "startX": 37,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w95",
+      "answer": "ЦВЕТОК",
+      "clue": "Орган семенного размножения растений с яркими лепестками и венчиком",
+      "category": "nature",
+      "startX": 15,
+      "startY": 35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w96",
+      "answer": "ЭКОНОМИКА",
+      "clue": "Совокупность производственных отношений, соответствующих определенной ступени развития производительных сил.",
+      "category": "general",
+      "startX": 20,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w97",
+      "answer": "ВЫСТАВКА",
+      "clue": "Публичный показ достижений искусства, науки или промышленности",
+      "category": "cinema",
+      "startX": 12,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w98",
+      "answer": "ГОСПОДИН",
+      "clue": "Человек из привилегированных кругов.",
+      "category": "general",
+      "startX": 40,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w99",
+      "answer": "СТАРИК",
+      "clue": "Мужчина, достигший старости.",
+      "category": "general",
+      "startX": 20,
+      "startY": -22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w100",
+      "answer": "МИЛЛИОН",
+      "clue": "Число и количество, равное тысяче тысяч.",
+      "category": "general",
+      "startX": 26,
+      "startY": -23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w101",
+      "answer": "ЛЕСТНИЦА",
+      "clue": "Ряд ступеней для вертикального подъема на другие этажи или высоту",
+      "category": "general",
+      "startX": 16,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w102",
+      "answer": "ВОЖДЬ",
+      "clue": "Признанный руководитель племени, партии или народных масс",
+      "category": "history",
+      "startX": 39,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w103",
+      "answer": "ЛИДЕР",
+      "clue": "Глава, руководитель политической партии, общественно-политической организации или вообще какой-нибудь группы людей; человек, пользующийся авторитетом и влиянием в каком-нибудь коллективе.",
+      "category": "history",
+      "startX": -2,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w104",
+      "answer": "ТРУБА",
+      "clue": "Длинное полое цилиндрическое изделие для транспортировки жидкостей и газов",
+      "category": "tech",
+      "startX": 14,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w105",
+      "answer": "ТЕКСТ",
+      "clue": "Всякая записанная речь (литературное произведение, сочинение, документ, а также часть, отрывок из них).",
+      "category": "general",
+      "startX": 22,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w106",
+      "answer": "ФЛОТ",
+      "clue": "Совокупность военных боевых или транспортных гражданских кораблей страны",
+      "category": "history",
+      "startX": -2,
+      "startY": 21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w107",
+      "answer": "КОЛХОЗ",
+      "clue": "Коллективное сельскохозяйственное хозяйство советской эпохи",
+      "category": "history",
+      "startX": 13,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w108",
+      "answer": "СОЗНАНИЕ",
+      "clue": "Человеческая способность к воспроизведению действительности в мышлении; психическая деятельность как отражение действительности.",
+      "category": "general",
+      "startX": 39,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w109",
+      "answer": "БАШНЯ",
+      "clue": "Высокое узкое архитектурное сооружение, возвышающееся над окружением",
+      "category": "history",
+      "startX": 3,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w110",
+      "answer": "КЛЮЧ",
+      "clue": "Металлический инструмент со сложным профилем для отпирания замка",
+      "category": "general",
+      "startX": 35,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w111",
+      "answer": "СРЕДА",
+      "clue": "Вещество, заполняющее пространство, а также тела, окружающие что-нибудь (жидкая или твёрдая смесь веществ, на которой выращиваются микроорганизмы; также: условия, благоприятные для существования, порождения чего-нибудь).",
+      "category": "general",
+      "startX": 13,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w112",
+      "answer": "СЛУХ",
+      "clue": "Способность уха человека воспринимать звуковые волны окружающего мира",
+      "category": "science",
+      "startX": 18,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w113",
+      "answer": "ЗВОНОК",
+      "clue": "Устройство для подачи звукового сигнала или сам этот сигнал",
+      "category": "general",
+      "startX": 13,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w114",
+      "answer": "ЛЕГЕНДА",
+      "clue": "Поэтическое народное предание о чудесном историческом событии или героях",
+      "category": "history",
+      "startX": 26,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w115",
+      "answer": "ИКОНА",
+      "clue": "Живописное священное изображение святого в христианской традиции",
+      "category": "history",
+      "startX": 21,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w116",
+      "answer": "БЮДЖЕТ",
+      "clue": "Роспись доходов и расходов государства, предприятия или отдельного лица на определённый срок.",
+      "category": "geography",
+      "startX": 18,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w117",
+      "answer": "КНЯЗЬ",
+      "clue": "В феодальной Руси: предводитель войска и правитель области.",
+      "category": "history",
+      "startX": 26,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w118",
+      "answer": "ПОДАРОК",
+      "clue": "Вещь, безвозмездно преподносимая от души в знак симпатии или в праздник",
+      "category": "general",
+      "startX": 17,
+      "startY": 44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w119",
+      "answer": "АРХИВ",
+      "clue": "Хранилище старинных исторических рукописей и деловых документов",
+      "category": "history",
+      "startX": 17,
+      "startY": 47,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w120",
+      "answer": "ПОНЯТИЕ",
+      "clue": "Логически оформленная общая мысль о классе предметов, явлений; идея чего-нибудь.",
+      "category": "general",
+      "startX": 36,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w121",
+      "answer": "ГРУДЬ",
+      "clue": "Верхняя часть передней стороны туловища, а также полость в этой части тела.",
+      "category": "general",
+      "startX": 28,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w122",
+      "answer": "ИЗБА",
+      "clue": "Традиционный русский бревенчатый срубный деревянный дом",
+      "category": "history",
+      "startX": 41,
+      "startY": 6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w123",
+      "answer": "ПОРТРЕТ",
+      "clue": "Изображение конкретного человека в живописи, графике или фотографии",
+      "category": "cinema",
+      "startX": 46,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w124",
+      "answer": "УСТАВ",
+      "clue": "Свод обязательных правил, определяющих устройство и деятельность организации или армии",
+      "category": "history",
+      "startX": 32,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w125",
+      "answer": "ПЕЧЬ",
+      "clue": "Тепловое устройство из кирпича для обогрева избы и выпечки хлеба",
+      "category": "history",
+      "startX": 46,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w126",
+      "answer": "ЧАСЫ",
+      "clue": "Прибор для точного отсчета и индикации текущего времени суток",
+      "category": "tech",
+      "startX": 48,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w127",
+      "answer": "ТЕЛЕВИЗОР",
+      "clue": "Электронный бытовой приемник для отображения телепередач со звуком",
+      "category": "tech",
+      "startX": 10,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w128",
+      "answer": "МЕДАЛЬ",
+      "clue": "Металлический знак круглой формы в награду за военные подвиги или победу в спорте",
+      "category": "history",
+      "startX": 0,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w129",
+      "answer": "КОМПЛЕКС",
+      "clue": "Совокупность, сочетание чего-нибудь.",
+      "category": "general",
+      "startX": 20,
+      "startY": 41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w130",
+      "answer": "ВОИН",
+      "clue": "Человек, несущий ратную военную службу и сражающийся с врагами",
+      "category": "history",
+      "startX": 19,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w131",
+      "answer": "СОТРУДНИК",
+      "clue": "Человек, который работает вместе с кем-нибудь, помощник.",
+      "category": "general",
+      "startX": 14,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w132",
+      "answer": "ОБЕД",
+      "clue": "Основной дневной прием горячей пищи в середине дня",
+      "category": "general",
+      "startX": 40,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w133",
+      "answer": "ФЛАГ",
+      "clue": "Прикрепленное к древку полотнище официальных цветов государства",
+      "category": "history",
+      "startX": 12,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w134",
+      "answer": "ПУНКТ",
+      "clue": "Место, предназначенное для чего-нибудь, отличающееся чем-нибудь (место для наблюдения за военными действиями и за местностью).",
+      "category": "nature",
+      "startX": 23,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w135",
+      "answer": "КОЛЕСО",
+      "clue": "Круг, свободно вращающийся на оси, величайшее изобретение человечества",
+      "category": "tech",
+      "startX": 28,
+      "startY": 6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w136",
+      "answer": "КАМЕРА",
+      "clue": "Прибор для фото- и видеосъемки оптических изображений",
+      "category": "tech",
+      "startX": 26,
+      "startY": 41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w137",
+      "answer": "ЗНАМЯ",
+      "clue": "Официальный военный или государственный стяг чести полка",
+      "category": "history",
+      "startX": 29,
+      "startY": 22,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w138",
+      "answer": "ВЫБОРЫ",
+      "clue": "Избрание путем голосования депутатов, должностных лиц, членов какой-либо организации и тому подобное.",
+      "category": "geography",
+      "startX": 21,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w139",
+      "answer": "КРЫЛО",
+      "clue": "Орган летания птицы и насекомого или несущая аэродинамическая плоскость самолета",
+      "category": "nature",
+      "startX": 19,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w140",
+      "answer": "КОНТРОЛЬ",
+      "clue": "Проверка, а также постоянное наблюдение в целях проверки или надзора.",
+      "category": "general",
+      "startX": 19,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w141",
+      "answer": "ИСПЫТАНИЕ",
+      "clue": "Проверка технических качеств механизма на прочность и надежность",
+      "category": "tech",
+      "startX": 44,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w142",
+      "answer": "ЯКОРЬ",
+      "clue": "Тяжелое кованое металлическое приспособление на цепи для удержания корабля на месте",
+      "category": "history",
+      "startX": 15,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w143",
+      "answer": "ВОДИТЕЛЬ",
+      "clue": "Человек, управляющий автотранспортным средством",
+      "category": "general",
+      "startX": 12,
+      "startY": 59,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w144",
+      "answer": "ПАКЕТ",
+      "clue": "Бумажный или полиэтиленовый мешок для переноски продуктов и вещей",
+      "category": "general",
+      "startX": -6,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w145",
+      "answer": "ПРОДУКЦИЯ",
+      "clue": "Совокупность продуктов производства.",
+      "category": "general",
+      "startX": 17,
+      "startY": 57,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w146",
+      "answer": "ДЕРЕВНЯ",
+      "clue": "Крестьянское селение.",
+      "category": "geography",
+      "startX": 28,
+      "startY": -17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w147",
+      "answer": "ПАРОХОД",
+      "clue": "Судно, приводимое в движение поршневой паровой машиной или турбиной",
+      "category": "history",
+      "startX": 13,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w148",
+      "answer": "КАЗАК",
+      "clue": "Представитель вольного военного сословия на окраинах Руси",
+      "category": "history",
+      "startX": -4,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w149",
+      "answer": "МНОЖЕСТВО",
+      "clue": "Очень большое количество, число кого-чего-нибудь.",
+      "category": "science",
+      "startX": 29,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w150",
+      "answer": "ИНЖЕНЕР",
+      "clue": "Специалист с высшим техническим образованием, создатель машин и систем",
+      "category": "tech",
+      "startX": 32,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w151",
+      "answer": "БАТАЛЬОН",
+      "clue": "Воинское подразделение из нескольких рот",
+      "category": "history",
+      "startX": 21,
+      "startY": 49,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w152",
+      "answer": "ЛОДКА",
+      "clue": "Небольшое гребное или моторное судно для плавания по рекам и озерам",
+      "category": "general",
+      "startX": 18,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w153",
+      "answer": "РАКЕТА",
+      "clue": "Летательный аппарат, движущийся за счет реактивной струи газов",
+      "category": "tech",
+      "startX": 30,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w154",
+      "answer": "ЗАХВАТ",
+      "clue": "Насильственное овладение территорией, властью или имуществом",
+      "category": "history",
+      "startX": 29,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w155",
+      "answer": "ЛЕЙТЕНАНТ",
+      "clue": "Офицерское звание или чин, а также лицо, носящее это звание или имеющее этот чин.",
+      "category": "history",
+      "startX": 36,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w156",
+      "answer": "ЮРИСТ",
+      "clue": "Специалист по правоведению, законам и судебной защите",
+      "category": "history",
+      "startX": 31,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w157",
+      "answer": "СТРЕЛА",
+      "clue": "Тонкий оперенный стержень с наконечником для стрельбы из лука",
+      "category": "history",
+      "startX": 34,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w158",
+      "answer": "ДИВАН",
+      "clue": "Предмет мягкой мебели для комфортного сидения и дневного отдыха",
+      "category": "general",
+      "startX": -1,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w159",
+      "answer": "КЛЕТКА",
+      "clue": "Помещение со стенками из поставленных с промежутками прутьев.",
+      "category": "science",
+      "startX": 24,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w160",
+      "answer": "КОЛЬЦО",
+      "clue": "Круглый ободок из драгоценного металла, надеваемый на палец в знак союза",
+      "category": "general",
+      "startX": 25,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w161",
+      "answer": "ВОРОТА",
+      "clue": "Широкий проезд в заборе или стене, закрываемый створами",
+      "category": "general",
+      "startX": 1,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w162",
+      "answer": "ДРУЖБА",
+      "clue": "Бескорыстные личные отношения, основанные на честности и уважении",
+      "category": "general",
+      "startX": 18,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w163",
+      "answer": "ПОКОЙ",
+      "clue": "Состояние неподвижности, душевной безмятежности и тишины",
+      "category": "general",
+      "startX": -6,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w164",
+      "answer": "РЫЦАРЬ",
+      "clue": "Средневековый благородный конный воин в железных латах",
+      "category": "history",
+      "startX": 33,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w165",
+      "answer": "ЗАВЕТ",
+      "clue": "Наставление или наказ предков потомкам",
+      "category": "history",
+      "startX": 29,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w166",
+      "answer": "ТЕЛЕГА",
+      "clue": "Четырехколесная конная повозка для перевозки грузов в деревне",
+      "category": "history",
+      "startX": 25,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w167",
+      "answer": "РУЧКА",
+      "clue": "Принадлежность для письма чернилами или пастой",
+      "category": "general",
+      "startX": 22,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w168",
+      "answer": "МЕТАЛЛ",
+      "clue": "Группа химических элементов с характерным блеском и электропроводностью",
+      "category": "science",
+      "startX": 20,
+      "startY": 39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w169",
+      "answer": "МОНЕТА",
+      "clue": "Денежный знак установленной формы из чеканенного золота, серебра или меди",
+      "category": "history",
+      "startX": 28,
+      "startY": 47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w170",
+      "answer": "УСАДЬБА",
+      "clue": "Загородный помещичий дом с садом, прудом и служебными постройками",
+      "category": "history",
+      "startX": 23,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w171",
+      "answer": "КУПОЛ",
+      "clue": "Полусферическое монументальное сводчатое перекрытие храма или башни",
+      "category": "history",
+      "startX": 20,
+      "startY": -26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w172",
+      "answer": "АТМОСФЕРА",
+      "clue": "Газовая оболочка, окружающая небесное тело",
+      "category": "science",
+      "startX": 26,
+      "startY": 34,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w173",
+      "answer": "ЗОЛОТО",
+      "clue": "Благородный драгоценный тяжелый желтый металл высокой пробы",
+      "category": "science",
+      "startX": 26,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w174",
+      "answer": "ПИРАМИДА",
+      "clue": "Геометрическое тело или колоссальная каменная гробница фараона",
+      "category": "history",
+      "startX": 31,
+      "startY": -26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w175",
+      "answer": "ЗДОРОВЬЕ",
+      "clue": "Правильная, нормальная деятельность организма, его полное физическое и психическое благополучие.",
+      "category": "science",
+      "startX": -1,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w176",
+      "answer": "КОЛОКОЛ",
+      "clue": "Металлический звонкий полый конус с подвешенным языком внутри",
+      "category": "history",
+      "startX": 29,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w177",
+      "answer": "СУТЬ",
+      "clue": "Самое главное, внутреннее содержание или основа какого-либо явления.",
+      "category": "science",
+      "startX": 21,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w178",
+      "answer": "ГИМН",
+      "clue": "Торжественная государственная песня, официальный символ страны",
+      "category": "history",
+      "startX": 8,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w179",
+      "answer": "СКАЗКА",
+      "clue": "Повествовательное народное фольклорное произведение о волшебных приключениях",
+      "category": "cinema",
+      "startX": 25,
+      "startY": -14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w180",
+      "answer": "КОМИССИЯ",
+      "clue": "Группа лиц или орган из группы лиц со специальными полномочиями при каком-нибудь учреждении, организации.",
+      "category": "general",
+      "startX": 29,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w181",
+      "answer": "ТОРГ",
+      "clue": "Процесс купли-продажи и коммерческой торговли на рынке",
+      "category": "history",
+      "startX": 37,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w182",
+      "answer": "РАБОТНИК",
+      "clue": "Человек, который работает, трудится.",
+      "category": "general",
+      "startX": 33,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w183",
+      "answer": "СТАРИНА",
+      "clue": "Прежние времена, древность и ее памятники",
+      "category": "history",
+      "startX": 16,
+      "startY": 58,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w184",
+      "answer": "АДМИРАЛ",
+      "clue": "Высшее воинское звание командующего военно-морским флотом",
+      "category": "history",
+      "startX": 29,
+      "startY": -22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w185",
+      "answer": "РЕЖИССЕР",
+      "clue": "Творческий работник, художественный организатор, руководитель театральной, кино- или телевизионной постановки, вообще зрелищных программ.",
+      "category": "cinema",
+      "startX": 21,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w186",
+      "answer": "ЯРМАРКА",
+      "clue": "Большой периодический торг товарами и праздничное народное гулянье",
+      "category": "history",
+      "startX": 40,
+      "startY": -20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w187",
+      "answer": "ЯБЛОКО",
+      "clue": "Сочный круглый плод яблони, популярнейший фрукт умеренных широт",
+      "category": "nature",
+      "startX": 40,
+      "startY": -20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w188",
+      "answer": "ШТУРМ",
+      "clue": "Решительная атака и взятие укрепленной крепости или рубежа",
+      "category": "history",
+      "startX": 37,
+      "startY": -16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w189",
+      "answer": "СТЕКЛО",
+      "clue": "Прозрачный твёрдый материал, получаемый из кварцевого песка и окислов ряда металлов.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w190",
+      "answer": "ХОЗЯЙСТВО",
+      "clue": "Производство, экономика.",
+      "category": "general",
+      "startX": 31,
+      "startY": -12,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w191",
+      "answer": "ГВАРДИЯ",
+      "clue": "Отборная привилегированная наиболее подготовленная часть вооруженных сил",
+      "category": "history",
+      "startX": 37,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w192",
+      "answer": "КЛЯТВА",
+      "clue": "Торжественное священное обещание хранить верность долгу и слову",
+      "category": "history",
+      "startX": 34,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w193",
+      "answer": "САМОВАР",
+      "clue": "Традиционный русский металлический сосуд с внутренней жаровой трубой для кипячения чая",
+      "category": "history",
+      "startX": 48,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w194",
+      "answer": "ЧАСОВОЙ",
+      "clue": "Военнослужащий на караульном посту, охраняющий порученный объект",
+      "category": "history",
+      "startX": 38,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w195",
+      "answer": "СОГЛАСИЕ",
+      "clue": "Взаимная договоренность, мир и единодушие во мнениях",
+      "category": "general",
+      "startX": 53,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w196",
+      "answer": "МАГИЯ",
+      "clue": "Древние ритуалы и обряды с верой в сверхъестественные силы",
+      "category": "history",
+      "startX": 30,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w197",
+      "answer": "ЛИЧНОСТЬ",
+      "clue": "Человек как носитель каких-нибудь свойств, лицо.",
+      "category": "general",
+      "startX": 30,
+      "startY": -25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w198",
+      "answer": "МЕЛЬНИЦА",
+      "clue": "Здание с механизмами для размола зерен силой ветра или течения воды",
+      "category": "history",
+      "startX": 40,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w199",
+      "answer": "БОГАТЫРЬ",
+      "clue": "Герой русских былин и сказаний, наделенный невиданной силой",
+      "category": "history",
+      "startX": 52,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w200",
+      "answer": "ИНДЕЕЦ",
+      "clue": "Коренной житель Американского континента доколумбовой эпохи",
+      "category": "history",
+      "startX": 31,
+      "startY": 32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w201",
+      "answer": "СТОЛИЦА",
+      "clue": "Главный город государства, как правило, место пребывания правительства и правительственных учреждений.",
+      "category": "geography",
+      "startX": 32,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w202",
+      "answer": "ГАГАРИН",
+      "clue": "Первый космонавт Земли, совершивший орбитальный полет в 1961 году",
+      "category": "history",
+      "startX": 30,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w203",
+      "answer": "КРЕМЛЬ",
+      "clue": "Древняя укрепленная каменная крепость в центре русских городов",
+      "category": "history",
+      "startX": 40,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w204",
+      "answer": "ТИТАНИК",
+      "clue": "Легендарный трансатлантический лайнер, столкнувшийся с айсбергом в 1912 году",
+      "category": "history",
+      "startX": 33,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w205",
+      "answer": "ЦЕЗАРЬ",
+      "clue": "Древнеримский полководец, диктатор и реформатор календаря",
+      "category": "history",
+      "startX": 46,
+      "startY": -18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w206",
+      "answer": "КОРСУНЬ",
+      "clue": "Древнерусское название византийского города Херсонес в Крыму",
+      "category": "history",
+      "startX": 33,
+      "startY": 48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w207",
+      "answer": "ВИЗИТ",
+      "clue": "Кратковременное посещение знакомых, врача или официальное посещение посла",
+      "category": "general",
+      "startX": 42,
+      "startY": 26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w208",
+      "answer": "ПРИБОР",
+      "clue": "Устройство специального назначения для научных измерений и контроля",
+      "category": "tech",
+      "startX": -4,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w209",
+      "answer": "ПЕЧАТЬ",
+      "clue": "Прибор с выпуклым изображением для оттиска на сургуче или бумаге.",
+      "category": "history",
+      "startX": 36,
+      "startY": -29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w210",
+      "answer": "КОРОНА",
+      "clue": "Драгоценный головной убор монархов, символ верховной власти",
+      "category": "history",
+      "startX": 31,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w211",
+      "answer": "КАРЕТА",
+      "clue": "Крытая богатая конная повозка на рессорах для знати",
+      "category": "history",
+      "startX": 8,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w212",
+      "answer": "ПИСТОЛЕТ",
+      "clue": "Короткоствольное ручное оружие для стрельбы на коротких расстояниях.",
+      "category": "history",
+      "startX": -4,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w213",
+      "answer": "ЛАБИРИНТ",
+      "clue": "Сложная запутанная сеть дорожек и коридоров со множеством тупиков",
+      "category": "history",
+      "startX": 42,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w214",
+      "answer": "ФАКЕЛ",
+      "clue": "Светильник на рукояти со смолистым горючим наконечником",
+      "category": "history",
+      "startX": 28,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w215",
+      "answer": "ЕВРЕЙ",
+      "clue": "Представитель еврейской нации; человек, по тем или иным признакам относящий себя к носителям иудаизма или к семитскому народу, история которого описана в библии.",
+      "category": "history",
+      "startX": 58,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w216",
+      "answer": "КОРОБКА",
+      "clue": "Вместилище из картона или дерева с крышкой для хранения вещей",
+      "category": "general",
+      "startX": 22,
+      "startY": 27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w217",
+      "answer": "СВЯТЫНЯ",
+      "clue": "Предмет или место, почитаемое с глубочайшим благоговением",
+      "category": "history",
+      "startX": 23,
+      "startY": 60,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w218",
+      "answer": "АВТОНОМИЯ",
+      "clue": "Самостоятельность и независимость в управлении государством или территорией",
+      "category": "history",
+      "startX": 2,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w219",
+      "answer": "УЗЕЛ",
+      "clue": "Место плотного переплетения и связывания концов веревок или тросов",
+      "category": "general",
+      "startX": -7,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w220",
+      "answer": "ШЕЛК",
+      "clue": "Мягкая натуральная ткань из тончайших коконных нитей тутового шелкопряда",
+      "category": "history",
+      "startX": 11,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w221",
+      "answer": "МОРОЗ",
+      "clue": "Погода с отрицательной низкой температурой воздуха ниже нуля",
+      "category": "nature",
+      "startX": 50,
+      "startY": -5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w222",
+      "answer": "ПЕРЕМЕНА",
+      "clue": "Краткий перерыв между уроками в школе для отдыха учеников",
+      "category": "general",
+      "startX": 13,
+      "startY": 54,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w223",
+      "answer": "КОМБАТ",
+      "clue": "Командир отдельного батальона в армии",
+      "category": "history",
+      "startX": 21,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w224",
+      "answer": "МАЙОР",
+      "clue": "Офицерское звание или чин рангом выше капитана и ниже подполковника, а также лицо, носящее это звание или имеющее этот чин.",
+      "category": "history",
+      "startX": 31,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w225",
+      "answer": "ФРАЗА",
+      "clue": "Законченное высказывание.",
+      "category": "cinema",
+      "startX": 45,
+      "startY": -14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w226",
+      "answer": "ГЕРБ",
+      "clue": "Отличительный символический знак государства, города или дворянского рода",
+      "category": "history",
+      "startX": 57,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w227",
+      "answer": "ОТДЫХ",
+      "clue": "Проведение некоторого времени без обычных занятий, работы для восстановления сил.",
+      "category": "history",
+      "startX": 19,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w228",
+      "answer": "ФИГУРА",
+      "clue": "В геометрии: часть плоскости, ограниченная замкнутой линией, а также совокупность определённым образом расположенных точек, линий, поверхностей или тел.",
+      "category": "cinema",
+      "startX": 37,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w229",
+      "answer": "МАМОНТ",
+      "clue": "Вымерший шерстистый северный слон ледникового периода с изогнутыми бивнями",
+      "category": "history",
+      "startX": 37,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w230",
+      "answer": "ЗВАНИЕ",
+      "clue": "Официальное признание заслуг, чин или степень в профессии или армии",
+      "category": "general",
+      "startX": 46,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w231",
+      "answer": "РЕАКЦИЯ",
+      "clue": "Действие, поступок, возникающие в ответ на то или иное воздействие.",
+      "category": "science",
+      "startX": 51,
+      "startY": -17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w232",
+      "answer": "ПЕРСТЕНЬ",
+      "clue": "Богатое ювелирное кольцо со вставленным драгоценным камнем",
+      "category": "history",
+      "startX": 36,
+      "startY": -29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w233",
+      "answer": "САБЛЯ",
+      "clue": "Рубящее холодное оружие с изогнутым стальным клинком",
+      "category": "history",
+      "startX": 47,
+      "startY": -11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w234",
+      "answer": "ЧАСТНОСТЬ",
+      "clue": "Частное, мелкое обстоятельство, подробность.",
+      "category": "general",
+      "startX": 36,
+      "startY": -27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w235",
+      "answer": "БОРТ",
+      "clue": "Боковая стенка корпуса судна, самолета или кузова грузовика",
+      "category": "tech",
+      "startX": 10,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w236",
+      "answer": "ПРОФЕССОР",
+      "clue": "Высшее учёное звание преподавателя высшего учебного заведения или научного сотрудника исследовательского института, а также лицо, имеющее это звание.",
+      "category": "general",
+      "startX": 37,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w237",
+      "answer": "БРОНЗА",
+      "clue": "Сплав меди с оловом, давший название целой исторической эпохе",
+      "category": "history",
+      "startX": 5,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w238",
+      "answer": "ЗАСЕДАНИЕ",
+      "clue": "Собрание членов какой-нибудь организации для обсуждения чего-нибудь.",
+      "category": "science",
+      "startX": 28,
+      "startY": -28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w239",
+      "answer": "КАРАНДАШ",
+      "clue": "Письменная принадлежность в виде деревянной палочки с графитовым стержнем",
+      "category": "general",
+      "startX": 33,
+      "startY": -34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w240",
+      "answer": "КУЗНЕЦ",
+      "clue": "Мастер горячей ручной ковки металлических изделий на наковальне",
+      "category": "history",
+      "startX": 22,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w241",
+      "answer": "БОЛЬНИЦА",
+      "clue": "Медицинское учреждение для стационарного лечения.",
+      "category": "science",
+      "startX": 43,
+      "startY": -21,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w242",
+      "answer": "КАРАВАН",
+      "clue": "Группа вьючных верблюдов или повозок с грузом, следующая по пустыне",
+      "category": "history",
+      "startX": 32,
+      "startY": -33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w243",
+      "answer": "КНЯЖНА",
+      "clue": "Дочь владетельного князя на Руси",
+      "category": "history",
+      "startX": 8,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w244",
+      "answer": "МОЛОТ",
+      "clue": "Тяжелое ударное кузнечное орудие для ковки металлических поковок",
+      "category": "history",
+      "startX": 8,
+      "startY": 42,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w245",
+      "answer": "КОРОЛЬ",
+      "clue": "Один из титулов монарха, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 15,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w246",
+      "answer": "РЕНЕССАНС",
+      "clue": "Эпоха Возрождения европейской культуры, гуманизма и искусств",
+      "category": "history",
+      "startX": 2,
+      "startY": 60,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w247",
+      "answer": "РУБАШКА",
+      "clue": "Одежда для верхней части тела с воротником, рукавами и пуговицами",
+      "category": "general",
+      "startX": -2,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w248",
+      "answer": "ЖИВОТНОЕ",
+      "clue": "Живой организм, существо, обладающее способностью двигаться и питающееся, в отличие от растений, готовыми органическими соединениями.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w249",
+      "answer": "КОРИДОР",
+      "clue": "Проход (обычно узкий, длинный), соединяющий отдельные части квартиры, здания.",
+      "category": "general",
+      "startX": -2,
+      "startY": 34,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w250",
+      "answer": "СПАСЕНИЕ",
+      "clue": "Избавление от верной гибели или смертельной опасности",
+      "category": "general",
+      "startX": 36,
+      "startY": -10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w251",
+      "answer": "ШАТЕР",
+      "clue": "Большая переносная коническая палатка из плотной ткани",
+      "category": "history",
+      "startX": 3,
+      "startY": 57,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w252",
+      "answer": "ДРУЖИННИК",
+      "clue": "Член добровольной народной дружины по охране общественного порядка",
+      "category": "history",
+      "startX": 49,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w253",
+      "answer": "КРЕЙСЕР",
+      "clue": "Крупный быстроходный боевой надводный военный корабль дальнего радиуса",
+      "category": "history",
+      "startX": 55,
+      "startY": -6,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w254",
+      "answer": "СТРАНИЦА",
+      "clue": "Одна сторона листа бумаги в книге, тетради.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w255",
+      "answer": "БЮРОКРАТ",
+      "clue": "Чиновник, строго и формально придерживающийся канцелярских инструкций",
+      "category": "history",
+      "startX": 10,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w256",
+      "answer": "СОБРАНИЕ",
+      "clue": "Совместное присутствие где-нибудь членов коллектива для обсуждения, решения каких-нибудь вопросов.",
+      "category": "general",
+      "startX": 21,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w257",
+      "answer": "КОРОВА",
+      "clue": "Крупное домашнее рогатое животное, дающее человеку молоко",
+      "category": "nature",
+      "startX": 57,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w258",
+      "answer": "ПРИЕМ",
+      "clue": "Отдельное действие, движение.",
+      "category": "general",
+      "startX": 35,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w259",
+      "answer": "СЕРП",
+      "clue": "Ручное изогнутое полукругом зазубренное лезвие для жатвы хлебных колосьев",
+      "category": "history",
+      "startX": 6,
+      "startY": 60,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w260",
+      "answer": "ЯВЛЕНИЕ",
+      "clue": "В философии: проявление, выражение сущности, то, в чём она обнаруживается.",
+      "category": "science",
+      "startX": 56,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w261",
+      "answer": "ОРКЕСТР",
+      "clue": "Большой коллектив музыкантов, играющих на различных инструментах",
+      "category": "cinema",
+      "startX": 13,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w262",
+      "answer": "ПЛУГ",
+      "clue": "Сельскохозяйственное пахотное орудие для отвальной вспашки плотной земли",
+      "category": "history",
+      "startX": 6,
+      "startY": 63,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w263",
+      "answer": "СРАВНЕНИЕ",
+      "clue": "Слово или выражение, содержащее уподобление одного предмета другому, одной ситуации другой.",
+      "category": "general",
+      "startX": 60,
+      "startY": -3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w264",
+      "answer": "ПЛЕТЬ",
+      "clue": "Сплетенный из ремней кнут на короткой рукояти",
+      "category": "history",
+      "startX": 39,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w265",
+      "answer": "ВОДКА",
+      "clue": "Алкогольный напиток, смесь очищенного спирта с водой.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 20,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w266",
+      "answer": "РАСЧЕТ",
+      "clue": "Увольнение с полной выплатой заработанного.",
+      "category": "general",
+      "startX": -8,
+      "startY": 14,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w267",
+      "answer": "САРАФАН",
+      "clue": "Традиционная русская женская народная длинная одежда на широких лямках",
+      "category": "history",
+      "startX": 59,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w268",
+      "answer": "ХОЛОД",
+      "clue": "Низкая температура окружающего воздуха или озноб",
+      "category": "nature",
+      "startX": -9,
+      "startY": 22,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w269",
+      "answer": "БАСТИОН",
+      "clue": "Пятиугольное фортификационное укрепление крепостной стены",
+      "category": "history",
+      "startX": -8,
+      "startY": 17,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w270",
+      "answer": "ПОДКОВА",
+      "clue": "Металлическая изогнутая дугой пластина, прибиваемая к копыту коня",
+      "category": "history",
+      "startX": 36,
+      "startY": -38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w271",
+      "answer": "РУЛЬ",
+      "clue": "Орган управления для изменения направления движения автомобиля или судна",
+      "category": "tech",
+      "startX": 21,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w272",
+      "answer": "ОБЛАКО",
+      "clue": "Видимое скопление капель воды или ледяных кристаллов в атмосфере",
+      "category": "nature",
+      "startX": 0,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w273",
+      "answer": "ЗАСЛОН",
+      "clue": "Преграда или отряд прикрытия для защиты главных сил",
+      "category": "history",
+      "startX": 26,
+      "startY": 33,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w274",
+      "answer": "ТЕРЕМ",
+      "clue": "Высокий нарядный деревянный жилой покой на Руси с узорчатым крыльцом",
+      "category": "history",
+      "startX": 13,
+      "startY": 69,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w275",
+      "answer": "ТУМАН",
+      "clue": "Скопление сконденсированных микрокапель влаги в воздухе у самой земли",
+      "category": "nature",
+      "startX": 32,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w276",
+      "answer": "ЛЕТОПИСЕЦ",
+      "clue": "Древний монах или писец, составлявший погодную хронику событий",
+      "category": "history",
+      "startX": 34,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w277",
+      "answer": "КАПРАЛ",
+      "clue": "Младшее унтер-офицерское воинское звание старой армии",
+      "category": "history",
+      "startX": -12,
+      "startY": 18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w278",
+      "answer": "РОЗА",
+      "clue": "Цветок исключительной красоты с нежным ароматом и шипами на стебле",
+      "category": "nature",
+      "startX": 48,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w279",
+      "answer": "ЖЕРНОВ",
+      "clue": "Круглый шлифованный каменный диск водяной или ветряной мельницы для помола зерен",
+      "category": "history",
+      "startX": 59,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w280",
+      "answer": "ИГРОК",
+      "clue": "Участник спортивного состязания, настольной или компьютерной игры",
+      "category": "general",
+      "startX": -7,
+      "startY": 12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w281",
+      "answer": "БЫЛЬ",
+      "clue": "То, что происходило на самом деле, реальное подлинное событие",
+      "category": "history",
+      "startX": 39,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w282",
+      "answer": "РЕДАКЦИЯ",
+      "clue": "Разновидность текста какого-нибудь произведения.",
+      "category": "science",
+      "startX": 9,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w283",
+      "answer": "ИНТЕРНЕТ",
+      "clue": "Всемирная глобальная система объединенных компьютерных сетей",
+      "category": "tech",
+      "startX": 40,
+      "startY": -36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w284",
+      "answer": "ОБЕРЕГ",
+      "clue": "Традиционный предмет, защищающий дом и семью от злых сил и бед",
+      "category": "history",
+      "startX": 38,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w285",
+      "answer": "ГОНЧАР",
+      "clue": "Мастер ремесленного изготовления глиняной посуды на гончарном круге",
+      "category": "history",
+      "startX": 43,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w286",
+      "answer": "АРТЕФАКТ",
+      "clue": "Предмет материальной культуры, созданный руками человека в древности",
+      "category": "history",
+      "startX": 24,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w287",
+      "answer": "УПРЯЖЬ",
+      "clue": "Совокупность кожаных ремней и упряжных приспособлений для запряжки коня",
+      "category": "history",
+      "startX": 33,
+      "startY": 52,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w288",
+      "answer": "ЗЛАТО",
+      "clue": "Поэтическое старинное наименование червонного золота",
+      "category": "history",
+      "startX": -6,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w289",
+      "answer": "ПОВЕДЕНИЕ",
+      "clue": "Образ жизни и действий.",
+      "category": "science",
+      "startX": 65,
+      "startY": -7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w290",
+      "answer": "ДОСПЕХ",
+      "clue": "Металлическое защитное воинское снаряжение древности от ударов клинка",
+      "category": "history",
+      "startX": 20,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w291",
+      "answer": "АКВЕДУК",
+      "clue": "Мостовое арочное сооружение для пропуска водовода над оврагом или рекой",
+      "category": "history",
+      "startX": 51,
+      "startY": -1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w292",
+      "answer": "СЕКУНДА",
+      "clue": "1/60 часть минуты, основная единица времени в Международной системе единиц.",
+      "category": "general",
+      "startX": -12,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w293",
+      "answer": "ОХОТА",
+      "clue": "Поиск, выслеживание и добыча диких промысловых зверей и птиц",
+      "category": "nature",
+      "startX": 26,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w294",
+      "answer": "ЖАЛОБА",
+      "clue": "Официальное обращение с требованием устранить несправедливость или нарушение",
+      "category": "general",
+      "startX": 59,
+      "startY": 5,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w295",
+      "answer": "ВЕТКА",
+      "clue": "Боковой отросток, растущий от ствола или крупного сука дерева",
+      "category": "nature",
+      "startX": 31,
+      "startY": -5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w296",
+      "answer": "НАЛОГ",
+      "clue": "Установленный обязательный платёж, взимаемый с граждан и юридических лиц.",
+      "category": "general",
+      "startX": 18,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w297",
+      "answer": "ПЕРЕХОД",
+      "clue": "Место, пригодное для пешей переправы, а также место, предназначенное для пешеходов, пересекающих улицу.",
+      "category": "geography",
+      "startX": 23,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w298",
+      "answer": "ГЕНИЙ",
+      "clue": "Высшая степень творческой одаренности и интеллектуальной силы человека",
+      "category": "science",
+      "startX": 40,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w299",
+      "answer": "ГРИБ",
+      "clue": "Царство живых организмов, сочетающее признаки растений и животных",
+      "category": "nature",
+      "startX": 56,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w300",
+      "answer": "ЦИРК",
+      "clue": "Зрелищное искусство ловкости акробатов, клоунады и дрессировки на круглой арене",
+      "category": "cinema",
+      "startX": 36,
+      "startY": 32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w301",
+      "answer": "БОГАТСТВО",
+      "clue": "Обилие материальных ценностей, денег и имущества",
+      "category": "general",
+      "startX": 56,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w302",
+      "answer": "ИЗМЕРЕНИЕ",
+      "clue": "Нахождение числового значения физической величины опытным путем",
+      "category": "science",
+      "startX": 65,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w303",
+      "answer": "СТАНЦИЯ",
+      "clue": "Пункт, место остановки на железных дорогах и некоторых других сухопутных путях сообщения; сооружения и службы, относящиеся к этому пункту.",
+      "category": "tech",
+      "startX": 33,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w304",
+      "answer": "РЕВОЛЮЦИЯ",
+      "clue": "Коренной переворот в жизни общества, который приводит к ликвидации предшествующего общественного и политического строя и установлению новой власти.",
+      "category": "general",
+      "startX": 64,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w305",
+      "answer": "ОТРАСЛЬ",
+      "clue": "Отдельная область деятельности, науки, производства.",
+      "category": "geography",
+      "startX": 43,
+      "startY": -35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w306",
+      "answer": "ГОРДОСТЬ",
+      "clue": "Чувство собственного достоинства, самоуважения и чести",
+      "category": "general",
+      "startX": -4,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w307",
+      "answer": "ГРАФ",
+      "clue": "Дворянский титул феодальной Европы или математический объект из вершин и ребер",
+      "category": "science",
+      "startX": 9,
+      "startY": 65,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w308",
+      "answer": "МЫШЬ",
+      "clue": "Мелкий грызун или ручной манипулятор курсора на экране ПК",
+      "category": "tech",
+      "startX": 27,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w309",
+      "answer": "ФАБРИКА",
+      "clue": "Промышленное предприятие массового машинного производства потребительских товаров",
+      "category": "tech",
+      "startX": 35,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w310",
+      "answer": "ТРУБКА",
+      "clue": "Предмет, имеющий трубообразную форму.",
+      "category": "general",
+      "startX": 39,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w311",
+      "answer": "ОТРЯД",
+      "clue": "Специальное или отдельное воинское формирование.",
+      "category": "history",
+      "startX": 61,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w312",
+      "answer": "ВОЛК",
+      "clue": "Серый хищный лесной зверь семейства псовых, живущий в стаях",
+      "category": "nature",
+      "startX": 16,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w313",
+      "answer": "ЮНОСТЬ",
+      "clue": "Период расцвета сил в жизни человека между отрочеством и зрелостью",
+      "category": "general",
+      "startX": 64,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w314",
+      "answer": "ПОДДЕРЖКА",
+      "clue": "Помощь, содействие.",
+      "category": "general",
+      "startX": 73,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w315",
+      "answer": "РАМКА",
+      "clue": "Небольшая рама.",
+      "category": "general",
+      "startX": 15,
+      "startY": 69,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w316",
+      "answer": "МЕХАНИЗМ",
+      "clue": "Внутреннее устройство (система звеньев) машины, прибора, аппарата, приводящее их в действие.",
+      "category": "tech",
+      "startX": 17,
+      "startY": 69,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w317",
+      "answer": "ПЕРЕДАЧА",
+      "clue": "Механизм, передающий движение, мощность от одной части устройства к другой.",
+      "category": "general",
+      "startX": 65,
+      "startY": -7,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w318",
+      "answer": "МОЗГ",
+      "clue": "Центральный отдел нервной системы человека и животных нервная ткань, заполняющая череп и канал позвоночника; орган высшей нервной деятельности.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w319",
+      "answer": "СОЖАЛЕНИЕ",
+      "clue": "Чувство печали, огорчения, вызванное утратой, сознанием невозможности изменить или осуществить что-нибудь.",
+      "category": "general",
+      "startX": 72,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w320",
+      "answer": "НЕМЕЦ",
+      "clue": "Преподаватель немецкого языка.",
+      "category": "general",
+      "startX": 29,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w321",
+      "answer": "ЛАМПА",
+      "clue": "Осветительный электрический или керосиновый прибор со стеклянной колбой",
+      "category": "tech",
+      "startX": 72,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w322",
+      "answer": "ГОРИЗОНТ",
+      "clue": "Видимая граница между поверхностью суши или моря и небом",
+      "category": "geography",
+      "startX": 62,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w323",
+      "answer": "УГОЛЬ",
+      "clue": "Твердое горючее ископаемое черного цвета растительного происхождения",
+      "category": "science",
+      "startX": 39,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w324",
+      "answer": "РОЖДЕНИЕ",
+      "clue": "День, число, когда кто-нибудь родился, а также то же, что.",
+      "category": "general",
+      "startX": 42,
+      "startY": -35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w325",
+      "answer": "МЕДВЕДЬ",
+      "clue": "Крупный лесной всеядный зверь, впадающий в зимнюю спячку",
+      "category": "nature",
+      "startX": 69,
+      "startY": -9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w326",
+      "answer": "КОСМОС",
+      "clue": "Вселенная, бесконечное пространство вне земной атмосферы",
+      "category": "science",
+      "startX": -14,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w327",
+      "answer": "СТОИМОСТЬ",
+      "clue": "В политэкономии: количество общественно необходимого труда, затраченного на производство товара и овеществлённого в этом товаре.",
+      "category": "general",
+      "startX": 24,
+      "startY": 1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w328",
+      "answer": "ЮМОР",
+      "clue": "Интеллектуальная способность подмечать смешные и комичные стороны жизни",
+      "category": "general",
+      "startX": 16,
+      "startY": 76,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w329",
+      "answer": "ХОЛМ",
+      "clue": "Небольшая округлая возвышенность на местности с пологими склонами",
+      "category": "geography",
+      "startX": 17,
+      "startY": 71,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w330",
+      "answer": "СУБЪЕКТ",
+      "clue": "В философии: познающий и действующий человек, существо, противостоящее внешнему миру как объекту познания.",
+      "category": "general",
+      "startX": 43,
+      "startY": -31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w331",
+      "answer": "СПИСОК",
+      "clue": "Воспроизведённый с оригинала текст, рукописная копия.",
+      "category": "general",
+      "startX": 42,
+      "startY": -27,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w332",
+      "answer": "ЖУРНАЛИСТ",
+      "clue": "Литературный работник, занимающийся журналистикой.",
+      "category": "general",
+      "startX": 30,
+      "startY": -35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w333",
+      "answer": "СПУТНИК",
+      "clue": "Искусственный аппарат или небесное тело, обращающееся по орбите вокруг планеты",
+      "category": "science",
+      "startX": 49,
+      "startY": 4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w334",
+      "answer": "СТРАТЕГИЯ",
+      "clue": "Наука о ведении войны, искусство ведения войны.",
+      "category": "history",
+      "startX": 2,
+      "startY": 39,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w335",
+      "answer": "ЦЕЛОЕ",
+      "clue": "То, что представляет собою нечто единое, нераздельное, монолитное.",
+      "category": "science",
+      "startX": 50,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w336",
+      "answer": "БОЕЦ",
+      "clue": "Солдат, рядовой, а также член военизированной организации, стройотряда.",
+      "category": "history",
+      "startX": 39,
+      "startY": 45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w337",
+      "answer": "ПОКОЛЕНИЕ",
+      "clue": "Родственники одной степени родства по отношению к общему предку (предкам).",
+      "category": "general",
+      "startX": 53,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w338",
+      "answer": "ПЬЕСА",
+      "clue": "Драматическое произведение для театрального представления.",
+      "category": "cinema",
+      "startX": 44,
+      "startY": -28,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w339",
+      "answer": "ВИНО",
+      "clue": "Алкогольный напиток (виноградный).",
+      "category": "nature",
+      "startX": 71,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w340",
+      "answer": "ЛОШАДЬ",
+      "clue": "Крупное непарнокопытное животное лошадиных.",
+      "category": "nature",
+      "startX": 45,
+      "startY": -39,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w341",
+      "answer": "СХЕМА",
+      "clue": "Совокупность взаимосвязанных частей какого-нибудь устройства, прибора, узла, а также чертёж, разъясняющий принципы работы такого устройства.",
+      "category": "tech",
+      "startX": -3,
+      "startY": -2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w342",
+      "answer": "ОТЛИЧИЕ",
+      "clue": "Признак, создающий разницу, различие между кем-чем-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": -16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w343",
+      "answer": "СКАЛА",
+      "clue": "Высокий крутой каменный утес с отвесными склонами",
+      "category": "geography",
+      "startX": 40,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w344",
+      "answer": "ОРГАНИЗМ",
+      "clue": "Живое целое, обладающее совокупностью свойств, отличающих его от неживой материи.",
+      "category": "science",
+      "startX": 42,
+      "startY": 24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w345",
+      "answer": "ЖАРА",
+      "clue": "Горячий знойный сухой воздух при высокой температуре",
+      "category": "nature",
+      "startX": 5,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w346",
+      "answer": "ПРОТИВНИК",
+      "clue": "Тот, кто противодействует кому-чему-нибудь, враждебно относится к кому-чему-нибудь.",
+      "category": "general",
+      "startX": 53,
+      "startY": 15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w347",
+      "answer": "ЗЕРНО",
+      "clue": "Плод или семя злаковых хлебных растений, перемалываемое в муку",
+      "category": "nature",
+      "startX": 37,
+      "startY": -31,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w348",
+      "answer": "СОСНА",
+      "clue": "Высокое стройное хвойное смолистое дерево с длинными зелеными иглами",
+      "category": "nature",
+      "startX": 34,
+      "startY": -26,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w349",
+      "answer": "ПУСТЫНЯ",
+      "clue": "Тип ландшафта с крайне засушливым климатом и скудной растительностью",
+      "category": "geography",
+      "startX": 75,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w350",
+      "answer": "СТЕПЬ",
+      "clue": "Безлесное равнинное засушливое пространство умеренных широт с ковылем",
+      "category": "geography",
+      "startX": 68,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w351",
+      "answer": "ПЛАМЯ",
+      "clue": "Видимая раскаленная горящая зона газов над очагом огня",
+      "category": "nature",
+      "startX": 44,
+      "startY": -28,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w352",
+      "answer": "РЕСТОРАН",
+      "clue": "Открытая до ночи или и ночью, хорошо обставленная столовая с подачей дорогих заказных блюд и напитков, обычно с музыкальной эстрадой.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w353",
+      "answer": "БАТАРЕЯ",
+      "clue": "Устройство из соединенных элементов для выработки или накопления тока",
+      "category": "tech",
+      "startX": 27,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w354",
+      "answer": "ЖЕЛЕЗО",
+      "clue": "Ковкий серебристо-белый металл, важнейший материал цивилизации",
+      "category": "science",
+      "startX": 73,
+      "startY": 2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w355",
+      "answer": "КРЕСЛО",
+      "clue": "Просторный стул с подлокотниками.",
+      "category": "tech",
+      "startX": 58,
+      "startY": 13,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w356",
+      "answer": "ЗАВТРАК",
+      "clue": "Первый утренний прием пищи после пробуждения",
+      "category": "general",
+      "startX": 39,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w357",
+      "answer": "БАЛКОН",
+      "clue": "Огороженная выступающая площадка на наружной стене здания",
+      "category": "general",
+      "startX": 28,
+      "startY": -30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w358",
+      "answer": "ОГОРОД",
+      "clue": "Участок земли для выращивания овощей, корнеплодов и зелени",
+      "category": "nature",
+      "startX": 19,
+      "startY": 73,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w359",
+      "answer": "ТРАДИЦИЯ",
+      "clue": "То, что перешло от одного поколения к другому, что унаследовано от предшествующих поколений (идеи, взгляды, вкусы, образ действий, обычаи).",
+      "category": "general",
+      "startX": 42,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w360",
+      "answer": "ИМПЕРИЯ",
+      "clue": "Монархическое государство во главе с императором; вообще государство, состоящее из территорий, лишённых экономической и политической самостоятельности и управляемых из единого центра.",
+      "category": "history",
+      "startX": 47,
+      "startY": -29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w361",
+      "answer": "ФРОНТ",
+      "clue": "Воинский строй шеренгой.",
+      "category": "geography",
+      "startX": 27,
+      "startY": -32,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w362",
+      "answer": "АРЕНДА",
+      "clue": "Сдача имущества во временное пользование за установленную плату",
+      "category": "general",
+      "startX": 31,
+      "startY": 54,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w363",
+      "answer": "СЕНТЯБРЬ",
+      "clue": "Девятый месяц календарного года.",
+      "category": "general",
+      "startX": 51,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w364",
+      "answer": "СЕКРЕТАРЬ",
+      "clue": "Работник, ведающий деловой перепиской, текущими делами отдельного лица или учреждения.",
+      "category": "science",
+      "startX": 51,
+      "startY": 23,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w365",
+      "answer": "МОЛНИЯ",
+      "clue": "Гигантский мощный искровой электрический разряд в атмосфере при грозе",
+      "category": "nature",
+      "startX": 53,
+      "startY": 1,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w366",
+      "answer": "ПИЛОТ",
+      "clue": "Специалист, управляющий летательным аппаратом в полете",
+      "category": "tech",
+      "startX": 36,
+      "startY": -38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w367",
+      "answer": "ПОМЕЩЕНИЕ",
+      "clue": "Внутренность здания, место, где кто-что-нибудь помещается.",
+      "category": "general",
+      "startX": 67,
+      "startY": -9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w368",
+      "answer": "ЗРИТЕЛЬ",
+      "clue": "Тот, кто наблюдает происходящее со стороны.",
+      "category": "general",
+      "startX": 76,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w369",
+      "answer": "ДИСК",
+      "clue": "Плоский круглый предмет или накопитель компьютерной информации",
+      "category": "tech",
+      "startX": 43,
+      "startY": 8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w370",
+      "answer": "ЛАВКА",
+      "clue": "Деревянная широкая скамья без спинки или небольшой торговый магазинчик",
+      "category": "general",
+      "startX": 72,
+      "startY": 4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w371",
+      "answer": "КИСТЬ",
+      "clue": "Пучок волосков на рукоятке для рисования красками",
+      "category": "cinema",
+      "startX": 74,
+      "startY": -10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w372",
+      "answer": "БОКАЛ",
+      "clue": "Стеклянный тонкостенный сосуд на высокой ножке для напитков",
+      "category": "general",
+      "startX": 41,
+      "startY": -39,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w373",
+      "answer": "ДИПЛОМ",
+      "clue": "Официальный документ об окончании высшего учебного заведения",
+      "category": "general",
+      "startX": 23,
+      "startY": -3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w374",
+      "answer": "ЯДРО",
+      "clue": "Центральная плотная массивная часть атома или планеты",
+      "category": "science",
+      "startX": 29,
+      "startY": 60,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w375",
+      "answer": "ЖИВОПИСЬ",
+      "clue": "Вид изобразительного искусства красками на холсте или бумаге",
+      "category": "cinema",
+      "startX": -3,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w376",
+      "answer": "ЗАРПЛАТА",
+      "clue": "Сокращение: заработная плата.",
+      "category": "geography",
+      "startX": 55,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w377",
+      "answer": "ДИАМЕТР",
+      "clue": "Отрезок прямой, соединяющий две точки окружности и проходящий через ее центр",
+      "category": "science",
+      "startX": 11,
+      "startY": 66,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w378",
+      "answer": "БОЛОТО",
+      "clue": "Избыточно увлажненный участок суши с влаголюбивой растительностью и торфом",
+      "category": "geography",
+      "startX": 0,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w379",
+      "answer": "ОТДЕЛЕНИЕ",
+      "clue": "Самостоятельная часть концерта, представления.",
+      "category": "general",
+      "startX": 41,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w380",
+      "answer": "РАССВЕТ",
+      "clue": "Время перед утренним восходом солнца, когда светлеет горизонт",
+      "category": "nature",
+      "startX": 43,
+      "startY": 58,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w381",
+      "answer": "МЕЛОДИЯ",
+      "clue": "Благозвучная последовательность звуков, образующая музыкальную мысль",
+      "category": "cinema",
+      "startX": -16,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w382",
+      "answer": "ПРУД",
+      "clue": "Искусственный водоем в вырытом углублении для разведения рыбы и полива",
+      "category": "geography",
+      "startX": 28,
+      "startY": 58,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w383",
+      "answer": "БЕДА",
+      "clue": "В Очень много, гибель, масса.",
+      "category": "geography",
+      "startX": 46,
+      "startY": -26,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w384",
+      "answer": "ПЕЙЗАЖ",
+      "clue": "Жанр живописи или литературы, изображающий естественную природу",
+      "category": "cinema",
+      "startX": 49,
+      "startY": 39,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w385",
+      "answer": "ТУЧА",
+      "clue": "Большое темное грозовое дождевое облако, закрывающее небо",
+      "category": "nature",
+      "startX": -2,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w386",
+      "answer": "СЛОН",
+      "clue": "Крупнейшее сухопутное млекопитающее суши с гибким хоботом и бивнями",
+      "category": "nature",
+      "startX": 38,
+      "startY": 16,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w387",
+      "answer": "АЛЬБОМ",
+      "clue": "Книга в твердом переплете с чистыми листами для рисунков или фотографий",
+      "category": "general",
+      "startX": 49,
+      "startY": 43,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w388",
+      "answer": "ДИВИЗИЯ",
+      "clue": "Основное тактическое соединение в различных видах вооружённых сил.",
+      "category": "history",
+      "startX": -2,
+      "startY": 45,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w389",
+      "answer": "ВСПЫШКА",
+      "clue": "Внезапный кратковременный яркий свет или всплеск пламени",
+      "category": "nature",
+      "startX": 41,
+      "startY": -37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w390",
+      "answer": "ИМУЩЕСТВО",
+      "clue": "То, что находится в чьей-нибудь собственности, принадлежит кому-чему-нибудь.",
+      "category": "general",
+      "startX": -9,
+      "startY": 30,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w391",
+      "answer": "КРАН",
+      "clue": "Запорное устройство трубопровода или стреловая подъемная машина на стройке",
+      "category": "tech",
+      "startX": 43,
+      "startY": 11,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w392",
+      "answer": "ГАЛЕРЕЯ",
+      "clue": "Длинное крытое помещение или здание для художественных выставок",
+      "category": "cinema",
+      "startX": -8,
+      "startY": 51,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w393",
+      "answer": "ХИМИЯ",
+      "clue": "Наука о составе, строении, свойствах и взаимных превращениях веществ",
+      "category": "science",
+      "startX": 60,
+      "startY": 14,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w394",
+      "answer": "СЕРЕДИНА",
+      "clue": "Средняя часть чего-нибудь, равно отстоящая от границы, краёв или от начала и конца чего-нибудь.",
+      "category": "general",
+      "startX": -15,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w395",
+      "answer": "ВЕЛОСИПЕД",
+      "clue": "Двухколесное транспортное средство, приводимое в движение ножными педалями",
+      "category": "general",
+      "startX": 48,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w396",
+      "answer": "МАРТ",
+      "clue": "Третий месяц календарного года.",
+      "category": "general",
+      "startX": 54,
+      "startY": 43,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w397",
+      "answer": "ДРАМА",
+      "clue": "Литературное произведение серьезного содержания с острым жизненным конфликтом",
+      "category": "cinema",
+      "startX": 65,
+      "startY": 11,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w398",
+      "answer": "УРОЖАЙ",
+      "clue": "Количество собранных с полей плодов, зерна и овощей",
+      "category": "nature",
+      "startX": 27,
+      "startY": -35,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w399",
+      "answer": "БАРЬЕР",
+      "clue": "Препятствие на конных скачках или легкой атлетике",
+      "category": "general",
+      "startX": 51,
+      "startY": 40,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w400",
+      "answer": "ЕЛКА",
+      "clue": "Празднично наряженная вечнозеленая ель, символ Нового года",
+      "category": "nature",
+      "startX": 52,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w401",
+      "answer": "ГИТАРА",
+      "clue": "Струнный щипковый инструмент с плоским корпусом-восьмеркой",
+      "category": "cinema",
+      "startX": 44,
+      "startY": -44,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w402",
+      "answer": "БЕНЗИН",
+      "clue": "Легкое горючее жидкое топливо для двигателей внутреннего сгорания",
+      "category": "tech",
+      "startX": 51,
+      "startY": 40,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w403",
+      "answer": "ТЕРПЕНИЕ",
+      "clue": "Способность стойко и спокойно переносить трудности и ожидание",
+      "category": "general",
+      "startX": 80,
+      "startY": -4,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w404",
+      "answer": "ОРУДИЕ",
+      "clue": "Техническое приспособление, при помощи которого производится работа или какое-нибудь действие.",
+      "category": "history",
+      "startX": 0,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w405",
+      "answer": "БУЛЬВАР",
+      "clue": "Широкая аллея для пешеходных прогулок посреди городской улицы",
+      "category": "general",
+      "startX": -7,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w406",
+      "answer": "ПОЛКОВНИК",
+      "clue": "Офицерское звание или чин рангом выше подполковника и ниже генерал-майора, а также лицо, имеющее это звание.",
+      "category": "general",
+      "startX": 55,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w407",
+      "answer": "СОМНЕНИЕ",
+      "clue": "Неуверенность в истинности чего-нибудь, отсутствие твёрдой веры в кого-что-нибудь (начать сомневаться).",
+      "category": "general",
+      "startX": 44,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w408",
+      "answer": "ЗАЯЦ",
+      "clue": "Длинноухий быстроногий пугливый зверек, меняющий шубку к зиме",
+      "category": "nature",
+      "startX": 20,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w409",
+      "answer": "АНСАМБЛЬ",
+      "clue": "Гармоничное единство частей в архитектуре или группа музыкантов",
+      "category": "cinema",
+      "startX": 42,
+      "startY": 21,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w410",
+      "answer": "ПОНИМАНИЕ",
+      "clue": "Способность осмыслять, постигать содержание, смысл, значение чего-нибудь (не могу этого понять).",
+      "category": "general",
+      "startX": 47,
+      "startY": 38,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w411",
+      "answer": "ФРУКТ",
+      "clue": "Сочный съедобный сладкий плод садового дерева или кустарника",
+      "category": "nature",
+      "startX": 63,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w412",
+      "answer": "ИМПЕРАТОР",
+      "clue": "Титул некоторых монархов, а также лицо, носящее этот титул.",
+      "category": "history",
+      "startX": -5,
+      "startY": 48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w413",
+      "answer": "ГАРМОНИЯ",
+      "clue": "Согласованность, соразмерность и стройное сочетание частей в единое целое",
+      "category": "cinema",
+      "startX": 19,
+      "startY": 74,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w414",
+      "answer": "БАЛЕТ",
+      "clue": "Вид сценического искусства, где идея выражается танцем под музыку",
+      "category": "cinema",
+      "startX": 37,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w415",
+      "answer": "РУЧЕЙ",
+      "clue": "Небольшой неглубокий постоянный поток бегущей воды",
+      "category": "nature",
+      "startX": 58,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w416",
+      "answer": "ДОЛГ",
+      "clue": "Взятое взаймы (деньги).",
+      "category": "general",
+      "startX": 29,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w417",
+      "answer": "ПРОШЛОЕ",
+      "clue": "То, что прошло, минуло, отошло.",
+      "category": "general",
+      "startX": 23,
+      "startY": 69,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w418",
+      "answer": "КИСЛОРОД",
+      "clue": "Химический элемент, газ, поддерживающий дыхание и горение",
+      "category": "science",
+      "startX": -9,
+      "startY": 38,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w419",
+      "answer": "ПОСЛАНИЕ",
+      "clue": "Письменное обращение государственного деятеля (или общественной организации) к другому государственному деятелю (или к общественной организации) по какому-нибудь важному государственному, политическому вопросу.",
+      "category": "history",
+      "startX": 41,
+      "startY": 61,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w420",
+      "answer": "ВЗДОХ",
+      "clue": "Глубокий вдох и слышимый выдох при облегчении или усталости",
+      "category": "general",
+      "startX": 17,
+      "startY": 78,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w421",
+      "answer": "АТОМ",
+      "clue": "Мельчайшая химически неделимая частица вещества",
+      "category": "science",
+      "startX": 49,
+      "startY": -32,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w422",
+      "answer": "ЗМЕЯ",
+      "clue": "Безногое пресмыкающееся с гибким чешуйчатым телом",
+      "category": "nature",
+      "startX": 18,
+      "startY": 78,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w423",
+      "answer": "ВЕРНОСТЬ",
+      "clue": "Стойкость и преданность в чувствах, долгу и дружеских обязательствах",
+      "category": "general",
+      "startX": 79,
+      "startY": 3,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w424",
+      "answer": "ФРАГМЕНТ",
+      "clue": "Отрывок текста, художественного, музыкального произведения.",
+      "category": "history",
+      "startX": 35,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w425",
+      "answer": "БЕРЕЗА",
+      "clue": "Лиственное дерево с белой корой, символ русской природы",
+      "category": "nature",
+      "startX": 24,
+      "startY": 30,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w426",
+      "answer": "ПЕЩЕРА",
+      "clue": "Естественная полость в верхних слоях земной коры",
+      "category": "geography",
+      "startX": 62,
+      "startY": -4,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w427",
+      "answer": "БУРЯ",
+      "clue": "Очень сильный ураганный разрушительный ветер со шквалом",
+      "category": "nature",
+      "startX": 2,
+      "startY": 49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w428",
+      "answer": "АЭРОДРОМ",
+      "clue": "Земельный участок с взлетно-посадочной полосой для самолетов",
+      "category": "tech",
+      "startX": 63,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w429",
+      "answer": "ОРЕЛ",
+      "clue": "Могучая хищная птица с острым взором, парящая высоко в небе",
+      "category": "nature",
+      "startX": 59,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w430",
+      "answer": "РОЯЛЬ",
+      "clue": "Большой клавишный струнный концертный музыкальный инструмент с горизонтальной декой",
+      "category": "cinema",
+      "startX": 73,
+      "startY": 10,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w431",
+      "answer": "ПОЛЯНА",
+      "clue": "Открытый безлесный солнечный участок в глубине лесного массива",
+      "category": "nature",
+      "startX": 83,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w432",
+      "answer": "ДОЛЖНОСТЬ",
+      "clue": "Служебная обязанность, служебное место.",
+      "category": "general",
+      "startX": 66,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w433",
+      "answer": "СВАДЬБА",
+      "clue": "Брачный обряд.",
+      "category": "history",
+      "startX": 44,
+      "startY": 36,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w434",
+      "answer": "ТАЙГА",
+      "clue": "Обширные темнохвойные бореальные леса умеренного пояса Евразии",
+      "category": "geography",
+      "startX": 29,
+      "startY": -8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w435",
+      "answer": "ИЗЛУЧЕНИЕ",
+      "clue": "Распространение энергии в виде электромагнитных волн или частиц",
+      "category": "science",
+      "startX": 54,
+      "startY": 25,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w436",
+      "answer": "ПОСТ",
+      "clue": "У верующих: воздержание на определённый срок от скоромной пищи и другие ограничения по предписанию церкви.",
+      "category": "general",
+      "startX": 23,
+      "startY": 69,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w437",
+      "answer": "ВИТРИНА",
+      "clue": "Застекленный шкаф или окно магазина для показа товаров",
+      "category": "general",
+      "startX": 61,
+      "startY": 20,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w438",
+      "answer": "ДОЛИНА",
+      "clue": "Удлиненная впадина земной поверхности вдоль русла реки",
+      "category": "geography",
+      "startX": 39,
+      "startY": 35,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w439",
+      "answer": "ОГУРЕЦ",
+      "clue": "Однолетнее огородное растение с продолговатыми зелеными хрустящими плодами",
+      "category": "nature",
+      "startX": -8,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w440",
+      "answer": "ДИАГНОЗ",
+      "clue": "Медицинское заключение врача о существе и характере болезни пациента",
+      "category": "science",
+      "startX": -9,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w441",
+      "answer": "КОРА",
+      "clue": "Наружный защитный покровный слой ствола и ветвей древесных растений",
+      "category": "nature",
+      "startX": 22,
+      "startY": 71,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w442",
+      "answer": "ВИТАМИН",
+      "clue": "Органическое вещество, необходимое для нормального обмена веществ в организме",
+      "category": "science",
+      "startX": 61,
+      "startY": 24,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w443",
+      "answer": "ЗАКАТ",
+      "clue": "Заход солнца за линию западного горизонта в вечерние часы",
+      "category": "nature",
+      "startX": 39,
+      "startY": 64,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w444",
+      "answer": "РУЖЬЕ",
+      "clue": "Ручное огнестрельное или пневматическое оружие с длинным стволом.",
+      "category": "history",
+      "startX": 77,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w445",
+      "answer": "КОНТОРА",
+      "clue": "Общее название административно-канцелярских отделов учреждений и предприятий, а также самостоятельных учреждений, хозяйственного, финансового характера.",
+      "category": "history",
+      "startX": 69,
+      "startY": 16,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w446",
+      "answer": "ИНДЕКС",
+      "clue": "Числовой или буквенный указатель, порядковый номер в каталоге или почтовый код",
+      "category": "tech",
+      "startX": 46,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w447",
+      "answer": "ИСКРА",
+      "clue": "Мельчайшая раскаленная светящаяся частичка от горящего костра или удара кремня",
+      "category": "nature",
+      "startX": 47,
+      "startY": -41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w448",
+      "answer": "ВОРОТНИК",
+      "clue": "Деталь одежды, окаймляющая и прикрывающая шею",
+      "category": "general",
+      "startX": 79,
+      "startY": 3,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w449",
+      "answer": "ИМПУЛЬС",
+      "clue": "Внезапный толчок или физическая мера механического движения тела",
+      "category": "science",
+      "startX": 47,
+      "startY": -41,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w450",
+      "answer": "ДЛИНА",
+      "clue": "Величина, протяжённость чего-нибудь в том направлении, в котором две крайние точки линии, плоскости, тела лежат, в отличие от ширины, на наибольшем расстоянии друг от друга.",
+      "category": "geography",
+      "startX": -7,
+      "startY": 10,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w451",
+      "answer": "ОКРУГ",
+      "clue": "Административное, политическое, военное, хозяйственное подразделение государственной территории.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 55,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w452",
+      "answer": "УСТАНОВКА",
+      "clue": "Установленный, смонтированный где-нибудь механизм, приспособление или система механизмов, приспособлений.",
+      "category": "general",
+      "startX": 56,
+      "startY": 36,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w453",
+      "answer": "ОВЦА",
+      "clue": "Домашнее кудрявое жвачное копытное животное, дающее густую шерсть",
+      "category": "nature",
+      "startX": 53,
+      "startY": 17,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w454",
+      "answer": "ЗАРЯ",
+      "clue": "Световая окраска неба над горизонтом при восходе или заходе солнца",
+      "category": "nature",
+      "startX": 39,
+      "startY": 64,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w455",
+      "answer": "ЗАРЯД",
+      "clue": "Количество электричества, присущее элементарной частице",
+      "category": "science",
+      "startX": 39,
+      "startY": 58,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w456",
+      "answer": "ПАРТНЕР",
+      "clue": "Участник какой-нибудь совместной деятельности.",
+      "category": "geography",
+      "startX": 46,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w457",
+      "answer": "КАТЕР",
+      "clue": "Небольшое быстроходное моторное судно для прибрежного плавания",
+      "category": "tech",
+      "startX": -6,
+      "startY": 53,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w458",
+      "answer": "АЛМАЗ",
+      "clue": "Самый твердый минерал на Земле, кристаллическая форма углерода",
+      "category": "science",
+      "startX": 26,
+      "startY": 7,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w459",
+      "answer": "ДРАКОН",
+      "clue": "Огнедышащее крылатое чешуйчатое чудовище мифов и сказок",
+      "category": "cinema",
+      "startX": 73,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w460",
+      "answer": "ТРОПА",
+      "clue": "Узкая протоптанная пешеходами или зверями дорожка в лесу или горах",
+      "category": "nature",
+      "startX": 5,
+      "startY": 67,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w461",
+      "answer": "ДРЕВЕСИНА",
+      "clue": "Плотное вещество ствола и ветвей дерева, используемое в строительстве",
+      "category": "nature",
+      "startX": 53,
+      "startY": -46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w462",
+      "answer": "РЕСНИЦА",
+      "clue": "Волосок на краю верхнего или нижнего века, защищающий глаз от пылинок",
+      "category": "nature",
+      "startX": 54,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w463",
+      "answer": "СТАЛЬ",
+      "clue": "Ковкий высокопрочный сплав железа с углеродом, становой хребет промышленности",
+      "category": "science",
+      "startX": 85,
+      "startY": 2,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w464",
+      "answer": "БАБА",
+      "clue": "Замужняя крестьянка, а также вообще женщина из простонародья.",
+      "category": "tech",
+      "startX": 27,
+      "startY": 53,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w465",
+      "answer": "ЗАЛИВ",
+      "clue": "Часть океана или моря, глубоко вдающаяся в материковую сушу",
+      "category": "geography",
+      "startX": 39,
+      "startY": 52,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w466",
+      "answer": "ВИЛКА",
+      "clue": "Столовый прибор с рукоятью и несколькими острыми зубцами",
+      "category": "general",
+      "startX": 60,
+      "startY": 29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w467",
+      "answer": "АЛЛЕЯ",
+      "clue": "Прямая парковая или садовая дорога, обсаженная по обеим сторонам деревьями",
+      "category": "nature",
+      "startX": 56,
+      "startY": 44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w468",
+      "answer": "РУДА",
+      "clue": "Природное минеральное сырье, содержащее металлы в концентрациях для добычи",
+      "category": "nature",
+      "startX": 6,
+      "startY": 67,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w469",
+      "answer": "ИЗВЕСТИЕ",
+      "clue": "Сообщение о чём-нибудь.",
+      "category": "general",
+      "startX": 79,
+      "startY": 9,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w470",
+      "answer": "КАСТРЮЛЯ",
+      "clue": "Глубокая металлическая посуда с ручками и крышкой для варки супов",
+      "category": "general",
+      "startX": 45,
+      "startY": 8,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w471",
+      "answer": "БАРАБАН",
+      "clue": "Ударный музыкальный инструмент с натянутой мембраной на корпусе",
+      "category": "cinema",
+      "startX": 51,
+      "startY": -45,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w472",
+      "answer": "ГРОЗА",
+      "clue": "Бурное атмосферное явление с электрическими разрядами молний и ливнем",
+      "category": "nature",
+      "startX": 44,
+      "startY": -44,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w473",
+      "answer": "КРИСТАЛЛ",
+      "clue": "Твердое тело с правильной геометрической решеткой атомов",
+      "category": "science",
+      "startX": 63,
+      "startY": 29,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w474",
+      "answer": "ОРЕХ",
+      "clue": "Сухой невскрывающийся плод с твердой деревянистой скорлупой и съедобным ядром",
+      "category": "nature",
+      "startX": 38,
+      "startY": 66,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w475",
+      "answer": "РУСЛО",
+      "clue": "Самая глубокая часть речной долины, по которой постоянно течет водный поток",
+      "category": "geography",
+      "startX": 38,
+      "startY": -41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w476",
+      "answer": "ФОРМУЛА",
+      "clue": "Краткое и точное словесное выражение, определение.",
+      "category": "science",
+      "startX": 63,
+      "startY": -15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w477",
+      "answer": "ОЛЕНЬ",
+      "clue": "Благородное быстроногое лесное копытное животное с ветвистыми рогами",
+      "category": "nature",
+      "startX": 38,
+      "startY": 37,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w478",
+      "answer": "ЖИВОТ",
+      "clue": "Часть тела, прилегающая к тазу, в которой расположены органы пищеварения.",
+      "category": "science",
+      "startX": 62,
+      "startY": 19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w479",
+      "answer": "КАПИТАЛ",
+      "clue": "Стоимость, которая в результате использования наёмной рабочей силы приносит прибавочную стоимость (самовозрастает).",
+      "category": "geography",
+      "startX": 35,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w480",
+      "answer": "БИОЛОГИЯ",
+      "clue": "Наука о живой природе, происхождении и строении живых организмов",
+      "category": "science",
+      "startX": -8,
+      "startY": 37,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w481",
+      "answer": "ТИГР",
+      "clue": "Крупнейший азиатский полосатый хищник из рода пантер",
+      "category": "nature",
+      "startX": 69,
+      "startY": 19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w482",
+      "answer": "СЕРЕБРО",
+      "clue": "Ковкий драгоценный металл лунно-белого сияния с бактерицидными свойствами",
+      "category": "science",
+      "startX": 83,
+      "startY": 9,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w483",
+      "answer": "ЭКСПЕРТ",
+      "clue": "Специалист в какой-либо области знания, привлекаемый для того, чтобы высказать свое мнение, дать заключение по какому-либо делу, вопросу.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 72,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w484",
+      "answer": "ЭФИР",
+      "clue": "Верхний - прозрачный и лучезарный - слой воздуха, где - по представлениям древних греков - пребывали боги.",
+      "category": "history",
+      "startX": 6,
+      "startY": 72,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w485",
+      "answer": "КАЛЕНДАРЬ",
+      "clue": "Система счисления длительных промежутков времени по дням и месяцам",
+      "category": "science",
+      "startX": 15,
+      "startY": 80,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w486",
+      "answer": "ОРБИТА",
+      "clue": "Замкнутая траектория движения космического аппарата или спутника",
+      "category": "science",
+      "startX": 55,
+      "startY": -47,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w487",
+      "answer": "ЛЕБЕДЬ",
+      "clue": "Благородная грациозная белая водоплавающая птица с длинной шеей",
+      "category": "nature",
+      "startX": 31,
+      "startY": 61,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w488",
+      "answer": "ЗАДЕРЖКА",
+      "clue": "Вынужденная приостановка или замедление запланированного хода дел",
+      "category": "general",
+      "startX": 29,
+      "startY": 65,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w489",
+      "answer": "ИСТОК",
+      "clue": "Место, где берет свое начало водный ручей или полноводная река",
+      "category": "geography",
+      "startX": 30,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w490",
+      "answer": "ПРИНЦ",
+      "clue": "Титул нецарствующего члена королевского или вообще владетельного дома, а также лицо, имеющее этот титул.",
+      "category": "history",
+      "startX": 72,
+      "startY": 18,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w491",
+      "answer": "ДИРИЖЕР",
+      "clue": "Руководитель оркестра или хора, управляющий исполнением жестами",
+      "category": "cinema",
+      "startX": 34,
+      "startY": -19,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w492",
+      "answer": "КОСМОНАВТ",
+      "clue": "Специалист, совершающий космические полеты на орбитальных кораблях",
+      "category": "science",
+      "startX": 8,
+      "startY": 70,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w493",
+      "answer": "ВОРОБЕЙ",
+      "clue": "Маленькая бойкая городская птица серо-коричневого оперения",
+      "category": "nature",
+      "startX": 51,
+      "startY": -49,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w494",
+      "answer": "БУТЕРБРОД",
+      "clue": "Ломтик хлеба с положенным сверху сыром, маслом или колбасой",
+      "category": "general",
+      "startX": 65,
+      "startY": -19,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w495",
+      "answer": "ИНТЕЛЛЕКТ",
+      "clue": "Способность мышления, рационального познания и решения сложных задач",
+      "category": "science",
+      "startX": 36,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w496",
+      "answer": "ВОЛОКНО",
+      "clue": "Тонкая непряденая нить растительного, животного или синтетического происхождения",
+      "category": "nature",
+      "startX": 78,
+      "startY": -8,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w497",
+      "answer": "КИЛОМЕТР",
+      "clue": "Мера длины, равная 1000 метров.",
+      "category": "general",
+      "startX": 15,
+      "startY": 80,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w498",
+      "answer": "ВЛАГА",
+      "clue": "Содержание воды в почве, древесине или воздухе",
+      "category": "nature",
+      "startX": -7,
+      "startY": 33,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w499",
+      "answer": "ЛИСТВА",
+      "clue": "Совокупность зеленых листьев на кроне дерева или кустарника",
+      "category": "nature",
+      "startX": 56,
+      "startY": 25,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w500",
+      "answer": "ПРИЗНАК",
+      "clue": "Показатель, примета, знак, по которым можно узнать, определить что-нибудь (в состоянии смерти).",
+      "category": "general",
+      "startX": 47,
+      "startY": 59,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w501",
+      "answer": "ГУСЬ",
+      "clue": "Крупная водоплавающая птица с длинной шеей и широким оранжевым клювом",
+      "category": "nature",
+      "startX": -1,
+      "startY": 55,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w502",
+      "answer": "СИЯНИЕ",
+      "clue": "Яркий ровный свет или северное полярное свечение на ночном небе",
+      "category": "nature",
+      "startX": -3,
+      "startY": -2,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w503",
+      "answer": "АРЕНА",
+      "clue": "Круглая площадка посреди цирка или открытый стадион для состязаний",
+      "category": "cinema",
+      "startX": 69,
+      "startY": -15,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w504",
+      "answer": "МАТРИЦА",
+      "clue": "Математическая таблица чисел или культовый фантастический фильм",
+      "category": "cinema",
+      "startX": 49,
+      "startY": -29,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w505",
+      "answer": "ШТАБ",
+      "clue": "Орган управления войсками, а также лица, входящие в него; место расположения такого органа.",
+      "category": "science",
+      "startX": 53,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w506",
+      "answer": "ПОВАР",
+      "clue": "Специалист по профессиональному приготовлению вкусной кулинарной пищи",
+      "category": "general",
+      "startX": 49,
+      "startY": -41,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w507",
+      "answer": "МОРЯК",
+      "clue": "Человек, который служит во флоте.",
+      "category": "history",
+      "startX": 14,
+      "startY": 83,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w508",
+      "answer": "ГАЗОН",
+      "clue": "Искусственный участок земли с коротко подстриженным травяным покровом",
+      "category": "general",
+      "startX": 60,
+      "startY": 27,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w509",
+      "answer": "БАНКИР",
+      "clue": "Крупный собственник или управляющий финансового банка",
+      "category": "general",
+      "startX": 67,
+      "startY": -12,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w510",
+      "answer": "ВАРЕНЬЕ",
+      "clue": "Сладкое кушанье из сваренных в сахарном сиропе ягод или плодов",
+      "category": "general",
+      "startX": 56,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w511",
+      "answer": "ВЕКТОР",
+      "clue": "Направленный отрезок прямой в геометрии и физике",
+      "category": "science",
+      "startX": 46,
+      "startY": -48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w512",
+      "answer": "ВЗЛЕТ",
+      "clue": "Отрыв летательного аппарата от земной поверхности и набор высоты",
+      "category": "tech",
+      "startX": 8,
+      "startY": 77,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w513",
+      "answer": "БИТВА",
+      "clue": "Вооруженное столкновение войск; бой, сражение.",
+      "category": "history",
+      "startX": 56,
+      "startY": 46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w514",
+      "answer": "СЕРИЯ",
+      "clue": "Последовательный ряд чего-нибудь, что обладает общим признаком, объединено общим назначением, составляет одну группу.",
+      "category": "cinema",
+      "startX": 77,
+      "startY": 5,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w515",
+      "answer": "ВОРОНА",
+      "clue": "Всеядная птица с черным или серо-черным оперением и громким карканьем",
+      "category": "nature",
+      "startX": 82,
+      "startY": 15,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w516",
+      "answer": "МЕДЬ",
+      "clue": "Пластичный золотисто-розовый металл с высокой электропроводностью",
+      "category": "science",
+      "startX": 46,
+      "startY": 46,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w517",
+      "answer": "УЗОР",
+      "clue": "Красивый сложный декоративный рисунок из ритмично повторяющихся линий",
+      "category": "cinema",
+      "startX": 48,
+      "startY": 23,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w518",
+      "answer": "ГАЛАКТИКА",
+      "clue": "Гравитационно связанная колоссальная система из миллиардов звезд",
+      "category": "science",
+      "startX": 48,
+      "startY": 50,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w519",
+      "answer": "ГРАД",
+      "clue": "Атмосферные осадки в виде округлых частичек плотного слоистого льда",
+      "category": "nature",
+      "startX": 48,
+      "startY": 50,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w520",
+      "answer": "МОЛОТОК",
+      "clue": "Ударный ручной столярный или слесарный инструмент со стальным бойком",
+      "category": "general",
+      "startX": 67,
+      "startY": 0,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w521",
+      "answer": "ПРОДАЖА",
+      "clue": "Торговля, товарооборот.",
+      "category": "general",
+      "startX": 80,
+      "startY": -1,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w522",
+      "answer": "ДУГА",
+      "clue": "Плавная кривая линия или часть окружности",
+      "category": "science",
+      "startX": 64,
+      "startY": -18,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w523",
+      "answer": "ПЛЕН",
+      "clue": "Состояние зависимости, неволи, в которое попадает человек, захваченный во время войны противником; пребывание в таком состоянии.",
+      "category": "history",
+      "startX": -5,
+      "startY": 0,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w524",
+      "answer": "МУРАВЕЙ",
+      "clue": "Крошечное трудолюбивое общественное насекомое, строящее муравейники",
+      "category": "nature",
+      "startX": 42,
+      "startY": -48,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w525",
+      "answer": "МАТРОС",
+      "clue": "Моряк, не принадлежащий к командному составу, рядовой флота, а также служащий судовой команды.",
+      "category": "history",
+      "startX": 42,
+      "startY": -48,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w526",
+      "answer": "МЕХАНИКА",
+      "clue": "Классический раздел физики о перемещении тел во времени и пространстве",
+      "category": "science",
+      "startX": 46,
+      "startY": 46,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w527",
+      "answer": "КОНЕК",
+      "clue": "Узкое стальное лезвие на ботинке для скольжения по льду или гребень крыши",
+      "category": "general",
+      "startX": 11,
+      "startY": 74,
+      "direction": "V",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w528",
+      "answer": "ГОСУДАРЬ",
+      "clue": "В Древней Руси: князь-правитель.",
+      "category": "history",
+      "startX": -8,
+      "startY": 42,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w529",
+      "answer": "ИЮЛЬ",
+      "clue": "Седьмой месяц календарного года.",
+      "category": "general",
+      "startX": 18,
+      "startY": -24,
+      "direction": "H",
+      "tier": 2
+    },
+    {
+      "id": "region_africa_sahara_w530",
+      "answer": "КРОЛИК",
+      "clue": "Небольшой домашний пушной травоядный грызун с длинными ушами",
+      "category": "nature",
+      "startX": 26,
+      "startY": -6,
+      "direction": "V",
+      "tier": 2
+    }
+  ],
+  "sampleWords": [
+    "РАБОТА",
+    "ВОПРОС",
+    "СТРАНА",
+    "ГОЛОВА",
+    "СТОРОНА"
+  ]
+}

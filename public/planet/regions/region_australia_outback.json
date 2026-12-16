@@ -1,0 +1,5224 @@
+{
+  "regionId": "region_australia_outback",
+  "regionName": "Континент Рифов и Буша",
+  "continentName": "Австралия",
+  "difficulty": 3,
+  "wordsCount": 520,
+  "lettersCount": 3348,
+  "intersectionsCount": 552,
+  "boundingBox": {
+    "minX": -30,
+    "maxX": 108,
+    "minY": -5,
+    "maxY": 115
+  },
+  "words": [
+    {
+      "id": "region_australia_outback_w1",
+      "answer": "СОЦВЕТИЕ",
+      "clue": "Верхняя часть стебля со сближенными цветками и видоизменёнными листьями.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w2",
+      "answer": "ЭНЕРГЕТИК",
+      "clue": "Специалист в области энергетики.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w3",
+      "answer": "ОПЬЯНЕНИЕ",
+      "clue": "Состояние опьяневшего, опьяненного вином или хмельным напитком.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w4",
+      "answer": "ФИЛИН",
+      "clue": "Хищная ночная птица из отряда сов.",
+      "category": "nature",
+      "startX": 6,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w5",
+      "answer": "ОСВЕТИТЕЛЬ",
+      "clue": "Специалист, ведающий освещением сцены, созданием световых эффектов.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w6",
+      "answer": "СКВОРЕЧНИК",
+      "clue": "Маленькая деревянная будочка для скворечьего гнезда, укрепляемая на шесте или на дереве недалеко от дома.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w7",
+      "answer": "ПОДСНЕЖНИК",
+      "clue": "Лесной цветок, развивающийся под снегом и расцветающий сразу после его таяния.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w8",
+      "answer": "ОЛЕНЕВОД",
+      "clue": "Человек, занимающийся разведением оленей; специалист по оленеводству.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w9",
+      "answer": "СТЕРВЯТНИК",
+      "clue": "Родственная грифу хищная птица ястребиных, питающаяся падалью.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w10",
+      "answer": "ДЕЛЯНКА",
+      "clue": "Участок земли (поля, леса), выделенный для обработки, вырубки.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w11",
+      "answer": "МАРМЕЛАД",
+      "clue": "Конфеты или густая сладкая масса, вырабатываемая из фруктово-ягодных соков, желейных веществ и сахара.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w12",
+      "answer": "МЕДУНИЦА",
+      "clue": "Многолетнее травянистое растение с мелкими душистыми цветками.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w13",
+      "answer": "УКРОТИТЕЛЬ",
+      "clue": "Дрессировщик диких хищных животных.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w14",
+      "answer": "ХЛЕБОЗАВОД",
+      "clue": "Завод с механизированным замесом и выпечкой хлеба.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w15",
+      "answer": "ЧЕРЕШНЯ",
+      "clue": "Плодовое дерево рода вишни, а также плод его.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w16",
+      "answer": "ГЛИСТ",
+      "clue": "Червь, паразитирующий в теле человека и животных, в кишечнике.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w17",
+      "answer": "ГРУЗДЬ",
+      "clue": "Съедобный пластинчатый гриб с широкой белой мохнатой, немного слизистой шляпкой.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w18",
+      "answer": "МАГНОЛИЯ",
+      "clue": "Вечнозелёное дерево или кустарник южных стран с крупными душистыми цветками.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w19",
+      "answer": "РЕПЕЙНИК",
+      "clue": "Сорное растение с цепкими, колючими соцветиями или плодами, а также такое соцветие или плод, лопух.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w20",
+      "answer": "СПЕЦОДЕЖДА",
+      "clue": "Специальная одежда одежда для работы.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w21",
+      "answer": "СТЕРЛЯДЬ",
+      "clue": "Промысловая рыба осетровых.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w22",
+      "answer": "ТЕРНИЕ",
+      "clue": "Обычно. Всякое колючее растение, а также его колючка, шип. (: о тернистом пути;).",
+      "category": "nature",
+      "startX": 7,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w23",
+      "answer": "ВАЛЕЖНИК",
+      "clue": "Сухие сучья, деревья, упавшие на землю.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w24",
+      "answer": "ЛЯГУШОНОК",
+      "clue": "Лягушка, недавно вышедшая из личинки (головастика).",
+      "category": "nature",
+      "startX": -6,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w25",
+      "answer": "ОСЯЗАНИЕ",
+      "clue": "Одно из внешних чувств человека и животного способность воспринимать прикосновения, давления, растяжения.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w26",
+      "answer": "ПОДОРОЖНИК",
+      "clue": "Сорная луговая, обычно придорожная, трава с мелкими цветками, собранными в соцветия в виде колоса.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w27",
+      "answer": "ПРАВОВЕД",
+      "clue": "Специалист по правоведению, юрист.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w28",
+      "answer": "ПРОСО",
+      "clue": "Хлебный злак с метельчатым соцветием и твёрдыми зёрнами, очищаемыми для получения пшена.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w29",
+      "answer": "СЕКСОЛОГ",
+      "clue": "Специалист по сексологии.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w30",
+      "answer": "ТРЕЗВЕННИК",
+      "clue": "Человек, который ведёт трезвую жизнь, не употребляет спиртных напитков.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w31",
+      "answer": "АНТРОПОЛОГ",
+      "clue": "Специалист по антропологии.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 32,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w32",
+      "answer": "АПЕРИТИВ",
+      "clue": "Слабый спиртной напиток, возбуждающий аппетит.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w33",
+      "answer": "БОРОНА",
+      "clue": "Сельскохозяйственное орудие для мелкого рыхления почвы.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w34",
+      "answer": "ОВОД",
+      "clue": "Двукрылое насекомое, личинки которого паразитируют в теле животных.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w35",
+      "answer": "ФАРМАЦЕВТ",
+      "clue": "Аптечный работник с фармацевтическим образованием, специалист по фармацевтике.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 35,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w36",
+      "answer": "ФЛОКС",
+      "clue": "Декоративное садовое растение с многочисленными душистыми цветками, собранными в крупное соцветие на вершине стебля.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w37",
+      "answer": "ВАЛЕРИАНА",
+      "clue": "Луговое травянистое растение с розоватыми цветками, из корней которого приготовляются лекарственные настойки.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w38",
+      "answer": "ИМБИРЬ",
+      "clue": "Пряность из корневища тропического травянистого растения, а также само это растение, богатое эфирными маслами.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w39",
+      "answer": "КОСУЛЯ",
+      "clue": "Парнокопытное животное, вид оленя.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w40",
+      "answer": "НЫРОК",
+      "clue": "Водоплавающая птица утиных.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w41",
+      "answer": "ОНДАТРА",
+      "clue": "Родственное полёвке полуводное животное грызун с ценным тёмным мехом (мускусная крыса), а также мех его.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w42",
+      "answer": "ПЛОДОНОЖКА",
+      "clue": "Часть стебля, несущая на себе плод.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w43",
+      "answer": "ПОРУБКА",
+      "clue": "Незаконная рубка леса, а также вообще рубка леса.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w44",
+      "answer": "ПРОГАЛИНА",
+      "clue": "Место, не заполненное тем, что находится вокруг него.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w45",
+      "answer": "РАССОЛЬНИК",
+      "clue": "Мясной или рыбный суп, сваренный с солёными огурцами.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w46",
+      "answer": "ФИНИК",
+      "clue": "Съедобный плод финиковой пальмы.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w47",
+      "answer": "ШПАЛЕРА",
+      "clue": "Шеренга войск по сторонам пути следования кого-нибудь.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w48",
+      "answer": "АМЕБА",
+      "clue": "Простейшее одноклеточное животное.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w49",
+      "answer": "ДЕМОГРАФ",
+      "clue": "Специалист по демографии.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w50",
+      "answer": "ДРОВОСЕК",
+      "clue": "Лесоруб; тот, кто занимается рубкой леса.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w51",
+      "answer": "МАЛЬВА",
+      "clue": "Травянистое растение с крупными яркими цветками.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w52",
+      "answer": "МАРГАРИТКА",
+      "clue": "Травянистое растение сложноцветных с похожими на маленькую пушистую ромашку соцветиями на невысоком стебле.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w53",
+      "answer": "ПУДИНГ",
+      "clue": "Запеканка из крупы, мучных изделий, творога с фруктами, сладостями или иными приправами.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w54",
+      "answer": "ПУШНИНА",
+      "clue": "Шкуры диких и разводимых в неволе зверей, идущие на мех, меховой товар.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w55",
+      "answer": "ТРАЛ",
+      "clue": "Большая конусообразная сеть для ловли рыбы с судов.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w56",
+      "answer": "ЧЕРЕШОК",
+      "clue": "Стебелёк, узкая часть листа, соединяющая его со стеблем.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w57",
+      "answer": "АРАХИС",
+      "clue": "Южное травянистое растение бобовых с плодами, содержащими маслянистые вещества, а также плод его, земляной орех.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w58",
+      "answer": "ВОСТОКОВЕД",
+      "clue": "Учёный специалист по востоковедению.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w59",
+      "answer": "ДЕГУСТАТОР",
+      "clue": "Специалист по дегустации.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w60",
+      "answer": "ДЕРМАТОЛОГ",
+      "clue": "Врач специалист по дерматологии.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w61",
+      "answer": "ЗВЕРОФЕРМА",
+      "clue": "Предприятие по разведению ценных пушных зверей.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w62",
+      "answer": "КАЛЕНДУЛА",
+      "clue": "Травянистое растение сложноцветных с жёлтыми цветками, ноготки.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w63",
+      "answer": "ЛЮДОЕДСТВО",
+      "clue": "Употребление в пищу человеческого мяса первобытными людьми, дикарями.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w64",
+      "answer": "ОСУШЕНИЕ",
+      "clue": "Удаление лишней влаги из верхнего слоя почвы.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w65",
+      "answer": "ПОЛУКРОВКА",
+      "clue": "Полукровное животное (о лошадях).",
+      "category": "nature",
+      "startX": 19,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w66",
+      "answer": "СМОКОВНИЦА",
+      "clue": "Субтропическое дерево семейства тутовых рода фикусов с твердой древесиной и съедобными плодами; сикомор.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w67",
+      "answer": "ЧЕБУРЕК",
+      "clue": "Жаренный в масле плоский пирожок из тонкого пресного теста с начинкой из бараньего фарша с острыми приправами.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w68",
+      "answer": "ШАЛФЕЙ",
+      "clue": "Травянистое растение, один из видов которого применяется в медицине для лекарственных настоев, а также самый настой.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w69",
+      "answer": "ГРЕЙПФРУТ",
+      "clue": "Цитрусовое дерево, а также сочный ароматный горьковато-кислый плод его с твёрдой жёлтой кожурой.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w70",
+      "answer": "НЕРЕСТ",
+      "clue": "Метание икры самками и одновременное оплодотворение её самцами.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w71",
+      "answer": "ОРТОПЕД",
+      "clue": "Врач специалист по ортопедии.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 56,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w72",
+      "answer": "ПАТИССОН",
+      "clue": "Огородное растение тыквенных с плоским округлым плодом, а также самый плод.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w73",
+      "answer": "ПРЕПАРАТОР",
+      "clue": "Специалист, приготовляющий препараты.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 56,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w74",
+      "answer": "РОЗМАРИН",
+      "clue": "Южный вечнозелёный кустарник или полукустарник, из которого добывают душистое масло.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w75",
+      "answer": "ФОКСТЕРЬЕР",
+      "clue": "Небольшая собака породы терьеров, с которой охотятся на мелких животных, живущих в норках.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w76",
+      "answer": "ЧЕЛОВЕЧИНА",
+      "clue": "Мясо человека как пища диких зверей или людоедов.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w77",
+      "answer": "БАЛЬЗАМИН",
+      "clue": "Садовое и комнатное травянистое растение с яркими цветками, густо сидящими на ветвях и стебле.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w78",
+      "answer": "БАРХАТЦЫ",
+      "clue": "Травянистое декоративное растение сложноцветных с бархатистыми оранжевыми или жёлтыми цветками.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w79",
+      "answer": "ДЕМАРКАЦИЯ",
+      "clue": "Обозначение границ специальными знаками.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w80",
+      "answer": "КИБЕРНЕТИК",
+      "clue": "Специалист по кибернетике.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 66,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w81",
+      "answer": "МАСЛОЗАВОД",
+      "clue": "Завод, изготовляющий пищевое масло.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w82",
+      "answer": "МИНОГА",
+      "clue": "Низшее водное позвоночное животное со змеевидным телом.",
+      "category": "nature",
+      "startX": 8,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w83",
+      "answer": "МУТОВКА",
+      "clue": "Группа листьев, ветвей или частей цветка, расположенных на стебле на одной высоте.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w84",
+      "answer": "ОБРАБОТЧИК",
+      "clue": "Специалист, который обрабатывает какое-нибудь изделие, отделывает, доводит до конца чью-нибудь работу.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w85",
+      "answer": "ОСОКОРЬ",
+      "clue": "Дерево, родственное тополю.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w86",
+      "answer": "ПИРОТЕХНИК",
+      "clue": "Специалист по пиротехнике.",
+      "category": "nature",
+      "startX": 3,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w87",
+      "answer": "ПЛАНОВИК",
+      "clue": "Специалист по составлению производственных планов.",
+      "category": "nature",
+      "startX": 4,
+      "startY": 59,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w88",
+      "answer": "ПОДЛЕЩИК",
+      "clue": "Небольшая рыба, сходная с лещом.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w89",
+      "answer": "РОКФОР",
+      "clue": "Сорт сыра с плесневым грибком, отличающийся особой остротой вкуса и запаха.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w90",
+      "answer": "СИТРО",
+      "clue": "Фруктовый прохладительный напиток.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w91",
+      "answer": "СОЛОД",
+      "clue": "Продукт из проросших и смолотых зёрен хлебных злаков, при изготовлении пива, кваса, спиртных напитков, дрожжей.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w92",
+      "answer": "ТЕРНОВНИК",
+      "clue": "Колючий кустарник розоцветных с терпкими синевато-чёрными плодами.",
+      "category": "nature",
+      "startX": -13,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w93",
+      "answer": "ТРЯСОГУЗКА",
+      "clue": "Небольшая птица отряда воробьиных с постоянно покачивающимся длинным узким хвостом.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w94",
+      "answer": "ХЛОПЧАТНИК",
+      "clue": "Растение мальвовых, семена которого покрыты пушистыми волосками, дающими хлопок.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w95",
+      "answer": "ВКЛЕЙКА",
+      "clue": "Вклеенный куда-нибудь лист бумаги.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w96",
+      "answer": "ГАГАРА",
+      "clue": "Крупная северная водоплавающая птица с густым оперением.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w97",
+      "answer": "ГИСТОЛОГИЯ",
+      "clue": "Наука о строении и развитии тканей человека и многоклеточных животных.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w98",
+      "answer": "ЖИВОДЕРНЯ",
+      "clue": "Место, где убивают животных и снимают с них шкуры.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w99",
+      "answer": "КАННИБАЛ",
+      "clue": "Животное, поедающее особей своего вида.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w100",
+      "answer": "КЛЕЩЕВИНА",
+      "clue": "Масличное растение молочайных.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w101",
+      "answer": "КОЗОДОЙ",
+      "clue": "Ночная птица с широкой плоской головой.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w102",
+      "answer": "ЛЮПИН",
+      "clue": "Травянистое растение бобовых, выращиваемое как кормовая культура и как декоративное.",
+      "category": "nature",
+      "startX": 6,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w103",
+      "answer": "МЕЖДУРЯДЬЕ",
+      "clue": "Пространство, расстояние между рядами посаженных растений.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w104",
+      "answer": "МЕЛИОРАТОР",
+      "clue": "Специалист по мелиорации.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w105",
+      "answer": "МОЛОЧАЙ",
+      "clue": "Травянистое растение с ядовитым млечным соком.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w106",
+      "answer": "МУКСУН",
+      "clue": "Северная пресноводная рыба, родственная сигу.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w107",
+      "answer": "МУСКУС",
+      "clue": "Сильно пахнущее вещество, вырабатываемое железами ондатры, самца кабарги и некоторых других животных, а также содержащееся в некоторых растениях.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w108",
+      "answer": "ОФОРМИТЕЛЬ",
+      "clue": "Специалист по художественному, декоративному оформлению чего-нибудь.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w109",
+      "answer": "ПАЛТУС",
+      "clue": "Северная морская рыба, родственная камбале.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w110",
+      "answer": "ПРОВАНСАЛЬ",
+      "clue": "Острый соус из яичных желтков с растительным маслом, уксусом и пряностями.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w111",
+      "answer": "ПРОСФОРА",
+      "clue": "Белый круглый хлебец, употребляемый в обрядах православного богослужения.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w112",
+      "answer": "РАССТЕГАЙ",
+      "clue": "Большой круглый открытый сверху пирог с начинкой (обычно из рыбного фарша); вообще пирожок с открытой начинкой.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w113",
+      "answer": "РЕАНИМАТОР",
+      "clue": "Врач специалист по реанимации.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 64,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w114",
+      "answer": "РЕВЕНЬ",
+      "clue": "Травянистое растение гречишных с толстым корневищем и крупными листьями, в медицине, кулинарии.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 10,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w115",
+      "answer": "САНДАЛ",
+      "clue": "Дерево южных стран с ароматической древесиной.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w116",
+      "answer": "СЕДАЛИЩЕ",
+      "clue": "Кресло, трон, а также вообще место для сидения (и).",
+      "category": "nature",
+      "startX": 23,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w117",
+      "answer": "СТРОЧОК",
+      "clue": "Весенний съедобный сумчатый гриб, похожий на сморчок.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w118",
+      "answer": "ФЛОРИН",
+      "clue": "Старинная западноевропейская золотая (или серебряная) монета.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w119",
+      "answer": "ХАЛА",
+      "clue": "Витой продолговатой формы батон белого хлеба; плетенка.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w120",
+      "answer": "ЦИКЛАМЕН",
+      "clue": "Декоративное, а также дикорастущее растение с клубнем и ярко окрашенными цветками, альпийская фиалка.",
+      "category": "nature",
+      "startX": -1,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w121",
+      "answer": "ЧУБУК",
+      "clue": "Полый деревянный стержень, на конец которого насаживается курительная трубка.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w122",
+      "answer": "АВТОПОИЛКА",
+      "clue": "Установка с автоматической подачей воды для поения животных.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w123",
+      "answer": "АГРОТЕХНИК",
+      "clue": "Специалист по агротехнике.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w124",
+      "answer": "АРМАТУРЩИК",
+      "clue": "Строительный рабочий, специалист по сооружению арматуры.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w125",
+      "answer": "АРТИШОК",
+      "clue": "Травянистое растение сложноцветных с крупными соцветиями, нижние мясистые части которых идут в пищу.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 43,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w126",
+      "answer": "БИБЛИОГРАФ",
+      "clue": "Специалист по библиографии.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w127",
+      "answer": "БУЗА",
+      "clue": "Лёгкий хмельной напиток из проса, гречихи, ячменя.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 8,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w128",
+      "answer": "ВЗЯТОК",
+      "clue": "Нектар или цветочная пыльца, добытые пчелой за один раз или за определенный период (в пчеловодстве).",
+      "category": "nature",
+      "startX": 40,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w129",
+      "answer": "ВИВИСЕКЦИЯ",
+      "clue": "Вскрытие живого животного с научной целью.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w130",
+      "answer": "ВИКА",
+      "clue": "Однолетнее травянистое растение бобовых, идущее на корм скоту.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w131",
+      "answer": "ВИНОЧЕРПИЙ",
+      "clue": "В Русском государстве до 18 веке.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 63,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w132",
+      "answer": "ВИРУСОЛОГ",
+      "clue": "Специалист по вирусологии.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w133",
+      "answer": "ВУЛКАНОЛОГ",
+      "clue": "Специалист по вулканологии.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w134",
+      "answer": "ВЫКОРМОК",
+      "clue": "Детёныш животного, выкормленный в домашних условиях, без матери.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w135",
+      "answer": "ВЫПОЛЗЕНЬ",
+      "clue": "Насекомое, образовавшееся из личинки.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w136",
+      "answer": "ГАГАРКА",
+      "clue": "Северная морская птица чистиковых.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w137",
+      "answer": "ГАРПУНЕР",
+      "clue": "Специалист по метанию гарпуна.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w138",
+      "answer": "ГЕРОНТОЛОГ",
+      "clue": "Специалист по геронтологии.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w139",
+      "answer": "ГИГИЕНИСТ",
+      "clue": "Врач специалист по гигиене.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 72,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w140",
+      "answer": "ГИСТОЛОГ",
+      "clue": "Специалист по гистологии.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 80,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w141",
+      "answer": "ГОРИЦВЕТ",
+      "clue": "Название некоторых диких и декоративных травянистых растений гвоздичных с ярко-жёлтыми и красными цветками.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w142",
+      "answer": "ГОРОДЬБА",
+      "clue": "Деревянная изгородь, плетень.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w143",
+      "answer": "ГОТОВАЛЬНЯ",
+      "clue": "Набор чертёжных инструментов, размещённый в специальном футляре.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 79,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w144",
+      "answer": "ГРАНИЛЬЩИК",
+      "clue": "Мастер, специалист по гранильным работам.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 72,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w145",
+      "answer": "ГУРМАНСТВО",
+      "clue": "Пристрастие к изысканной пище.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w146",
+      "answer": "ГУТТАПЕРЧА",
+      "clue": "Упругая, похожая на кожу масса из свернувшегося млечного сока некоторых растений, обладающая высоким электрическим сопротивлением и водонепроницаемостью.",
+      "category": "nature",
+      "startX": 24,
+      "startY": 80,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w147",
+      "answer": "ДВУХЛЕТОК",
+      "clue": "Животное в возрасте двух лет.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 73,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w148",
+      "answer": "ДЕЖА",
+      "clue": "На хлебозаводах, в пекарнях: ёмкость для замеса и брожения теста.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w149",
+      "answer": "ДЕФЕКТОЛОГ",
+      "clue": "Специалист по дефектологии.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 69,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w150",
+      "answer": "ДОКТОРАНТ",
+      "clue": "Специалист при высшем учебном заведении или научном учреждении, разрабатывающий важную научную проблему и готовящийся к защите докторской диссертации.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w151",
+      "answer": "ДОЛГОНОСИК",
+      "clue": "Небольшой жук с вытянутой головой, вредитель сельскохозяйственных растений.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w152",
+      "answer": "ДУПЕЛЬ",
+      "clue": "Болотная птица, родственная бекасу, кулику.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 86,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w153",
+      "answer": "ЖВАЛА",
+      "clue": "Верхние передние челюсти у насекомых и ракообразных животных.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 15,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w154",
+      "answer": "ЖЕРЛИЦА",
+      "clue": "Рыболовная снасть для ловли щук и других хищных рыб.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w155",
+      "answer": "ЗВЕРОЛОВ",
+      "clue": "Промысловый охотник на зверей.",
+      "category": "nature",
+      "startX": -11,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w156",
+      "answer": "ЗЕЛЕНЯ",
+      "clue": "Молодые всходы хлебов (обычно озимых).",
+      "category": "nature",
+      "startX": -11,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w157",
+      "answer": "ЗЕМЛЕРОЙКА",
+      "clue": "Маленькое насекомоядное млекопитающее, родственное кроту.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w158",
+      "answer": "ЗИМОВНИК",
+      "clue": "Зимнее помещение для животных, проводящих лето на пастбищах.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w159",
+      "answer": "ЗООТЕХНИКА",
+      "clue": "Научная дисциплина, изучающая основы разведения, кормления, содержания и использования сельскохозяйственных животных.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w160",
+      "answer": "ЗУБАТКА",
+      "clue": "Морская рыба, родственная окуню.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 84,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w161",
+      "answer": "ИЗЫСКАТЕЛЬ",
+      "clue": "Специалист, занимающийся изысканиями в какой-нибудь области.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 76,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w162",
+      "answer": "ИММУНОЛОГ",
+      "clue": "Врач специалист по иммунологии.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 70,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w163",
+      "answer": "ИНОХОДЬ",
+      "clue": "Способ бега лошади (или другого животного), при котором одновременно выносятся вперёд или обе правые ноги, или обе левые.",
+      "category": "nature",
+      "startX": 66,
+      "startY": 15,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w164",
+      "answer": "ИХТИОЛОГИЯ",
+      "clue": "Раздел зоологии, изучающий рыб.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w165",
+      "answer": "КАМЫШЕВКА",
+      "clue": "Певчая птица славковых, живущая в камышовых, тростниковых зарослях.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w166",
+      "answer": "КАУЧУКОНОС",
+      "clue": "Растение, из которого добывается каучук.",
+      "category": "nature",
+      "startX": 29,
+      "startY": 84,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w167",
+      "answer": "КВАШЕНИНА",
+      "clue": "Корм для скота - заквашенная ботва, остатки овощей.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w168",
+      "answer": "КЕТА",
+      "clue": "Дальневосточная рыба лососевых.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w169",
+      "answer": "КИЗИЛ",
+      "clue": "Кустарник или деревце с сочными кисло-сладкими красными ягодами, а также его ягоды.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w170",
+      "answer": "КИПРЕЙ",
+      "clue": "Высокое многолетнее травянистое растение с крупными соцветиями.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 75,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w171",
+      "answer": "КИТАИСТ",
+      "clue": "Специалист по китаистике.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 81,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w172",
+      "answer": "КИШМИШ",
+      "clue": "Сорт мелкого винограда без косточек, а также изюм из такого винограда.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w173",
+      "answer": "КЛУБНЕПЛОД",
+      "clue": "Растение, образующее на подземных стеблях богатые углеводами клубни, идущие в пищу, на корм или в техническую обработку.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w174",
+      "answer": "КОБЧИК",
+      "clue": "Небольшая хищная птица рода соколов с длинными крыльями.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 81,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w175",
+      "answer": "КОВРОВЩИК",
+      "clue": "Специалист по изготовлению, тканью ковров.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w176",
+      "answer": "КОЗОВОД",
+      "clue": "Специалист по козоводству.",
+      "category": "nature",
+      "startX": 28,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w177",
+      "answer": "КОЛОРИСТ",
+      "clue": "Живописец, воплощающий свой художественный замысел главным образом средствами колорита.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w178",
+      "answer": "КОЛЬРАБИ",
+      "clue": "Двулетнее травянистое растение семейства крестоцветных, разновидность капусты с утолщенным мясистым стеблем, употребляемым в пищу.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 86,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w179",
+      "answer": "КОНЕВОД",
+      "clue": "Специалист по коневодству; человек, занимающийся разведением лошадей.",
+      "category": "nature",
+      "startX": -15,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w180",
+      "answer": "КОПИРОВЩИК",
+      "clue": "Специалист по копированию.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w181",
+      "answer": "КОРЕННИК",
+      "clue": "Лошадь в корню, в отличие от пристяжных.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w182",
+      "answer": "КОРИНКА",
+      "clue": "Сушёный мелкий чёрный виноград без семян.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 48,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w183",
+      "answer": "КОРМОКУХНЯ",
+      "clue": "Кухня, в которой приготовляется корм для животных.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w184",
+      "answer": "КОРОЛЕК",
+      "clue": "Сорт сладкого апельсина с красноватой мякотью.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 62,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w185",
+      "answer": "КОРОСТЕЛЬ",
+      "clue": "Быстро бегающая птица с сильно сжатым с боков телом, живущая в траве, дергач.",
+      "category": "nature",
+      "startX": 53,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w186",
+      "answer": "КОРЮШКА",
+      "clue": "Небольшая морская промысловая рыба.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 81,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w187",
+      "answer": "КОСОВИЦА",
+      "clue": "Время сенокоса, кошения трав, хлебов; само такое кошение.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w188",
+      "answer": "КОСТЯНИКА",
+      "clue": "Лесное травянистое растение розоцветных со съедобными ярко-красными кислыми ягодами, а также его ягоды.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 69,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w189",
+      "answer": "КОТЕЛЬЩИК",
+      "clue": "Специалист по паровым котлам и их эксплуатации.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w190",
+      "answer": "КРАСНОТАЛ",
+      "clue": "Кустарник или дерево ивовых, красная верба.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w191",
+      "answer": "КРЕПИЛЬЩИК",
+      "clue": "Рабочийспециалист по установке креплений.",
+      "category": "nature",
+      "startX": 68,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w192",
+      "answer": "КРИМИНОЛОГ",
+      "clue": "Специалист по криминологии.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 76,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w193",
+      "answer": "КРУПЕНИК",
+      "clue": "Кушанье из гречневой каши, запечённой с творогом.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 65,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w194",
+      "answer": "КРЫЛАН",
+      "clue": "Рукокрылое млекопитающее, родственное летучей мыши.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 65,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w195",
+      "answer": "КСИЛОФОН",
+      "clue": "Ударный музыкальный инструмент в виде ряда деревянных брусочков, по которым ударяют деревянными молоточками.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w196",
+      "answer": "КУГУАР",
+      "clue": "Млекопитающее семейства кошачьих; пума.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w197",
+      "answer": "КУКОЛЬ",
+      "clue": "Травянистое растение гвоздичных - сорняк с тёмно-розовыми цветками и ядовитыми семенами.",
+      "category": "nature",
+      "startX": -3,
+      "startY": 42,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w198",
+      "answer": "КУЛАН",
+      "clue": "Дикое животное лошадиных, родственное ослу.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w199",
+      "answer": "КУНЖУТ",
+      "clue": "Однолетнее масличное растение тёплых стран.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w200",
+      "answer": "КУРЕНЬ",
+      "clue": "На Дону и Кубани: изба, дом.",
+      "category": "nature",
+      "startX": 68,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w201",
+      "answer": "ЛАКРИЦА",
+      "clue": "Многолетнее травянистое растение семейства бобовых.",
+      "category": "nature",
+      "startX": 64,
+      "startY": 25,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w202",
+      "answer": "ЛАНОЛИН",
+      "clue": "Животный воск, в медицине и косметике.",
+      "category": "nature",
+      "startX": 64,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w203",
+      "answer": "ЛАРИНГОЛОГ",
+      "clue": "Врач специалист по ларингологии.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 86,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w204",
+      "answer": "ЛАТУК",
+      "clue": "Травянистое растение, отдельные виды которого разводятся как овощи, применяются в медицине.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w205",
+      "answer": "ЛАФИТ",
+      "clue": "Сорт красного виноградного вина.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 69,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w206",
+      "answer": "ЛЕВКОЙ",
+      "clue": "Садовое травянистое растение крестоцветных с пахучими цветками.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 76,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w207",
+      "answer": "ЛЕКСИКОЛОГ",
+      "clue": "Специалист по лексикологии.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w208",
+      "answer": "ЛЕМУР",
+      "clue": "Небольшой зверёк тропических лесов полуобезьяна с длинным хвостом и удлинёнными задними конечностями.",
+      "category": "nature",
+      "startX": 25,
+      "startY": 52,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w209",
+      "answer": "ЛЕПЩИК",
+      "clue": "Специалист по лепным работам.",
+      "category": "nature",
+      "startX": 71,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w210",
+      "answer": "ЛЕСОТУНДРА",
+      "clue": "Область, зона, в которой сочетаются редкий лес, тундра, болота и луга.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w211",
+      "answer": "ЛЕСС",
+      "clue": "Рыхлая горная порода светло-жёлтого цвета, на которой формируются плодородные почвы.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 74,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w212",
+      "answer": "ЛЕТЯГА",
+      "clue": "Родственное белке млекопитающее, грызун с кожистой перепонкой по бокам тела между конечностями.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w213",
+      "answer": "ЛИМОННИК",
+      "clue": "Древесная лиана, стебли, корни и плоды которой имеют запах лимона.",
+      "category": "nature",
+      "startX": 64,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w214",
+      "answer": "ЛИТЕЙЩИК",
+      "clue": "Рабочий специалист по литейному делу.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 21,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w215",
+      "answer": "ЛОГОВИЩЕ",
+      "clue": "Место, где обитает зверь (на земле, в неглубокой яме).",
+      "category": "nature",
+      "startX": 21,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w216",
+      "answer": "ЛОЖКАРЬ",
+      "clue": "Тот, кто занимался изготовлением ложек, деревянной посуды.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 93,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w217",
+      "answer": "ЛУЗГА",
+      "clue": "Шелуха, кожура семян некоторых растений.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 95,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w218",
+      "answer": "ЛЬНОВОД",
+      "clue": "Специалист по льноводству.",
+      "category": "nature",
+      "startX": 69,
+      "startY": 27,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w219",
+      "answer": "ЛЮФА",
+      "clue": "Южное растение тыквенных.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w220",
+      "answer": "МАКЕТЧИК",
+      "clue": "Специалист по изготовлению макетов.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w221",
+      "answer": "МАКРЕЛЬ",
+      "clue": "Морская рыба отряда окунеобразных; скумбрия.",
+      "category": "nature",
+      "startX": 82,
+      "startY": 20,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w222",
+      "answer": "МАКУХА",
+      "clue": "Жмыхи семян масличных растений.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 50,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w223",
+      "answer": "МАЛАГА",
+      "clue": "Десертное виноградное вино, род ликёра.",
+      "category": "nature",
+      "startX": 66,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w224",
+      "answer": "МАЛИЦА",
+      "clue": "На севере: одежда из оленьих шкур с капюшоном.",
+      "category": "nature",
+      "startX": 82,
+      "startY": 20,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w225",
+      "answer": "МАНГУСТ",
+      "clue": "Хищное млекопитающее с пушистым хвостом, похожее на крупную крысу.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 91,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w226",
+      "answer": "МАРЕНА",
+      "clue": "Кустарниковое, полукустарниковое или травянистое растение, из корней которого добываются яркие красящие вещества.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w227",
+      "answer": "МАСЛОБОЙНЯ",
+      "clue": "Предприятие для производства животного масла.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w228",
+      "answer": "МАСЛОДЕЛИЕ",
+      "clue": "Производство животных масел.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w229",
+      "answer": "МЕДВЕДКА",
+      "clue": "Насекомое сверчковых вредитель полевых и овощных культур.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 52,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w230",
+      "answer": "МЕДОВАР",
+      "clue": "Специалист, занимающийся медоварением.",
+      "category": "nature",
+      "startX": 62,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w231",
+      "answer": "МЕДОСБОР",
+      "clue": "Сбор нектара и цветочной пыльцы пчёлами, а также количество мёда, собранное пчелиной семьёй за какой-нибудь промежуток времени.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w232",
+      "answer": "МЕДЯНИЦА",
+      "clue": "Змеевидная ящерица медно-серого цвета.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w233",
+      "answer": "МЕДЯНКА",
+      "clue": "Змея ужей бурого (самцы) или серого (самки) цвета.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w234",
+      "answer": "МЕЗГА",
+      "clue": "Мягкий внутренний слой коры дерева.",
+      "category": "nature",
+      "startX": 81,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w235",
+      "answer": "МЕТАЛЛОВЕД",
+      "clue": "Специалист по металловедению.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w236",
+      "answer": "МЕХОВЩИК",
+      "clue": "Специалист по обработке мехов, а также торговец мехами1.",
+      "category": "nature",
+      "startX": 48,
+      "startY": 12,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w237",
+      "answer": "МИШКА",
+      "clue": "Медведь (с оттенком ласковой фамильярности).",
+      "category": "nature",
+      "startX": 28,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w238",
+      "answer": "МНОГОНОЖКА",
+      "clue": "Членистоногое животное с червеобразным телом и большим количеством ножек.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 79,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w239",
+      "answer": "МОДЕЛЬЩИК",
+      "clue": "Специалист, изготовляющий модели.",
+      "category": "nature",
+      "startX": 77,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w240",
+      "answer": "МОЛОЗИВО",
+      "clue": "Беловатая жидкость, выделяемая грудными железами женщин и самок млекопитающих перед родами и в первые дни после них.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w241",
+      "answer": "МОНТАЖИСТ",
+      "clue": "Специалист, монтирующий печатный набор, стереотипы, клише.",
+      "category": "nature",
+      "startX": 77,
+      "startY": 26,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w242",
+      "answer": "МОРФЕМА",
+      "clue": "В языкознании: минимальная значимая часть слова (корень, приставка, суффикс, постфикс).",
+      "category": "nature",
+      "startX": -14,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w243",
+      "answer": "МОСТОВИК",
+      "clue": "Специалист по постройке мостов.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w244",
+      "answer": "МОТНЯ",
+      "clue": "Мешок в средней части невода, куда попадает рыба.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 25,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w245",
+      "answer": "МОХОВИК",
+      "clue": "Съедобный трубчатый гриб с бархатистой шляпкой.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 7,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w246",
+      "answer": "МУАР",
+      "clue": "Плотная шёлковая ткань с волнообразными цветовыми переливами.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w247",
+      "answer": "МУСКАТНИК",
+      "clue": "Тропическое вечнозеленое дерево с мясистыми желтыми плодами, содержащими семя - мускатный орех.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w248",
+      "answer": "НАВАГА",
+      "clue": "Северная морская рыба тресковых.",
+      "category": "nature",
+      "startX": 27,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w249",
+      "answer": "НАДКРЫЛЬЯ",
+      "clue": "Твёрдые передние крылья у жуков и некоторых других насекомых.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 50,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w250",
+      "answer": "НАДХВОСТЬЕ",
+      "clue": "У птиц: часть оперения на спине около хвоста.",
+      "category": "nature",
+      "startX": 87,
+      "startY": 19,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w251",
+      "answer": "НАМЕТ",
+      "clue": "Рыболовная снасть в виде кошеля, накидной сетки, прикрепленной к длинной жерди, а также накидная сеть для ловли птиц.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w252",
+      "answer": "НЕВРОЛОГ",
+      "clue": "Специалист по неврологии.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w253",
+      "answer": "НЕСЕССЕР",
+      "clue": "Размещённый в специальном футляре набор мелких предметов, необходимых для туалета.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w254",
+      "answer": "НУГА",
+      "clue": "Кондитерское изделие сладкая вязкая масса с орехами.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 28,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w255",
+      "answer": "НУМИЗМАТ",
+      "clue": "Специалист по нумизматике; человек, занимающийся нумизматикой.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w256",
+      "answer": "ОБДИРАЛА",
+      "clue": "Бабочка, объедающая листья и почки плодовых деревьев.",
+      "category": "nature",
+      "startX": 85,
+      "startY": 17,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w257",
+      "answer": "ОБЛИЦОВЩИК",
+      "clue": "Строительный рабочий, специалист по облицовке зданий.",
+      "category": "nature",
+      "startX": 85,
+      "startY": 17,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w258",
+      "answer": "ОВОЩЕВОД",
+      "clue": "Специалист по овощеводству.",
+      "category": "nature",
+      "startX": 26,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w259",
+      "answer": "ОВСИНКА",
+      "clue": "Один стебель или одно зерно овса.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w260",
+      "answer": "ОВЦЕВОД",
+      "clue": "Человек, занимающийся разведением овец; специалист по овцеводству.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w261",
+      "answer": "ОКОТ",
+      "clue": "Роды кошки и некоторых других животных (козы, овцы, зайчихи).",
+      "category": "nature",
+      "startX": -17,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w262",
+      "answer": "ОПОРОС",
+      "clue": "Роды свиньи и самок некоторых других животных (ежа, барсука).",
+      "category": "nature",
+      "startX": 32,
+      "startY": 53,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w263",
+      "answer": "ОПТИК",
+      "clue": "Специалист по оптике, оптическому производству.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w264",
+      "answer": "ОПЫЛИТЕЛЬ",
+      "clue": "Переносчик пыльцы на пестик (птица, насекомое, ветер, вода).",
+      "category": "nature",
+      "startX": 72,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w265",
+      "answer": "ОРЛАН",
+      "clue": "Крупная хищная птица ястребиных, обитающая по берегам морей, рек.",
+      "category": "nature",
+      "startX": 87,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w266",
+      "answer": "ОСИНОВИК",
+      "clue": "Съедобный гриб с красно-желтой шляпкой; подосиновик.",
+      "category": "nature",
+      "startX": 20,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w267",
+      "answer": "ОСОТ",
+      "clue": "Крупная сорная колючая трава сложноцветных.",
+      "category": "nature",
+      "startX": 31,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w268",
+      "answer": "ОТАВА",
+      "clue": "Трава, выросшая на месте скошенной или на пастбище, на котором тем же летом уже пасся скот.",
+      "category": "nature",
+      "startX": 23,
+      "startY": 82,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w269",
+      "answer": "ОТКОРМЫШ",
+      "clue": "Животное, содержащееся на откорме.",
+      "category": "nature",
+      "startX": -2,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w270",
+      "answer": "ОЧЕРЕТ",
+      "clue": "Травянистое болотное растение, род камыша.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 81,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w271",
+      "answer": "ПАЛЕОГРАФ",
+      "clue": "Специалист по палеографии.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w272",
+      "answer": "ПАЛИСАНДР",
+      "clue": "Ценная твёрдая древесина некоторых тропических деревьев.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w273",
+      "answer": "ПАНТЫ",
+      "clue": "Неокостеневшие, покрытые кожей с шерстью рога оленей - благородного (марал, изюбрь) и пятнистого.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 64,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w274",
+      "answer": "ПАПАЙЯ",
+      "clue": "Плодовое тропическое дерево; дынное дерево.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w275",
+      "answer": "ПАСЛЕН",
+      "clue": "Родовое название некоторых трав, кустарников и полукустарников (, картофеля, помидоров, табака, белены), образующих особое семейство.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w276",
+      "answer": "ПАСТЕРНАК",
+      "clue": "Корнеплод зонтичных с жёлтыми цветками, как пряность.",
+      "category": "nature",
+      "startX": 74,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w277",
+      "answer": "ПАЯЛЬЩИК",
+      "clue": "Рабочий, специалист по паянию.",
+      "category": "nature",
+      "startX": 5,
+      "startY": 70,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w278",
+      "answer": "ПЕДИКЮРША",
+      "clue": "Специалистка по педикюру.",
+      "category": "nature",
+      "startX": 30,
+      "startY": 24,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w279",
+      "answer": "ПЕПСИН",
+      "clue": "Пищеварительный фермент, расщепляющий белки.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 70,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w280",
+      "answer": "ПЕРВОГОДОК",
+      "clue": "Солдат или матрос первого года службы.",
+      "category": "nature",
+      "startX": 68,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w281",
+      "answer": "ПЕРВОЦВЕТ",
+      "clue": "Первое, раннее цветение растений.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 73,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w282",
+      "answer": "ПИКУЛИ",
+      "clue": "Овощи, маринованные в уксусе с пряностями, употребляемые как приправа к мясным и рыбным блюдам.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 85,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w283",
+      "answer": "ПИКША",
+      "clue": "Северная морская рыба тресковых.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 21,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w284",
+      "answer": "ПИРОЖНИК",
+      "clue": "Пекарь, пекущий пироги, а также торговец пирогами, печёными мучными изделиями.",
+      "category": "nature",
+      "startX": 93,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w285",
+      "answer": "ПИЩАЛЬ",
+      "clue": "Старинная пушка или тяжёлое ружьё.",
+      "category": "nature",
+      "startX": 68,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w286",
+      "answer": "ПИЩЕВИК",
+      "clue": "Работник пищевой промышленности.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 6,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w287",
+      "answer": "ПЛАУН",
+      "clue": "Вечнозелёное лесное травянистое споровое растение.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 6,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w288",
+      "answer": "ПЛИТОЧНИК",
+      "clue": "Рабочий, специалист по облицовке помещений плитками.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w289",
+      "answer": "ПЛОТОГОН",
+      "clue": "Рабочий, сплавляющий лес в плотах, сплавщик.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w290",
+      "answer": "ПОВИЛИКА",
+      "clue": "Сорное растение без листьев и корней, обвивающее своим нитевидным стеблем другие растения.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w291",
+      "answer": "ПОДБОЛТКА",
+      "clue": "То, что подболтано к чему-нибудь.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 37,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w292",
+      "answer": "ПОДГРУЗДОК",
+      "clue": "Съедобный пластинчатый гриб, похожий на груздь.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 33,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w293",
+      "answer": "ПОДГРУЗДЬ",
+      "clue": "Съедобный пластинчатый гриб, вид груздя.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w294",
+      "answer": "ПОДЕНКА",
+      "clue": "Насекомое, живущее недолго, от нескольких секунд до нескольких дней.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w295",
+      "answer": "ПОДЖАРКА",
+      "clue": "Кушанье из зажаренного мяса.",
+      "category": "nature",
+      "startX": 46,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w296",
+      "answer": "ПОДЗОЛ",
+      "clue": "Малоплодородная серовато-белая почва.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w297",
+      "answer": "ПОДМАЛЕВОК",
+      "clue": "В живописи: основной красочный слой, на который наносятся краски, изменяющие, усиливающие или ослабляющие цветовой тон.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 37,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w298",
+      "answer": "ПОДПОЧВА",
+      "clue": "Слой под верхними слоями почвы.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w299",
+      "answer": "ПОДПУСК",
+      "clue": "Рыболовная снасть в виде верёвки с крючками и грузилом, опускаемая под лёд.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w300",
+      "answer": "ПОДРАНОК",
+      "clue": "Зверь или птица, раненные охотником.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w301",
+      "answer": "ПОДСЕКА",
+      "clue": "Место среди леса, расчищенное для пашни.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w302",
+      "answer": "ПОДСОЧКА",
+      "clue": "Надрезание деревьев для извлечения живицы, сока.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 88,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w303",
+      "answer": "ПОЛЕВОД",
+      "clue": "Специалист по полеводству.",
+      "category": "nature",
+      "startX": 19,
+      "startY": 88,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w304",
+      "answer": "ПОМОРНИК",
+      "clue": "Водоплавающая птица, родственная чайке.",
+      "category": "nature",
+      "startX": 83,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w305",
+      "answer": "ПОПОЛЗЕНЬ",
+      "clue": "Маленькая птичка, быстро передвигающаяся вдоль ствола дерева.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w306",
+      "answer": "ПОРУБЩИК",
+      "clue": "Тот, кто занимается порубкой, валит лес.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w307",
+      "answer": "ПОСЛЕД",
+      "clue": "Выходящая вслед за плодом плацента вместе с оболочками плода и пуповиной.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w308",
+      "answer": "ПОЧВОВЕД",
+      "clue": "Специалист по почвоведению.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w309",
+      "answer": "ПРАСОЛ",
+      "clue": "Оптовый скупщик скота и разных припасов (обычно мяса, рыбы) для перепродажи.",
+      "category": "nature",
+      "startX": 70,
+      "startY": 38,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w310",
+      "answer": "ПРИВАДА",
+      "clue": "Корм для приманки зверей, птиц, рыб.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 94,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w311",
+      "answer": "ПРИГАРЬ",
+      "clue": "Привкус гари в пригоревшей, подгоревшей пище.",
+      "category": "nature",
+      "startX": 91,
+      "startY": 22,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w312",
+      "answer": "ПРИСТЯЖКА",
+      "clue": "Запряжка лошадей сбоку от оглобель в помощь коренной.",
+      "category": "nature",
+      "startX": 40,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w313",
+      "answer": "ПРОГНОЗИСТ",
+      "clue": "Специалист по прогнозированию чего-нибудь.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w314",
+      "answer": "ПРОЗОДЕЖДА",
+      "clue": "Производственная одежда - специальная одежда для работы.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 93,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w315",
+      "answer": "ПРОСВИРА",
+      "clue": "В православном богослужении: маленький круглый белый пресный хлебец, в некоторых обрядах.",
+      "category": "nature",
+      "startX": 24,
+      "startY": -2,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w316",
+      "answer": "ПТИЦЕВОД",
+      "clue": "Специалист по птицеводству.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 29,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w317",
+      "answer": "ПУНОЧКА",
+      "clue": "Небольшая северная птица овсянковых.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 94,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w318",
+      "answer": "ПЯДЕНИЦА",
+      "clue": "Сумеречная или ночная бабочка, вредитель деревьев.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w319",
+      "answer": "ПЯСТЬ",
+      "clue": "Часть кисти 2 между запястьем и основными фалангами пальцев (у животных часть передней пятипалой конечности).",
+      "category": "nature",
+      "startX": 43,
+      "startY": 69,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w320",
+      "answer": "ПЯТИСТЕНКА",
+      "clue": "Деревенская изба, разгороженная внутри рубленой бревенчатой стеной.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 33,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w321",
+      "answer": "РАКИТНИК",
+      "clue": "Ракитовый куст, а также заросль ракит.",
+      "category": "nature",
+      "startX": 81,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w322",
+      "answer": "РАПС",
+      "clue": "Однолетнее травянистое растение крестоцветных, родственное капусте.",
+      "category": "nature",
+      "startX": -11,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w323",
+      "answer": "РАСЧЕТЧИК",
+      "clue": "Специалист по техническим расчётам.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 92,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w324",
+      "answer": "РЕВМАТОЛОГ",
+      "clue": "Врач специалист по ревматологии.",
+      "category": "nature",
+      "startX": 55,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w325",
+      "answer": "РЕТУШЕР",
+      "clue": "Специалист по ретушированию.",
+      "category": "nature",
+      "startX": -19,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w326",
+      "answer": "РЕТУШЬ",
+      "clue": "Подрисовка для исправления рисунка, изображения на фотографических негативах и снимках, их специальная обработка для улучшения при печатании.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 26,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w327",
+      "answer": "РИСОВОД",
+      "clue": "Специалист по рисоводству.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 61,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w328",
+      "answer": "РОГАЧ",
+      "clue": "Крупный взрослый самец-олень (а также лось, тур).",
+      "category": "nature",
+      "startX": 36,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w329",
+      "answer": "РОМШТЕКС",
+      "clue": "Кушанье в виде отбитого и зажаренного в сухарях куска говядины.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 65,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w330",
+      "answer": "РОСЯНКА",
+      "clue": "Болотное насекомоядное растение.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 77,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w331",
+      "answer": "РУСИСТ",
+      "clue": "Учёный специалист по русистике.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 75,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w332",
+      "answer": "РЫБЕЦ",
+      "clue": "Промысловая рыба карповых.",
+      "category": "nature",
+      "startX": -5,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w333",
+      "answer": "РЫБНИК",
+      "clue": "Специалист по рыбному хозяйству, работник рыбной промышленности.",
+      "category": "nature",
+      "startX": 83,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w334",
+      "answer": "РЫБОВОД",
+      "clue": "Специалист по рыбоводству.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w335",
+      "answer": "РЫБОХОД",
+      "clue": "Сооружение для прохода рыбы в плотинах.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w336",
+      "answer": "РЯБИНОВКА",
+      "clue": "Настойка на ягодах рябины.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 58,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w337",
+      "answer": "САВРАСКА",
+      "clue": "Саврасая деревенская лошадка.",
+      "category": "nature",
+      "startX": 74,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w338",
+      "answer": "САЙДА",
+      "clue": "Северная морская рыба тресковых.",
+      "category": "nature",
+      "startX": 1,
+      "startY": 67,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w339",
+      "answer": "САЙКА",
+      "clue": "Продолговатый или круглый пшеничный хлебец.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 74,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w340",
+      "answer": "САЛАКА",
+      "clue": "Маленькая рыба сельдевых.",
+      "category": "nature",
+      "startX": 78,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w341",
+      "answer": "САЛАТНИК",
+      "clue": "Столовая посуда род широкой чашки для салата.",
+      "category": "nature",
+      "startX": 69,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w342",
+      "answer": "САМОБРАНКА",
+      "clue": "Волшебная скатерть, на которой чудесным образом появляются кушанья.",
+      "category": "nature",
+      "startX": 42,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w343",
+      "answer": "САХАРОВАР",
+      "clue": "Специалист по сахароварению.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w344",
+      "answer": "СБИТЕНЬ",
+      "clue": "В старину: горячий напиток из мёда с пряностями.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 70,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w345",
+      "answer": "СВЕКЛОВОД",
+      "clue": "Специалист по свекловодству.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w346",
+      "answer": "СВИНОВОД",
+      "clue": "Специалист по свиноводству; работник на свиноферме.",
+      "category": "nature",
+      "startX": 80,
+      "startY": 14,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w347",
+      "answer": "СВИНУХА",
+      "clue": "Пластинчатый гриб с жёлто-бурой вдавленной шляпкой.",
+      "category": "nature",
+      "startX": 80,
+      "startY": 14,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w348",
+      "answer": "СВИНЧАТКА",
+      "clue": "Кость для игры в бабки, налитая свинцом.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 71,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w349",
+      "answer": "СВИРИСТЕЛЬ",
+      "clue": "Лесная птица отряда воробьиных.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w350",
+      "answer": "СЕДЛОВКА",
+      "clue": "Способ, которым осёдлано животное.",
+      "category": "nature",
+      "startX": 86,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w351",
+      "answer": "СЕЙСМОЛОГ",
+      "clue": "Специалист по сейсмологии.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 76,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w352",
+      "answer": "СЕЛЯНКА",
+      "clue": "Кушанье из свежей или кислой капусты с мясом, рыбой или грибами.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w353",
+      "answer": "СЕМЕНОВОД",
+      "clue": "Специалист по семеноводству.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 65,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w354",
+      "answer": "СЕМИТОЛОГ",
+      "clue": "Специалист по семитологии.",
+      "category": "nature",
+      "startX": -27,
+      "startY": 41,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w355",
+      "answer": "СЕМЯНОЖКА",
+      "clue": "Нитевидный отросток, прикрепляющий семя к стенке плода.",
+      "category": "nature",
+      "startX": -27,
+      "startY": 41,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w356",
+      "answer": "СЕМЯПОЧКА",
+      "clue": "Зародыш семени в растении.",
+      "category": "nature",
+      "startX": 45,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w357",
+      "answer": "СЕНАЖ",
+      "clue": "Богатый витаминами пресный корм для скота: провяленная измельчённая трава, сохраняемая в герметически закрытых хранилищах.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 71,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w358",
+      "answer": "СЕРНА",
+      "clue": "Парнокопытное животное полорогих, горная антилопа.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w359",
+      "answer": "СЕЧКА",
+      "clue": "Корм из мелко нарубленной соломы с отрубями.",
+      "category": "nature",
+      "startX": -2,
+      "startY": 71,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w360",
+      "answer": "СИРИН",
+      "clue": "В древнерусской мифологии: сладкозвучно поющая птица с женским лицом и грудью.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 23,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w361",
+      "answer": "СЛАВКА",
+      "clue": "Небольшая певчая птица отряда воробьиных.",
+      "category": "nature",
+      "startX": -23,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w362",
+      "answer": "СЛУХАЧ",
+      "clue": "Специалист, принимающий на слух сигналы по радио.",
+      "category": "nature",
+      "startX": 95,
+      "startY": 18,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w363",
+      "answer": "СМЕТЧИК",
+      "clue": "Специалист по составлению производственных смет.",
+      "category": "nature",
+      "startX": 95,
+      "startY": 18,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w364",
+      "answer": "СМОКВА",
+      "clue": "Плод смоковницы, винная ягода.",
+      "category": "nature",
+      "startX": -28,
+      "startY": 43,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w365",
+      "answer": "СОВЕТОЛОГ",
+      "clue": "Специалист по советологии.",
+      "category": "nature",
+      "startX": 69,
+      "startY": 3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w366",
+      "answer": "СОКОЛЬНИК",
+      "clue": "Охотник с ловчими птицами, обучающий их и ухаживающий за ними.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w367",
+      "answer": "СОЛОДКА",
+      "clue": "Травянистое влаголюбивое растение, сладкий корень которого в медицине, в пищевой и химической промышленности, в технике, лакричник.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w368",
+      "answer": "СОЛОМИНА",
+      "clue": "Полый стебель хлебного злака.",
+      "category": "nature",
+      "startX": 86,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w369",
+      "answer": "СОНЯ",
+      "clue": "Небольшое животное отряда грызунов, проводящее зиму в спячке.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 76,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w370",
+      "answer": "СОПЛОДИЕ",
+      "clue": "Группа тесно соединившихся или сросшихся плодов, развившихся из соцветия и представляющих вместе как бы один плод.",
+      "category": "nature",
+      "startX": 2,
+      "startY": 79,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w371",
+      "answer": "СОРБИТ",
+      "clue": "Пищевой продукт, получаемый из глюкозы и заменяющий собою сахар.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w372",
+      "answer": "СОЧНИК",
+      "clue": "Кондитерское изделие с творогом.",
+      "category": "nature",
+      "startX": 99,
+      "startY": 16,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w373",
+      "answer": "СТОЛЕТНИК",
+      "clue": "Древовидное комнатное растение, разновидность алоэ.",
+      "category": "nature",
+      "startX": 40,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w374",
+      "answer": "СТРЕМЕЧКО",
+      "clue": "Одна из слуховых косточек среднего уха у человека и животных, имеющая форму стремени.",
+      "category": "nature",
+      "startX": 37,
+      "startY": 97,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w375",
+      "answer": "СТРЕХА",
+      "clue": "Нижний, свисающий край крыши деревянного дома, избы, а также сама крыша, кровля, обычно соломенная.",
+      "category": "nature",
+      "startX": 99,
+      "startY": 16,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w376",
+      "answer": "СТРОГАНИНА",
+      "clue": "На Севере: строганое мороженое мясо или рыба.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w377",
+      "answer": "СУКОНЩИК",
+      "clue": "Специалист по сукноделию.",
+      "category": "nature",
+      "startX": 86,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w378",
+      "answer": "СУПЕСОК",
+      "clue": "Рыхлая почва, содержащая песок и глину, с преобладанием песка.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 0,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w379",
+      "answer": "СУРЕПИЦА",
+      "clue": "Травянистое растение крестоцветных, из семян которого добывается техническое и пищевое масло.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 39,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w380",
+      "answer": "СУРЕПКА",
+      "clue": "Сорное травянистое растение крестоцветных с жёлтыми цветками.",
+      "category": "nature",
+      "startX": 74,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w381",
+      "answer": "СУХАРНИЦА",
+      "clue": "Ваза, блюдо для сухарей, печенья.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 24,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w382",
+      "answer": "СУХОМЯТКА",
+      "clue": "Сухая пища, без жидкого и горячего.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w383",
+      "answer": "СЫРОВАР",
+      "clue": "Специалист в области сыроварения.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 75,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w384",
+      "answer": "СЫРОДЕЛ",
+      "clue": "Специалист по изготовлению сыра.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w385",
+      "answer": "СЫЧУГ",
+      "clue": "Один из отделов желудка жвачных животных.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w386",
+      "answer": "ТАБАКОВОД",
+      "clue": "Специалист по табаководству.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w387",
+      "answer": "ТАВОЛГА",
+      "clue": "Луговое травянистое растение розоцветных с крупными соцветиями душистых цветков.",
+      "category": "nature",
+      "startX": 11,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w388",
+      "answer": "ТАПИР",
+      "clue": "Непарнокопытное млекопитающее тропических лесов с вытянутыми в хобот носом и верхней губой.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 81,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w389",
+      "answer": "ТАРАНЬ",
+      "clue": "Небольшая морская рыба карповых, разновидность плотвы.",
+      "category": "nature",
+      "startX": 90,
+      "startY": 30,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w390",
+      "answer": "ТАРТИНКА",
+      "clue": "Ломтик хлеба, намазанный маслом, а также вообще маленький бутерброд.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w391",
+      "answer": "ТАТАРНИК",
+      "clue": "Сорное колючее растение сложноцветных с лилово-розовыми цветками.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 79,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w392",
+      "answer": "ТЕКСТОЛОГ",
+      "clue": "Специалист по текстологии.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 22,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w393",
+      "answer": "ТЕРМИСТ",
+      "clue": "Специалист по термической обработке металлов.",
+      "category": "nature",
+      "startX": 56,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w394",
+      "answer": "ТЕРН",
+      "clue": "Терновник, а также плод его.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 62,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w395",
+      "answer": "ТЕФТЕЛИ",
+      "clue": "Кушанье в виде шариков из мясного или рыбного фарша.",
+      "category": "nature",
+      "startX": 90,
+      "startY": 30,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w396",
+      "answer": "ТЕЧКА",
+      "clue": "Период полового возбуждения у самок млекопитающих.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w397",
+      "answer": "ТОЛОКНЯНКА",
+      "clue": "Мелкий кустарник вересковых с вечнозелёными кожистыми листьями.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 73,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w398",
+      "answer": "ТОЛСТОРОГ",
+      "clue": "Дикое горное животное полорогих с густой шерстью и большими рогами, снежный баран.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 86,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w399",
+      "answer": "ТРАВЕСТИ",
+      "clue": "Амплуа актрисы, исполняющей роли подростков (мальчиков или девочек), а также роли, которые требуют переодевания в костюм мужчины.",
+      "category": "nature",
+      "startX": 16,
+      "startY": 92,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w400",
+      "answer": "ТРАВОПОЛЬЕ",
+      "clue": "Система земледелия с периодическим травосеянием на полях для восстановления плодородия почвы.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 102,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w401",
+      "answer": "ТРЕХЛЕТОК",
+      "clue": "Животное в возрасте трёх лет.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -1,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w402",
+      "answer": "ТРИЛИСТНИК",
+      "clue": "Растение со сложными листьями, состоящими из трёх соединившихся листочков, а также изображение таких листьев на разных эмблемах.",
+      "category": "nature",
+      "startX": 13,
+      "startY": 102,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w403",
+      "answer": "ТРУТНИК",
+      "clue": "Трубчатый гриб, растущий на деревьях.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w404",
+      "answer": "ТУБЕРОЗА",
+      "clue": "Многолетнее эфироносное декоративное растение с узкой метёлкой белых душистых цветков на высоком стебле.",
+      "category": "nature",
+      "startX": 86,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w405",
+      "answer": "ТУРБИНЩИК",
+      "clue": "Специалист по производству или обслуживанию турбин.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 86,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w406",
+      "answer": "ТУРУХТАН",
+      "clue": "Болотная птица, родственная кулику.",
+      "category": "nature",
+      "startX": 103,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w407",
+      "answer": "ТЮРКОЛОГ",
+      "clue": "Учёный специалист по тюркологии.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 60,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w408",
+      "answer": "ТЮРЯ",
+      "clue": "Кушанье из хлеба, накрошенного в квас, молоко или воду.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w409",
+      "answer": "УДИЛЬЩИК",
+      "clue": "Тот, кто удит рыбу, рыболов.",
+      "category": "nature",
+      "startX": 72,
+      "startY": 11,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w410",
+      "answer": "УДОД",
+      "clue": "Птица с пёстрым оперением, с длинным изогнутым клювом и веерообразным хохолком.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 47,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w411",
+      "answer": "УДОЙНОСТЬ",
+      "clue": "Способность животного давать тот или иной удой.",
+      "category": "nature",
+      "startX": 86,
+      "startY": 8,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w412",
+      "answer": "УКОС",
+      "clue": "Количество скошенной травы, скошенного.",
+      "category": "nature",
+      "startX": 33,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w413",
+      "answer": "УТКОНОС",
+      "clue": "Австралийское яйцекладущее млекопитающее отряда клоачных с головой, вытянутой вперёд наподобие утиного носа.",
+      "category": "nature",
+      "startX": -16,
+      "startY": 47,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w414",
+      "answer": "УХОВЕРТКА",
+      "clue": "Прямокрылое насекомое с плоским длинным тельцем и с остро выступающими придатками на брюшке.",
+      "category": "nature",
+      "startX": 44,
+      "startY": 27,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w415",
+      "answer": "ФАЛЬЦ",
+      "clue": "Место сгиба печатного листа.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 84,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w416",
+      "answer": "ФАЛЬЦОВЩИК",
+      "clue": "Рабочий, специалист по фальцовке.",
+      "category": "nature",
+      "startX": 89,
+      "startY": 13,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w417",
+      "answer": "ФАРМАКОЛОГ",
+      "clue": "Специалист по фармакологии.",
+      "category": "nature",
+      "startX": 89,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w418",
+      "answer": "ФЕНОЛОГИЯ",
+      "clue": "Раздел биологии, изучающий закономерность и периодичность явлений в жизни животных и растений в связи со сменой времен года.",
+      "category": "nature",
+      "startX": 77,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w419",
+      "answer": "ФЛЕРДОРАНЖ",
+      "clue": "В обряде венчания: принадлежность головного убора невесты белые искусственные цветы, похожие на цветы померанцевого дерева.",
+      "category": "nature",
+      "startX": 77,
+      "startY": -3,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w420",
+      "answer": "ФОРМОВЩИК",
+      "clue": "Рабочий, специалист по формовке изделий.",
+      "category": "nature",
+      "startX": 14,
+      "startY": 97,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w421",
+      "answer": "ФОТОРУЖЬЕ",
+      "clue": "Фотоаппарат с телеобъективом, напоминающий по форме ружьё и предназначенный для фотографирования диких животных в естественных условиях.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 84,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w422",
+      "answer": "ФРОНТИСПИС",
+      "clue": "Рисунок, какое-нибудь изображение на развороте титульного листа книги или вверху страницы перед началом текста.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 78,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w423",
+      "answer": "ФТИЗИАТР",
+      "clue": "Врач специалист по фтизиатрии.",
+      "category": "nature",
+      "startX": 19,
+      "startY": -4,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w424",
+      "answer": "ФУКСИЯ",
+      "clue": "Декоративное растение кипрейных с яркими, красными цветками.",
+      "category": "nature",
+      "startX": 49,
+      "startY": 78,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w425",
+      "answer": "ХАМСА",
+      "clue": "Небольшая морская рыба анчоусов.",
+      "category": "nature",
+      "startX": 54,
+      "startY": 2,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w426",
+      "answer": "ХИНИН",
+      "clue": "Белый порошок горького вкуса из коры хинного дерева, как лекарство.",
+      "category": "nature",
+      "startX": -8,
+      "startY": 85,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w427",
+      "answer": "ХЛЕБОВО",
+      "clue": "Жидкая, обычно невкусная пища, похлёбка.",
+      "category": "nature",
+      "startX": 51,
+      "startY": 75,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w428",
+      "answer": "ХЛЕБОПАШЕЦ",
+      "clue": "Тот, кто занимается хлебопашеством.",
+      "category": "nature",
+      "startX": 95,
+      "startY": 29,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w429",
+      "answer": "ХЛЕБОПЕК",
+      "clue": "Тот, кто выпекает хлеб; пекарь.",
+      "category": "nature",
+      "startX": 9,
+      "startY": 77,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w430",
+      "answer": "ХЛЕБОРЕЗКА",
+      "clue": "Приспособление для резки хлеба.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 31,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w431",
+      "answer": "ХЛОПКОВОД",
+      "clue": "Специалист по хлопководству.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 105,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w432",
+      "answer": "ХМЕЛЕВОД",
+      "clue": "Специалист по хмелеводству.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 96,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w433",
+      "answer": "ХРУЩ",
+      "clue": "Жук с пластинчатыми усиками (часто вредитель растений).",
+      "category": "nature",
+      "startX": 84,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w434",
+      "answer": "ЦВЕТОНОЖКА",
+      "clue": "Часть стебля, на которой расположен цветок.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 108,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w435",
+      "answer": "ЦИКЛЯ",
+      "clue": "Ручной инструмент для выравнивания, зачистки деревянных изделий стальная пластинка, заделанная в деревянную ручку.",
+      "category": "nature",
+      "startX": 12,
+      "startY": 88,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w436",
+      "answer": "ЦИКУТА",
+      "clue": "Ядовитое растение зонтичных, растущее у воды.",
+      "category": "nature",
+      "startX": 100,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w437",
+      "answer": "ЧАВЫЧА",
+      "clue": "Дальневосточная рыба лососей.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 97,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w438",
+      "answer": "ЧАЕВОД",
+      "clue": "Специалист по чаеводству.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w439",
+      "answer": "ЧАЕВОДСТВО",
+      "clue": "Разведение чая как отрасль растениеводства.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 51,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w440",
+      "answer": "ЧЕМЕРИЦА",
+      "clue": "Многолетняя луговая и лесная трава лилейных с толстым корневищем, крупными листьями и метёлками цветков.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 95,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w441",
+      "answer": "ЧЕРНИЧНИК",
+      "clue": "Место в лесу, где растёт черника.",
+      "category": "nature",
+      "startX": -30,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w442",
+      "answer": "ЧИСТИК",
+      "clue": "Северная морская птица, родственная чайке.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 28,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w443",
+      "answer": "ЧИСТОТЕЛ",
+      "clue": "Растение маковых с жёлтыми цветками, сок которого в медицине, в парфюмерии.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 40,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w444",
+      "answer": "ЧУМИЗА",
+      "clue": "Растение, род хлебного злака, близкого к просу.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 101,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w445",
+      "answer": "ЧУРЕК",
+      "clue": "На Кавказе: плоский пресный белый хлеб.",
+      "category": "nature",
+      "startX": 32,
+      "startY": 98,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w446",
+      "answer": "ШАБАШКА",
+      "clue": "Небольшое изделие, унесённое домой с производства.",
+      "category": "nature",
+      "startX": 95,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w447",
+      "answer": "ШАРЛОТКА",
+      "clue": "Кушанье из запечённого теста или сухарей с яблоками.",
+      "category": "nature",
+      "startX": 36,
+      "startY": 89,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w448",
+      "answer": "ШВЫРОК",
+      "clue": "Однократное движение при швырянии, бросок.",
+      "category": "nature",
+      "startX": 99,
+      "startY": 36,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w449",
+      "answer": "ШЕЛКОВОД",
+      "clue": "Специалист по шелководству.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w450",
+      "answer": "ШЕМАЯ",
+      "clue": "Промысловая рыба карповых.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 46,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w451",
+      "answer": "ШЕРБЕТ",
+      "clue": "Восточный фруктовый прохладительный напиток.",
+      "category": "nature",
+      "startX": 92,
+      "startY": 32,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w452",
+      "answer": "ШЕРСТНОСТЬ",
+      "clue": "Способность сельскохозяйственного животного давать то или иное количество шерсти.",
+      "category": "nature",
+      "startX": 83,
+      "startY": -5,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w453",
+      "answer": "ШЕРШЕНЬ",
+      "clue": "Перепончатокрылое жалящее насекомое.",
+      "category": "nature",
+      "startX": 83,
+      "startY": -5,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w454",
+      "answer": "ШИЛОХВОСТЬ",
+      "clue": "Птица утиных с двумя длинными перьями в хвосте.",
+      "category": "nature",
+      "startX": 77,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w455",
+      "answer": "ЩЕБЕТУН",
+      "clue": "Щебечущая птица (о самце).",
+      "category": "nature",
+      "startX": 13,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w456",
+      "answer": "ЭМБРИОЛОГ",
+      "clue": "Специалист в области эмбриологии.",
+      "category": "nature",
+      "startX": 57,
+      "startY": 67,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w457",
+      "answer": "ЭСТЕТИК",
+      "clue": "Специалист в области эстетики.",
+      "category": "nature",
+      "startX": 64,
+      "startY": 9,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w458",
+      "answer": "ЭТОЛОГИЯ",
+      "clue": "Наука о поведении животных в естественных условиях.",
+      "category": "nature",
+      "startX": 85,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w459",
+      "answer": "ЭФИРОНОС",
+      "clue": "Растение, содержащее эфирные масла.",
+      "category": "nature",
+      "startX": 18,
+      "startY": -4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w460",
+      "answer": "ЮКОЛА",
+      "clue": "Вяленая рыба, заготовляемая впрок жителями Севера и Дальнего Востока.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 72,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w461",
+      "answer": "ЯВОР",
+      "clue": "Дерево кленовых, белый клён.",
+      "category": "nature",
+      "startX": 47,
+      "startY": 34,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w462",
+      "answer": "ЯГЕЛЬ",
+      "clue": "Род лишайника маленькие серые кустики, растущие в тундре и на торфяных болотах, олений мох.",
+      "category": "nature",
+      "startX": 85,
+      "startY": 49,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w463",
+      "answer": "ЯГОДНИК",
+      "clue": "Место, где растут, выращиваются ягоды.",
+      "category": "nature",
+      "startX": 30,
+      "startY": -3,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w464",
+      "answer": "ЯТРЫШНИК",
+      "clue": "Травянистое растение, родственное орхидее, клубни которого в медицине.",
+      "category": "nature",
+      "startX": 60,
+      "startY": 46,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w465",
+      "answer": "ГЕОЛОГ",
+      "clue": "Специалист по геологии.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w466",
+      "answer": "ХИЩНИК",
+      "clue": "Хищное животное.",
+      "category": "nature",
+      "startX": 77,
+      "startY": 9,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w467",
+      "answer": "ЦЫПОЧКИ",
+      "clue": "Кончики пальцев ног.",
+      "category": "nature",
+      "startX": 10,
+      "startY": 108,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w468",
+      "answer": "МОНСТР",
+      "clue": "Чудовище, урод.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 89,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w469",
+      "answer": "АНТИТЕЛО",
+      "clue": "Белок группы иммуноглобулинов в организме человека и теплокровных животных.",
+      "category": "nature",
+      "startX": 82,
+      "startY": 0,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w470",
+      "answer": "КНУТ",
+      "clue": "Большая плеть.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 44,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w471",
+      "answer": "ПОСЛУШАНИЕ",
+      "clue": "Повиновение, покорность.",
+      "category": "nature",
+      "startX": 98,
+      "startY": 40,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w472",
+      "answer": "БУДИЛЬНИК",
+      "clue": "Часы со звонком.",
+      "category": "nature",
+      "startX": 102,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w473",
+      "answer": "МЕДВЕЖОНОК",
+      "clue": "Детёныш медведя.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 97,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w474",
+      "answer": "ЛУЖАЙКА",
+      "clue": "Небольшой луг, полянка.",
+      "category": "nature",
+      "startX": 75,
+      "startY": 31,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w475",
+      "answer": "ЛИМИТ",
+      "clue": "Предельная норма.",
+      "category": "nature",
+      "startX": 87,
+      "startY": 42,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w476",
+      "answer": "ФИЛОЛОГ",
+      "clue": "Специалист по филологии.",
+      "category": "nature",
+      "startX": 106,
+      "startY": 39,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w477",
+      "answer": "БЫЧОК",
+      "clue": "Молодой бык.",
+      "category": "nature",
+      "startX": 38,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w478",
+      "answer": "СВИНИНА",
+      "clue": "Свиное мясо как пища.",
+      "category": "nature",
+      "startX": -20,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w479",
+      "answer": "ЧЕЧЕНЕЦ",
+      "clue": "Представитель восточно-горского Кавказского народа, составляющего коренное население Чечни; уроженец или житель Чечни.",
+      "category": "nature",
+      "startX": -30,
+      "startY": 45,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w480",
+      "answer": "ШЕЙКА",
+      "clue": "Узкая часть чего-нибудь.",
+      "category": "nature",
+      "startX": 87,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w481",
+      "answer": "ГАРЬ",
+      "clue": "Что-нибудь горелое.",
+      "category": "nature",
+      "startX": 38,
+      "startY": 7,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w482",
+      "answer": "ФЛОРА",
+      "clue": "Растительный мир.",
+      "category": "nature",
+      "startX": 82,
+      "startY": 49,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w483",
+      "answer": "ГЕОГРАФ",
+      "clue": "Специалист по географии.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 64,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w484",
+      "answer": "ФАУНА",
+      "clue": "Животный мир.",
+      "category": "nature",
+      "startX": 65,
+      "startY": 70,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w485",
+      "answer": "ПТЕНЕЦ",
+      "clue": "Детёныш птицы.",
+      "category": "nature",
+      "startX": -18,
+      "startY": 23,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w486",
+      "answer": "СОРНЯК",
+      "clue": "Сорное растение.",
+      "category": "nature",
+      "startX": 43,
+      "startY": 78,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w487",
+      "answer": "БАРАНИНА",
+      "clue": "Овечье мясо как пища.",
+      "category": "nature",
+      "startX": 39,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w488",
+      "answer": "ГЛУШЬ",
+      "clue": "Глухое, заросшее место.",
+      "category": "nature",
+      "startX": -22,
+      "startY": 48,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w489",
+      "answer": "ГОРЕЦ",
+      "clue": "Житель гор.",
+      "category": "nature",
+      "startX": 41,
+      "startY": 61,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w490",
+      "answer": "ТРАВИНКА",
+      "clue": "Один стебелёк травы.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 58,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w491",
+      "answer": "ДЕЛИКАТЕС",
+      "clue": "Изысканное кушанье.",
+      "category": "nature",
+      "startX": 22,
+      "startY": 101,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w492",
+      "answer": "ЧЕРЕНОК",
+      "clue": "Рукоятка ручного орудия.",
+      "category": "nature",
+      "startX": 73,
+      "startY": 51,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w493",
+      "answer": "ОТРАВА",
+      "clue": "Ядовитое вещество.",
+      "category": "nature",
+      "startX": -6,
+      "startY": 88,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w494",
+      "answer": "ПИТОМЕЦ",
+      "clue": "Чей-нибудь воспитанник.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 104,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w495",
+      "answer": "РЫБИНА",
+      "clue": "Одна большая рыба.",
+      "category": "nature",
+      "startX": 97,
+      "startY": 34,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w496",
+      "answer": "ГОВОР",
+      "clue": "Звуки разговора, речи.",
+      "category": "nature",
+      "startX": 35,
+      "startY": 13,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w497",
+      "answer": "ЖРАТВА",
+      "clue": "Пища, еда.",
+      "category": "nature",
+      "startX": 34,
+      "startY": 97,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w498",
+      "answer": "УНИФОРМА",
+      "clue": "Форменная одежда.",
+      "category": "nature",
+      "startX": 67,
+      "startY": 70,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w499",
+      "answer": "ОЖЕРЕЛЬЕ",
+      "clue": "Шейное украшение.",
+      "category": "nature",
+      "startX": 17,
+      "startY": 107,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w500",
+      "answer": "БОЛТУН",
+      "clue": "Болтливый человек.",
+      "category": "nature",
+      "startX": -10,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w501",
+      "answer": "КОЖИЦА",
+      "clue": "Тонкая кожа.",
+      "category": "nature",
+      "startX": 66,
+      "startY": 74,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w502",
+      "answer": "УТРОБА",
+      "clue": "Живот, внутренности.",
+      "category": "nature",
+      "startX": 104,
+      "startY": 35,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w503",
+      "answer": "ЧУРКА",
+      "clue": "Короткий обрубок дерева.",
+      "category": "nature",
+      "startX": 18,
+      "startY": 60,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w504",
+      "answer": "ЗАГРИВОК",
+      "clue": "Задняя часть шеи.",
+      "category": "nature",
+      "startX": 58,
+      "startY": 38,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w505",
+      "answer": "ПОМЕТ",
+      "clue": "Кал животных, птиц.",
+      "category": "nature",
+      "startX": 92,
+      "startY": 11,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w506",
+      "answer": "МЕДВЕДИЦА",
+      "clue": "Самка медведя.",
+      "category": "nature",
+      "startX": -9,
+      "startY": 92,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w507",
+      "answer": "ХАТА",
+      "clue": "На Украине, в Белоруссии, на юге России: крестьянский дом.",
+      "category": "nature",
+      "startX": 50,
+      "startY": 12,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w508",
+      "answer": "ЕЛЬНИК",
+      "clue": "Еловый лес.",
+      "category": "nature",
+      "startX": 81,
+      "startY": 4,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w509",
+      "answer": "КОШЕЛКА",
+      "clue": "Небольшая корзинка.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 81,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w510",
+      "answer": "ЯСТВО",
+      "clue": "Еда, кушанье.",
+      "category": "nature",
+      "startX": -17,
+      "startY": 53,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w511",
+      "answer": "ЛЕСОПОВАЛ",
+      "clue": "Валка леса.",
+      "category": "nature",
+      "startX": 21,
+      "startY": 108,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w512",
+      "answer": "ОСЕТРИНА",
+      "clue": "Мясо осетра как пища.",
+      "category": "nature",
+      "startX": 69,
+      "startY": 63,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w513",
+      "answer": "УТЕНОК",
+      "clue": "Птенец утки.",
+      "category": "nature",
+      "startX": -7,
+      "startY": 84,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w514",
+      "answer": "ФОРЕЛЬ",
+      "clue": "Небольшая рыба лососей.",
+      "category": "nature",
+      "startX": 56,
+      "startY": 36,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w515",
+      "answer": "СНАДОБЬЕ",
+      "clue": "Целебный состав, смесь.",
+      "category": "nature",
+      "startX": -10,
+      "startY": -1,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w516",
+      "answer": "СОСНЯК",
+      "clue": "Сосновый лес.",
+      "category": "nature",
+      "startX": 77,
+      "startY": 55,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w517",
+      "answer": "БЕРЕЗНЯК",
+      "clue": "Берёзовый лес, роща.",
+      "category": "nature",
+      "startX": 97,
+      "startY": 45,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w518",
+      "answer": "КАМБУЗ",
+      "clue": "Кухня на судне.",
+      "category": "nature",
+      "startX": 82,
+      "startY": 55,
+      "direction": "V",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w519",
+      "answer": "НЕВОД",
+      "clue": "Большая рыболовная сеть.",
+      "category": "nature",
+      "startX": 103,
+      "startY": 19,
+      "direction": "H",
+      "tier": 3
+    },
+    {
+      "id": "region_australia_outback_w520",
+      "answer": "ОПЕРЕНИЕ",
+      "clue": "Перьевой покров птиц.",
+      "category": "nature",
+      "startX": 15,
+      "startY": 114,
+      "direction": "H",
+      "tier": 3
+    }
+  ],
+  "sampleWords": [
+    "СОЦВЕТИЕ",
+    "ФИЛИН",
+    "ОЛЕНЕВОД",
+    "ДЕЛЯНКА",
+    "МАРМЕЛАД"
+  ]
+}

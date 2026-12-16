@@ -1,0 +1,356 @@
+{
+  "version": 2,
+  "totalRegions": 12,
+  "totalWordsCount": 6495,
+  "uniqueWordsCount": 6495,
+  "regions": [
+    {
+      "id": "region_africa_cradle",
+      "name": "Великая Саванна Колыбели",
+      "continentName": "Африка",
+      "difficulty": 1,
+      "color": "#eab308",
+      "glowColor": "#fde047",
+      "lat": 5,
+      "lon": 22,
+      "sphereCenter": [
+        0.92366,
+        0.08716,
+        -0.37318
+      ],
+      "radiusDeg": 24,
+      "wordsCount": 519,
+      "lettersCount": 2217,
+      "intersectionsCount": 533,
+      "categoryFocus": "general",
+      "description": "Земли первых открытий и базовых понятий. Отправная точка каждого исследователя.",
+      "unlockedByDefault": true,
+      "sampleWords": [
+        "ЧЕЛОВЕК",
+        "ВРЕМЯ",
+        "СЛОВО",
+        "МЕСТО",
+        "СЛУЧАЙ"
+      ]
+    },
+    {
+      "id": "region_africa_sahara",
+      "name": "Сахара Древней Мудрости",
+      "continentName": "Африка",
+      "difficulty": 2,
+      "color": "#f97316",
+      "glowColor": "#fdba74",
+      "lat": 23,
+      "lon": 13,
+      "sphereCenter": [
+        0.89691,
+        0.39073,
+        -0.20707
+      ],
+      "radiusDeg": 22,
+      "wordsCount": 530,
+      "lettersCount": 2801,
+      "intersectionsCount": 551,
+      "categoryFocus": "history",
+      "description": "Бескрайние барханы забытых знаний, старинных рукописей и пирамид мысли.",
+      "unlockedByDefault": true,
+      "sampleWords": [
+        "РАБОТА",
+        "ВОПРОС",
+        "СТРАНА",
+        "ГОЛОВА",
+        "СТОРОНА"
+      ]
+    },
+    {
+      "id": "region_africa_cape",
+      "name": "Берег Первооткрывателей",
+      "continentName": "Африка",
+      "difficulty": 3,
+      "color": "#ec4899",
+      "glowColor": "#f472b6",
+      "lat": -25,
+      "lon": 25,
+      "sphereCenter": [
+        0.82139,
+        -0.42262,
+        -0.38302
+      ],
+      "radiusDeg": 20,
+      "wordsCount": 510,
+      "lettersCount": 2848,
+      "intersectionsCount": 533,
+      "categoryFocus": "geography",
+      "description": "Бурные океанские мысы, навигационные термины и тайны великих экспедиций.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "ЗАЩИТА",
+        "ЖИЗНЬ",
+        "ВЕЧЕР",
+        "ХУДОЖНИК",
+        "ВОЛОС"
+      ]
+    },
+    {
+      "id": "region_europe_mediterranean",
+      "name": "Средиземноморский Архипелаг",
+      "continentName": "Европа",
+      "difficulty": 1,
+      "color": "#06b6d4",
+      "glowColor": "#67e8f9",
+      "lat": 40,
+      "lon": 15,
+      "sphereCenter": [
+        0.73994,
+        0.64279,
+        -0.19827
+      ],
+      "radiusDeg": 18,
+      "wordsCount": 549,
+      "lettersCount": 2413,
+      "intersectionsCount": 563,
+      "categoryFocus": "history",
+      "description": "Колыбель античной философии, театра, архитектуры и классической литературы.",
+      "unlockedByDefault": true,
+      "sampleWords": [
+        "ВЫСТРЕЛ",
+        "ВЫХОД",
+        "ПЕРУН",
+        "СКЛАД",
+        "ПРЕДОК"
+      ]
+    },
+    {
+      "id": "region_europe_boreal",
+      "name": "Скандинавские Фьорды",
+      "continentName": "Европа",
+      "difficulty": 4,
+      "color": "#3b82f6",
+      "glowColor": "#93c5fd",
+      "lat": 62,
+      "lon": 18,
+      "sphereCenter": [
+        0.44649,
+        0.88295,
+        -0.14507
+      ],
+      "radiusDeg": 20,
+      "wordsCount": 540,
+      "lettersCount": 3867,
+      "intersectionsCount": 570,
+      "categoryFocus": "science",
+      "description": "Суровые северные берега, точные науки, инженерная мысль и ледяные тайны.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "ВЕЩЕСТВО",
+        "ТЕЛЕСКОП",
+        "КВАНТ",
+        "ГЕЛИЙ",
+        "ТЕРМИН"
+      ]
+    },
+    {
+      "id": "region_asia_silkroad",
+      "name": "Шелковый Путь Знаний",
+      "continentName": "Азия",
+      "difficulty": 2,
+      "color": "#84cc16",
+      "glowColor": "#bef264",
+      "lat": 42,
+      "lon": 68,
+      "sphereCenter": [
+        0.27839,
+        0.66913,
+        -0.68903
+      ],
+      "radiusDeg": 26,
+      "wordsCount": 557,
+      "lettersCount": 3201,
+      "intersectionsCount": 578,
+      "categoryFocus": "general",
+      "description": "Перекресток культур, караваны мудрецов, астрономия и древние ремесла.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "ПРОКУРОР",
+        "ПРИЯТЕЛЬ",
+        "НАБОР",
+        "УКАЗАНИЕ",
+        "СДЕЛКА"
+      ]
+    },
+    {
+      "id": "region_asia_orient",
+      "name": "Императорские Долины",
+      "continentName": "Азия",
+      "difficulty": 3,
+      "color": "#10b981",
+      "glowColor": "#6ee7b7",
+      "lat": 34,
+      "lon": 108,
+      "sphereCenter": [
+        -0.25619,
+        0.55919,
+        -0.78846
+      ],
+      "radiusDeg": 25,
+      "wordsCount": 550,
+      "lettersCount": 2997,
+      "intersectionsCount": 566,
+      "categoryFocus": "nature",
+      "description": "Бамбуковые рощи, поэзия, созерцание природы и многовековые трактаты.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "ЛЕТЧИК",
+        "ПОДВАЛ",
+        "КУРИЦА",
+        "МЕНЕДЖЕР",
+        "КОЛБАСА"
+      ]
+    },
+    {
+      "id": "region_america_pacific",
+      "name": "Каньон Инноваций",
+      "continentName": "Северная Америка",
+      "difficulty": 3,
+      "color": "#8b5cf6",
+      "glowColor": "#c4b5fd",
+      "lat": 42,
+      "lon": -105,
+      "sphereCenter": [
+        -0.19234,
+        0.66913,
+        0.71782
+      ],
+      "radiusDeg": 26,
+      "wordsCount": 570,
+      "lettersCount": 3611,
+      "intersectionsCount": 596,
+      "categoryFocus": "tech",
+      "description": "Кремниевые горизонты, кибернетика, освоение космоса и современные открытия.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "МОЩНОСТЬ",
+        "ПАССАЖИР",
+        "ПИТАНИЕ",
+        "ТАРЕЛКА",
+        "АЭРОПОРТ"
+      ]
+    },
+    {
+      "id": "region_america_amazon",
+      "name": "Амазонская Сельва",
+      "continentName": "Южная Америка",
+      "difficulty": 2,
+      "color": "#15803d",
+      "glowColor": "#4ade80",
+      "lat": -5,
+      "lon": -60,
+      "sphereCenter": [
+        0.4981,
+        -0.08716,
+        0.86273
+      ],
+      "radiusDeg": 24,
+      "wordsCount": 530,
+      "lettersCount": 2994,
+      "intersectionsCount": 549,
+      "categoryFocus": "nature",
+      "description": "Зеленый океан планеты: богатейшая фауна, экзотические растения и биомы Земли.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "СТАТУЯ",
+        "БАШКА",
+        "ПАЗУХА",
+        "КРЫСА",
+        "ОРНАМЕНТ"
+      ]
+    },
+    {
+      "id": "region_america_andes",
+      "name": "Андийский Хребет",
+      "continentName": "Южная Америка",
+      "difficulty": 4,
+      "color": "#b91c1c",
+      "glowColor": "#f87171",
+      "lat": -22,
+      "lon": -68,
+      "sphereCenter": [
+        0.34733,
+        -0.37461,
+        0.85967
+      ],
+      "radiusDeg": 22,
+      "wordsCount": 520,
+      "lettersCount": 3783,
+      "intersectionsCount": 551,
+      "categoryFocus": "geography",
+      "description": "Горные вершины, цитадели инков, геодезия и загадки заоблачных высот.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "КАНИКУЛЫ",
+        "ОБРЫВ",
+        "ГОНОРАР",
+        "ПРОКАТ",
+        "КАЗНА"
+      ]
+    },
+    {
+      "id": "region_australia_outback",
+      "name": "Континент Рифов и Буша",
+      "continentName": "Австралия",
+      "difficulty": 3,
+      "color": "#d97706",
+      "glowColor": "#fbbf24",
+      "lat": -25,
+      "lon": 135,
+      "sphereCenter": [
+        -0.64086,
+        -0.42262,
+        -0.64086
+      ],
+      "radiusDeg": 24,
+      "wordsCount": 520,
+      "lettersCount": 3348,
+      "intersectionsCount": 552,
+      "categoryFocus": "nature",
+      "description": "Уникальный изолированный мир, коралловые атоллы, реликтовая фауна и легенды времен сновидений.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "СОЦВЕТИЕ",
+        "ФИЛИН",
+        "ОЛЕНЕВОД",
+        "ДЕЛЯНКА",
+        "МАРМЕЛАД"
+      ]
+    },
+    {
+      "id": "region_antarctica_glacier",
+      "name": "Океан Знаний",
+      "continentName": "Всемирный Океан",
+      "difficulty": 5,
+      "color": "#0284c7",
+      "glowColor": "#38bdf8",
+      "lat": -28,
+      "lon": 80,
+      "sphereCenter": [
+        0.15332,
+        -0.46947,
+        -0.86953
+      ],
+      "radiusDeg": 28,
+      "wordsCount": 600,
+      "lettersCount": 4988,
+      "intersectionsCount": 636,
+      "categoryFocus": "science",
+      "description": "Великие морские глубины, тайны затонувших цивилизаций и всемирная библиотека знаний.",
+      "unlockedByDefault": false,
+      "sampleWords": [
+        "САМОТЕК",
+        "ВЫТЯЖКА",
+        "ОПИУМ",
+        "ПАТЕТИКА",
+        "СЕКРЕЦИЯ"
+      ]
+    }
+  ]
+}

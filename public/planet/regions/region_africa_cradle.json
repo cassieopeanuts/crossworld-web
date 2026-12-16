@@ -1,0 +1,5214 @@
+{
+  "regionId": "region_africa_cradle",
+  "regionName": "Великая Саванна Колыбели",
+  "continentName": "Африка",
+  "difficulty": 1,
+  "wordsCount": 519,
+  "lettersCount": 2217,
+  "intersectionsCount": 533,
+  "boundingBox": {
+    "minX": -20,
+    "maxX": 62,
+    "minY": -58,
+    "maxY": 69
+  },
+  "words": [
+    {
+      "id": "region_africa_cradle_w1",
+      "answer": "ЧЕЛОВЕК",
+      "clue": "Разумное существо, обладающее речью, мышлением и культурой.",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w2",
+      "answer": "ГОД",
+      "clue": "Промежуток времени обращения Земли вокруг Солнца за 365 дней",
+      "category": "science",
+      "startX": 3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w3",
+      "answer": "ВРЕМЯ",
+      "clue": "Форма последовательной смены явлений и состояний материи",
+      "category": "science",
+      "startX": 1,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w4",
+      "answer": "ДЕЛО",
+      "clue": "Работа, занятие, деятельность.",
+      "category": "science",
+      "startX": 5,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w5",
+      "answer": "СЛОВО",
+      "clue": "Основная значащая единица человеческой речи и языка",
+      "category": "general",
+      "startX": -2,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w6",
+      "answer": "МЕСТО",
+      "clue": "Пространство, которое занято кем-чем-нибудь, на котором что-нибудь происходит, находится или где можно расположиться.",
+      "category": "general",
+      "startX": -2,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w7",
+      "answer": "ЛИЦО",
+      "clue": "Передняя часть головы человека.",
+      "category": "general",
+      "startX": 0,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w8",
+      "answer": "ДОМ",
+      "clue": "Жилое капитальное здание для проживания людей",
+      "category": "general",
+      "startX": 4,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w9",
+      "answer": "СЛУЧАЙ",
+      "clue": "То, что произошло, случилось, происшествие.",
+      "category": "general",
+      "startX": -1,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w10",
+      "answer": "МИР",
+      "clue": "Совокупность всех форм материи в земном и космическом пространстве, Вселенная.",
+      "category": "science",
+      "startX": 6,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w11",
+      "answer": "СИЛА",
+      "clue": "Векторная физическая мера интенсивности воздействия одного тела на другое",
+      "category": "science",
+      "startX": 3,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w12",
+      "answer": "РЕБЕНОК",
+      "clue": "Мальчик или девочка в раннем возрасте, до отрочества.",
+      "category": "general",
+      "startX": 6,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w13",
+      "answer": "СИСТЕМА",
+      "clue": "Организованное целое из множества взаимодействующих элементов",
+      "category": "science",
+      "startX": 3,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w14",
+      "answer": "КОНЕЦ",
+      "clue": "Предел, последняя грань чего-нибудь в пространстве или во времени, а также примыкающая к этому пределу часть, период.",
+      "category": "general",
+      "startX": 12,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w15",
+      "answer": "ЧАСТЬ",
+      "clue": "Отдельная доля, фрагмент или подразделение единого целого.",
+      "category": "science",
+      "startX": 9,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w16",
+      "answer": "ЖЕНЩИНА",
+      "clue": "Лицо, противоположное мужчине по полу, та, которая рожает детей и кормит их грудью.",
+      "category": "general",
+      "startX": 7,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w17",
+      "answer": "ЗЕМЛЯ",
+      "clue": "Третья от Солнца обитаемая планета с биосферой и гидросферой",
+      "category": "science",
+      "startX": -3,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w18",
+      "answer": "ДВЕРЬ",
+      "clue": "Подвижная панель, закрывающая входной проем в помещение",
+      "category": "general",
+      "startX": 4,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w19",
+      "answer": "ОТЕЦ",
+      "clue": "Мужчина по отношению к своим детям.",
+      "category": "general",
+      "startX": 10,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w20",
+      "answer": "КНИГА",
+      "clue": "Сшитые или склеенные печатные листы с текстом в твердой обложке",
+      "category": "general",
+      "startX": 3,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w21",
+      "answer": "ОБРАЗ",
+      "clue": "Художественное обобщенное отражение действительности в искусстве",
+      "category": "cinema",
+      "startX": 8,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w22",
+      "answer": "ЧАС",
+      "clue": "Промежуток времени, равный 60 минутам, одна двадцать четвёртая часть суток.",
+      "category": "general",
+      "startX": 9,
+      "startY": -9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w23",
+      "answer": "НОЧЬ",
+      "clue": "Время суток от захода до восхода солнца в тени Земли",
+      "category": "general",
+      "startX": 1,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w24",
+      "answer": "СТОЛ",
+      "clue": "Предмет мебели в виде широкой горизонтальной доски на ножках",
+      "category": "general",
+      "startX": 9,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w25",
+      "answer": "ИМЯ",
+      "clue": "Слово, служащее для официального наименования и выделения конкретного человека",
+      "category": "general",
+      "startX": -1,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w26",
+      "answer": "ПРАВО",
+      "clue": "Совокупность устанавливаемых и охраняемых государственной властью норм и правил, регулирующих отношения людей в обществе, а также наука, изучающая эти нормы.",
+      "category": "general",
+      "startX": 11,
+      "startY": 0,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w27",
+      "answer": "ВЛАСТЬ",
+      "clue": "Право и возможность распоряжаться кем-либо и подчинять своей воле",
+      "category": "history",
+      "startX": 12,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w28",
+      "answer": "ВОДА",
+      "clue": "Прозрачная бесцветная жидкость, основа всей жизни на Земле.",
+      "category": "nature",
+      "startX": 12,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w29",
+      "answer": "ЗАКОН",
+      "clue": "Общеобязательное правило поведения, установленное высшей государственной властью",
+      "category": "history",
+      "startX": -3,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w30",
+      "answer": "РЕШЕНИЕ",
+      "clue": "Заключение, вывод из чего-нибудь.",
+      "category": "general",
+      "startX": 11,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w31",
+      "answer": "МАШИНА",
+      "clue": "Механическое устройство, совершающее полезную работу с преобразованием энергии, материалов или информации.",
+      "category": "tech",
+      "startX": 15,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w32",
+      "answer": "ГОЛОС",
+      "clue": "Звуки, издаваемые голосовыми связками человека при разговоре и пении",
+      "category": "cinema",
+      "startX": 5,
+      "startY": -12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w33",
+      "answer": "ПУТЬ",
+      "clue": "Направление следования или колея железнодорожных рельсов",
+      "category": "general",
+      "startX": 10,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w34",
+      "answer": "НОГА",
+      "clue": "Одна из двух нижних конечностей человека, а также одна из конечностей животного.",
+      "category": "tech",
+      "startX": 15,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w35",
+      "answer": "УЛИЦА",
+      "clue": "Пространство между двумя рядами домов в черте города для движения",
+      "category": "general",
+      "startX": -7,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w36",
+      "answer": "ВОЙНА",
+      "clue": "Вооружённая борьба между государствами или народами, между классами внутри государства.",
+      "category": "geography",
+      "startX": 2,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w37",
+      "answer": "БОГ",
+      "clue": "В религии: верховное всемогущее существо, управляющее миром или (при многобожии) одно из таких существ.",
+      "category": "history",
+      "startX": 10,
+      "startY": 6,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w38",
+      "answer": "ДОРОГА",
+      "clue": "Оборудованная полоса земли для движения колесного транспорта",
+      "category": "general",
+      "startX": 1,
+      "startY": -12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w39",
+      "answer": "ЧИСЛО",
+      "clue": "Основное понятие математики величина, при помощи которой производится счёт.",
+      "category": "general",
+      "startX": -5,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w40",
+      "answer": "ВЗГЛЯД",
+      "clue": "Направление зрения или устойчивая точка зрения на жизненные вещи",
+      "category": "general",
+      "startX": 13,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w41",
+      "answer": "НАРОД",
+      "clue": "Население государства, жители страны.",
+      "category": "general",
+      "startX": 2,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w42",
+      "answer": "СВЕТ",
+      "clue": "Видимое глазом электромагнитное излучение, дарящее зрительные образы",
+      "category": "science",
+      "startX": -5,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w43",
+      "answer": "ШКОЛА",
+      "clue": "Учебное заведение для получения начального и среднего образования",
+      "category": "general",
+      "startX": 15,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w44",
+      "answer": "ТЫСЯЧА",
+      "clue": "Число и количество 1000.",
+      "category": "history",
+      "startX": 6,
+      "startY": -17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w45",
+      "answer": "КОМНАТА",
+      "clue": "Отдельное помещение в жилой квартире или доме",
+      "category": "general",
+      "startX": 5,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w46",
+      "answer": "ОБЛАСТЬ",
+      "clue": "Часть страны, государственной территории (или территорий).",
+      "category": "science",
+      "startX": 17,
+      "startY": -7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w47",
+      "answer": "СУД",
+      "clue": "Государственный орган, ведающий разрешением гражданских (между отдельными лицами, учреждениями) споров и рассмотрением уголовных дел.",
+      "category": "general",
+      "startX": 6,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w48",
+      "answer": "ПИСЬМО",
+      "clue": "Рукописное или печатное послание в конверте адресату",
+      "category": "general",
+      "startX": 14,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w49",
+      "answer": "УТРО",
+      "clue": "Начальная пора суток от первых солнечных лучей до наступления дня",
+      "category": "general",
+      "startX": -7,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w50",
+      "answer": "НАЧАЛО",
+      "clue": "Первый момент или первые моменты какого-нибудь действия, явления.",
+      "category": "general",
+      "startX": 5,
+      "startY": 10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w51",
+      "answer": "ДУША",
+      "clue": "Внутренний, психический мир человека, его сознание.",
+      "category": "general",
+      "startX": 2,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w52",
+      "answer": "ЖЕНА",
+      "clue": "Женщина по отношению к мужчине, с которым она состоит в официальном браке (к своему мужу).",
+      "category": "history",
+      "startX": -1,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w53",
+      "answer": "ГРУППА",
+      "clue": "Несколько предметов или людей, животных, расположенных близко друг от друга, соединенных вместе.",
+      "category": "nature",
+      "startX": 0,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w54",
+      "answer": "ФОРМА",
+      "clue": "Способ существования содержания, неотделимый от него и служащий его выражением.",
+      "category": "general",
+      "startX": 19,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w55",
+      "answer": "ПРОЦЕСС",
+      "clue": "Ход, развитие какого-нибудь явления, последовательная смена состояний в развитии чего-нибудь.",
+      "category": "science",
+      "startX": 3,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w56",
+      "answer": "ОКНО",
+      "clue": "Остекленный проем в стене здания для естественного света и проветривания",
+      "category": "general",
+      "startX": 3,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w57",
+      "answer": "МИНУТА",
+      "clue": "Единица времени, равная/60 часа и состоящая из 60 секунд; промежуток времени такой протяжённости.",
+      "category": "general",
+      "startX": 19,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w58",
+      "answer": "УСЛОВИЕ",
+      "clue": "Обстоятельство, от которого что-нибудь зависит.",
+      "category": "geography",
+      "startX": 22,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w59",
+      "answer": "ПОРА",
+      "clue": "Мельчайшее отверстие на поверхности кожи или слизистой оболочки; у растений микроскопически малый неутолщённый участок в оболочках между клетками.",
+      "category": "science",
+      "startX": 10,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w60",
+      "answer": "ТЕАТР",
+      "clue": "Вид сценического искусства и здание для показа драматических постановок",
+      "category": "cinema",
+      "startX": 6,
+      "startY": -17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w61",
+      "answer": "МАТЬ",
+      "clue": "Женщина по отношению к рожденным ею детям.",
+      "category": "general",
+      "startX": 15,
+      "startY": -9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w62",
+      "answer": "ОТВЕТ",
+      "clue": "Суждение или высказывание, вызванное поставленным вопросом",
+      "category": "general",
+      "startX": 20,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w63",
+      "answer": "МЕСЯЦ",
+      "clue": "Единица исчисления времени по солнечному календарю, равная одной двенадцатой части года (от 28 до 31 суток); срок в 30 суток.",
+      "category": "general",
+      "startX": 21,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w64",
+      "answer": "СТЕНА",
+      "clue": "Вертикальная ограждающая конструкция здания, несущая перекрытия",
+      "category": "general",
+      "startX": 23,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w65",
+      "answer": "ИНТЕРЕС",
+      "clue": "Повышенное познавательное внимание к определенному явлению или предмету",
+      "category": "general",
+      "startX": 0,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w66",
+      "answer": "ЛЮБОВЬ",
+      "clue": "Глубокое эмоциональное влечение, сильное сердечное чувство.",
+      "category": "general",
+      "startX": 9,
+      "startY": 10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w67",
+      "answer": "УРОВЕНЬ",
+      "clue": "Горизонтальная плоскость, поверхность как граница, от которой измеряется высота.",
+      "category": "geography",
+      "startX": 1,
+      "startY": 12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w68",
+      "answer": "ЦЕЛЬ",
+      "clue": "Место, в которое надо попасть при стрельбе или метании.",
+      "category": "general",
+      "startX": 25,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w69",
+      "answer": "СОВЕТ",
+      "clue": "Мудрое наставление или рекомендация, как поступить в сложной ситуации",
+      "category": "general",
+      "startX": 2,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w70",
+      "answer": "ПОРЯДОК",
+      "clue": "Правильное, налаженное состояние, расположение чего-нибудь.",
+      "category": "general",
+      "startX": 8,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w71",
+      "answer": "ЗАДАЧА",
+      "clue": "Вопрос, требующий разрешения путем рассуждений и математических вычислений",
+      "category": "science",
+      "startX": 12,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w72",
+      "answer": "МОМЕНТ",
+      "clue": "Миг, мгновение, короткое время, в которое происходит что-нибудь (быстро).",
+      "category": "general",
+      "startX": 21,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w73",
+      "answer": "СВЯЗЬ",
+      "clue": "Отношение взаимной зависимости, обусловленности, общности между чем-нибудь.",
+      "category": "tech",
+      "startX": 18,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w74",
+      "answer": "ГЛАВА",
+      "clue": "Раздел печатной книги или руководитель сообщества",
+      "category": "general",
+      "startX": 16,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w75",
+      "answer": "СМЫСЛ",
+      "clue": "Содержание, сущность, суть, значение чего-нибудь.",
+      "category": "general",
+      "startX": 18,
+      "startY": -13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w76",
+      "answer": "ВЕК",
+      "clue": "Период в сто лет, условно исчисляемый от рождения Иисуса Христа (Рождества Христова).",
+      "category": "history",
+      "startX": 1,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w77",
+      "answer": "ТРУД",
+      "clue": "Целесообразная деятельность человека, направленная на создание с помощью орудий производства материальных и духовных ценностей.",
+      "category": "general",
+      "startX": 10,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w78",
+      "answer": "СЫН",
+      "clue": "Лицо мужского пола по отношению к своим родителям.",
+      "category": "general",
+      "startX": 6,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w79",
+      "answer": "РЫНОК",
+      "clue": "Сфера товарного обращения, товарооборота.",
+      "category": "general",
+      "startX": 20,
+      "startY": -14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w80",
+      "answer": "МЕРА",
+      "clue": "Единица измерения.",
+      "category": "general",
+      "startX": 0,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w81",
+      "answer": "РОЛЬ",
+      "clue": "Художественный образ, созданный драматургом в пьесе, сценарии и воплощаемый в сценической игре актёром.",
+      "category": "cinema",
+      "startX": 22,
+      "startY": -15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w82",
+      "answer": "СЕРДЦЕ",
+      "clue": "Мышечный насос кровеносной системы человека или символ любви",
+      "category": "science",
+      "startX": 7,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w83",
+      "answer": "ШАГ",
+      "clue": "Движение ногой при ходьбе вперед или расстояние между стопами",
+      "category": "general",
+      "startX": 11,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w84",
+      "answer": "БРАТ",
+      "clue": "Каждый из сыновей по отношению к другим детям одних родителей",
+      "category": "general",
+      "startX": 6,
+      "startY": -20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w85",
+      "answer": "ИГРА",
+      "clue": "Осмысленная непродуктивная деятельность ради удовольствия и развлечения",
+      "category": "general",
+      "startX": 8,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w86",
+      "answer": "НАУКА",
+      "clue": "Сфера исследовательской деятельности, направленная на выработку объективных знаний",
+      "category": "science",
+      "startX": 19,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w87",
+      "answer": "ОРГАН",
+      "clue": "Часть организма, имеющая определённое строение и специальное назначение.",
+      "category": "science",
+      "startX": 17,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w88",
+      "answer": "ТЕЛО",
+      "clue": "Отдельный предмет в пространстве, а также часть пространства, заполненная материей, каким-нибудь веществом или ограниченная замкнутой поверхностью.",
+      "category": "nature",
+      "startX": 10,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w89",
+      "answer": "ГОСТЬ",
+      "clue": "Человек, приглашенный в дом для дружеского визита и угощения",
+      "category": "general",
+      "startX": 13,
+      "startY": 16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w90",
+      "answer": "БОРЬБА",
+      "clue": "Рукопашная спортивная схватка двух атлетов без применения оружия",
+      "category": "general",
+      "startX": 17,
+      "startY": 10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w91",
+      "answer": "ИДЕЯ",
+      "clue": "Сложное понятие, представление, отражающее обобщение опыта и выражающее отношение к действительности.",
+      "category": "general",
+      "startX": 8,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w92",
+      "answer": "СЧЕТ",
+      "clue": "Результат чего-нибудь (игры), выраженный в числах.",
+      "category": "general",
+      "startX": 7,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w93",
+      "answer": "ЧУВСТВО",
+      "clue": "Способность ощущать, испытывать, воспринимать внешние воздействия, а также само такое ощущение.",
+      "category": "general",
+      "startX": 6,
+      "startY": -13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w94",
+      "answer": "ЦЕНТР",
+      "clue": "Точка в геометрической фигуре, теле, обладающая каким-нибудь только ей присущим свойством и обычно получаемая пересечением линий, осей, плоскостей.",
+      "category": "science",
+      "startX": 10,
+      "startY": -25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w95",
+      "answer": "КОМАНДА",
+      "clue": "Группа спортсменов или коллектив людей, слаженно действующих вместе",
+      "category": "general",
+      "startX": 19,
+      "startY": -5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w96",
+      "answer": "ВРАЧ",
+      "clue": "Специалист с высшим медицинским образованием, лечащий больных",
+      "category": "general",
+      "startX": 15,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w97",
+      "answer": "РЯД",
+      "clue": "Линия ровно расположенных однородных предметов.",
+      "category": "general",
+      "startX": 7,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w98",
+      "answer": "ДОГОВОР",
+      "clue": "Официальное соглашение двух или более сторон, определяющее взаимные права и обязанности",
+      "category": "general",
+      "startX": 18,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w99",
+      "answer": "ГАЗЕТА",
+      "clue": "Периодическое издание в виде больших листов, обычно ежедневное, посвящённое событиям текущей политической и общественной жизни.",
+      "category": "general",
+      "startX": 7,
+      "startY": -24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w100",
+      "answer": "ПРИЧИНА",
+      "clue": "Явление, вызывающее, обусловливающее возникновение другого явления.",
+      "category": "general",
+      "startX": 23,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w101",
+      "answer": "ЛЕС",
+      "clue": "Пространство, сплошь покрытое сообществом дикорастущих деревьев",
+      "category": "nature",
+      "startX": 12,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w102",
+      "answer": "ЦЕНА",
+      "clue": "Денежное выражение стоимости товара.",
+      "category": "general",
+      "startX": 24,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w103",
+      "answer": "РЕЧЬ",
+      "clue": "Способность говорить, говорение.",
+      "category": "general",
+      "startX": 21,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w104",
+      "answer": "ПРАВИЛО",
+      "clue": "Положение, в котором отражена закономерность, постоянное соотношение каких-нибудь явлений.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w105",
+      "answer": "ОСНОВА",
+      "clue": "Опорная часть предмета; остов.",
+      "category": "general",
+      "startX": 12,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w106",
+      "answer": "ТОВАРИЩ",
+      "clue": "Человек, близкий кому-нибудь по взглядам, деятельности, по условиям жизни, а также человек, дружески расположенный к кому-нибудь (о тех, кто вместе испытывает какие-нибудь неприятности;).",
+      "category": "general",
+      "startX": 27,
+      "startY": -15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w107",
+      "answer": "ДАННЫЕ",
+      "clue": "Сведения, факты, характеризующие кого-либо, что-либо, необходимые для каких-либо выводов, решений.",
+      "category": "general",
+      "startX": 26,
+      "startY": -12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w108",
+      "answer": "МНЕНИЕ",
+      "clue": "Суждение, выражающее оценку чего-нибудь, отношение к кому-чему-нибудь, взгляд на что-нибудь (о том, что совершенно ясно, бесспорно).",
+      "category": "general",
+      "startX": 5,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w109",
+      "answer": "ВСТРЕЧА",
+      "clue": "Собрание, устраиваемое с целью знакомства с кем-нибудь, беседы.",
+      "category": "general",
+      "startX": 16,
+      "startY": 18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w110",
+      "answer": "БУМАГА",
+      "clue": "Тонкий листовой материал из древесных волокон для письма и печати",
+      "category": "general",
+      "startX": 13,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w111",
+      "answer": "СРОК",
+      "clue": "Определённый промежуток времени.",
+      "category": "general",
+      "startX": 16,
+      "startY": 6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w112",
+      "answer": "ОПЫТ",
+      "clue": "Отражение в сознании людей законов объективного мира и общественной практики, полученное в результате их активного практического познания.",
+      "category": "general",
+      "startX": 30,
+      "startY": -14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w113",
+      "answer": "СЛУЖБА",
+      "clue": "Работа, занятия служащего, а также место его работы.",
+      "category": "general",
+      "startX": 21,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w114",
+      "answer": "СУДЬБА",
+      "clue": "Стечение обстоятельств, не зависящих от воли человека, ход жизненных событий.",
+      "category": "general",
+      "startX": 14,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w115",
+      "answer": "КАБИНЕТ",
+      "clue": "Рабочая комната для умственных занятий и приема посетителей",
+      "category": "general",
+      "startX": 18,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w116",
+      "answer": "ДЕВУШКА",
+      "clue": "Лицо женского пола в возрасте, переходном от отрочества к юности.",
+      "category": "general",
+      "startX": 14,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w117",
+      "answer": "НЕБО",
+      "clue": "Видимое над землей безграничное воздушное пространство",
+      "category": "nature",
+      "startX": 18,
+      "startY": 27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w118",
+      "answer": "ОЧЕРЕДЬ",
+      "clue": "Порядок в следовании кого-чего-нибудь (друг за другом, по одному).",
+      "category": "general",
+      "startX": 10,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w119",
+      "answer": "ПЛЕЧО",
+      "clue": "Часть туловища от шеи до руки (у животных верхняя часть передней конечности).",
+      "category": "nature",
+      "startX": 13,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w120",
+      "answer": "ВОЗРАСТ",
+      "clue": "Период времени от рождения организма до текущего момента",
+      "category": "general",
+      "startX": 10,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w121",
+      "answer": "КАРТИНА",
+      "clue": "Законченное художественное произведение станковой живописи на холсте",
+      "category": "cinema",
+      "startX": 26,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w122",
+      "answer": "ДОКТОР",
+      "clue": "Врач или обладатель высшей ученой степени",
+      "category": "general",
+      "startX": 14,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w123",
+      "answer": "ДОЧЬ",
+      "clue": "Лицо женского пола по отношению к своим кровным родителям",
+      "category": "general",
+      "startX": 10,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w124",
+      "answer": "СОБЫТИЕ",
+      "clue": "То, что произошло, то или иное значительное явление, факт общественной, личной жизни.",
+      "category": "general",
+      "startX": 20,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w125",
+      "answer": "ЗАЛ",
+      "clue": "Помещение для публики, публичных собраний, для занятий чем-нибудь, для размещения экспонатов (в музее).",
+      "category": "general",
+      "startX": 12,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w126",
+      "answer": "РАДОСТЬ",
+      "clue": "Чувство высшего удовлетворения, восторга и веселья",
+      "category": "general",
+      "startX": 4,
+      "startY": 23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w127",
+      "answer": "ПРОДУКТ",
+      "clue": "Предмет, полученный в результате трудовой или биологической деятельности",
+      "category": "general",
+      "startX": 7,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w128",
+      "answer": "НОМЕР",
+      "clue": "Порядковое число предмета в ряду других однородных; цифровое обозначение такого числа; знак (№), предшествующий такому обозначению.",
+      "category": "general",
+      "startX": 29,
+      "startY": -14,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w129",
+      "answer": "ПРИМЕР",
+      "clue": "Случай, который может быть приведён в пояснение, в доказательство чего-нибудь.",
+      "category": "general",
+      "startX": 21,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w130",
+      "answer": "ТИП",
+      "clue": "Форма, вид чего-нибудь, обладающие определёнными признаками, а также образец, которому соответствует известная группа предметов, явлений.",
+      "category": "general",
+      "startX": 5,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w131",
+      "answer": "ДЕРЕВО",
+      "clue": "Многолетнее растение с твердым одревесневшим стволом и ветвистой кроной",
+      "category": "nature",
+      "startX": 12,
+      "startY": -20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w132",
+      "answer": "ПРИРОДА",
+      "clue": "Весь материальный мир во всем бесконечном многообразии его проявлений",
+      "category": "nature",
+      "startX": 13,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w133",
+      "answer": "ЗДАНИЕ",
+      "clue": "Капитальная архитектурная наземная постройка с помещениями",
+      "category": "general",
+      "startX": 32,
+      "startY": -19,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w134",
+      "answer": "ПАЛЕЦ",
+      "clue": "Одна из отделённых друг от друга подвижных конечностей кисти или стопы (у животных лапы).",
+      "category": "nature",
+      "startX": 10,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w135",
+      "answer": "ТЕЛЕФОН",
+      "clue": "Аппарат для передачи звуковой речи на расстоянии по проводам или радиоканалу",
+      "category": "tech",
+      "startX": 16,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w136",
+      "answer": "ТОЧКА",
+      "clue": "След от прикосновения, укола чем-нибудь острым (кончиком карандаша, пера, иглы), вообще маленькое круглое пятнышко.",
+      "category": "tech",
+      "startX": 9,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w137",
+      "answer": "СОЛНЦЕ",
+      "clue": "Центральная звезда нашей планетной системы, источник жизни на Земле",
+      "category": "science",
+      "startX": -7,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w138",
+      "answer": "БЕРЕГ",
+      "clue": "Полоса суши, примыкающая к поверхности водоема",
+      "category": "geography",
+      "startX": 7,
+      "startY": -28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w139",
+      "answer": "РАЗМЕР",
+      "clue": "Величина чего-нибудь в каком-нибудь измерении.",
+      "category": "general",
+      "startX": 26,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w140",
+      "answer": "ЗАВОД",
+      "clue": "Крупное промышленное предприятие с механизированным производством",
+      "category": "tech",
+      "startX": 28,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w141",
+      "answer": "ПРОЕКТ",
+      "clue": "Разработанный план сооружения, какого-нибудь механизма, устройства.",
+      "category": "tech",
+      "startX": 10,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w142",
+      "answer": "КЛАСС",
+      "clue": "Большая группа людей с определённым положением в исторически сложившейся системе общественного производства и с определённой ролью в общественной организации труда, объединённая одинаковым, обычно законодательно закреплённым, отношением к средствам производства, к распределению общественного богатства и общностью интересов.",
+      "category": "general",
+      "startX": 10,
+      "startY": 34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w143",
+      "answer": "УЧАСТИЕ",
+      "clue": "Совместная с кем-нибудь деятельность, сотрудничество в чём-нибудь (количественная оценка вклада каждого работающего в конечный результат труда, доля участия).",
+      "category": "general",
+      "startX": 12,
+      "startY": 32,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w144",
+      "answer": "ПЕСНЯ",
+      "clue": "Небольшое вокальное произведение, стихи положенные на музыку",
+      "category": "cinema",
+      "startX": 29,
+      "startY": -16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w145",
+      "answer": "ФАМИЛИЯ",
+      "clue": "Наследуемое семейное родовое наименование человека",
+      "category": "general",
+      "startX": 9,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w146",
+      "answer": "СПИНА",
+      "clue": "Часть туловища от шеи до крестца.",
+      "category": "general",
+      "startX": 20,
+      "startY": 25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w147",
+      "answer": "ЧЛЕН",
+      "clue": "Лицо (а также страна, организация), входящее в состав какого-нибудь союза, объединения, группы.",
+      "category": "science",
+      "startX": 18,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w148",
+      "answer": "АНАЛИЗ",
+      "clue": "Метод научного исследования путем разложения целого на составные части",
+      "category": "science",
+      "startX": 22,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w149",
+      "answer": "ПОЭТ",
+      "clue": "Автор стихотворных поэтических произведений",
+      "category": "cinema",
+      "startX": 24,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w150",
+      "answer": "ПЕРИОД",
+      "clue": "Промежуток времени, в течение которого что-нибудь происходит (начинается, развивается и заканчивается).",
+      "category": "science",
+      "startX": 31,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w151",
+      "answer": "ВАРИАНТ",
+      "clue": "Один из возможных способов решения задачи или видоизменение",
+      "category": "science",
+      "startX": 24,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w152",
+      "answer": "УЧИТЕЛЬ",
+      "clue": "Педагог, профессионально обучающий и воспитывающий детей в школе",
+      "category": "general",
+      "startX": 3,
+      "startY": -27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w153",
+      "answer": "ЦЕРКОВЬ",
+      "clue": "Объединение последователей той или иной религии, организация, ведающая религиозной жизнью и соответствующим культом; религиозная община.",
+      "category": "general",
+      "startX": 9,
+      "startY": -33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w154",
+      "answer": "МОДЕЛЬ",
+      "clue": "Упрощенный образ или копия реального объекта для изучения",
+      "category": "science",
+      "startX": 8,
+      "startY": -29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w155",
+      "answer": "БАНК",
+      "clue": "Финансовое предприятие, производящее операции со вкладами, кредитами и платежами.",
+      "category": "general",
+      "startX": 8,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w156",
+      "answer": "МАЛЬЧИК",
+      "clue": "Ребёнок мужского пола.",
+      "category": "general",
+      "startX": 19,
+      "startY": -23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w157",
+      "answer": "ПРАВДА",
+      "clue": "То, что существует в действительности, соответствует реальному положению вещей.",
+      "category": "general",
+      "startX": 31,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w158",
+      "answer": "ДЕВОЧКА",
+      "clue": "Ребёнок женского пола.",
+      "category": "general",
+      "startX": 35,
+      "startY": -3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w159",
+      "answer": "СВОБОДА",
+      "clue": "В философии: возможность проявления субъектом своей воли на основе осознания законов развития природы и общества.",
+      "category": "general",
+      "startX": 34,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w160",
+      "answer": "РОСТ",
+      "clue": "Увеличение организма или отдельных органов в процессе развития.",
+      "category": "science",
+      "startX": 33,
+      "startY": -14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w161",
+      "answer": "ДЯДЯ",
+      "clue": "Брат отца или матери по отношению к племянникам",
+      "category": "general",
+      "startX": 15,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w162",
+      "answer": "ЧАЙ",
+      "clue": "Популярный горячий напиток из заваренных сухих листьев чайного куста",
+      "category": "general",
+      "startX": 18,
+      "startY": 15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w163",
+      "answer": "ЗНАНИЕ",
+      "clue": "Проверенный практикой результат познания действительности разумом",
+      "category": "science",
+      "startX": 32,
+      "startY": -19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w164",
+      "answer": "ФАКТ",
+      "clue": "Действительное явление, событие, происшествие; то, что произошло на самом деле.",
+      "category": "general",
+      "startX": 9,
+      "startY": 37,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w165",
+      "answer": "ПЛОЩАДЬ",
+      "clue": "Открытое ровное пространство в городе на пересечении улиц",
+      "category": "geography",
+      "startX": 13,
+      "startY": -35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w166",
+      "answer": "СОСТАВ",
+      "clue": "Совокупность людей, предметов, образующих какое-нибудь целое.",
+      "category": "tech",
+      "startX": 12,
+      "startY": -16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w167",
+      "answer": "КРАЙ",
+      "clue": "Предельная линия, предельная часть чего-нибудь (передовые позиции; также).",
+      "category": "geography",
+      "startX": 19,
+      "startY": -17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w168",
+      "answer": "ДОХОД",
+      "clue": "Денежные средства или материальные ценности, полученные в результате деятельности",
+      "category": "general",
+      "startX": 15,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w169",
+      "answer": "КОЛЕНО",
+      "clue": "Сустав ноги между бедром и голенью",
+      "category": "general",
+      "startX": 18,
+      "startY": 37,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w170",
+      "answer": "ЭТАЖ",
+      "clue": "Ярус здания, совокупность помещений на одном горизонтальном уровне",
+      "category": "general",
+      "startX": 8,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w171",
+      "answer": "ДВОР",
+      "clue": "Участок земли между домовыми постройками одного владения, одного городского участка.",
+      "category": "general",
+      "startX": 13,
+      "startY": -30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w172",
+      "answer": "МАСТЕР",
+      "clue": "Человек, достигший высокого совершенства и виртуозности в своем ремесле",
+      "category": "general",
+      "startX": -7,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w173",
+      "answer": "ОБЪЕМ",
+      "clue": "Величина чего-нибудь в длину, высоту и ширину, измеряемая в кубических единицах.",
+      "category": "general",
+      "startX": 37,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w174",
+      "answer": "РОД",
+      "clue": "Основная общественная организация первобытнообщинного строя, объединённая кровным родством.",
+      "category": "general",
+      "startX": 4,
+      "startY": 23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w175",
+      "answer": "ЗРЕНИЕ",
+      "clue": "Способность зрительной системы воспринимать окружающий мир посредством света",
+      "category": "science",
+      "startX": 30,
+      "startY": -21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w176",
+      "answer": "ВЕРА",
+      "clue": "Убеждённость, глубокая уверенность в ком-чём-нибудь.",
+      "category": "general",
+      "startX": 8,
+      "startY": -13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w177",
+      "answer": "ГЕНЕРАЛ",
+      "clue": "Высшее воинское звание генералитета сухопутных армейских сил",
+      "category": "history",
+      "startX": -5,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w178",
+      "answer": "ОГОНЬ",
+      "clue": "Раскаленные светящиеся газы и языки пламени при горении",
+      "category": "nature",
+      "startX": 37,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w179",
+      "answer": "ФИРМА",
+      "clue": "Торговое или промышленное предприятие, производственное объединение.",
+      "category": "general",
+      "startX": 21,
+      "startY": -21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w180",
+      "answer": "СПОСОБ",
+      "clue": "Действие или система действий, применяемые при исполнении какой-нибудь работы, при осуществлении чего-нибудь.",
+      "category": "general",
+      "startX": 11,
+      "startY": -33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w181",
+      "answer": "ЦВЕТ",
+      "clue": "Один из видов красочного радужного свечения от красного до фиолетового, а также их сочетаний или оттенков.",
+      "category": "general",
+      "startX": 11,
+      "startY": -14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w182",
+      "answer": "УЛЫБКА",
+      "clue": "Выразительное движение губ и глаз, выражающее доброжелательность и радость",
+      "category": "general",
+      "startX": 34,
+      "startY": -24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w183",
+      "answer": "ТОЛПА",
+      "clue": "Большое неорганизованное скопление людей на улице или площади",
+      "category": "general",
+      "startX": 17,
+      "startY": 42,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w184",
+      "answer": "САД",
+      "clue": "Территория с посаженными плодовыми деревьями, кустарниками и цветами",
+      "category": "nature",
+      "startX": 33,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w185",
+      "answer": "ПРОЦЕНТ",
+      "clue": "Сотая доля числа, принимаемого за целое (обозначается знаком %).",
+      "category": "general",
+      "startX": 20,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w186",
+      "answer": "ЛЕТО",
+      "clue": "Самое теплое солнечное время года между весной и осенью",
+      "category": "nature",
+      "startX": 12,
+      "startY": -29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w187",
+      "answer": "ЖИТЕЛЬ",
+      "clue": "Человек, постоянно проживающий в определенном городе, селе или стране",
+      "category": "general",
+      "startX": 11,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w188",
+      "answer": "ОДЕЖДА",
+      "clue": "Совокупность предметов из ткани и кожи, надеваемых на тело человека",
+      "category": "general",
+      "startX": 16,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w189",
+      "answer": "ПОЕЗД",
+      "clue": "Сформированный состав из сцепленных железнодорожных вагонов с локомотивом",
+      "category": "general",
+      "startX": 13,
+      "startY": -35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w190",
+      "answer": "ДОЛЛАР",
+      "clue": "Денежная единица в США, Канаде, Австралии и некоторых других странах.",
+      "category": "geography",
+      "startX": 39,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w191",
+      "answer": "ЛАДОНЬ",
+      "clue": "Внутренняя сторона кисти руки человека между запястьем и пальцами",
+      "category": "general",
+      "startX": 16,
+      "startY": 47,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w192",
+      "answer": "КРУГ",
+      "clue": "Часть плоскости, ограниченная окружностью.",
+      "category": "general",
+      "startX": 8,
+      "startY": -31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w193",
+      "answer": "СОБАКА",
+      "clue": "Первое одомашненное преданное четвероногое животное, верный друг человека",
+      "category": "nature",
+      "startX": 19,
+      "startY": 44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w194",
+      "answer": "КАМЕНЬ",
+      "clue": "Твердая горная порода природного происхождения",
+      "category": "geography",
+      "startX": 9,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w195",
+      "answer": "РЕКА",
+      "clue": "Постоянный естественный водный поток, текущий по руслу в море или озеро",
+      "category": "geography",
+      "startX": 23,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w196",
+      "answer": "НАДЕЖДА",
+      "clue": "Вера в возможность осуществления чего-нибудь радостного, благоприятного.",
+      "category": "general",
+      "startX": 17,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w197",
+      "answer": "ПРЕДМЕТ",
+      "clue": "Всякое материальное явление, вещь.",
+      "category": "general",
+      "startX": 1,
+      "startY": 27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w198",
+      "answer": "МИНИСТР",
+      "clue": "Член правительства, возглавляющий министерство.",
+      "category": "general",
+      "startX": 40,
+      "startY": -24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w199",
+      "answer": "КРОВАТЬ",
+      "clue": "Предмет домашней спальной мебели с матрасом для сна",
+      "category": "general",
+      "startX": 6,
+      "startY": 42,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w200",
+      "answer": "ПАРА",
+      "clue": "Два однородных предмета, вместе употребляемые и составляющие целое.",
+      "category": "general",
+      "startX": 1,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w201",
+      "answer": "СОН",
+      "clue": "Наступающее через определённые промежутки времени физиологическое состояние покоя и отдыха, при котором почти полностью прекращается работа сознания, снижаются реакции на внешние раздражения.",
+      "category": "general",
+      "startX": 15,
+      "startY": -31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w202",
+      "answer": "ЛИСТ",
+      "clue": "Боковой вегетативный орган зеленого растения, осуществляющий фотосинтез",
+      "category": "nature",
+      "startX": 25,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w203",
+      "answer": "БЕСЕДА",
+      "clue": "Спокойный дружеский разговор двух или нескольких собеседников",
+      "category": "general",
+      "startX": 27,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w204",
+      "answer": "СЦЕНА",
+      "clue": "Специальная площадка, на которой происходит представление.",
+      "category": "cinema",
+      "startX": 14,
+      "startY": -16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w205",
+      "answer": "ПОВОД",
+      "clue": "Обстоятельство, способное быть основанием для чего-нибудь.",
+      "category": "general",
+      "startX": 17,
+      "startY": -39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w206",
+      "answer": "КРЫША",
+      "clue": "Верхняя ограждающая конструкция здания, защищающая от дождя и снега",
+      "category": "general",
+      "startX": 18,
+      "startY": 23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w207",
+      "answer": "ПАМЯТЬ",
+      "clue": "Способность мозга сохранять и воспроизводить прошлый опыт и знания.",
+      "category": "science",
+      "startX": 38,
+      "startY": -24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w208",
+      "answer": "УСПЕХ",
+      "clue": "Удача в достижении чего-нибудь.",
+      "category": "general",
+      "startX": 3,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w209",
+      "answer": "ЧЕСТЬ",
+      "clue": "Внутреннее нравственное достоинство человека, доблесть и благородство",
+      "category": "general",
+      "startX": 3,
+      "startY": 26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w210",
+      "answer": "ТЕМА",
+      "clue": "Предмет, основное содержание рассуждения, изложения, творчества.",
+      "category": "cinema",
+      "startX": 33,
+      "startY": -11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w211",
+      "answer": "ЗВЕЗДА",
+      "clue": "Раскаленный газовый шар в космосе, светящийся за счет термоядерного синтеза",
+      "category": "science",
+      "startX": 27,
+      "startY": -21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w212",
+      "answer": "МАГАЗИН",
+      "clue": "Учреждение, производящее розничную торговлю, а также помещение, в котором производится такая торговля.",
+      "category": "general",
+      "startX": 35,
+      "startY": -11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w213",
+      "answer": "УДАР",
+      "clue": "Короткое и сильное движение, непосредственно направленное на кого-что-нибудь, резкий толчок.",
+      "category": "general",
+      "startX": 30,
+      "startY": 2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w214",
+      "answer": "ИТОГ",
+      "clue": "Конечный результат или сумма произведенных действий и вычислений",
+      "category": "science",
+      "startX": 11,
+      "startY": -27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w215",
+      "answer": "ХОЗЯИН",
+      "clue": "Человек, который ведёт хозяйство, хозяйственные дела.",
+      "category": "science",
+      "startX": 33,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w216",
+      "answer": "УЧЕНИК",
+      "clue": "Человек, осваивающий знания под руководством опытного наставника",
+      "category": "general",
+      "startX": 30,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w217",
+      "answer": "СЛАВА",
+      "clue": "Всеобщая широкая известность, признание заслуг и всенародное уважение",
+      "category": "history",
+      "startX": 28,
+      "startY": -24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w218",
+      "answer": "УЧАСТОК",
+      "clue": "Отдельная часть какой-нибудь поверхности, пути.",
+      "category": "general",
+      "startX": 37,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w219",
+      "answer": "КАПИТАН",
+      "clue": "Командир корабля или старший офицер вооруженных сил",
+      "category": "history",
+      "startX": 15,
+      "startY": -39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w220",
+      "answer": "ЛИНИЯ",
+      "clue": "Черта на плоскости, на какой-нибудь поверхности или в пространстве.",
+      "category": "general",
+      "startX": 37,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w221",
+      "answer": "ЖЕЛАНИЕ",
+      "clue": "Влечение, стремление к осуществлению чего-нибудь, обладанию чем-нибудь (хотя и очень хочется).",
+      "category": "general",
+      "startX": 17,
+      "startY": 50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w222",
+      "answer": "ПАПА",
+      "clue": "Верховный глава католической церкви и государства Ватикан.",
+      "category": "general",
+      "startX": 1,
+      "startY": -25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w223",
+      "answer": "БОЙ",
+      "clue": "Вооруженное столкновение противоборствующих сторон или спортивный поединок",
+      "category": "history",
+      "startX": 37,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w224",
+      "answer": "ЗОНА",
+      "clue": "Пространство или полоса, характеризующаяся определенными общими признаками",
+      "category": "geography",
+      "startX": -2,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w225",
+      "answer": "ТИШИНА",
+      "clue": "Полное отсутствие звуков, шума и тревоги",
+      "category": "general",
+      "startX": 21,
+      "startY": -43,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w226",
+      "answer": "ГОРА",
+      "clue": "Значительное резкое возвышение земной поверхности над окружающей равниной",
+      "category": "geography",
+      "startX": 19,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w227",
+      "answer": "БИЛЕТ",
+      "clue": "Документ, дающий право проезда в транспорте или входа на мероприятие",
+      "category": "general",
+      "startX": 17,
+      "startY": -43,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w228",
+      "answer": "АКТЕР",
+      "clue": "Исполнитель ролей в драматических спектаклях и кинофильмах",
+      "category": "cinema",
+      "startX": 29,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w229",
+      "answer": "УХО",
+      "clue": "Орган слуха, а также наружная часть его (у человека в форме раковины).",
+      "category": "general",
+      "startX": 12,
+      "startY": 32,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w230",
+      "answer": "РЕБЯТА",
+      "clue": "Молодые люди, парни.",
+      "category": "general",
+      "startX": -5,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w231",
+      "answer": "СТРАХ",
+      "clue": "Очень сильный испуг, сильная боязнь.",
+      "category": "general",
+      "startX": 41,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w232",
+      "answer": "УСЛУГА",
+      "clue": "Действие, приносящее пользу, помощь другому.",
+      "category": "general",
+      "startX": 31,
+      "startY": -24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w233",
+      "answer": "МАСЛО",
+      "clue": "Жировой продукт, получаемый взбиванием сливок или отжимом семян подсолнечника",
+      "category": "general",
+      "startX": 5,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w234",
+      "answer": "СТАКАН",
+      "clue": "Стеклянный цилиндрический сосуд без ручки для питья воды и соков",
+      "category": "general",
+      "startX": 15,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w235",
+      "answer": "УРОК",
+      "clue": "Время плановых занятий в школе по определенному предмету",
+      "category": "general",
+      "startX": 37,
+      "startY": 3,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w236",
+      "answer": "КОРАБЛЬ",
+      "clue": "Крупное морское самоходное судно дальнего плавания",
+      "category": "history",
+      "startX": 33,
+      "startY": 5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w237",
+      "answer": "ЗВУК",
+      "clue": "Физическое явление распространения упругих колебаний в среде",
+      "category": "science",
+      "startX": -2,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w238",
+      "answer": "БАЗА",
+      "clue": "Основание сооружения.",
+      "category": "general",
+      "startX": -3,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w239",
+      "answer": "БИЗНЕС",
+      "clue": "Предпринимательская экономическая деятельность, приносящая доход, прибыль.",
+      "category": "general",
+      "startX": -9,
+      "startY": -8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w240",
+      "answer": "ЗАПИСЬ",
+      "clue": "Фиксация мысли, звука или текста на материальном носителе",
+      "category": "general",
+      "startX": 24,
+      "startY": -17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w241",
+      "answer": "ВАГОН",
+      "clue": "Транспортная единица поезда, перемещающаяся по рельсам",
+      "category": "general",
+      "startX": 24,
+      "startY": 21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w242",
+      "answer": "ЗЕРКАЛО",
+      "clue": "Гладкая полированная поверхность, отражающая световые лучи и облик",
+      "category": "general",
+      "startX": 6,
+      "startY": 44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w243",
+      "answer": "ВРАГ",
+      "clue": "Человек или государство, находящееся в состоянии открытой вражды и борьбы",
+      "category": "history",
+      "startX": 16,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w244",
+      "answer": "РЕГИОН",
+      "clue": "Большая область, группа соседствующих стран или территории, районы, объединённые по каким-нибудь общим признакам.",
+      "category": "geography",
+      "startX": -5,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w245",
+      "answer": "ПАРК",
+      "clue": "Озелененная благоустроенная городская территория с аллеями для отдыха",
+      "category": "general",
+      "startX": 6,
+      "startY": 39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w246",
+      "answer": "КОЖА",
+      "clue": "Внешний покров тела человека и животных или прочный выделанный материал",
+      "category": "nature",
+      "startX": -2,
+      "startY": 33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w247",
+      "answer": "ЗАПАС",
+      "clue": "Количество материальных ресурсов или продовольствия, сберегаемое на будущее",
+      "category": "general",
+      "startX": 16,
+      "startY": 52,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w248",
+      "answer": "РОМАН",
+      "clue": "Повествовательное произведение со сложным сюжетом и многими героями, большая форма эпической прозы.",
+      "category": "cinema",
+      "startX": 26,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w249",
+      "answer": "ДОСКА",
+      "clue": "Тонкий плоский пиломатериал из распиленного бревна для строительства",
+      "category": "general",
+      "startX": 4,
+      "startY": 31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w250",
+      "answer": "НОЖ",
+      "clue": "Ручной режущий инструмент с рукояткой и металлическим лезвием",
+      "category": "general",
+      "startX": -6,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w251",
+      "answer": "ВИРУС",
+      "clue": "Неклеточный инфекционный агент, размножающийся только внутри живых клеток",
+      "category": "science",
+      "startX": 31,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w252",
+      "answer": "ЗИМА",
+      "clue": "Самое холодное время года между осенью и весной",
+      "category": "nature",
+      "startX": 6,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w253",
+      "answer": "ГЛУБИНА",
+      "clue": "Расстояние от водной поверхности до дна водоема по вертикали",
+      "category": "geography",
+      "startX": 26,
+      "startY": 21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w254",
+      "answer": "СУММА",
+      "clue": "Результат, итог сложения.",
+      "category": "general",
+      "startX": 4,
+      "startY": 46,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w255",
+      "answer": "СЕТЬ",
+      "clue": "Пересекающиеся нити для ловли рыбы или глобальное соединение компьютеров",
+      "category": "tech",
+      "startX": 40,
+      "startY": -20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w256",
+      "answer": "МОСТ",
+      "clue": "Искусственное мостовое сооружение над рекой или ущельем для транспорта",
+      "category": "general",
+      "startX": 19,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w257",
+      "answer": "НОВОСТЬ",
+      "clue": "Свежее оперативное сообщение о произошедших событиях",
+      "category": "general",
+      "startX": 42,
+      "startY": -29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w258",
+      "answer": "ПАРЕНЬ",
+      "clue": "Юноша, молодой человек.",
+      "category": "general",
+      "startX": 20,
+      "startY": 16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w259",
+      "answer": "АВТОБУС",
+      "clue": "Многоместный автомобиль для перевозки пассажиров",
+      "category": "general",
+      "startX": -9,
+      "startY": -12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w260",
+      "answer": "СФЕРА",
+      "clue": "Область, пределы распространения чего-нибудь.",
+      "category": "general",
+      "startX": 16,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w261",
+      "answer": "РЕМОНТ",
+      "clue": "Комплекс работ по восстановлению исправности механизмов или жилья",
+      "category": "general",
+      "startX": 22,
+      "startY": -28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w262",
+      "answer": "ФОНД",
+      "clue": "Денежные средства, ассигнуемые для определённой цели.",
+      "category": "general",
+      "startX": 21,
+      "startY": -21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w263",
+      "answer": "КАРТА",
+      "clue": "Уменьшенное обобщенное изображение земной поверхности на плоскости",
+      "category": "geography",
+      "startX": 7,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w264",
+      "answer": "САПОГ",
+      "clue": "Высокая закрытая кожаная обувь с голенищем до колена",
+      "category": "general",
+      "startX": 40,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w265",
+      "answer": "ВЫСОТА",
+      "clue": "Расстояние от основания предмета до его высшей точки по вертикали",
+      "category": "science",
+      "startX": 4,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w266",
+      "answer": "КОФЕ",
+      "clue": "Ароматный тонизирующий горячий напиток из обжаренных зерен",
+      "category": "general",
+      "startX": 41,
+      "startY": -28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w267",
+      "answer": "ВОЛЯ",
+      "clue": "Способность осуществлять свои желания, поставленные перед собой цели.",
+      "category": "general",
+      "startX": 26,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w268",
+      "answer": "ЗАБОТА",
+      "clue": "Внимание, поддержка, опека и уход за близкими людьми или животными",
+      "category": "general",
+      "startX": -13,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w269",
+      "answer": "МУЖИК",
+      "clue": "Крестьянин (в противопоставлении горожанину).",
+      "category": "general",
+      "startX": 43,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w270",
+      "answer": "КИНО",
+      "clue": "Искусство движущихся экранных изображений на кинопленке и матрице",
+      "category": "cinema",
+      "startX": 22,
+      "startY": 49,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w271",
+      "answer": "СПОРТ",
+      "clue": "Организованная физическая соревновательная активность на выносливость",
+      "category": "general",
+      "startX": -10,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w272",
+      "answer": "МЕЧТА",
+      "clue": "Заветное вдохновляющее желание человека о прекрасном будущем",
+      "category": "general",
+      "startX": 1,
+      "startY": 48,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w273",
+      "answer": "ВЫБОР",
+      "clue": "То, из чего можно выбрать.",
+      "category": "general",
+      "startX": -11,
+      "startY": -12,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w274",
+      "answer": "МАССА",
+      "clue": "Одна из основных физических характеристик материи, определяющая её инертные и гравитационные свойства.",
+      "category": "general",
+      "startX": 22,
+      "startY": -26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w275",
+      "answer": "СЕСТРА",
+      "clue": "Дочь тех же родителей или одного из них по отношению к другим их детям.",
+      "category": "general",
+      "startX": 20,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w276",
+      "answer": "ОСТРОВ",
+      "clue": "Участок суши среди океана или моря, омываемый водой со всех сторон",
+      "category": "geography",
+      "startX": 19,
+      "startY": -41,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w277",
+      "answer": "СУМКА",
+      "clue": "Вместилище из кожи или ткани с ручками для ношения покупок и вещей",
+      "category": "general",
+      "startX": 40,
+      "startY": -5,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w278",
+      "answer": "КАРМАН",
+      "clue": "Вшитая или нашивная деталь в одежде - небольшое обычно четырёхугольное вместилище для платка, для мелких нужных под рукой вещиц.",
+      "category": "general",
+      "startX": 25,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w279",
+      "answer": "КРАСОТА",
+      "clue": "Совокупность качеств, доставляющих высшее эстетическое наслаждение взору",
+      "category": "cinema",
+      "startX": -5,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w280",
+      "answer": "ФУНКЦИЯ",
+      "clue": "В философии: явление, зависящее от другого и изменяющееся по мере изменения этого другого явления.",
+      "category": "general",
+      "startX": 42,
+      "startY": 0,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w281",
+      "answer": "ПТИЦА",
+      "clue": "Покрытое перьями теплокровное яйцекладущее позвоночное с крыльями",
+      "category": "nature",
+      "startX": 18,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w282",
+      "answer": "ВОЙСКО",
+      "clue": "Обычно Вооружённые силы государства или часть их.",
+      "category": "general",
+      "startX": 45,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w283",
+      "answer": "ХРАМ",
+      "clue": "Культовое архитектурное здание для богослужений и молитвы",
+      "category": "history",
+      "startX": 3,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w284",
+      "answer": "ГОРЛО",
+      "clue": "Передняя внутренняя часть шеи, соединяющая рот с пищеводом и трахеей",
+      "category": "general",
+      "startX": 27,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w285",
+      "answer": "СОЛДАТ",
+      "clue": "Военнослужащий, принадлежащий к некомандному и к неначальствующему составу (в России рядовой, ефрейтор).",
+      "category": "science",
+      "startX": 20,
+      "startY": 54,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w286",
+      "answer": "БУТЫЛКА",
+      "clue": "Удлинённый стеклянный сосуд с узким горлышком.",
+      "category": "general",
+      "startX": 26,
+      "startY": 24,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w287",
+      "answer": "ЦЕПЬ",
+      "clue": "Ряд последовательно соединенных металлических колец-звеньев",
+      "category": "general",
+      "startX": 4,
+      "startY": 39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w288",
+      "answer": "ТЕОРИЯ",
+      "clue": "Учение, система научных принципов, идей, обобщающих практический опыт и отражающих закономерности природы, общества, мышления.",
+      "category": "general",
+      "startX": 31,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w289",
+      "answer": "ВЕСНА",
+      "clue": "Время года, когда тает снег и оживает природа",
+      "category": "nature",
+      "startX": 45,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w290",
+      "answer": "ТОВАР",
+      "clue": "Продукт труда, изготовленный для обмена, продажи.",
+      "category": "general",
+      "startX": 28,
+      "startY": 24,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w291",
+      "answer": "КОНЦЕРТ",
+      "clue": "Публичное исполнение музыкальных произведений перед зрителями",
+      "category": "cinema",
+      "startX": 2,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w292",
+      "answer": "БРИГАДА",
+      "clue": "Группа рабочих, выполняющих общее производственное задание",
+      "category": "general",
+      "startX": 32,
+      "startY": 20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w293",
+      "answer": "ВЛИЯНИЕ",
+      "clue": "Действие, оказываемое кем-чем-нибудь на кого-что-нибудь, воздействие.",
+      "category": "general",
+      "startX": 19,
+      "startY": -36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w294",
+      "answer": "СЛЕЗА",
+      "clue": "Прозрачная солоноватая жидкость, выделяемая слёзными железами.",
+      "category": "general",
+      "startX": 5,
+      "startY": 29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w295",
+      "answer": "БАНКА",
+      "clue": "Стеклянный или металлический цилиндрический сосуд для консервации",
+      "category": "general",
+      "startX": 15,
+      "startY": -42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w296",
+      "answer": "ЭПОХА",
+      "clue": "Длительный исторический период времени, выделяемый по характерным событиям",
+      "category": "history",
+      "startX": 36,
+      "startY": -28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w297",
+      "answer": "ЗАПАД",
+      "clue": "Сторона света, противоположная востоку, где заходит вечернее солнце",
+      "category": "geography",
+      "startX": -13,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w298",
+      "answer": "МЕТРО",
+      "clue": "Городская внеуличная подземная железная дорога высокой скорости",
+      "category": "general",
+      "startX": 37,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w299",
+      "answer": "РОДИНА",
+      "clue": "Страна, в которой человек родился и гражданином которой он является",
+      "category": "history",
+      "startX": 29,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w300",
+      "answer": "ТРАВА",
+      "clue": "Зеленый покров земли из невысоких растений без одревесневшего стебля",
+      "category": "nature",
+      "startX": 25,
+      "startY": 54,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w301",
+      "answer": "АКТ",
+      "clue": "Единичное действие, а также отдельный поступок.",
+      "category": "general",
+      "startX": 25,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w302",
+      "answer": "ТОСКА",
+      "clue": "Тяжелое душевное томление и грусть по родному дому или близким",
+      "category": "general",
+      "startX": 41,
+      "startY": -26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w303",
+      "answer": "ЗАБОР",
+      "clue": "Ограждающая вертикальная стенка или частокол вокруг участка",
+      "category": "general",
+      "startX": 45,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w304",
+      "answer": "ГОРЕ",
+      "clue": "Глубокая душевная скорбь от тяжелой утраты или несчастья",
+      "category": "general",
+      "startX": 27,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w305",
+      "answer": "АППАРАТ",
+      "clue": "Прибор или техническое устройство, выполняющее определенную работу",
+      "category": "tech",
+      "startX": 18,
+      "startY": 16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w306",
+      "answer": "ДЕТСТВО",
+      "clue": "Ранний, до отрочества, возраст; период жизни в таком возрасте.",
+      "category": "general",
+      "startX": 4,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w307",
+      "answer": "ВЫВОД",
+      "clue": "Логический итог рассуждения, умозаключение или следствие из фактов.",
+      "category": "general",
+      "startX": -17,
+      "startY": -6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w308",
+      "answer": "НОРМА",
+      "clue": "Узаконенное установление, признанный обязательным порядок, строй чего-нибудь (прийти в порядок, в обычное состояние).",
+      "category": "general",
+      "startX": -11,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w309",
+      "answer": "РЫБА",
+      "clue": "Челюстноротое водное позвоночное существо, дышащее жабрами",
+      "category": "nature",
+      "startX": -16,
+      "startY": -7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w310",
+      "answer": "ПРИВЕТ",
+      "clue": "Дружеское повседневное устное приветствие при встрече",
+      "category": "general",
+      "startX": 1,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w311",
+      "answer": "ГРУЗ",
+      "clue": "Материальные ценности и тяжести, подготовленные к транспортировке",
+      "category": "general",
+      "startX": 14,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w312",
+      "answer": "ЭТАП",
+      "clue": "Промежуток времени, период, отмеченный каким-либо событием.",
+      "category": "general",
+      "startX": 36,
+      "startY": -28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w313",
+      "answer": "ЧЕРТ",
+      "clue": "В религии и народных поверьях: злой дух, олицетворяющее зло сверхъестественное существо в человеческом образе, с рогами, копытами и хвостом; теперь как бранное слово, а также в некоторых выражениях.",
+      "category": "general",
+      "startX": 37,
+      "startY": -31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w314",
+      "answer": "ПОПЫТКА",
+      "clue": "Действие, поступок с целью осуществить что-нибудь, добиться чего-нибудь, но без полной уверенности в успехе.",
+      "category": "general",
+      "startX": -9,
+      "startY": -2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w315",
+      "answer": "ПОЖАР",
+      "clue": "Стихийное неконтролируемое распространение огня, уничтожающее имущество",
+      "category": "general",
+      "startX": 16,
+      "startY": -26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w316",
+      "answer": "ДЕПУТАТ",
+      "clue": "Выборный представитель, член выборного государственного учреждения.",
+      "category": "general",
+      "startX": 1,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w317",
+      "answer": "РОТ",
+      "clue": "Полость между верхней и нижней челюстями, снаружи закрытая губами.",
+      "category": "nature",
+      "startX": 4,
+      "startY": -23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w318",
+      "answer": "ДОЖДЬ",
+      "clue": "Жидкие атмосферные осадки, выпадающие из облаков в виде капель",
+      "category": "nature",
+      "startX": 32,
+      "startY": 25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w319",
+      "answer": "РЕФОРМА",
+      "clue": "Преобразование, изменение, переустройство чего-нибудь.",
+      "category": "history",
+      "startX": 28,
+      "startY": 28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w320",
+      "answer": "РУКАВ",
+      "clue": "Часть одежды, покрывающая руку от плеча до запястья",
+      "category": "general",
+      "startX": 45,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w321",
+      "answer": "ЧЕМОДАН",
+      "clue": "Прямоугольный твердый переносной ящик с ручкой для дорожных вещей",
+      "category": "general",
+      "startX": -4,
+      "startY": 46,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w322",
+      "answer": "УЧЕТ",
+      "clue": "Установление наличия, количества чего-нибудь путём подсчётов.",
+      "category": "general",
+      "startX": 7,
+      "startY": 9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w323",
+      "answer": "ПОЛКА",
+      "clue": "Горизонтальная доска на стене или в шкафу для расстановки книг",
+      "category": "general",
+      "startX": -5,
+      "startY": 25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w324",
+      "answer": "ОСЕНЬ",
+      "clue": "Время года увядания природы и листопада перед зимой",
+      "category": "nature",
+      "startX": -1,
+      "startY": 46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w325",
+      "answer": "РЕЖИМ",
+      "clue": "Распорядок дел, действий.",
+      "category": "general",
+      "startX": 32,
+      "startY": 28,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w326",
+      "answer": "БРОВЬ",
+      "clue": "Дугообразная полоска волосков над глазной впадиной человека",
+      "category": "general",
+      "startX": 45,
+      "startY": -25,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w327",
+      "answer": "ДОВЕРИЕ",
+      "clue": "Убежденность в честности, порядочности и искренности другого человека",
+      "category": "general",
+      "startX": -6,
+      "startY": 26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w328",
+      "answer": "БУДУЩЕЕ",
+      "clue": "Период времени, который последует за настоящим.",
+      "category": "general",
+      "startX": 33,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w329",
+      "answer": "РАССКАЗ",
+      "clue": "Малая форма эпической прозы, повествовательное произведение небольшого размера.",
+      "category": "cinema",
+      "startX": 49,
+      "startY": -9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w330",
+      "answer": "ТАБЛИЦА",
+      "clue": "Перечень сведений, расположенных по строкам и колонкам",
+      "category": "science",
+      "startX": 9,
+      "startY": -38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w331",
+      "answer": "СТУДЕНТ",
+      "clue": "Учащийся высшего учебного заведения (университета, института, консерватории).",
+      "category": "general",
+      "startX": 49,
+      "startY": -7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w332",
+      "answer": "ПОИСК",
+      "clue": "Действия ищущего, розыски кого-чего-нибудь.",
+      "category": "general",
+      "startX": 29,
+      "startY": -26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w333",
+      "answer": "СОЛЬ",
+      "clue": "Белое кристаллическое минеральное вещество для вкусового подсаливания блюд",
+      "category": "general",
+      "startX": 24,
+      "startY": -26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w334",
+      "answer": "ОШИБКА",
+      "clue": "Неправильность в действиях, мыслях.",
+      "category": "general",
+      "startX": 29,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w335",
+      "answer": "АГЕНТ",
+      "clue": "Лицо или организация, действующая по поручению и в интересах другого",
+      "category": "general",
+      "startX": 44,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w336",
+      "answer": "БОТИНОК",
+      "clue": "Кожаная обувь, закрывающая ногу по щиколотку",
+      "category": "general",
+      "startX": 24,
+      "startY": -39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w337",
+      "answer": "ДНЕВНИК",
+      "clue": "Тетрадь для личных ежедневных записей или фиксации школьных оценок",
+      "category": "general",
+      "startX": 43,
+      "startY": 7,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w338",
+      "answer": "ВОСТОК",
+      "clue": "Сторона света, где каждое утро восходит солнце",
+      "category": "geography",
+      "startX": 49,
+      "startY": 2,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w339",
+      "answer": "ДИАЛОГ",
+      "clue": "Разговор между двумя или несколькими лицами, обмен репликами",
+      "category": "general",
+      "startX": -10,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w340",
+      "answer": "САХАР",
+      "clue": "Сладкое белое кристаллическое вещество из сахарной свеклы или тростника",
+      "category": "general",
+      "startX": 22,
+      "startY": 56,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w341",
+      "answer": "БЛАГО",
+      "clue": "Все то, что удовлетворяет потребности человека и приносит пользу",
+      "category": "general",
+      "startX": 24,
+      "startY": -39,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w342",
+      "answer": "ГУБА",
+      "clue": "Одна из двух подвижных кожно-мышечных складок, образующих края рта (у животных ротового отверстия).",
+      "category": "tech",
+      "startX": 51,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w343",
+      "answer": "КЛУБ",
+      "clue": "Шарообразная летучая дымчатая масса.",
+      "category": "general",
+      "startX": 12,
+      "startY": -39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w344",
+      "answer": "ДОРОЖКА",
+      "clue": "Узкая мощеная или посыпанная гравием пешеходная полоса в саду или парке",
+      "category": "general",
+      "startX": 28,
+      "startY": 30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w345",
+      "answer": "ОРУЖИЕ",
+      "clue": "Всякое средство, технически пригодное для нападения или защиты, а также совокупность таких средств.",
+      "category": "tech",
+      "startX": 29,
+      "startY": 30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w346",
+      "answer": "ПОДХОД",
+      "clue": "Место, где подходят к чему-нибудь.",
+      "category": "general",
+      "startX": 48,
+      "startY": 3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w347",
+      "answer": "ЦАРЬ",
+      "clue": "Высший титул единовластного государя на Руси до Петра Первого",
+      "category": "history",
+      "startX": 4,
+      "startY": 39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w348",
+      "answer": "НАГРАДА",
+      "clue": "Почетный знак, орден или приз, вручаемый в знак признания больших заслуг",
+      "category": "general",
+      "startX": 54,
+      "startY": -7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w349",
+      "answer": "ЭЛЕМЕНТ",
+      "clue": "Составная часть сложного целого.",
+      "category": "science",
+      "startX": 39,
+      "startY": 7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w350",
+      "answer": "МАСКА",
+      "clue": "Накладка на лицо с прорезями для глаз для карнавала или защиты дыхания",
+      "category": "general",
+      "startX": 21,
+      "startY": -33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w351",
+      "answer": "ШЛЯПА",
+      "clue": "Головной убор с жесткими полями и тульей",
+      "category": "general",
+      "startX": 21,
+      "startY": -41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w352",
+      "answer": "НОС",
+      "clue": "Орган обоняния, находящийся на лице человека, на морде животного.",
+      "category": "tech",
+      "startX": -1,
+      "startY": -7,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w353",
+      "answer": "БЛОК",
+      "clue": "Простая деталь в виде колеса с желобом для троса, меняющая направление тяги",
+      "category": "tech",
+      "startX": 33,
+      "startY": -29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w354",
+      "answer": "РЕСУРС",
+      "clue": "Запасы, источники чего-нибудь (часть населения страны, которая способна работать, участвовать в процессе производства).",
+      "category": "general",
+      "startX": 44,
+      "startY": -6,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w355",
+      "answer": "АКЦИЯ",
+      "clue": "Ценная бумага, свидетельствующая о взносе определённого пая в предприятие, дающая её владельцу право участия в прибылях.",
+      "category": "general",
+      "startX": 18,
+      "startY": -46,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w356",
+      "answer": "БАССЕЙН",
+      "clue": "Гидротехнический искусственный водоем для плавания и тренировок",
+      "category": "general",
+      "startX": 25,
+      "startY": 35,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w357",
+      "answer": "СУДНО",
+      "clue": "Инженерное плавучее сооружение для перевозки пассажиров и грузов по воде",
+      "category": "general",
+      "startX": 53,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w358",
+      "answer": "ПОЧТА",
+      "clue": "Государственная служба пересылки писем, посылок и денежных переводов",
+      "category": "general",
+      "startX": 1,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w359",
+      "answer": "ФОНАРЬ",
+      "clue": "Осветительный уличный прибор со стеклянным корпусом на столбе",
+      "category": "general",
+      "startX": 18,
+      "startY": -28,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w360",
+      "answer": "СОСЕД",
+      "clue": "Человек, который живёт вблизи, рядом с кем-нибудь.",
+      "category": "general",
+      "startX": -3,
+      "startY": 43,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w361",
+      "answer": "АКТИВ",
+      "clue": "Совокупность всего имущества и имущественных прав предприятия",
+      "category": "general",
+      "startX": 18,
+      "startY": -46,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w362",
+      "answer": "ОТЕЛЬ",
+      "clue": "Гостиничное заведение с оборудованными номерами для временного проживания",
+      "category": "general",
+      "startX": 41,
+      "startY": -18,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w363",
+      "answer": "МАЙ",
+      "clue": "Пятый месяц календарного года.",
+      "category": "general",
+      "startX": 40,
+      "startY": -3,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w364",
+      "answer": "ЭКРАН",
+      "clue": "Поверхность монитора или натянутое полотно в кинотеатре для проекции",
+      "category": "tech",
+      "startX": 24,
+      "startY": 12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w365",
+      "answer": "ВЕРЕВКА",
+      "clue": "Прочное витое гибкое изделие из волокон или нитей",
+      "category": "general",
+      "startX": 38,
+      "startY": -16,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w366",
+      "answer": "БОРОДА",
+      "clue": "Волосяной покров на нижней части лица у мужчин",
+      "category": "general",
+      "startX": 25,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w367",
+      "answer": "ДЫРА",
+      "clue": "Отверстие или сквозной прорыв в сплошной поверхности",
+      "category": "general",
+      "startX": 20,
+      "startY": 33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w368",
+      "answer": "СВЕЧА",
+      "clue": "Цилиндр из воска или парафина с фитилем внутри для освещения пламенем",
+      "category": "general",
+      "startX": 26,
+      "startY": 31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w369",
+      "answer": "УСИЛИЕ",
+      "clue": "Напряжение сил (физических, умственных).",
+      "category": "general",
+      "startX": -9,
+      "startY": 11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w370",
+      "answer": "БЮРО",
+      "clue": "Организация, комитет или письменный стол с выдвижными ящиками",
+      "category": "general",
+      "startX": 25,
+      "startY": 19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w371",
+      "answer": "КУХНЯ",
+      "clue": "Отдельное помещение (в доме, квартире) с печью, плитой для приготовления пищи.",
+      "category": "nature",
+      "startX": 23,
+      "startY": -45,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w372",
+      "answer": "ПАПКА",
+      "clue": "Обложка из плотного картона для хранения бумаг и документов",
+      "category": "general",
+      "startX": 16,
+      "startY": -26,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w373",
+      "answer": "КОВЕР",
+      "clue": "Плотное тканое шерстяное изделие с узорами для украшения стен и пола",
+      "category": "general",
+      "startX": 47,
+      "startY": -23,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w374",
+      "answer": "КУРС",
+      "clue": "Направление движения, путь (корабля, летательного аппарата, транспортного средства).",
+      "category": "tech",
+      "startX": -10,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w375",
+      "answer": "АСФАЛЬТ",
+      "clue": "Черная смолистая масса для покрытия автомобильных дорог и тротуаров",
+      "category": "general",
+      "startX": -6,
+      "startY": 50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w376",
+      "answer": "ПАЛАТКА",
+      "clue": "Складное переносное тканевое походное жилище туристов",
+      "category": "general",
+      "startX": 35,
+      "startY": 13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w377",
+      "answer": "ВАЛЮТА",
+      "clue": "Денежная единица государства, находящаяся в обращении",
+      "category": "general",
+      "startX": 38,
+      "startY": -16,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w378",
+      "answer": "ЗАПАХ",
+      "clue": "Свойство чего-нибудь, воспринимаемое обонянием.",
+      "category": "general",
+      "startX": 44,
+      "startY": -17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w379",
+      "answer": "НАЛИЧИЕ",
+      "clue": "Присутствие, существование.",
+      "category": "general",
+      "startX": 35,
+      "startY": -19,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w380",
+      "answer": "УЖАС",
+      "clue": "Чувство сильного страха, доходящее до подавленности, оцепенения.",
+      "category": "general",
+      "startX": 23,
+      "startY": -44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w381",
+      "answer": "ОФИЦЕР",
+      "clue": "Лицо командного и начальствующего состава армии и флота, а также в милиции и полиции, имеющее воинское или специальное звание.",
+      "category": "nature",
+      "startX": -4,
+      "startY": 49,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w382",
+      "answer": "ГАЛСТУК",
+      "clue": "Полоска ткани, завязываемая узлом вокруг воротника рубашки",
+      "category": "general",
+      "startX": 27,
+      "startY": -39,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w383",
+      "answer": "ПРЕДЕЛ",
+      "clue": "Пространственная или временная граница чего-нибудь; то, что ограничивает собою что-нибудь.",
+      "category": "geography",
+      "startX": 51,
+      "startY": -2,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w384",
+      "answer": "КИРПИЧ",
+      "clue": "Искусственный строительный брусок из обожженной глины",
+      "category": "general",
+      "startX": -4,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w385",
+      "answer": "АДРЕС",
+      "clue": "Надпись на письме, почтовом отправлении, указывающая место назначения и получателя.",
+      "category": "general",
+      "startX": 36,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w386",
+      "answer": "ДЕКАБРЬ",
+      "clue": "Двенадцатый месяц календарного года.",
+      "category": "general",
+      "startX": 38,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w387",
+      "answer": "ФУТБОЛ",
+      "clue": "Самая популярная командная игра мира мячом на траве с воротами",
+      "category": "general",
+      "startX": 30,
+      "startY": -29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w388",
+      "answer": "УЧЕНЫЙ",
+      "clue": "Тот, кто является специалистом в какой-либо области науки.",
+      "category": "nature",
+      "startX": 42,
+      "startY": -8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w389",
+      "answer": "СУП",
+      "clue": "Жидкое первое горячее обеденное блюдо на мясном или овощном бульоне",
+      "category": "general",
+      "startX": 26,
+      "startY": -44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w390",
+      "answer": "ОКТЯБРЬ",
+      "clue": "Десятый месяц календарного года.",
+      "category": "general",
+      "startX": 44,
+      "startY": -11,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w391",
+      "answer": "ЗАНЯТИЕ",
+      "clue": "То, чем кто-нибудь занят, дело, труд, работа, а также вообще заполнение чем-нибудь своего времени.",
+      "category": "general",
+      "startX": 0,
+      "startY": 20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w392",
+      "answer": "ТУРИСТ",
+      "clue": "Путешественник, совершающий походы ради отдыха, спорта и новых впечатлений",
+      "category": "general",
+      "startX": 20,
+      "startY": -51,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w393",
+      "answer": "ЯНВАРЬ",
+      "clue": "Первый месяц календарного года.",
+      "category": "general",
+      "startX": 22,
+      "startY": -36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w394",
+      "answer": "БАБУШКА",
+      "clue": "Мать отца или матери.",
+      "category": "general",
+      "startX": 17,
+      "startY": -50,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w395",
+      "answer": "БОЧКА",
+      "clue": "Цилиндрическая емкость из дерева или металла с выпуклыми боками",
+      "category": "general",
+      "startX": 41,
+      "startY": -10,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w396",
+      "answer": "ГАРАЖ",
+      "clue": "Помещение или бокс для постоянной стоянки и ремонта автомобиля",
+      "category": "general",
+      "startX": 19,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w397",
+      "answer": "ПОЛЕТ",
+      "clue": "Движение в воздухе или космическом пространстве с помощью крыльев или двигателя",
+      "category": "tech",
+      "startX": 44,
+      "startY": -15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w398",
+      "answer": "СТИЛЬ",
+      "clue": "Совокупность черт, близость выразительных художественных приёмов и средств, обусловливающие собой единство какого-нибудь направления в творчестве.",
+      "category": "general",
+      "startX": 29,
+      "startY": 11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w399",
+      "answer": "ОТДЕЛ",
+      "clue": "Высшее подразделение в систематике растений, объединяющее близкие по происхождению классы.",
+      "category": "science",
+      "startX": 25,
+      "startY": 38,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w400",
+      "answer": "ФАКТОР",
+      "clue": "Момент, существенное обстоятельство в каком-нибудь процессе, явлении.",
+      "category": "general",
+      "startX": -9,
+      "startY": 54,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w401",
+      "answer": "АВГУСТ",
+      "clue": "Восьмой месяц календарного года.",
+      "category": "general",
+      "startX": 25,
+      "startY": 40,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w402",
+      "answer": "ЗАГАДКА",
+      "clue": "Вопрос с подвохом или метафорическое описание для проверки сообразительности",
+      "category": "general",
+      "startX": 22,
+      "startY": 35,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w403",
+      "answer": "ТОПОР",
+      "clue": "Рубящее стальное орудие с обухом, насаженное на деревянное топорище",
+      "category": "general",
+      "startX": -6,
+      "startY": 44,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w404",
+      "answer": "ТЕХНИКА",
+      "clue": "Круг наук, связанных с изучением и созданием средств производств, орудий труда.",
+      "category": "tech",
+      "startX": 30,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w405",
+      "answer": "КОНВЕРТ",
+      "clue": "Пакет из бумаги с клапаном для пересылки писем по почте",
+      "category": "general",
+      "startX": 28,
+      "startY": 43,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w406",
+      "answer": "КУКЛА",
+      "clue": "Детская игрушка в виде фигурки человека",
+      "category": "general",
+      "startX": -13,
+      "startY": 4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w407",
+      "answer": "МЕТР",
+      "clue": "Основная единица длины в Международной системе единиц, равная 100 сантиметрам.",
+      "category": "science",
+      "startX": 24,
+      "startY": 14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w408",
+      "answer": "ДОКЛАД",
+      "clue": "Развернутое публичное сообщение на определенную научную или общественную тему",
+      "category": "science",
+      "startX": 26,
+      "startY": -30,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w409",
+      "answer": "КАДР",
+      "clue": "Один отдельный фотоснимок на кинопленке или постоянный штатный сотрудник",
+      "category": "cinema",
+      "startX": 24,
+      "startY": 58,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w410",
+      "answer": "ЛЕВ",
+      "clue": "Крупный хищник семейства кошачьих, царь зверей с пышной гривой у самцов",
+      "category": "nature",
+      "startX": 39,
+      "startY": 8,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w411",
+      "answer": "ГВОЗДЬ",
+      "clue": "Заостренный металлический стержень со шляпкой для скрепления досок",
+      "category": "general",
+      "startX": 17,
+      "startY": -31,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w412",
+      "answer": "КОЛОДЕЦ",
+      "clue": "Глубокая вертикальная шахта в земле до водоносного горизонта для набора воды",
+      "category": "general",
+      "startX": 46,
+      "startY": -17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w413",
+      "answer": "ТАЙНА",
+      "clue": "Нечто неразгаданное, ещё не познанное.",
+      "category": "general",
+      "startX": 0,
+      "startY": 50,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w414",
+      "answer": "КОРЕНЬ",
+      "clue": "Осевой подземный орган растения, поглощающий воду и минеральные соли",
+      "category": "nature",
+      "startX": 22,
+      "startY": 14,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w415",
+      "answer": "ЛАГЕРЬ",
+      "clue": "Стоянка, обычно под открытом небом, в палатках, во временных постройках.",
+      "category": "general",
+      "startX": 29,
+      "startY": 13,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w416",
+      "answer": "КЛИЕНТ",
+      "clue": "Лицо, пользующееся услугами адвоката, нотариуса, банка.",
+      "category": "general",
+      "startX": 46,
+      "startY": -17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w417",
+      "answer": "ДАМА",
+      "clue": "Женщина из интеллигентских, обычно обеспеченных городских кругов.",
+      "category": "general",
+      "startX": 25,
+      "startY": -47,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w418",
+      "answer": "БРЕВНО",
+      "clue": "Очищенный от сучьев и веток ствол срубленного дерева",
+      "category": "general",
+      "startX": 46,
+      "startY": 4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w419",
+      "answer": "НИТЬ",
+      "clue": "Тонкое гибкое длинное крученое волокно для шитья и ткачества",
+      "category": "general",
+      "startX": 47,
+      "startY": -1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w420",
+      "answer": "ВЕРШИНА",
+      "clue": "Самая высокая предельная точка холма или остроконечной горы",
+      "category": "geography",
+      "startX": 43,
+      "startY": 9,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w421",
+      "answer": "СТУЛ",
+      "clue": "Предмет мебели сиденье на ножках со спинкой, на одного человека.",
+      "category": "general",
+      "startX": 34,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w422",
+      "answer": "ЛЕД",
+      "clue": "Вода в твердом кристаллизованном агрегатном состоянии при морозе",
+      "category": "nature",
+      "startX": 15,
+      "startY": 22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w423",
+      "answer": "ДУХИ",
+      "clue": "Парфюмерное ароматическое средство на основе эфирных масел и спирта",
+      "category": "general",
+      "startX": 51,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w424",
+      "answer": "НЕФТЬ",
+      "clue": "Горючая маслянистая темная жидкость из недр, черное золото",
+      "category": "science",
+      "startX": -9,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w425",
+      "answer": "ЦИФРА",
+      "clue": "Письменный графический знак для обозначения чисел",
+      "category": "science",
+      "startX": -20,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w426",
+      "answer": "ВАННА",
+      "clue": "Большой продолговатый сосуд для мытья и купания человека",
+      "category": "general",
+      "startX": -11,
+      "startY": 52,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w427",
+      "answer": "ТАЛАНТ",
+      "clue": "Выдающиеся врожденные способности к творчеству или древняя мера серебра",
+      "category": "history",
+      "startX": 34,
+      "startY": 27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w428",
+      "answer": "СЛЕД",
+      "clue": "Отпечаток чего-нибудь на какой-нибудь поверхности, а также полоса, оставшаяся после движения чего-нибудь (найдя чьи-нибудь следы, начала поиск, преследование).",
+      "category": "general",
+      "startX": 34,
+      "startY": 42,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w429",
+      "answer": "ВЕСТЬ",
+      "clue": "Сообщение или известие, передаваемое от одного человека другому",
+      "category": "general",
+      "startX": 36,
+      "startY": 41,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w430",
+      "answer": "АПРЕЛЬ",
+      "clue": "Четвертый месяц календарного года.",
+      "category": "general",
+      "startX": 34,
+      "startY": 15,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w431",
+      "answer": "КУСТ",
+      "clue": "Древесное растение без единственного главного ствола, ветвящееся от земли",
+      "category": "nature",
+      "startX": 36,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w432",
+      "answer": "ЗАМОК",
+      "clue": "Укрепленное средневековое феодальное жилище или запорное устройство двери",
+      "category": "history",
+      "startX": 45,
+      "startY": -27,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w433",
+      "answer": "СУТКИ",
+      "clue": "Единица измерения времени, равная 24 часам; промежуток времени от одной полуночи до другой.",
+      "category": "general",
+      "startX": -13,
+      "startY": 1,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w434",
+      "answer": "ЧУДО",
+      "clue": "В религиозных представлениях: явление, вызванное вмешательством божественной силы, а также вообще нечто небывалое.",
+      "category": "general",
+      "startX": 28,
+      "startY": -42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w435",
+      "answer": "ШЕЯ",
+      "clue": "У позвоночных животных и человека: часть тела, соединяющая голову с туловищем.",
+      "category": "general",
+      "startX": 36,
+      "startY": -30,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w436",
+      "answer": "СУДЬЯ",
+      "clue": "Должностное лицо, разрешающее дела в суде.",
+      "category": "general",
+      "startX": 36,
+      "startY": 17,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w437",
+      "answer": "БУФЕТ",
+      "clue": "Шкаф с полками и стеклянными дверцами для посуды или закусочная",
+      "category": "general",
+      "startX": 9,
+      "startY": -42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w438",
+      "answer": "ПОТОК",
+      "clue": "Стремительно текущая водная масса.",
+      "category": "general",
+      "startX": -4,
+      "startY": 34,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w439",
+      "answer": "БОЛЕЗНЬ",
+      "clue": "Расстройство здоровья, нарушение деятельности организма.",
+      "category": "science",
+      "startX": 50,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w440",
+      "answer": "ЛОПАТА",
+      "clue": "Ручной инструмент с широким стальным клинком для копания земли",
+      "category": "general",
+      "startX": -2,
+      "startY": 50,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w441",
+      "answer": "СЫР",
+      "clue": "Питательный пищевой продукт, получаемый сквашиванием молока",
+      "category": "general",
+      "startX": 33,
+      "startY": -22,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w442",
+      "answer": "ШАРИК",
+      "clue": "Небольшой предмет сферической формы или воздушная надувная игрушка",
+      "category": "general",
+      "startX": 17,
+      "startY": -48,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w443",
+      "answer": "ШАХМАТЫ",
+      "clue": "Древняя интеллектуальная стратегическая игра на черно-белой доске из 64 клеток",
+      "category": "general",
+      "startX": -9,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w444",
+      "answer": "ИЮНЬ",
+      "clue": "Шестой месяц календарного года.",
+      "category": "general",
+      "startX": 37,
+      "startY": -13,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w445",
+      "answer": "СОТНЯ",
+      "clue": "Сто каких-нибудь единиц, предметов.",
+      "category": "general",
+      "startX": 52,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w446",
+      "answer": "ЧАША",
+      "clue": "Округлая широкая посуда для питья или подношений",
+      "category": "general",
+      "startX": -9,
+      "startY": 34,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w447",
+      "answer": "ФОНТАН",
+      "clue": "Струя воды, с силой бьющая вверх под давлением из трубы",
+      "category": "general",
+      "startX": -18,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w448",
+      "answer": "ЛЫЖА",
+      "clue": "Длинный плоский деревянный или пластиковый полоз для скольжения по снегу",
+      "category": "general",
+      "startX": -12,
+      "startY": 37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w449",
+      "answer": "КОМИТЕТ",
+      "clue": "Коллегиальный орган, руководящий какой-нибудь работой, а также учреждение специального назначения.",
+      "category": "science",
+      "startX": 28,
+      "startY": 43,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w450",
+      "answer": "ДАЧА",
+      "clue": "Порция, даваемая в один приём.",
+      "category": "general",
+      "startX": 21,
+      "startY": -31,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w451",
+      "answer": "СТАДИОН",
+      "clue": "Спортивный комплекс с игровым футбольным полем и трибунами для зрителей",
+      "category": "general",
+      "startX": 22,
+      "startY": 56,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w452",
+      "answer": "МОЛОКО",
+      "clue": "Питательная белая жидкость, вырабатываемая молочными железами млекопитающих",
+      "category": "nature",
+      "startX": -6,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w453",
+      "answer": "РЮКЗАК",
+      "clue": "Заплечный походный мешок на лямках для переноски снаряжения",
+      "category": "general",
+      "startX": 22,
+      "startY": -55,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w454",
+      "answer": "ВЕЛИЧИЕ",
+      "clue": "Высокое достоинство, внушающее всеобщее уважение и восхищение",
+      "category": "general",
+      "startX": 45,
+      "startY": -12,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w455",
+      "answer": "ДОБРОТА",
+      "clue": "Отзывчивость, душевное расположение к людям и стремление делать добро",
+      "category": "general",
+      "startX": 19,
+      "startY": -55,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w456",
+      "answer": "СЮЖЕТ",
+      "clue": "Последовательность ключевых событий в драматическом произведении или фильме",
+      "category": "cinema",
+      "startX": 53,
+      "startY": 1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w457",
+      "answer": "ВЗРЫВ",
+      "clue": "Мгновенное выделение огромной энергии с образованием ударной волны",
+      "category": "science",
+      "startX": -11,
+      "startY": 52,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w458",
+      "answer": "БУДКА",
+      "clue": "Небольшое дощатое строение для сторожа или конура для дворовой собаки",
+      "category": "general",
+      "startX": 8,
+      "startY": -41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w459",
+      "answer": "КОЛЛЕГА",
+      "clue": "Товарищ по учению или работе.",
+      "category": "general",
+      "startX": 49,
+      "startY": -21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w460",
+      "answer": "САЛАТ",
+      "clue": "Холодное блюдо из нарезанных свежих овощей с заправкой маслом",
+      "category": "general",
+      "startX": -3,
+      "startY": -21,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w461",
+      "answer": "ПЕСОК",
+      "clue": "Рыхлая осадочная горная порода из мелких зерен кварца",
+      "category": "geography",
+      "startX": 53,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w462",
+      "answer": "ВАЛЕНОК",
+      "clue": "Теплая зимняя обувь из плотно свалянной натуральной овечьей шерсти",
+      "category": "general",
+      "startX": 26,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w463",
+      "answer": "АПТЕКА",
+      "clue": "Учреждение для приготовления, хранения и отпуска лекарственных средств",
+      "category": "general",
+      "startX": -20,
+      "startY": -1,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w464",
+      "answer": "СВИТЕР",
+      "clue": "Теплая вязаная шерстяная кофта без застежек с высоким воротом",
+      "category": "general",
+      "startX": 24,
+      "startY": -58,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w465",
+      "answer": "ГРУСТЬ",
+      "clue": "Легкое тихое меланхоличное уныние и светлая печаль",
+      "category": "general",
+      "startX": 7,
+      "startY": -11,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w466",
+      "answer": "ДЫХАНИЕ",
+      "clue": "Физиологический процесс поглощения кислорода и выделения углекислого газа",
+      "category": "science",
+      "startX": -11,
+      "startY": 36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w467",
+      "answer": "ОБОРОНА",
+      "clue": "Вид боевых действий, применяемых с целью сорвать или отразить наступление противника, удержать свои позиции и подготовить переход к наступлению.",
+      "category": "general",
+      "startX": 17,
+      "startY": 62,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w468",
+      "answer": "АНКЕТА",
+      "clue": "Опросный лист с вопросами для получения биографических данных",
+      "category": "general",
+      "startX": -2,
+      "startY": -26,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w469",
+      "answer": "ПОДРУГА",
+      "clue": "Девочка, девушка или женщина, состоящая в дружеских, близких отношениях с кем-нибудь (: о жене).",
+      "category": "general",
+      "startX": 45,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w470",
+      "answer": "ПРИКАЗ",
+      "clue": "Официальное указание, подлежащее неукоснительному исполнению.",
+      "category": "general",
+      "startX": -5,
+      "startY": 20,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w471",
+      "answer": "ИГЛА",
+      "clue": "Тонкий стальной заостренный стержень с ушком для шитья нитками",
+      "category": "general",
+      "startX": -3,
+      "startY": 20,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w472",
+      "answer": "ЖЕРТВА",
+      "clue": "В древних религиях: приносимый в дар божеству предмет или живое существо (убиваемое), а также приношение этого дара (жертвоприношение).",
+      "category": "general",
+      "startX": 20,
+      "startY": 60,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w473",
+      "answer": "ТАНЕЦ",
+      "clue": "Выразительные ритмические движения тела, согласованные с музыкой",
+      "category": "cinema",
+      "startX": 32,
+      "startY": 40,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w474",
+      "answer": "ВКУС",
+      "clue": "Одно из внешних чувств человека и животных, органом которого служит слизистая оболочка языка и полости рта.",
+      "category": "general",
+      "startX": -7,
+      "startY": 8,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w475",
+      "answer": "ЛОБ",
+      "clue": "Верхняя лицевая часть черепа.",
+      "category": "general",
+      "startX": -1,
+      "startY": -21,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w476",
+      "answer": "КИОСК",
+      "clue": "Небольшое легкое строение для уличной торговли газетами и журналами",
+      "category": "general",
+      "startX": 18,
+      "startY": -53,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w477",
+      "answer": "БОЛЬ",
+      "clue": "Ощущение страдания.",
+      "category": "science",
+      "startX": 56,
+      "startY": -4,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w478",
+      "answer": "АРКА",
+      "clue": "Криволинейное перекрытие проема между опорами здания или моста",
+      "category": "general",
+      "startX": 34,
+      "startY": 15,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w479",
+      "answer": "БЛОКНОТ",
+      "clue": "Пачка скрепленных между собой чистых листов для записей",
+      "category": "general",
+      "startX": 18,
+      "startY": 62,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w480",
+      "answer": "ТАНК",
+      "clue": "Бронированная гусеничная боевая машина с пушечным орудием во вращающейся башне",
+      "category": "history",
+      "startX": -6,
+      "startY": 44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w481",
+      "answer": "СЛОЙ",
+      "clue": "Плоская масса вещества, лежащая между или поверх других подобных.",
+      "category": "general",
+      "startX": 26,
+      "startY": -37,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w482",
+      "answer": "БОКС",
+      "clue": "Спортивное единоборство кулаками в специальных кожаных перчатках",
+      "category": "general",
+      "startX": 25,
+      "startY": -29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w483",
+      "answer": "БОК",
+      "clue": "Правая или левая сторона туловища, тела.",
+      "category": "general",
+      "startX": 49,
+      "startY": -29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w484",
+      "answer": "КЕПКА",
+      "clue": "Мужской мягкий головной убор с твердым козырьком",
+      "category": "general",
+      "startX": 55,
+      "startY": -25,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w485",
+      "answer": "БАГАЖ",
+      "clue": "Упакованные вещи и чемоданы пассажиров для поездки",
+      "category": "general",
+      "startX": 16,
+      "startY": 60,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w486",
+      "answer": "КУСОК",
+      "clue": "Отдельная часть чего-нибудь (отломанная, отрезанная).",
+      "category": "general",
+      "startX": -7,
+      "startY": 9,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w487",
+      "answer": "ПОЛЬЗА",
+      "clue": "Хорошие, положительные последствия, благо; выгода.",
+      "category": "general",
+      "startX": -1,
+      "startY": 38,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w488",
+      "answer": "БАНКЕТ",
+      "clue": "Торжественный званый обед или ужин по особому случаю",
+      "category": "general",
+      "startX": 49,
+      "startY": -29,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w489",
+      "answer": "ПЛАНЕТА",
+      "clue": "Крупное небесное тело шарообразной формы, обращающееся вокруг звезды",
+      "category": "science",
+      "startX": 55,
+      "startY": -23,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w490",
+      "answer": "ДЕТАЛЬ",
+      "clue": "Мелкая подробность, частность.",
+      "category": "general",
+      "startX": 26,
+      "startY": 49,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w491",
+      "answer": "ГРЕБЕНЬ",
+      "clue": "Пластинка с частым рядом зубьев для расчесывания волос или вершина волны",
+      "category": "general",
+      "startX": 53,
+      "startY": -4,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w492",
+      "answer": "ВИЛЛА",
+      "clue": "Комфортабельный загородный жилой дом с красивым садом и бассейном",
+      "category": "general",
+      "startX": 24,
+      "startY": -57,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w493",
+      "answer": "КОТЕЛОК",
+      "clue": "Походный металлический сосуд с дужкой для варки пищи на костре",
+      "category": "general",
+      "startX": 12,
+      "startY": -45,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w494",
+      "answer": "ЯЩИК",
+      "clue": "Вместилище для чего-нибудь, обычно четырёхугольной формы.",
+      "category": "general",
+      "startX": 40,
+      "startY": 17,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w495",
+      "answer": "КОНКУРС",
+      "clue": "Соревнование, имеющее целью выделить лучших участников, лучшие работы.",
+      "category": "general",
+      "startX": 47,
+      "startY": -10,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w496",
+      "answer": "ДЕД",
+      "clue": "Отец отца или матери.",
+      "category": "cinema",
+      "startX": 15,
+      "startY": 36,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w497",
+      "answer": "КНИЖКА",
+      "clue": "Название некоторых документов в виде небольшой тетрадки с текстом и местом для записей.",
+      "category": "general",
+      "startX": 13,
+      "startY": 56,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w498",
+      "answer": "МЕДОВИК",
+      "clue": "Традиционный слоеный торт, приготовленный на основе пчелиного меда и крема",
+      "category": "general",
+      "startX": 23,
+      "startY": -47,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w499",
+      "answer": "ОКЕАН",
+      "clue": "Непрерывная водная оболочка Земли, окружающая материки и острова",
+      "category": "geography",
+      "startX": 29,
+      "startY": -48,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w500",
+      "answer": "ПРОСЬБА",
+      "clue": "Обращение к кому-нибудь, призывающее удовлетворить какие-нибудь нужды, желания.",
+      "category": "general",
+      "startX": -6,
+      "startY": -19,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w501",
+      "answer": "ПУБЛИКА",
+      "clue": "Люди, находящиеся где-нибудь в качестве зрителей, слушателей, пассажиров, а также вообще люди, общество.",
+      "category": "general",
+      "startX": 57,
+      "startY": -29,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w502",
+      "answer": "РАДИО",
+      "clue": "Способ беспроводной передачи звуковой информации электромагнитными волнами",
+      "category": "tech",
+      "startX": 24,
+      "startY": -53,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w503",
+      "answer": "КОСТЫЛЬ",
+      "clue": "Опорная палка с подмышником для облегчения ходьбы при травме ноги",
+      "category": "general",
+      "startX": -7,
+      "startY": 41,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w504",
+      "answer": "КАНАТ",
+      "clue": "Очень толстый и прочный плетеный пеньковый или стальной трос",
+      "category": "general",
+      "startX": 32,
+      "startY": -33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w505",
+      "answer": "ФИНИШ",
+      "clue": "Заключительный рубеж спортивной дистанции гонки",
+      "category": "general",
+      "startX": 31,
+      "startY": 33,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w506",
+      "answer": "КАСКА",
+      "clue": "Защитный металлический или пластиковый шлем строителя или солдата",
+      "category": "general",
+      "startX": 61,
+      "startY": -27,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w507",
+      "answer": "БЕСЕДКА",
+      "clue": "Легкая парковая садовая постройка для отдыха и укрытия от солнца",
+      "category": "general",
+      "startX": -14,
+      "startY": 42,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w508",
+      "answer": "КОСТЕР",
+      "clue": "Контролируемое открытое пламя от горящих сучьев и дров на привале",
+      "category": "nature",
+      "startX": 32,
+      "startY": -33,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w509",
+      "answer": "ПЛОТ",
+      "clue": "Простейшее плавучее средство из связанных бревен",
+      "category": "general",
+      "startX": 35,
+      "startY": 5,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w510",
+      "answer": "КАТОК",
+      "clue": "Ледяная площадка для фигурного катания на коньках или дорожная машина",
+      "category": "general",
+      "startX": 14,
+      "startY": 65,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w511",
+      "answer": "УЮТ",
+      "clue": "Теплая, удобная и душевно приятная обстановка дома",
+      "category": "general",
+      "startX": 27,
+      "startY": -34,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w512",
+      "answer": "КРИК",
+      "clue": "Громкий, сильный и резкий звук голоса.",
+      "category": "general",
+      "startX": 11,
+      "startY": -44,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w513",
+      "answer": "СЕВЕР",
+      "clue": "Сторона света, обращенная к Арктике и Полярной звезде",
+      "category": "geography",
+      "startX": 36,
+      "startY": -36,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w514",
+      "answer": "ДНО",
+      "clue": "Грунт под водой водоёма, реки, моря.",
+      "category": "general",
+      "startX": -10,
+      "startY": 42,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w515",
+      "answer": "ВЕЕР",
+      "clue": "Складное ручное опахало для навевания прохлады на лицо",
+      "category": "general",
+      "startX": -5,
+      "startY": -22,
+      "direction": "V",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w516",
+      "answer": "КАНАЛ",
+      "clue": "Искусственное русло, наполненное водой.",
+      "category": "general",
+      "startX": 53,
+      "startY": -18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w517",
+      "answer": "ЩЕКА",
+      "clue": "Боковая часть лица от скулы до нижней челюсти; передняя боковая часть морды, головы животного.",
+      "category": "general",
+      "startX": 40,
+      "startY": 18,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w518",
+      "answer": "ФАРТУК",
+      "clue": "Предмет рабочей одежды, защищающий грудь и колени от загрязнений",
+      "category": "general",
+      "startX": 15,
+      "startY": 68,
+      "direction": "H",
+      "tier": 1
+    },
+    {
+      "id": "region_africa_cradle_w519",
+      "answer": "ЛУНА",
+      "clue": "Единственный естественный спутник планеты Земля",
+      "category": "science",
+      "startX": 30,
+      "startY": -31,
+      "direction": "H",
+      "tier": 1
+    }
+  ],
+  "sampleWords": [
+    "ЧЕЛОВЕК",
+    "ВРЕМЯ",
+    "СЛОВО",
+    "МЕСТО",
+    "СЛУЧАЙ"
+  ]
+}

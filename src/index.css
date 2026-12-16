@@ -1,0 +1,240 @@
+@import "tailwindcss";
+@import "@fontsource/lora/600.css";
+@import "@fontsource/lora/700.css";
+
+@theme {
+  --color-cw-canvas: #E2D3B8;
+  --color-cw-canvas-warm: #EDE0C8;
+  --color-cw-card: #EFE4CE;
+  --color-cw-card-warm: #E8DAC0;
+  --color-cw-subtle: #E2D3B8;
+  --color-cw-border: #8C6D4E;
+  --color-cw-border-dark: #5C432C;
+  --color-cw-sage: #2E6444;
+  --color-cw-sage-tint: #C4DFC8;
+  --color-cw-sage-deep: #1E462E;
+  --color-cw-terracotta: #B84020;
+  --color-cw-terracotta-tint: #F0D2C4;
+  --color-cw-ink: #1E140C;
+  --color-cw-ink-secondary: #4A3525;
+  --color-cw-ink-muted: #6E5540;
+
+  /* Dark mode warm mahogany tokens */
+  --color-cw-dark-canvas: #16120E;
+  --color-cw-dark-card: #241E18;
+  --color-cw-dark-border: #3B3026;
+  --color-cw-dark-ink: #F2E9DC;
+  --color-cw-dark-amber: #E2A053;
+  --color-cw-dark-olive: #2F4134;
+
+  --font-serif: 'Lora', 'Literata', 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Plus Jakarta Sans', Helvetica, Arial, sans-serif;
+}
+
+:root {
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
+  --safe-left: max(env(safe-area-inset-left, 0px), var(--tg-safe-area-inset-left, 0px));
+  --safe-right: max(env(safe-area-inset-right, 0px), var(--tg-safe-area-inset-right, 0px));
+  --header-height: 3.5rem;
+  --header-total-top: calc(var(--safe-top) + var(--header-height));
+  --tg-safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --tg-safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+  --tg-safe-area-inset-left: env(safe-area-inset-left, 0px);
+  --tg-safe-area-inset-right: env(safe-area-inset-right, 0px);
+  --tg-content-safe-area-inset-top: env(safe-area-inset-top, 0px);
+
+  /* Cozy Design Tokens: Warm Cold-Press Parchment & Botanical Sage (STYLE_31 + STYLE_05 + STYLE_11) */
+  --cw-bg-canvas: #E2D3B8;
+  --cw-bg-card: #EFE4CE;
+  --cw-bg-subtle: #E2D3B8;
+  --cw-border-default: #8C6D4E;
+  --cw-sage-deep: #2E6444;
+  --cw-sage-tint: #C4DFC8;
+  --cw-terracotta: #B84020;
+  --cw-terracotta-tint: #F0D2C4;
+  --cw-ink-primary: #1E140C;
+  --cw-ink-secondary: #4A3525;
+  --cw-ink-muted: #6E5540;
+  --cw-spring-ease: cubic-bezier(0.22, 1.35, 0.36, 1);
+}
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--cw-bg-canvas, #F4EDE0);
+    color: var(--cw-ink-primary, #2B2118);
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    min-height: 100vh;
+    min-height: 100dvh;
+    min-height: var(--tg-viewport-height, 100dvh);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Plus Jakarta Sans', Helvetica, Arial, sans-serif;
+  }
+
+  /* Support safe area top inset for Telegram notches / Dynamic Island */
+  header.fixed.top-0, .tg-safe-area-top {
+    padding-top: calc(0.35rem + var(--safe-top, var(--tg-safe-area-inset-top, env(safe-area-inset-top, 0px)))) !important;
+  }
+}
+
+/* Tactile Spring Physics (STUDIO_CONSTITUTION stiffness=280, damping=18) */
+.cw-spring-btn {
+  transition:
+    transform 220ms var(--cw-spring-ease),
+    box-shadow 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+.cw-spring-btn:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.02);
+}
+.cw-spring-btn:active:not(:disabled) {
+  transform: translateY(1.5px) scale(0.95);
+}
+
+/* Handcrafted Field Journal Bookplate Card */
+.cw-journal-card {
+  background: linear-gradient(180deg, #F4ECDC 0%, #E6D6BC 100%);
+  border: 1.5px solid #6E5036;
+  box-shadow:
+    0 3px 0 #382516,
+    0 8px 22px rgba(28, 16, 8, 0.24),
+    inset 0 1px 0 rgba(244, 236, 220, 0.85);
+}
+.dark .cw-journal-card {
+  background: linear-gradient(180deg, #2D251E 0%, #221B15 100%);
+  border: 1px solid #4C3E31;
+  box-shadow:
+    0 2.5px 0 #120E0A,
+    0 6px 22px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(242, 228, 204, 0.09);
+}
+
+/* Sculpted 3D Ivory/Wood Tabletop Keycap */
+.cw-keycap {
+  background: linear-gradient(180deg, #F4ECDC 0%, #E2D1B5 100%);
+  border: 1.5px solid #5C412A;
+  border-bottom: 3.5px solid #382516;
+  box-shadow:
+    0 2px 4px rgba(28, 16, 8, 0.22),
+    inset 0 1px 0 rgba(244, 236, 220, 0.85);
+  transition:
+    transform 120ms var(--cw-spring-ease),
+    box-shadow 120ms ease,
+    background 120ms ease;
+}
+.cw-keycap:hover:not(:disabled) {
+  border-color: #B84020;
+  background: linear-gradient(180deg, #F5EBD6 0%, #EBD7B4 100%);
+}
+.cw-keycap:active:not(:disabled) {
+  transform: translateY(2px) scale(0.97);
+  border-bottom-width: 1.5px;
+  background: linear-gradient(180deg, #E4D2B4 0%, #D8C29E 100%);
+}
+.dark .cw-keycap {
+  background: linear-gradient(180deg, #362D24 0%, #282019 100%);
+  border: 1px solid #4F4033;
+  border-bottom: 3px solid #15100C;
+  box-shadow:
+    0 1.5px 3px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 240, 220, 0.09);
+}
+.dark .cw-keycap:hover:not(:disabled) {
+  border-color: #D49A59;
+  background: linear-gradient(180deg, #3E342A 0%, #2E251D 100%);
+}
+.dark .cw-keycap:active:not(:disabled) {
+  transform: translateY(2px) scale(0.97);
+  border-bottom-width: 1px;
+  background: linear-gradient(180deg, #282019 0%, #1F1913 100%);
+}
+
+@media (prefers-color-scheme: dark) {
+  .cw-journal-card {
+    background: linear-gradient(180deg, #2D251E 0%, #221B15 100%);
+    border: 1px solid #4C3E31;
+    box-shadow:
+      0 2.5px 0 #120E0A,
+      0 6px 22px rgba(0, 0, 0, 0.48),
+      inset 0 1px 0 rgba(255, 235, 210, 0.09);
+  }
+  .cw-keycap {
+    background: linear-gradient(180deg, #362D24 0%, #282019 100%);
+    border: 1px solid #4F4033;
+    border-bottom: 3px solid #15100C;
+    box-shadow:
+      0 1.5px 3px rgba(0, 0, 0, 0.42),
+      inset 0 1px 0 rgba(255, 240, 220, 0.09);
+  }
+  .cw-keycap:hover:not(:disabled) {
+    border-color: #D49A59;
+    background: linear-gradient(180deg, #3E342A 0%, #2E251D 100%);
+  }
+  .cw-keycap:active:not(:disabled) {
+    transform: translateY(2px) scale(0.97);
+    border-bottom-width: 1px;
+    background: linear-gradient(180deg, #282019 0%, #1F1913 100%);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Atmospheric Animated Cloud Drifts & Route Dashes */
+@keyframes cloudDriftSlow {
+  0% { transform: translateX(-220px); }
+  100% { transform: translateX(2400px); }
+}
+
+@keyframes cloudDriftMedium {
+  0% { transform: translateX(-260px); }
+  100% { transform: translateX(2400px); }
+}
+
+@keyframes cloudDriftFast {
+  0% { transform: translateX(-240px); }
+  100% { transform: translateX(2400px); }
+}
+
+@keyframes cwDashMarch {
+  to { stroke-dashoffset: -30; }
+}
+
+@keyframes cwFloatSlow {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(16px, -6px, 0); }
+}
+
+.animate-cloud-drift-slow {
+  animation: cloudDriftSlow 80s linear infinite;
+}
+.animate-cloud-drift-medium {
+  animation: cloudDriftMedium 55s linear infinite;
+  animation-delay: -18s;
+}
+.animate-cloud-drift-fast {
+  animation: cloudDriftFast 42s linear infinite;
+  animation-delay: -28s;
+}
+.cw-dash-march {
+  animation: cwDashMarch 2.4s linear infinite;
+}
+.cw-float-slow {
+  animation: cwFloatSlow 9s ease-in-out infinite;
+}

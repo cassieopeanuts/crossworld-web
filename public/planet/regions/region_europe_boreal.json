@@ -1,0 +1,5424 @@
+{
+  "regionId": "region_europe_boreal",
+  "regionName": "Скандинавские Фьорды",
+  "continentName": "Европа",
+  "difficulty": 4,
+  "wordsCount": 540,
+  "lettersCount": 3867,
+  "intersectionsCount": 570,
+  "boundingBox": {
+    "minX": -21,
+    "maxX": 105,
+    "minY": -15,
+    "maxY": 139
+  },
+  "words": [
+    {
+      "id": "region_europe_boreal_w1",
+      "answer": "ВЕЩЕСТВО",
+      "clue": "Вид материи; то, из чего состоит физическое тело.",
+      "category": "science",
+      "startX": 0,
+      "startY": 0,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w2",
+      "answer": "ОТНОШЕНИЕ",
+      "clue": "Взаимная связь разных предметов, действий, явлений, касательство между кем-чем-нибудь (никак не относится).",
+      "category": "general",
+      "startX": 7,
+      "startY": 0,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w3",
+      "answer": "ВОЗМОЖНОСТЬ",
+      "clue": "Средство, условие, обстоятельство, необходимое для осуществления чего-нибудь.",
+      "category": "general",
+      "startX": 0,
+      "startY": 0,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w4",
+      "answer": "ОРГАНИЗАЦИЯ",
+      "clue": "Организованность, планомерное, продуманное устройство, внутренняя дисциплина.",
+      "category": "science",
+      "startX": 7,
+      "startY": 3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w5",
+      "answer": "ДЕЯТЕЛЬНОСТЬ",
+      "clue": "Занятия, труд.",
+      "category": "science",
+      "startX": 3,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w6",
+      "answer": "ГОСУДАРСТВО",
+      "clue": "Основная политическая организация общества, осуществляющая его управление, охрану его экономической и социальной структуры.",
+      "category": "geography",
+      "startX": 9,
+      "startY": 3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w7",
+      "answer": "ИНФОРМАЦИЯ",
+      "clue": "Сведения и данные об окружающем мире, передаваемые и обрабатываемые человеком",
+      "category": "tech",
+      "startX": 12,
+      "startY": 3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w8",
+      "answer": "ПРЕДПРИЯТИЕ",
+      "clue": "Производственное или хозяйственное учреждение: завод, фабрика, мастерская.",
+      "category": "general",
+      "startX": 11,
+      "startY": 7,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w9",
+      "answer": "ПРОИЗВОДСТВО",
+      "clue": "Общественный процесс создания материальных благ, охватывающий как производительные силы общества, так и производственные отношения людей.",
+      "category": "general",
+      "startX": 15,
+      "startY": 7,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w10",
+      "answer": "РУКОВОДСТВО",
+      "clue": "То, чем следует руководствоваться в работе, в деятельности.",
+      "category": "science",
+      "startX": 11,
+      "startY": 17,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w11",
+      "answer": "ПРЕДСЕДАТЕЛЬ",
+      "clue": "Выборный руководитель организации, глава коллегиального учреждения.",
+      "category": "science",
+      "startX": 11,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w12",
+      "answer": "ОБРАЗОВАНИЕ",
+      "clue": "То, что образовалось из чего-нибудь.",
+      "category": "general",
+      "startX": 15,
+      "startY": 13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w13",
+      "answer": "НАПРАВЛЕНИЕ",
+      "clue": "Линия движения; путь развития.",
+      "category": "general",
+      "startX": 23,
+      "startY": 13,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w14",
+      "answer": "ВПЕЧАТЛЕНИЕ",
+      "clue": "След, оставляемый в сознании человека пережитыми событиями",
+      "category": "general",
+      "startX": 20,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w15",
+      "answer": "БОЛЬШИНСТВО",
+      "clue": "Большая часть кого-чего-нибудь.",
+      "category": "general",
+      "startX": 8,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w16",
+      "answer": "ИССЛЕДОВАНИЕ",
+      "clue": "Научный труд.",
+      "category": "general",
+      "startX": 13,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w17",
+      "answer": "ПРОСТРАНСТВО",
+      "clue": "Одна из форм (наряду со временем) существования бесконечно развивающейся материи, характеризующаяся протяжённостью и объёмом.",
+      "category": "geography",
+      "startX": 23,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w18",
+      "answer": "РУКОВОДИТЕЛЬ",
+      "clue": "Лицо, которое руководит кем-чем-нибудь.",
+      "category": "general",
+      "startX": 9,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w19",
+      "answer": "СОДЕРЖАНИЕ",
+      "clue": "Единство всех основных элементов целого, его свойств и связей, существующее и выражаемое в форме и неотделимое от неё.",
+      "category": "geography",
+      "startX": 26,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w20",
+      "answer": "СООТВЕТСТВИЕ",
+      "clue": "Соотношение между чем-нибудь, выражающее согласованность, равенство в каком-нибудь отношении.",
+      "category": "general",
+      "startX": 34,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w21",
+      "answer": "ВООБРАЖЕНИЕ",
+      "clue": "Способность человеческого разума создавать новые чувственные образы",
+      "category": "science",
+      "startX": 34,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w22",
+      "answer": "БЕЗОПАСНОСТЬ",
+      "clue": "Состояние, при котором не угрожает опасность, есть защита от опасности.",
+      "category": "general",
+      "startX": 37,
+      "startY": 23,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w23",
+      "answer": "ПРЕДЛОЖЕНИЕ",
+      "clue": "То, что предложено, предлагается.",
+      "category": "general",
+      "startX": 37,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w24",
+      "answer": "ДОСТОИНСТВО",
+      "clue": "Совокупность высоких моральных качеств, уважение к своей человеческой личности",
+      "category": "general",
+      "startX": 26,
+      "startY": 17,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w25",
+      "answer": "ПОСЛЕДСТВИЕ",
+      "clue": "Следствие чего-нибудь (отказать в удовлетворении или не принять никаких мер).",
+      "category": "science",
+      "startX": 18,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w26",
+      "answer": "ОПРЕДЕЛЕНИЕ",
+      "clue": "Объяснение (формулировка), раскрывающее, разъясняющее содержание, смысл чего-нибудь, дефиниция.",
+      "category": "general",
+      "startX": 15,
+      "startY": 9,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w27",
+      "answer": "ОБЕСПЕЧЕНИЕ",
+      "clue": "То, чем обеспечивают кого-что-нибудь (материальные ценности, деньги).",
+      "category": "general",
+      "startX": 11,
+      "startY": 38,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w28",
+      "answer": "УДОВОЛЬСТВИЕ",
+      "clue": "Чувство радости от приятных ощущений, переживаний, мыслей.",
+      "category": "general",
+      "startX": 40,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w29",
+      "answer": "ОСОБЕННОСТЬ",
+      "clue": "Характерное, отличительное свойство кого-чего-нибудь.",
+      "category": "general",
+      "startX": 39,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w30",
+      "answer": "НАВИГАЦИЯ",
+      "clue": "Наука и практика вождения морских, воздушных и космических судов по маршруту",
+      "category": "science",
+      "startX": 15,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w31",
+      "answer": "ТЕЛЕСКОП",
+      "clue": "Астрономический прибор для наблюдения далеких звезд и туманностей",
+      "category": "science",
+      "startX": 34,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w32",
+      "answer": "КВАНТ",
+      "clue": "Неделимая минимальная порция излучения или энергии в микромире",
+      "category": "science",
+      "startX": 13,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w33",
+      "answer": "ГЕЛИЙ",
+      "clue": "Легкий инертный газ без цвета и запаха, второй по распространенности в космосе",
+      "category": "science",
+      "startX": 44,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w34",
+      "answer": "ТЕРМИН",
+      "clue": "Слово или словосочетание название определённого понятия какой-нибудь специальной области науки, техники, искусства.",
+      "category": "science",
+      "startX": 29,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w35",
+      "answer": "ПОВЕРХНОСТЬ",
+      "clue": "В математике: общая часть геометрических тел.",
+      "category": "general",
+      "startX": 15,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w36",
+      "answer": "МИНИСТЕРСТВО",
+      "clue": "Центральное правительственное учреждение, ведающее какой-нибудь отраслью управления.",
+      "category": "general",
+      "startX": 43,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w37",
+      "answer": "РАЗВЕДКА",
+      "clue": "Обследование чего-нибудь со специальной целью.",
+      "category": "science",
+      "startX": 15,
+      "startY": 42,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w38",
+      "answer": "СПОСОБНОСТЬ",
+      "clue": "Природная одарённость, талантливость.",
+      "category": "general",
+      "startX": 15,
+      "startY": 46,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w39",
+      "answer": "ЗАМЕСТИТЕЛЬ",
+      "clue": "Человек, который заменяет кого-нибудь в какой-нибудь должности.",
+      "category": "general",
+      "startX": 15,
+      "startY": 11,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w40",
+      "answer": "СВОЙСТВО",
+      "clue": "Качество, признак, составляющий отличительную особенность кого-чего-нибудь (особого рода, требует тонкого подхода).",
+      "category": "general",
+      "startX": 34,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w41",
+      "answer": "БЕЛОК",
+      "clue": "Высокомолекулярное органическое вещество, обеспечивающее жизнедеятельность животных и растительных организмов.",
+      "category": "science",
+      "startX": 12,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w42",
+      "answer": "ЛОКОТЬ",
+      "clue": "Место сгиба руки между плечом и предплечьем, а также старинная мера длины.",
+      "category": "science",
+      "startX": 17,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w43",
+      "answer": "ФОРМИРОВАНИЕ",
+      "clue": "Воинская часть (вновь сформированная или уже существующая).",
+      "category": "general",
+      "startX": 12,
+      "startY": 5,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w44",
+      "answer": "ЗАБОЛЕВАНИЕ",
+      "clue": "Возникновение болезни.",
+      "category": "science",
+      "startX": 42,
+      "startY": 31,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w45",
+      "answer": "УНИВЕРСИТЕТ",
+      "clue": "Высшее учебное заведение и одновременно научное учреждение с различными естественно-математическими и гуманитарными отделениями (факультетами).",
+      "category": "general",
+      "startX": 41,
+      "startY": 39,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w46",
+      "answer": "КАТАСТРОФА",
+      "clue": "Событие с трагическими последствиями.",
+      "category": "science",
+      "startX": 24,
+      "startY": 44,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w47",
+      "answer": "ЗАВИСИМОСТЬ",
+      "clue": "Связанность явлений, предопределяющая их существование или сосуществование; обусловленность.",
+      "category": "general",
+      "startX": -10,
+      "startY": 10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w48",
+      "answer": "ОБОРУДОВАНИЕ",
+      "clue": "Совокупность механизмов, машин, устройств, приборов, необходимых для работы, производства.",
+      "category": "tech",
+      "startX": 20,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w49",
+      "answer": "СЛАБОСТЬ",
+      "clue": "Недостаток физических сил, энергии.",
+      "category": "science",
+      "startX": 22,
+      "startY": 53,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w50",
+      "answer": "ПРОИЗВЕДЕНИЕ",
+      "clue": "Создание, продукт труда, вообще то, что сделано, исполнено.",
+      "category": "general",
+      "startX": 17,
+      "startY": 55,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w51",
+      "answer": "ИЗОБРЕТЕНИЕ",
+      "clue": "Новое техническое решение в любой области, созданное разумом человека",
+      "category": "tech",
+      "startX": 27,
+      "startY": 55,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w52",
+      "answer": "ЖИДКОСТЬ",
+      "clue": "Вещество, обладающее свойством течь и принимать форму сосуда, в который оно выливается.",
+      "category": "science",
+      "startX": 26,
+      "startY": 64,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w53",
+      "answer": "ОРГАНИЗАТОР",
+      "clue": "Тот, кто организует что-нибудь.",
+      "category": "science",
+      "startX": 30,
+      "startY": 64,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w54",
+      "answer": "ПРЕСТУПЛЕНИЕ",
+      "clue": "Общественно опасное действие, нарушающее закон и полежащее уголовной ответственности.",
+      "category": "general",
+      "startX": 17,
+      "startY": 55,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w55",
+      "answer": "СТАРОСТЬ",
+      "clue": "Сменяющий зрелость возраст, в который происходит постепенное ослабление деятельности организма; период жизни в таком возрасте.",
+      "category": "science",
+      "startX": -6,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w56",
+      "answer": "ВЫДЕЛЕНИЕ",
+      "clue": "Обычно То, что выводится из организма (конечные продукты обмена, избыток воды, солей, органических соединений).",
+      "category": "science",
+      "startX": 22,
+      "startY": 55,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w57",
+      "answer": "МАТЕМАТИКА",
+      "clue": "Наука, изучающая величины, количественные отношения и пространственные формы.",
+      "category": "science",
+      "startX": -4,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w58",
+      "answer": "МЕДИЦИНА",
+      "clue": "Совокупность наук о здоровье и болезнях, о лечении и предупреждении болезней, а также практическая деятельность, направленная на сохранение и укрепление здоровья людей, предупреждение и лечение болезней.",
+      "category": "science",
+      "startX": -4,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w59",
+      "answer": "ИНВАЛИД",
+      "clue": "Человек, который полностью или частично лишён трудоспособности вследствие какой-нибудь аномалии, ранения, увечья, болезни.",
+      "category": "science",
+      "startX": -4,
+      "startY": 17,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w60",
+      "answer": "ОБЯЗАННОСТЬ",
+      "clue": "Круг действий, возложенных на кого-нибудь и безусловных для выполнения.",
+      "category": "general",
+      "startX": 27,
+      "startY": 57,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w61",
+      "answer": "ИНФЕКЦИЯ",
+      "clue": "Заражение организма болезнетворными микробами.",
+      "category": "science",
+      "startX": 17,
+      "startY": 65,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w62",
+      "answer": "ВОСПОМИНАНИЕ",
+      "clue": "Мысленное воспроизведение чего-нибудь сохранившегося в памяти.",
+      "category": "general",
+      "startX": -2,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w63",
+      "answer": "ИНДИВИД",
+      "clue": "Самостоятельно существующий организм, отдельная особь, личность.",
+      "category": "science",
+      "startX": -2,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w64",
+      "answer": "ВЫСТУПЛЕНИЕ",
+      "clue": "Исполнение, игра перед публикой.",
+      "category": "general",
+      "startX": 44,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w65",
+      "answer": "ТЕМПЕРАТУРА",
+      "clue": "Величина, характеризующая тепловое состояние чего-нибудь.",
+      "category": "general",
+      "startX": 40,
+      "startY": 46,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w66",
+      "answer": "ПЕРСПЕКТИВА",
+      "clue": "Искусство изображать на плоскости трёхмерное пространство в соответствии с тем кажущимся изменением величины, очертаний, чёткости предметов, которое обусловлено степенью отдалённости их от точки наблюдения.",
+      "category": "general",
+      "startX": -3,
+      "startY": 28,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w67",
+      "answer": "АГЕНТСТВО",
+      "clue": "Местное отделение какого-нибудь учреждения, а также название некоторых информационных, посреднических учреждений.",
+      "category": "science",
+      "startX": 29,
+      "startY": 66,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w68",
+      "answer": "ПОСТАВЩИК",
+      "clue": "Лицо, организация, поставляющие какие-нибудь материалы, товары.",
+      "category": "science",
+      "startX": 44,
+      "startY": 44,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w69",
+      "answer": "КРЕДИТОР",
+      "clue": "Лицо, учреждение, организация, предоставляющие кому-нибудь кредит.",
+      "category": "science",
+      "startX": 3,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w70",
+      "answer": "УРАВНЕНИЕ",
+      "clue": "Математическое равенство с одной или несколькими неизвестными величинами (числами или функциями), верное только для определённых наборов этих величин.",
+      "category": "science",
+      "startX": 17,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w71",
+      "answer": "МОЛЕКУЛА",
+      "clue": "Мельчайшая частица вещества, обладающая всеми его химическими свойствами.",
+      "category": "science",
+      "startX": 6,
+      "startY": 40,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w72",
+      "answer": "ПАЛОЧКА",
+      "clue": "Предмет в виде брусочка, а также прямая короткая чёрточка.",
+      "category": "science",
+      "startX": 29,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w73",
+      "answer": "СОГЛАШЕНИЕ",
+      "clue": "Взаимное согласие, договорённость.",
+      "category": "general",
+      "startX": 24,
+      "startY": 48,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w74",
+      "answer": "ГРУША",
+      "clue": "Садовое плодовое дерево с сочными вытянутыми плодами с узким верхом",
+      "category": "nature",
+      "startX": 50,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w75",
+      "answer": "ПЛОТНОСТЬ",
+      "clue": "Масса единичного объёма вещества.",
+      "category": "science",
+      "startX": 8,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w76",
+      "answer": "ВЕСЛО",
+      "clue": "Рычаг с лопастью на конце для приведения в движение весельной шлюпки",
+      "category": "general",
+      "startX": 42,
+      "startY": 37,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w77",
+      "answer": "ЗАГОЛОВОК",
+      "clue": "Название статьи или заметки в газете, напечатанное крупным шрифтом",
+      "category": "general",
+      "startX": -3,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w78",
+      "answer": "СКВАЖИНА",
+      "clue": "Узкое отверстие, щель.",
+      "category": "science",
+      "startX": 18,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w79",
+      "answer": "ПРИМЕТА",
+      "clue": "Отличительное свойство, признак, по которому можно узнать кого-что-нибудь (характерные индивидуальные признаки).",
+      "category": "science",
+      "startX": 6,
+      "startY": 37,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w80",
+      "answer": "ОТЧЕТНОСТЬ",
+      "clue": "Оправдательные документы, содержащие отчёт о работе, о произведённых расходах.",
+      "category": "science",
+      "startX": 40,
+      "startY": 45,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w81",
+      "answer": "ФОРМУЛИРОВКА",
+      "clue": "Сформулированная мысль, формула.",
+      "category": "science",
+      "startX": 19,
+      "startY": 65,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w82",
+      "answer": "КОНЦЕПЦИЯ",
+      "clue": "Система взглядов на что-нибудь; основная мысль.",
+      "category": "general",
+      "startX": 19,
+      "startY": 75,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w83",
+      "answer": "СЕКЦИЯ",
+      "clue": "Подразделение в составе какого-нибудь учреждения, организации, в работе конференции, съезда.",
+      "category": "science",
+      "startX": 0,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w84",
+      "answer": "ПОРОШОК",
+      "clue": "Измельчённые частицы твёрдого вещества.",
+      "category": "science",
+      "startX": 29,
+      "startY": 44,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w85",
+      "answer": "МИНУС",
+      "clue": "Знак в виде тире, обозначающий вычитание или отрицательную величину в математике.",
+      "category": "science",
+      "startX": 42,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w86",
+      "answer": "ВОДОПРОВОД",
+      "clue": "Система труб и устройств для снабжения населения чистой водой",
+      "category": "tech",
+      "startX": 53,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w87",
+      "answer": "ВОСХОД",
+      "clue": "Появление светила над восточной линией горизонта на заре",
+      "category": "nature",
+      "startX": 18,
+      "startY": 73,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w88",
+      "answer": "ПОЧКА",
+      "clue": "Не развившийся ещё побег растения; зачаток цветка, листа.",
+      "category": "science",
+      "startX": 29,
+      "startY": 44,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w89",
+      "answer": "МЕДСЕСТРА",
+      "clue": "Медицинский работник среднего звена, выполняющий назначения врача.",
+      "category": "science",
+      "startX": 19,
+      "startY": 68,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w90",
+      "answer": "ПЕРЕГОВОРЫ",
+      "clue": "Обмен мнениями с кем-либо с целью договориться о чем-либо.",
+      "category": "general",
+      "startX": 17,
+      "startY": 30,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w91",
+      "answer": "МОНОПОЛИЯ",
+      "clue": "Исключительное право на производство или на продажу чего-нибудь, а также исключительное пользование чем-нибудь.",
+      "category": "science",
+      "startX": 52,
+      "startY": 37,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w92",
+      "answer": "ОТВЕТЧИК",
+      "clue": "Человек или организация, которым предъявлен иск; истец.",
+      "category": "science",
+      "startX": 6,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w93",
+      "answer": "ВЕРХУШКА",
+      "clue": "Верх, верхняя часть чего-нибудь.",
+      "category": "science",
+      "startX": 15,
+      "startY": 40,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w94",
+      "answer": "ФИЗИК",
+      "clue": "Специалист по физике.",
+      "category": "science",
+      "startX": 1,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w95",
+      "answer": "ДИАГНОСТИКА",
+      "clue": "Учение о способах диагноза.",
+      "category": "science",
+      "startX": 15,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w96",
+      "answer": "ПОТРЕБНОСТЬ",
+      "clue": "Надобность, нужда в чём-нибудь, требующая удовлетворения.",
+      "category": "general",
+      "startX": 29,
+      "startY": 73,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w97",
+      "answer": "СЕГМЕНТ",
+      "clue": "В математике: то же, что.",
+      "category": "science",
+      "startX": -5,
+      "startY": 6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w98",
+      "answer": "РЕАЛИЗАЦИЯ",
+      "clue": "Действие или процесс: осуществить (-влять), исполнить (-нять).",
+      "category": "general",
+      "startX": 29,
+      "startY": 46,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w99",
+      "answer": "ПРЕОБРАЖЕНИЕ",
+      "clue": "Глубокое качественное изменение облика или внутреннего мира",
+      "category": "general",
+      "startX": 24,
+      "startY": 75,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w100",
+      "answer": "ЗАКЛАДКА",
+      "clue": "Ленточка или плотная полоска бумаги для отметки нужной страницы в книге",
+      "category": "general",
+      "startX": 27,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w101",
+      "answer": "ЖЕЛЕЗА",
+      "clue": "Орган, вырабатывающий и выделяющий гормоны или другие вещества, обеспечивающие жизнедеятельность организма.",
+      "category": "science",
+      "startX": 24,
+      "startY": 82,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w102",
+      "answer": "ИСТЕЦ",
+      "clue": "Человек или организация, предъявляющие иск; ответчик.",
+      "category": "science",
+      "startX": 31,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w103",
+      "answer": "МЕРОПРИЯТИЕ",
+      "clue": "Совокупность действий, объединённых одной общественно значимой задачей.",
+      "category": "general",
+      "startX": 23,
+      "startY": 86,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w104",
+      "answer": "МЕДИК",
+      "clue": "Специалист по медицине, по медицинской помощи, а также студент медицинского учебного заведения.",
+      "category": "science",
+      "startX": 23,
+      "startY": 86,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w105",
+      "answer": "ГРАМОТНОСТЬ",
+      "clue": "Умение свободно читать и безошибочно писать на родном языке",
+      "category": "general",
+      "startX": 23,
+      "startY": 80,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w106",
+      "answer": "ПРАВДИВОСТЬ",
+      "clue": "Моральное качество человека, проявляющееся в верности правде и истине",
+      "category": "general",
+      "startX": 18,
+      "startY": 89,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w107",
+      "answer": "МАТЕМАТИК",
+      "clue": "Специалист по математике.",
+      "category": "science",
+      "startX": -9,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w108",
+      "answer": "ПОЛОСТЬ",
+      "clue": "В животном организме: внутреннее пространство вместилище органов.",
+      "category": "science",
+      "startX": -3,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w109",
+      "answer": "ПРЕПАРАТ",
+      "clue": "Часть животного или растительного организма, подготовленная для лабораторного исследования или для демонстрации.",
+      "category": "nature",
+      "startX": 52,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w110",
+      "answer": "ГИТАРИСТ",
+      "clue": "Музыкант, мастерски исполняющий композиции на акустической или электрогитаре",
+      "category": "cinema",
+      "startX": 38,
+      "startY": 53,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w111",
+      "answer": "СТРАХОВАНИЕ",
+      "clue": "Один из способов обеспечения от последствий стихийных бедствий и несчастных случаев, заключающийся в возмещении убытков, которое берет на себя специальная организация по отношению к лицам или учреждениям, регулярно выплачивающим ей денежные взносы.",
+      "category": "science",
+      "startX": 37,
+      "startY": 73,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w112",
+      "answer": "РОДСТВЕННИК",
+      "clue": "Человек, который находится в родстве с кем-нибудь (также: человек, которому покровительствуют, помогают из милости).",
+      "category": "general",
+      "startX": 57,
+      "startY": 36,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w113",
+      "answer": "ЯНТАРЬ",
+      "clue": "Окаменевшая ископаемая смола древнейших хвойных деревьев золотистого оттенка",
+      "category": "nature",
+      "startX": 30,
+      "startY": 86,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w114",
+      "answer": "ФЮРЕР",
+      "clue": "В фашистских организациях: вождь.",
+      "category": "science",
+      "startX": 19,
+      "startY": 87,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w115",
+      "answer": "ПЕРГАМЕНТ",
+      "clue": "Древнейший материал для письма из недубленой кожи животных",
+      "category": "history",
+      "startX": 33,
+      "startY": 76,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w116",
+      "answer": "ПРИСУТСТВИЕ",
+      "clue": "Нахождение в каком-нибудь месте.",
+      "category": "general",
+      "startX": 18,
+      "startY": 26,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w117",
+      "answer": "ВЕДЬМА",
+      "clue": "В сказках, народных поверьях: злая волшебница.",
+      "category": "science",
+      "startX": 21,
+      "startY": 89,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w118",
+      "answer": "КЛАПАН",
+      "clue": "Деталь или устройство, род регулирующего затвора в механизме, инструментах.",
+      "category": "science",
+      "startX": 33,
+      "startY": 50,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w119",
+      "answer": "ПРОВОКАЦИЯ",
+      "clue": "Предательское поведение, подстрекательство кого-нибудь к таким действиям, которые могут повлечь за собой тяжёлые для него последствия.",
+      "category": "science",
+      "startX": 42,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w120",
+      "answer": "ТРОИЦА",
+      "clue": "В христианстве: триединое божество (Бог-отец, Бог-сын и Бог-дух святой).",
+      "category": "science",
+      "startX": 18,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w121",
+      "answer": "ЭКОЛОГИЯ",
+      "clue": "Научная дисциплина, изучающая взаимоотношения животных, растений, микроорганизмов между собою и с окружающей их средой.",
+      "category": "science",
+      "startX": 41,
+      "startY": 57,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w122",
+      "answer": "СИМПТОМ",
+      "clue": "Внешний признак, внешнее проявление чего-нибудь.",
+      "category": "science",
+      "startX": 32,
+      "startY": 85,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w123",
+      "answer": "КОФЕЙНИК",
+      "clue": "Высокий металлический или фарфоровый сосуд с носиком для заваривания кофе",
+      "category": "general",
+      "startX": 43,
+      "startY": 17,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w124",
+      "answer": "ЗВЕЗДОЧКА",
+      "clue": "Знак в виде звезды на форменной одежде - обычно на погонах - для обозначения звания или чина.",
+      "category": "science",
+      "startX": 41,
+      "startY": 55,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w125",
+      "answer": "МЕТАЛЛУРГИЯ",
+      "clue": "Наука о промышленных способах производства металлов и сплавов и их первичной обработке.",
+      "category": "science",
+      "startX": 55,
+      "startY": 40,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w126",
+      "answer": "ТОВАРИЩЕСТВО",
+      "clue": "Близость, основанная на товарищеских отношениях.",
+      "category": "science",
+      "startX": 41,
+      "startY": 76,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w127",
+      "answer": "САЛФЕТКА",
+      "clue": "Предмет столового белья: платок для вытирания губ после еды.",
+      "category": "science",
+      "startX": 36,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w128",
+      "answer": "СНАБЖЕНИЕ",
+      "clue": "Удовлетворение материальных потребностей населения, каких-нибудь организаций.",
+      "category": "science",
+      "startX": 50,
+      "startY": 34,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w129",
+      "answer": "АЛЮМИНИЙ",
+      "clue": "Химический элемент, серебристо-белый лёгкий ковкий металл, получаемый электролизом глинозёма.",
+      "category": "science",
+      "startX": 60,
+      "startY": 39,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w130",
+      "answer": "ГЕРБИЦИД",
+      "clue": "Химическое средство для уничтожения сорной растительности на полях",
+      "category": "nature",
+      "startX": 46,
+      "startY": 57,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w131",
+      "answer": "ЗНАЧОК",
+      "clue": "Пластинка, кружок, плоская фигурка с какими-нибудь изображениями, носимые на груди как памятный или отличительный знак или как знак принадлежности к какой-нибудь организации.",
+      "category": "science",
+      "startX": 36,
+      "startY": 30,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w132",
+      "answer": "САНИТАР",
+      "clue": "Младший медицинский работник, занимающийся гигиеническим уходом за больными и ранеными, уборкой помещений лечебного учреждения.",
+      "category": "science",
+      "startX": 31,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w133",
+      "answer": "БРАУЗЕР",
+      "clue": "Компьютерная программа для просмотра веб-страниц во Всемирной паутине",
+      "category": "tech",
+      "startX": 25,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w134",
+      "answer": "ДИРЕКЦИЯ",
+      "clue": "Руководящий орган какого-нибудь предприятия, учреждения, учебного заведения, во главе которого стоит директор или директорат.",
+      "category": "science",
+      "startX": 40,
+      "startY": 81,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w135",
+      "answer": "ЭПИДЕМИЯ",
+      "clue": "Широкое распространение какой-либо инфекционной болезни.",
+      "category": "science",
+      "startX": 24,
+      "startY": 58,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w136",
+      "answer": "ПРИСТУП",
+      "clue": "Атака, штурм.",
+      "category": "science",
+      "startX": 11,
+      "startY": 61,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w137",
+      "answer": "УДОБРЕНИЕ",
+      "clue": "Органическое или минеральное вещество, которым удобряют почву для питания растений.",
+      "category": "science",
+      "startX": 45,
+      "startY": 64,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w138",
+      "answer": "ЗАРАЗА",
+      "clue": "Болезнетворное начало, распространяемое среди организмов паразитически размножающимися в них микробами.",
+      "category": "science",
+      "startX": 25,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w139",
+      "answer": "РЕАБИЛИТАЦИЯ",
+      "clue": "Устранение последствий, вызванных тяжёлой болезнью или травмой.",
+      "category": "science",
+      "startX": 15,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w140",
+      "answer": "ГОРМОН",
+      "clue": "Биологически активное вещество, вырабатываемое специальными органами или клетками в одной части организма и регулирующее деятельность органов и тканей в других частях организма.",
+      "category": "science",
+      "startX": -2,
+      "startY": 3,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w141",
+      "answer": "НОМЕНКЛАТУРА",
+      "clue": "Совокупность или перечень употребляемых в какой-нибудь специальности названий, терминов.",
+      "category": "science",
+      "startX": 30,
+      "startY": 68,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w142",
+      "answer": "ТЕРМИНОЛОГИЯ",
+      "clue": "Совокупность, система терминов.",
+      "category": "science",
+      "startX": 7,
+      "startY": 1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w143",
+      "answer": "ЧУТЬЕ",
+      "clue": "У животных: способность замечать, обнаруживать органами чувств, обонянием.",
+      "category": "science",
+      "startX": 32,
+      "startY": 78,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w144",
+      "answer": "СИНДРОМ",
+      "clue": "Сочетание симптомов, характерных для какого-нибудь заболевания.",
+      "category": "science",
+      "startX": 14,
+      "startY": 61,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w145",
+      "answer": "ТЕРАПИЯ",
+      "clue": "Раздел медицины, занимающийся лечением внутренних болезней консервативными, не хирургическими методами и их профилактикой.",
+      "category": "science",
+      "startX": 41,
+      "startY": 85,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w146",
+      "answer": "МИНЕРАЛ",
+      "clue": "Естественное неорганическое образование кристаллической структуры, приблизительно однородное по химическому составу и физическим свойствам, залегающее в глубинах или на поверхности Земли и обычно служащее предметом добычи как полезное ископаемое.",
+      "category": "science",
+      "startX": 21,
+      "startY": 93,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w147",
+      "answer": "ОБУЧЕНИЕ",
+      "clue": "Основной путь получения образования, процесс овладения знаниями, умениями и навыками под руководством педагогов, мастеров, наставников и так далее В ходе обучения усваивается социальный опыт, формируется эмоционально-ценностное отношение к действительности.",
+      "category": "general",
+      "startX": -15,
+      "startY": 16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w148",
+      "answer": "ОПУХОЛЬ",
+      "clue": "Болезненное новообразование, патологическое разрастание тканей организма.",
+      "category": "science",
+      "startX": -13,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w149",
+      "answer": "ТУРИЗМ",
+      "clue": "Вид спорта групповые походы, имеющие целью физическую закалку организма.",
+      "category": "science",
+      "startX": 40,
+      "startY": 66,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w150",
+      "answer": "МАФИЯ",
+      "clue": "Тайная разветвлённая террористическая организация крупных уголовных преступников.",
+      "category": "science",
+      "startX": 32,
+      "startY": 91,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w151",
+      "answer": "ТЕОРЕМА",
+      "clue": "В математике: утверждение, истинность которого устанавливается путём доказательства.",
+      "category": "science",
+      "startX": 40,
+      "startY": 66,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w152",
+      "answer": "АРТЕРИЯ",
+      "clue": "Кровеносный сосуд, проводящий кровь от сердца ко всем органам и тканям тела.",
+      "category": "science",
+      "startX": 33,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w153",
+      "answer": "КОНЕЧНОСТЬ",
+      "clue": "Рука, нога, а также, у животных, отдельный орган движения.",
+      "category": "science",
+      "startX": 10,
+      "startY": 40,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w154",
+      "answer": "ПОДРЯДЧИК",
+      "clue": "Организация (или, прежде, отдельное лицо), занимающаяся работами по подрядам.",
+      "category": "science",
+      "startX": 32,
+      "startY": 88,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w155",
+      "answer": "ПРИВИВКА",
+      "clue": "Препарат, вводимый в организм для предупреждения какой-либо заразной болезни; вакцина.",
+      "category": "science",
+      "startX": 46,
+      "startY": 83,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w156",
+      "answer": "ВАРИАЦИЯ",
+      "clue": "В музыке: видоизменение темы.",
+      "category": "science",
+      "startX": 39,
+      "startY": 85,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w157",
+      "answer": "ГЛЫБА",
+      "clue": "Большой обломок твёрдого вещества.",
+      "category": "science",
+      "startX": 63,
+      "startY": 40,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w158",
+      "answer": "ПОРОДА",
+      "clue": "Разновидность хозяйственно полезных животных, отличающихся какими-нибудь признаками от животных того же вида.",
+      "category": "nature",
+      "startX": -14,
+      "startY": 14,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w159",
+      "answer": "СВЕЧКА",
+      "clue": "Медицинский препарат в виде маленького стержня, используемый при лечении геморроя, запора и тому подобное.",
+      "category": "science",
+      "startX": 29,
+      "startY": 78,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w160",
+      "answer": "ТРИБУНАЛ",
+      "clue": "Чрезвычайный судебный орган.",
+      "category": "science",
+      "startX": -4,
+      "startY": 12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w161",
+      "answer": "ХИМИК",
+      "clue": "Специалист по химии, а также работник химической промышленности.",
+      "category": "science",
+      "startX": 43,
+      "startY": 87,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w162",
+      "answer": "КАТАЛИЗАТОР",
+      "clue": "Вещество, изменяющее скорость химической реакции.",
+      "category": "science",
+      "startX": 43,
+      "startY": 17,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w163",
+      "answer": "СКОПЛЕНИЕ",
+      "clue": "Большое количество скопившихся где-нибудь людей, предметов, веществ.",
+      "category": "science",
+      "startX": 45,
+      "startY": 89,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w164",
+      "answer": "СТРОФА",
+      "clue": "В стихотворном произведении: часть текста с повторяющейся организацией ритма и рифмы, содержательно объединяющая несколько стихов.",
+      "category": "science",
+      "startX": 31,
+      "startY": 95,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w165",
+      "answer": "ВОСПАЛЕНИЕ",
+      "clue": "Болезненный процесс, сопровождающийся болью, жаром, припухлостью и краснотой поражённой ткани.",
+      "category": "science",
+      "startX": 11,
+      "startY": 58,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w166",
+      "answer": "ОТРОСТОК",
+      "clue": "Новый побег растения, отходящий от стебля или корня.",
+      "category": "science",
+      "startX": 15,
+      "startY": 69,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w167",
+      "answer": "СТАРУХА",
+      "clue": "Женщина, достигшая старости.",
+      "category": "general",
+      "startX": 15,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w168",
+      "answer": "ТОЛЩА",
+      "clue": "Слой какого-нибудь вещества, имеющий большую толщину от поверхности вглубь.",
+      "category": "science",
+      "startX": 39,
+      "startY": 14,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w169",
+      "answer": "ОТЛОЖЕНИЕ",
+      "clue": "Обычно Горная порода, образовавшаяся в результате осаждения различных веществ.",
+      "category": "science",
+      "startX": 5,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w170",
+      "answer": "СИНЕВА",
+      "clue": "Синий цвет, синеватая окраска.",
+      "category": "science",
+      "startX": 23,
+      "startY": 2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w171",
+      "answer": "НАРКОТИК",
+      "clue": "Химический агент, вызывающий ступор, кому или нечувствительность к боли.",
+      "category": "science",
+      "startX": 51,
+      "startY": 64,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w172",
+      "answer": "НЕДУГ",
+      "clue": "Сильное недомогание, болезнь.",
+      "category": "science",
+      "startX": 23,
+      "startY": 93,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w173",
+      "answer": "ОСОБЬ",
+      "clue": "Самостоятельно существующий организм, индивидуум.",
+      "category": "science",
+      "startX": 5,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w174",
+      "answer": "ШУТКА",
+      "clue": "То, что говорится или делается не всерьёз, ради развлечения, веселья; слова, не заслуживающие доверия.",
+      "category": "general",
+      "startX": 13,
+      "startY": 74,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w175",
+      "answer": "СИРОП",
+      "clue": "Концентрированный раствор сахара.",
+      "category": "science",
+      "startX": 27,
+      "startY": 25,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w176",
+      "answer": "ДОНОР",
+      "clue": "Человек, дающий свою кровь для переливания, для медицинских целей, а также дающий какой-нибудь орган, ткань кому-нибудь другому.",
+      "category": "science",
+      "startX": 52,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w177",
+      "answer": "ЗАБАСТОВКА",
+      "clue": "Организованное массовое прекращение работы с целью добиться выполнения каких-нибудь требований, стачка.",
+      "category": "science",
+      "startX": 36,
+      "startY": 94,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w178",
+      "answer": "КУРЕНИЕ",
+      "clue": "Вещество, дающее при горении ароматический дым.",
+      "category": "science",
+      "startX": 36,
+      "startY": 102,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w179",
+      "answer": "МЮЗИКЛ",
+      "clue": "Музыкальное представление, фильм, сочетающие в себе элементы эстрады, оперетты и балета.",
+      "category": "science",
+      "startX": 49,
+      "startY": 84,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w180",
+      "answer": "ПРИДАТОК",
+      "clue": "Дополнение к чему-нибудь, не имеющее самостоятельного значения, добавочная часть при чём-нибудь.",
+      "category": "science",
+      "startX": 27,
+      "startY": 29,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w181",
+      "answer": "СУДОРОГА",
+      "clue": "Резкое и непроизвольное, обычно болезненное, сокращение мышц.",
+      "category": "science",
+      "startX": 31,
+      "startY": 95,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w182",
+      "answer": "ТОРГОВЛЯ",
+      "clue": "Хозяйственная деятельность по обороту, купле и продаже товаров.",
+      "category": "general",
+      "startX": 49,
+      "startY": 66,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w183",
+      "answer": "НИКЕЛЬ",
+      "clue": "Химический элемент, серебристо-белый тугоплавкий металл, широко в технике.",
+      "category": "science",
+      "startX": 40,
+      "startY": 102,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w184",
+      "answer": "СТВОРКА",
+      "clue": "Каждая из двух растворяющихся и затворяющихся половинок какого-нибудь предмета.",
+      "category": "science",
+      "startX": 23,
+      "startY": 2,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w185",
+      "answer": "БЛОКАДА",
+      "clue": "Окружение войск противника, а также изоляция враждебного государства, города с целью прекращения его сношений с внешним миром.",
+      "category": "science",
+      "startX": 27,
+      "startY": 92,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w186",
+      "answer": "ФЕРМЕНТ",
+      "clue": "Белковый катализатор, присутствующий во всех живых клетках.",
+      "category": "science",
+      "startX": 43,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w187",
+      "answer": "БУХГАЛТЕРИЯ",
+      "clue": "Теория и практика счетоводства и документального хозяйственного учёта денежных средств.",
+      "category": "science",
+      "startX": 29,
+      "startY": -2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w188",
+      "answer": "МОЛОДЕЖЬ",
+      "clue": "Молодое поколение, молодые люди.",
+      "category": "general",
+      "startX": 49,
+      "startY": 84,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w189",
+      "answer": "МУСКУЛ",
+      "clue": "Орган тела человека и животного, состоящий из ткани, способной сокращаться.",
+      "category": "science",
+      "startX": 40,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w190",
+      "answer": "ПАТОЛОГИЯ",
+      "clue": "Наука о болезненных процессах в организме.",
+      "category": "science",
+      "startX": 55,
+      "startY": 62,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w191",
+      "answer": "ПОВЫШЕНИЕ",
+      "clue": "Действие или процесс: перевести на более высокую, более ответственную должность.",
+      "category": "general",
+      "startX": 35,
+      "startY": 100,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w192",
+      "answer": "МУТАЦИЯ",
+      "clue": "Изменение наследственных свойств организма.",
+      "category": "science",
+      "startX": 44,
+      "startY": 70,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w193",
+      "answer": "НЕДОСТАТОК",
+      "clue": "Изъян, несовершенство, неправильность в ком-чём-нибудь (аномалия).",
+      "category": "general",
+      "startX": 39,
+      "startY": 105,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w194",
+      "answer": "ПЛЕНУМ",
+      "clue": "Пленарное заседание.",
+      "category": "science",
+      "startX": 22,
+      "startY": 77,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w195",
+      "answer": "ССУДА",
+      "clue": "Средства, предоставляемые в кредит юридическому или физическому лицу.",
+      "category": "science",
+      "startX": 42,
+      "startY": 71,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w196",
+      "answer": "АЛЛЕРГИЯ",
+      "clue": "Изменённая реактивность организма, вызываемая какими-нибудь чуждыми организму веществами и выражающаяся различными болезненными состояниями.",
+      "category": "science",
+      "startX": 18,
+      "startY": 97,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w197",
+      "answer": "СУЩНОСТЬ",
+      "clue": "В философии: внутреннее содержание предмета, обнаруживающееся во внешних формах его существования.",
+      "category": "general",
+      "startX": 28,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w198",
+      "answer": "АРИФМЕТИКА",
+      "clue": "Раздел математики, изучающий простейшие свойства чисел, выраженных цифрами, и действия над ними.",
+      "category": "science",
+      "startX": 17,
+      "startY": 74,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w199",
+      "answer": "РЕФЛЕКС",
+      "clue": "Непроизвольная реакция организма на внешние или внутренние раздражители.",
+      "category": "science",
+      "startX": 13,
+      "startY": 57,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w200",
+      "answer": "ЦЕМЕНТ",
+      "clue": "Порошкообразный вяжущий материал, входящий в состав бетона, железобетона и строительных растворов.",
+      "category": "science",
+      "startX": 44,
+      "startY": 74,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w201",
+      "answer": "РАЗМНОЖЕНИЕ",
+      "clue": "Свойство организмов воспроизводить себе подобных.",
+      "category": "science",
+      "startX": 52,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w202",
+      "answer": "ТУБЕРКУЛЕЗ",
+      "clue": "Инфекционная болезнь, часто хроническая, вызываемая особой палочковидной бактерией и поражающая лёгкие, а также кости, суставы, кишечник и другие органы.",
+      "category": "science",
+      "startX": 27,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w203",
+      "answer": "ОДЕКОЛОН",
+      "clue": "Гигиеническое и освежающее средство спиртовой раствор душистых веществ.",
+      "category": "science",
+      "startX": 52,
+      "startY": 80,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w204",
+      "answer": "РЕАКТОР",
+      "clue": "Аппарат или установка, в которой протекает физическая (ядерная) или химическая реакция.",
+      "category": "science",
+      "startX": 51,
+      "startY": 82,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w205",
+      "answer": "СОЗВЕЗДИЕ",
+      "clue": "Один из 88 участков, на которые разделено звёздное небо для удобства ориентировки и обозначения звёзд; отдельная группа звёзд.",
+      "category": "science",
+      "startX": 51,
+      "startY": 80,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w206",
+      "answer": "АСТРОНОМИЯ",
+      "clue": "Наука о космических телах, образуемых ими системах и о Вселенной в целом.",
+      "category": "science",
+      "startX": 35,
+      "startY": 98,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w207",
+      "answer": "ОКИСЛЕНИЕ",
+      "clue": "Химическая реакция соединения вещества с кислородом или с другим веществом, способным принимать электроны.",
+      "category": "science",
+      "startX": 48,
+      "startY": 104,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w208",
+      "answer": "ПОПУТЧИК",
+      "clue": "Спутник в пути, в дороге.",
+      "category": "science",
+      "startX": 53,
+      "startY": 62,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w209",
+      "answer": "СКОБКА",
+      "clue": "Письменный или печатный знак, обычно парный, служащий для обособления какой-нибудь части текста, а в математике для обозначения порядка выполнения математических действий.",
+      "category": "science",
+      "startX": 33,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w210",
+      "answer": "ФЕЛЬДШЕР",
+      "clue": "Лицо со средним медицинским образованием, помощник врача.",
+      "category": "science",
+      "startX": -16,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w211",
+      "answer": "ХИРУРГИЯ",
+      "clue": "Раздел медицины, занимающийся болезнями, которые требуют оперативных 2 методов лечения.",
+      "category": "science",
+      "startX": 43,
+      "startY": 87,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w212",
+      "answer": "АСТРОНОМ",
+      "clue": "Специалист по астрономии.",
+      "category": "science",
+      "startX": 47,
+      "startY": 107,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w213",
+      "answer": "ВНУТРЕННОСТЬ",
+      "clue": "То, что находится внутри чего-нибудь, внутреннее помещение.",
+      "category": "science",
+      "startX": 51,
+      "startY": 88,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w214",
+      "answer": "ОЗНОБ",
+      "clue": "Дрожь при лихорадке, болезненное ощущение холода.",
+      "category": "science",
+      "startX": 26,
+      "startY": 2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w215",
+      "answer": "ПРИПАДОК",
+      "clue": "Внезапное и обычно повторяющееся острое проявление какой-нибудь болезни (потеря сознания, судороги).",
+      "category": "science",
+      "startX": 50,
+      "startY": 21,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w216",
+      "answer": "ПРОТЕЗ",
+      "clue": "Приспособление, изготовленное в форме какой-нибудь части тела или дублирующее утраченный орган.",
+      "category": "science",
+      "startX": 49,
+      "startY": 12,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w217",
+      "answer": "СИНОД",
+      "clue": "В старой России: высшее учреждение, управляющее православной церковью; в настоящее время совещательный орган при патриархе Московском и Всея Руси.",
+      "category": "science",
+      "startX": 8,
+      "startY": 45,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w218",
+      "answer": "СЛЕДОВАТЕЛЬ",
+      "clue": "Должностное лицо, производящее предварительное следствие.",
+      "category": "general",
+      "startX": 11,
+      "startY": 83,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w219",
+      "answer": "УГЛЕРОД",
+      "clue": "Химический элемент, важнейшая составная часть всех органических веществ.",
+      "category": "science",
+      "startX": 48,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w220",
+      "answer": "СЕЛЬСОВЕТ",
+      "clue": "Сельский Совет народных депутатов - представительный орган государственной власти в сельском районе.",
+      "category": "science",
+      "startX": 12,
+      "startY": 81,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w221",
+      "answer": "ФИЗИОЛОГИЯ",
+      "clue": "Наука о жизнедеятельности организма, его клеток, органов, функциональных систем.",
+      "category": "science",
+      "startX": -16,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w222",
+      "answer": "ОПИСАНИЕ",
+      "clue": "Сочинение, изложение, в котором что-нибудь описывается.",
+      "category": "general",
+      "startX": -18,
+      "startY": 28,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w223",
+      "answer": "УКСУС",
+      "clue": "Водный раствор уксусной кислоты жидкость с резким кислым вкусом, как острая приправа к пище, для консервирования продуктов.",
+      "category": "science",
+      "startX": 38,
+      "startY": 10,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w224",
+      "answer": "НАРКОМАНИЯ",
+      "clue": "Болезнь, характеризующаяся непреодолимым влечением к наркотикам, приводящая к тяжёлым нарушениям функций организма.",
+      "category": "science",
+      "startX": 52,
+      "startY": 87,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w225",
+      "answer": "ЗАРОДЫШ",
+      "clue": "У человека и животных, а также у высших семенных растений: организм на ранней ступени развития, живущий за счёт материнского организма либо питательных веществ в яйцеклетке.",
+      "category": "science",
+      "startX": 29,
+      "startY": 33,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w226",
+      "answer": "ПРОСТУДА",
+      "clue": "Болезнь, вызванная охлаждением организма; само такое охлаждение.",
+      "category": "science",
+      "startX": 50,
+      "startY": 92,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w227",
+      "answer": "ТРАГЕДИЯ",
+      "clue": "Драматическое произведение, изображающее напряжённую и неразрешимую коллизию, личную или общественную катастрофу и обычно оканчивающееся гибелью героя.",
+      "category": "cinema",
+      "startX": -9,
+      "startY": 19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w228",
+      "answer": "ЛУКОВИЦА",
+      "clue": "У некоторых лилейных растений: шарообразно утолщённая (обычно подземная) часть побега из плотно прилегающих друг к другу слоёв.",
+      "category": "science",
+      "startX": 24,
+      "startY": 102,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w229",
+      "answer": "ЭКСПОРТЕР",
+      "clue": "Лицо, учреждение или государство, производящее вывоз товаров за границу.",
+      "category": "science",
+      "startX": 34,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w230",
+      "answer": "КЛЕТОЧКА",
+      "clue": "Уменьшительно-ласковая форма к слову «клетка».",
+      "category": "science",
+      "startX": 1,
+      "startY": 20,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w231",
+      "answer": "ПАРТКОМ",
+      "clue": "Комитет, избираемый партийной организацией для ведения текущей работы (в СССР).",
+      "category": "science",
+      "startX": 11,
+      "startY": 78,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w232",
+      "answer": "ФЕЙЕРВЕРК",
+      "clue": "Во время торжеств, празднеств: высоко взлетающие из ракеты декоративные огни.",
+      "category": "science",
+      "startX": 45,
+      "startY": 112,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w233",
+      "answer": "ВОЗБУДИТЕЛЬ",
+      "clue": "Тот, кто возбудил, возбуждает кого-что-нибудь.",
+      "category": "science",
+      "startX": 56,
+      "startY": 20,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w234",
+      "answer": "РЕАНИМАЦИЯ",
+      "clue": "Оживление организма в период агонии и клинической смерти.",
+      "category": "science",
+      "startX": 31,
+      "startY": 62,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w235",
+      "answer": "ЗАПОЙ",
+      "clue": "Периодическое продолжительное пьянство вследствие болезненного влечения к алкоголю.",
+      "category": "science",
+      "startX": 36,
+      "startY": 94,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w236",
+      "answer": "КАЛЬЦИЙ",
+      "clue": "Химический элемент, мягкий серебристо-белый металл.",
+      "category": "science",
+      "startX": 26,
+      "startY": 102,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w237",
+      "answer": "ПОЭТИКА",
+      "clue": "Теория литературы, учение о поэтическом творчестве.",
+      "category": "science",
+      "startX": 7,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w238",
+      "answer": "АССАМБЛЕЯ",
+      "clue": "Общее собрание какой-нибудь международной организации; её высший орган.",
+      "category": "science",
+      "startX": -14,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w239",
+      "answer": "ГЕРОИН",
+      "clue": "Сильнодействующий наркотик, вырабатываемый из опийного мака.",
+      "category": "science",
+      "startX": 46,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w240",
+      "answer": "ГОРЯЧКА",
+      "clue": "Сильное возбуждение, азарт, спешка в каком-нибудь деле.",
+      "category": "science",
+      "startX": 61,
+      "startY": 84,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w241",
+      "answer": "ИНЪЕКЦИЯ",
+      "clue": "Введение лекарственного раствора непосредственно под кожу, в мышцу, в вену.",
+      "category": "science",
+      "startX": -12,
+      "startY": 28,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w242",
+      "answer": "ПЕРЕВОЗЧИК",
+      "clue": "Человек, который занимается перевозом через реку на лодке, пароме.",
+      "category": "science",
+      "startX": 41,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w243",
+      "answer": "ПОЗВОНОК",
+      "clue": "Отдельный костный или хрящевой элемент позвоночника.",
+      "category": "science",
+      "startX": -18,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w244",
+      "answer": "ФИЛЬТРАЦИЯ",
+      "clue": "Просачивание, естественное процеживание жидкостей, газов через пористые вещества.",
+      "category": "science",
+      "startX": 46,
+      "startY": 48,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w245",
+      "answer": "ШТУКАТУРКА",
+      "clue": "Масса густого известкового, цементного и гипсового раствора с песком, для отделки стен, конструкций, а также засохший слой такого раствора.",
+      "category": "science",
+      "startX": 29,
+      "startY": 39,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w246",
+      "answer": "ЭКСТРАКТ",
+      "clue": "Вещество, извлеченное из растительной или животной ткани с помощью какого-либо растворителя и сгущенное затем путем выпаривания; вытяжка.",
+      "category": "science",
+      "startX": 52,
+      "startY": 43,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w247",
+      "answer": "АВТОМАТИКА",
+      "clue": "Отрасль науки и техники, разрабатывающая теорию и методы автоматизации производственных процессов.",
+      "category": "science",
+      "startX": 50,
+      "startY": 111,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w248",
+      "answer": "НАТРИЙ",
+      "clue": "Химический элемент, мягкий серебристо-белый лёгкий металл.",
+      "category": "science",
+      "startX": 31,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w249",
+      "answer": "ЭКСПЕРИМЕНТ",
+      "clue": "Научно поставленный опыт.",
+      "category": "general",
+      "startX": 49,
+      "startY": 97,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w250",
+      "answer": "ВАЛЕНТНОСТЬ",
+      "clue": "Способность атома (или атомной группы) образовывать химические связи с другими атомами (или атомными группами).",
+      "category": "science",
+      "startX": 24,
+      "startY": 100,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w251",
+      "answer": "РИТОРИКА",
+      "clue": "Теория ораторского искусства.",
+      "category": "science",
+      "startX": 54,
+      "startY": 69,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w252",
+      "answer": "КАПСУЛА",
+      "clue": "Герметически закрытое вместилище.",
+      "category": "science",
+      "startX": 38,
+      "startY": 38,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w253",
+      "answer": "ПОСТОЯНСТВО",
+      "clue": "Неизменность в каком-нибудь отношении каких-нибудь свойств, качеств, элементов.",
+      "category": "science",
+      "startX": 32,
+      "startY": -11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w254",
+      "answer": "ШИЗОФРЕНИЯ",
+      "clue": "Психическая болезнь, характеризующаяся изменением личности, разнообразными болезненными симптомами, хроническим течением.",
+      "category": "science",
+      "startX": 55,
+      "startY": 96,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w255",
+      "answer": "ИСТОЩЕНИЕ",
+      "clue": "Крайняя слабость, изнурённость вследствие нарушения нормального питания или нормальных функций организма.",
+      "category": "science",
+      "startX": 50,
+      "startY": 118,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w256",
+      "answer": "КРЕМНИЙ",
+      "clue": "Химический элемент, тёмно-серые кристаллы с металлическим блеском, одна из главных составных частей горных пород.",
+      "category": "science",
+      "startX": 58,
+      "startY": 68,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w257",
+      "answer": "НЕЙРОН",
+      "clue": "Клетка, способная вырабатывать нервные импульсы и передавать их другим клеткам.",
+      "category": "science",
+      "startX": 54,
+      "startY": 102,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w258",
+      "answer": "ЭМАЛЬ",
+      "clue": "Непрозрачная стекловидная масса, служащая для покрытия металлических предметов с целью предохранения их от окисления.",
+      "category": "science",
+      "startX": 49,
+      "startY": 97,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w259",
+      "answer": "ВОСПИТАНИЕ",
+      "clue": "Навыки поведения, привитые семьёй, школой, средой и проявляющиеся в общественной жизни.",
+      "category": "general",
+      "startX": 58,
+      "startY": 101,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w260",
+      "answer": "КАЛИЙ",
+      "clue": "Химический элемент, мягкий металл серебристо-белого цвета.",
+      "category": "science",
+      "startX": 60,
+      "startY": 69,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w261",
+      "answer": "НАЧАЛЬСТВО",
+      "clue": "Администрация, начальники.",
+      "category": "general",
+      "startX": 18,
+      "startY": 94,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w262",
+      "answer": "ОКСИД",
+      "clue": "Соединение химического элемента с кислородом.",
+      "category": "science",
+      "startX": 53,
+      "startY": 111,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w263",
+      "answer": "ПРОФЕССИЯ",
+      "clue": "Основной род занятий, трудовой деятельности.",
+      "category": "general",
+      "startX": 41,
+      "startY": 9,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w264",
+      "answer": "СПЕРМА",
+      "clue": "Семенная жидкость, вырабатываемая мужскими половыми органами и содержащая половые клетки.",
+      "category": "science",
+      "startX": 13,
+      "startY": 95,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w265",
+      "answer": "РАСТВОРИТЕЛЬ",
+      "clue": "Вещество, растворяющее в себе какое-нибудь другое вещество.",
+      "category": "science",
+      "startX": 29,
+      "startY": -8,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w266",
+      "answer": "УГЛЕВОДОРОД",
+      "clue": "Химическое соединение углерода и водорода.",
+      "category": "science",
+      "startX": 45,
+      "startY": 109,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w267",
+      "answer": "УСТРОИТЕЛЬ",
+      "clue": "Тот, кто устраивает, организует что-нибудь.",
+      "category": "science",
+      "startX": 27,
+      "startY": 42,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w268",
+      "answer": "АЛГЕБРА",
+      "clue": "Раздел математики, изучающий такие качества величин, которые вытекают из отношений между величинами и не зависят от их природы.",
+      "category": "science",
+      "startX": -17,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w269",
+      "answer": "ОКОНЧАНИЕ",
+      "clue": "Конец, завершающая часть чего-нибудь.",
+      "category": "general",
+      "startX": 48,
+      "startY": 71,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w270",
+      "answer": "СПАЗМ",
+      "clue": "Судорога, судорожное сжатие, сокращение мышц конечностей или мышечной стенки полого органа.",
+      "category": "science",
+      "startX": 47,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w271",
+      "answer": "ТЕЛЕЦ",
+      "clue": "Одно из двенадцати зодиакальных созвездий, расположенное в Северном полушарии.",
+      "category": "science",
+      "startX": 14,
+      "startY": 54,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w272",
+      "answer": "НЕЙТРОН",
+      "clue": "Электрически нейтральная элементарная частица с массой, почти равной массе протона.",
+      "category": "science",
+      "startX": 48,
+      "startY": 77,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w273",
+      "answer": "ПРОТОН",
+      "clue": "Элементарная частица, имеющая положительный заряд и входящая в состав всех атомных ядер.",
+      "category": "science",
+      "startX": 50,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w274",
+      "answer": "ДИАБЕТ",
+      "clue": "Название ряда заболеваний, вызванных нарушением обмена веществ.",
+      "category": "science",
+      "startX": 48,
+      "startY": 120,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w275",
+      "answer": "КОНСПИРАЦИЯ",
+      "clue": "Методы, применяемые нелегальной организацией для сохранения в тайне своей деятельности и членов; соблюдение тайны.",
+      "category": "science",
+      "startX": 22,
+      "startY": -6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w276",
+      "answer": "ПРОТИВОГАЗ",
+      "clue": "Прибор для защиты органов дыхания, глаз и лица человека от отравляющих и радиоактивных веществ, бактерий, вирусов.",
+      "category": "science",
+      "startX": 7,
+      "startY": 87,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w277",
+      "answer": "РТУТЬ",
+      "clue": "Серебристый жидкий тяжелый металл, применяемый в термометрах.",
+      "category": "science",
+      "startX": 16,
+      "startY": 80,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w278",
+      "answer": "СИФИЛИС",
+      "clue": "Инфекционная венерическая болезнь.",
+      "category": "science",
+      "startX": 13,
+      "startY": 95,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w279",
+      "answer": "ВЕЛИЧИНА",
+      "clue": "Размер, объём, протяжённость предмета.",
+      "category": "general",
+      "startX": 40,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w280",
+      "answer": "ИНГРЕДИЕНТ",
+      "clue": "Составная часть чего-нибудь (вещества, смеси).",
+      "category": "science",
+      "startX": 58,
+      "startY": 109,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w281",
+      "answer": "ИНИЦИАТИВА",
+      "clue": "Почин, внутреннее побуждение к новым формам деятельности, предприимчивость.",
+      "category": "general",
+      "startX": 64,
+      "startY": 109,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w282",
+      "answer": "КОРРОЗИЯ",
+      "clue": "Разрушение, разъедание твёрдых тел, вызванное химическими и электрохимическими процессами.",
+      "category": "science",
+      "startX": 38,
+      "startY": 11,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w283",
+      "answer": "КОСМОДРОМ",
+      "clue": "Комплекс сооружений и технических средств для запуска космических кораблей, искусственных спутников Земли и других космических аппаратов.",
+      "category": "science",
+      "startX": 16,
+      "startY": 89,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w284",
+      "answer": "СОВЕСТЬ",
+      "clue": "Чувство нравственной ответственности за своё поведение перед окружающими людьми, обществом.",
+      "category": "general",
+      "startX": 26,
+      "startY": 85,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w285",
+      "answer": "ЧЕЛОВЕЧЕСТВО",
+      "clue": "Люди, человеческий.",
+      "category": "general",
+      "startX": 61,
+      "startY": 88,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w286",
+      "answer": "ГОРОСКОП",
+      "clue": "В астрологии: таблица взаимного расположения планет и звёзд, служащая для предсказаний чьей-нибудь судьбы, об исходе какого-нибудь события.",
+      "category": "science",
+      "startX": 60,
+      "startY": 109,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w287",
+      "answer": "РУБЕЦ",
+      "clue": "Плотное образование из соединительной ткани, след на теле, на каком-нибудь органе от зажившей раны, язвы, разрыва, разреза.",
+      "category": "science",
+      "startX": 44,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w288",
+      "answer": "МОРФОЛОГИЯ",
+      "clue": "В названиях некоторых естественных наук: строение, форма.",
+      "category": "science",
+      "startX": 9,
+      "startY": 86,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w289",
+      "answer": "ОБСЕРВАТОРИЯ",
+      "clue": "Научное учреждение, оборудованное для астрономических, метеорологических, геофизических наблюдений.",
+      "category": "science",
+      "startX": -1,
+      "startY": 94,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w290",
+      "answer": "ПРОКОЛ",
+      "clue": "Сквозное отверстие, сделанное чем-нибудь колющим.",
+      "category": "science",
+      "startX": 3,
+      "startY": 93,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w291",
+      "answer": "ХОБОТ",
+      "clue": "У некоторых млекопитающих: подвижный носовой придаток, выполняющий обонятельную, осязательную (у слонов также и хватательную) функции.",
+      "category": "science",
+      "startX": 54,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w292",
+      "answer": "ЖЕЛТОК",
+      "clue": "Окружённое белком густое жёлтое вещество птичьего яйца.",
+      "category": "science",
+      "startX": 62,
+      "startY": 108,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w293",
+      "answer": "НЕДОМОГАНИЕ",
+      "clue": "Болезненное состояние, ощущение нездоровья.",
+      "category": "science",
+      "startX": 51,
+      "startY": 94,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w294",
+      "answer": "ПРОФКОМ",
+      "clue": "Профсоюзный комитет - выборный орган первичной профсоюзной организации.",
+      "category": "science",
+      "startX": 27,
+      "startY": 32,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w295",
+      "answer": "СКАФАНДР",
+      "clue": "Герметический костюм, обеспечивающий жизнедеятельность человека во время пребывания под водой, на большой высоте, в космосе.",
+      "category": "science",
+      "startX": 39,
+      "startY": 79,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w296",
+      "answer": "СОВЕЩАНИЕ",
+      "clue": "Заседание, собрание, посвящённое обсуждению какого-нибудь специального вопроса.",
+      "category": "nature",
+      "startX": 71,
+      "startY": 86,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w297",
+      "answer": "ЧЛЕНИК",
+      "clue": "У некоторых беспозвоночных животных: одна из частей, на которые членится тело; один из участков некоторых растительных организмов.",
+      "category": "science",
+      "startX": 67,
+      "startY": 88,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w298",
+      "answer": "АГОНИЯ",
+      "clue": "Предсмертное состояние организма.",
+      "category": "science",
+      "startX": 42,
+      "startY": 92,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w299",
+      "answer": "ИМПОРТЕР",
+      "clue": "Лицо или организация, импортирующие что-нибудь.",
+      "category": "science",
+      "startX": 64,
+      "startY": 116,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w300",
+      "answer": "КОМИССАРИАТ",
+      "clue": "Учреждение, во главе которого стоит комиссар.",
+      "category": "science",
+      "startX": 66,
+      "startY": 86,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w301",
+      "answer": "КОСМОНАВТИКА",
+      "clue": "Теория и практика полётов в космос.",
+      "category": "science",
+      "startX": 43,
+      "startY": 103,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w302",
+      "answer": "ОНАНИЗМ",
+      "clue": "Искусственное возбуждение своих половых органов для удовлетворения полового чувства.",
+      "category": "science",
+      "startX": 67,
+      "startY": 116,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w303",
+      "answer": "ПСИХИАТРИЯ",
+      "clue": "Раздел медицины, занимающийся психическими болезнями и их лечением.",
+      "category": "science",
+      "startX": 52,
+      "startY": 26,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w304",
+      "answer": "ФОСФОР",
+      "clue": "Химический элемент, содержащийся в некоторых минералах, в костях животных, в животных и растительных тканях.",
+      "category": "science",
+      "startX": 45,
+      "startY": 112,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w305",
+      "answer": "КЛАДБИЩЕ",
+      "clue": "Место погребения умерших.",
+      "category": "nature",
+      "startX": -12,
+      "startY": 32,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w306",
+      "answer": "ПЕТЛИЦА",
+      "clue": "Обмётанная или нашивная петля (обычно на борту мужской одежды как элемент отделки, украшения или как нагрудный знак отличия;).",
+      "category": "science",
+      "startX": 26,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w307",
+      "answer": "САМОРОДОК",
+      "clue": "Кусок или крупное зерно ископаемого металла в химически чистом виде.",
+      "category": "science",
+      "startX": 1,
+      "startY": 94,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w308",
+      "answer": "УЛИТКА",
+      "clue": "Медленно передвигающийся моллюск, обычно имеющий раковину.",
+      "category": "science",
+      "startX": 35,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w309",
+      "answer": "АНТРОПОЛОГИЯ",
+      "clue": "Наука о биологической природе человека.",
+      "category": "science",
+      "startX": 71,
+      "startY": 113,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w310",
+      "answer": "ГОРТАНЬ",
+      "clue": "Верхняя часть горла между глоткой и трахеей, орган дыхания и образования голоса.",
+      "category": "science",
+      "startX": 14,
+      "startY": 87,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w311",
+      "answer": "КОНФЕРЕНЦИЯ",
+      "clue": "Большое собрание, совещание представителей каких-нибудь государств, организаций, групп.",
+      "category": "general",
+      "startX": 18,
+      "startY": -9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w312",
+      "answer": "КРАХМАЛ",
+      "clue": "Углевод, накапливающийся в клетках в виде зёрен.",
+      "category": "science",
+      "startX": 21,
+      "startY": 0,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w313",
+      "answer": "ОБЛУЧЕНИЕ",
+      "clue": "Воздействие на живой организм какого-нибудь излучения.",
+      "category": "science",
+      "startX": 57,
+      "startY": 111,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w314",
+      "answer": "ПОТОЛОК",
+      "clue": "Верхнее внутреннее покрытие помещения.",
+      "category": "tech",
+      "startX": 24,
+      "startY": -4,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w315",
+      "answer": "СОКРАЩЕНИЕ",
+      "clue": "Сокращённое обозначение чего-нибудь.",
+      "category": "cinema",
+      "startX": -6,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w316",
+      "answer": "ФУГАС",
+      "clue": "Заряд взрывчатого вещества, закладываемый в землю или под воду и взрывающийся от удара, зажигания или другого действия.",
+      "category": "science",
+      "startX": 5,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w317",
+      "answer": "АММИАК",
+      "clue": "Бесцветный газ с едким запахом, соединение азота с водородом.",
+      "category": "science",
+      "startX": -9,
+      "startY": 21,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w318",
+      "answer": "ИЗОТОП",
+      "clue": "Атом химического элемента, отличающийся от другого атома того же элемента своей массой.",
+      "category": "science",
+      "startX": 16,
+      "startY": -8,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w319",
+      "answer": "МАРЛЯ",
+      "clue": "Тонкая хлопчатобумажная ткань из редко сплетённых нитей, применяемая образом в медицине.",
+      "category": "science",
+      "startX": 52,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w320",
+      "answer": "МЕДПУНКТ",
+      "clue": "Кабинет первой доврачебной помощи на предприятии или в селе.",
+      "category": "science",
+      "startX": -9,
+      "startY": 30,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w321",
+      "answer": "АНАРХИСТ",
+      "clue": "Сторонник анархизма, член анархической организации.",
+      "category": "science",
+      "startX": -5,
+      "startY": 0,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w322",
+      "answer": "АНАРХИЯ",
+      "clue": "Безвластие, отсутствие всякого управления.",
+      "category": "science",
+      "startX": 65,
+      "startY": 34,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w323",
+      "answer": "ПОМОЩНИК",
+      "clue": "Тот, кто помогает кому-нибудь в чём-нибудь.",
+      "category": "general",
+      "startX": 0,
+      "startY": 101,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w324",
+      "answer": "СЕЛЕЗЕНКА",
+      "clue": "У животных и человека: расположенный в брюшной полости орган, участвующий в кроветворении и обмене веществ.",
+      "category": "science",
+      "startX": 32,
+      "startY": -4,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w325",
+      "answer": "ТРАГИЗМ",
+      "clue": "Трагический элемент в художественном произведении.",
+      "category": "science",
+      "startX": 35,
+      "startY": 87,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w326",
+      "answer": "КОНСТРУКЦИЯ",
+      "clue": "Состав и взаимное расположение частей какого-нибудь построения, сооружения, механизма, а также само такое построение, сооружение, машина с таким устройством.",
+      "category": "general",
+      "startX": 69,
+      "startY": 114,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w327",
+      "answer": "МЕЛАНХОЛИЯ",
+      "clue": "Болезненно-угнетённое состояние, тоска, хандра.",
+      "category": "science",
+      "startX": 58,
+      "startY": 71,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w328",
+      "answer": "ОЛОВО",
+      "clue": "Химический элемент, мягкий ковкий серебристо-белый металл.",
+      "category": "science",
+      "startX": 12,
+      "startY": 99,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w329",
+      "answer": "РАЗДРАЖИТЕЛЬ",
+      "clue": "Фактор, вызывающий в организме какую-нибудь реакцию, раздражение.",
+      "category": "science",
+      "startX": 74,
+      "startY": 114,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w330",
+      "answer": "ВЫТРЕЗВИТЕЛЬ",
+      "clue": "Медицинское учреждение для вытрезвления.",
+      "category": "science",
+      "startX": 62,
+      "startY": 42,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w331",
+      "answer": "ГЛЮКОЗА",
+      "clue": "Виноградный сахар, содержащийся в плодах, мёде и животных организмах.",
+      "category": "science",
+      "startX": 57,
+      "startY": 85,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w332",
+      "answer": "ЗЕМСТВО",
+      "clue": "В России до революции: орган местного сельского самоуправления с преобладанием в нём дворянства.",
+      "category": "science",
+      "startX": 54,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w333",
+      "answer": "КЛИЗМА",
+      "clue": "Медицинская процедура - введение жидкости в кишечник через задний проход в лечебных или диагностических целях.",
+      "category": "science",
+      "startX": 62,
+      "startY": 113,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w334",
+      "answer": "ПЕРЕГАР",
+      "clue": "Неприятный запах, вкус во рту после выпитого (обычно накануне) спиртного, при похмелье.",
+      "category": "science",
+      "startX": 71,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w335",
+      "answer": "ПОЯВЛЕНИЕ",
+      "clue": "Действие или процесс: возникнуть, начаться.",
+      "category": "general",
+      "startX": 64,
+      "startY": 70,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w336",
+      "answer": "СКЛЕРОЗ",
+      "clue": "Уплотнение органов вследствие перерождения их ткани в твёрдую соединительную ткань, в плотную массу.",
+      "category": "science",
+      "startX": 12,
+      "startY": 85,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w337",
+      "answer": "СТЕНГАЗЕТА",
+      "clue": "Стенная газета - вывешиваемая на стене рукописная или машинописная газета орган местной общественной организации.",
+      "category": "science",
+      "startX": 76,
+      "startY": 85,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w338",
+      "answer": "ПУТЕШЕСТВИЕ",
+      "clue": "Поездка или передвижение пешком по каким-нибудь местам, странам (обычно для ознакомления или отдыха).",
+      "category": "geography",
+      "startX": 8,
+      "startY": -3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w339",
+      "answer": "ТРАНСПОРТ",
+      "clue": "Отрасль народного хозяйства, связанная с перевозкой людей и грузов, а также тот или иной вид перевозочных средств.",
+      "category": "tech",
+      "startX": 73,
+      "startY": 118,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w340",
+      "answer": "БРОЖЕНИЕ",
+      "clue": "Процесс расщепления органических веществ под действием микроорганизмов или выделенных из них ферментов.",
+      "category": "science",
+      "startX": 60,
+      "startY": 78,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w341",
+      "answer": "ДИФФУЗИЯ",
+      "clue": "Взаимное проникновение частиц одного вещества в другое при их соприкосновении.",
+      "category": "science",
+      "startX": 48,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w342",
+      "answer": "ДОПИНГ",
+      "clue": "Средство, на короткое время искусственно взбадривающее организм.",
+      "category": "science",
+      "startX": 23,
+      "startY": 107,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w343",
+      "answer": "ЗВЕЗДОЧЕТ",
+      "clue": "Тот, кто предсказывает судьбу по звездам; астролог.",
+      "category": "science",
+      "startX": 63,
+      "startY": 73,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w344",
+      "answer": "КАЗНАЧЕЙСТВО",
+      "clue": "Государственный финансовый орган, ведающий хранением и использованием денежных средств, исполнением бюджета.",
+      "category": "science",
+      "startX": 69,
+      "startY": 68,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w345",
+      "answer": "КОМСОРГ",
+      "clue": "Комсомольский организатор - выборный руководитель первичной комсомольской организации.",
+      "category": "science",
+      "startX": 39,
+      "startY": -4,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w346",
+      "answer": "КОНТУЗИЯ",
+      "clue": "Ушиб или травма организма без повреждения наружных покровов тела.",
+      "category": "science",
+      "startX": 32,
+      "startY": 26,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w347",
+      "answer": "ПЕРЕПОНКА",
+      "clue": "Тонкая упругая плёнка перегородка, оболочка в живом организме.",
+      "category": "science",
+      "startX": 69,
+      "startY": 47,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w348",
+      "answer": "ПОЛУЧЕНИЕ",
+      "clue": "Действие или процесс: подвергнуться выговору, наказанию.",
+      "category": "general",
+      "startX": 6,
+      "startY": 55,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w349",
+      "answer": "ПОЭЗИЯ",
+      "clue": "Словесное художественное творчество, стихотворное.",
+      "category": "general",
+      "startX": 7,
+      "startY": 87,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w350",
+      "answer": "СЛЮНИ",
+      "clue": "Слюна (обычно — выделившаяся).",
+      "category": "science",
+      "startX": 37,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w351",
+      "answer": "АКУСТИКА",
+      "clue": "Раздел физики, изучающий звук.",
+      "category": "science",
+      "startX": 76,
+      "startY": 46,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w352",
+      "answer": "АОРТА",
+      "clue": "Главная, самая крупная артерия, питающая артериальной кровью все ткани и органы тела.",
+      "category": "science",
+      "startX": 61,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w353",
+      "answer": "ГЕМОРРОЙ",
+      "clue": "Болезнь расширение вен нижней части прямой кишки.",
+      "category": "science",
+      "startX": 52,
+      "startY": 58,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w354",
+      "answer": "ЗАЧАТОК",
+      "clue": "Остаток недоразвитого органа в организме, рудимент.",
+      "category": "science",
+      "startX": 58,
+      "startY": 60,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w355",
+      "answer": "МЕНСТРУАЦИЯ",
+      "clue": "Ежемесячные выделения крови из матки женщины (а также у самок приматов).",
+      "category": "science",
+      "startX": 61,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w356",
+      "answer": "ПИГМЕНТ",
+      "clue": "Окрашенное вещество в организме, участвующее в его жизнедеятельности и придающее цвет коже, волосам, чешуе, цветкам, листьям.",
+      "category": "science",
+      "startX": 74,
+      "startY": 85,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w357",
+      "answer": "ПЛАСТИЛИН",
+      "clue": "Пластичный материал для лепки, состоящий из глины и воска с добавлением жиров, вазелина и других веществ, препятствующих высыханию.",
+      "category": "science",
+      "startX": 69,
+      "startY": 47,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w358",
+      "answer": "ПЛАСТИНКА",
+      "clue": "Диск со звуковой записью для проигрывания и прослушивания.",
+      "category": "nature",
+      "startX": 63,
+      "startY": 36,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w359",
+      "answer": "СИМБИОЗ",
+      "clue": "Сожительство двух организмов разных видов, обычно приносящее им взаимную пользу.",
+      "category": "science",
+      "startX": 39,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w360",
+      "answer": "СТИМУЛЯТОР",
+      "clue": "Устройство для стимуляции чего-нибудь.",
+      "category": "science",
+      "startX": 75,
+      "startY": 93,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w361",
+      "answer": "КРЕСТЬЯНИН",
+      "clue": "Сельский житель, занимающийся возделыванием сельскохозяйственных культур и разведением сельскохозяйственных животных как своей основной работой.",
+      "category": "nature",
+      "startX": 7,
+      "startY": 101,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w362",
+      "answer": "ПАРТБЮРО",
+      "clue": "Партийное бюро - руководящий выборный орган первичной организации КПСС.",
+      "category": "science",
+      "startX": 81,
+      "startY": 115,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w363",
+      "answer": "РАССТОЯНИЕ",
+      "clue": "Пространство, разделяющее два пункта, промежуток между чем-нибудь (; также: не допускать близости, сближения).",
+      "category": "general",
+      "startX": 48,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w364",
+      "answer": "СТАБИЛИЗАТОР",
+      "clue": "Прибор, устройство для придания устойчивости, постоянного положения, состояния чего-нибудь (в автоматике, в авиации), для стабилизации какого-нибудь процесса.",
+      "category": "science",
+      "startX": 61,
+      "startY": 19,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w365",
+      "answer": "ФОТОСИНТЕЗ",
+      "clue": "У растений и некоторых микроорганизмов: биологический процесс превращения лучистой энергии Солнца в органическую (химическую) энергию.",
+      "category": "science",
+      "startX": 43,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w366",
+      "answer": "ЧАХОТКА",
+      "clue": "Прогрессирующее истощение организма при туберкулёзе лёгких.",
+      "category": "science",
+      "startX": 63,
+      "startY": 38,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w367",
+      "answer": "ГАНГСТЕР",
+      "clue": "Участник тайной разветвлённой организации преступников.",
+      "category": "science",
+      "startX": 76,
+      "startY": 89,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w368",
+      "answer": "КАНВА",
+      "clue": "Редкая сетчатая, накрахмаленная или проклеенная ткань для вышивания по клеткам.",
+      "category": "science",
+      "startX": 69,
+      "startY": 68,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w369",
+      "answer": "НАПОЛНИТЕЛЬ",
+      "clue": "Вещество, материал, которым наполняют, дополняют, уплотняют что-нибудь.",
+      "category": "science",
+      "startX": 7,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w370",
+      "answer": "ПОЛНОЛУНИЕ",
+      "clue": "Одна из фаз Луны, когда Луна обращена к Земле своей освещённой стороной и имеет вид диска.",
+      "category": "science",
+      "startX": 4,
+      "startY": 110,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w371",
+      "answer": "ЦЕЛЛЮЛОЗА",
+      "clue": "Вещество, получаемое из химически обработанной древесины и стеблей некоторых растений и служащее для производства бумаги, искусственного шелка, также взрывчатых веществ и тому подобное.",
+      "category": "science",
+      "startX": 77,
+      "startY": 120,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w372",
+      "answer": "АЦЕТОН",
+      "clue": "Бесцветная горючая жидкость, употребляемая в технике и медицине, а также как растворитель.",
+      "category": "science",
+      "startX": 37,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w373",
+      "answer": "БОЛИД",
+      "clue": "Очень яркий крупный метеор.",
+      "category": "science",
+      "startX": 64,
+      "startY": 19,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w374",
+      "answer": "БОРОДАВКА",
+      "clue": "Небольшой округлый болезненный нарост на коже.",
+      "category": "science",
+      "startX": 36,
+      "startY": 96,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w375",
+      "answer": "ГРЫЖА",
+      "clue": "Выхождение (из брюшной полости) под кожу части какого-нибудь внутреннего органа.",
+      "category": "science",
+      "startX": 71,
+      "startY": 45,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w376",
+      "answer": "ДЕЗИНФЕКЦИЯ",
+      "clue": "Обеззараживание, уничтожение болезнетворных микробов при помощи специальных средств.",
+      "category": "science",
+      "startX": 64,
+      "startY": 23,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w377",
+      "answer": "ИНСУЛИН",
+      "clue": "Белковый гормон, вырабатываемый поджелудочной железой, а также препарат этого гормона, используемый как лечебное средство.",
+      "category": "science",
+      "startX": 5,
+      "startY": 100,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w378",
+      "answer": "КАУЧУК",
+      "clue": "Упругое вещество из млечного сока некоторых южных растений (каучуконосов), как сырьё для выработки резины.",
+      "category": "science",
+      "startX": 10,
+      "startY": 108,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w379",
+      "answer": "КИСЛОТНОСТЬ",
+      "clue": "Степень содержания кислоты 1 в чём-нибудь.",
+      "category": "science",
+      "startX": 10,
+      "startY": 108,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w380",
+      "answer": "КРАСНУХА",
+      "clue": "Острая вирусная детская болезнь, сопровождающаяся пятнистой сыпью.",
+      "category": "science",
+      "startX": 76,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w381",
+      "answer": "МАЛЯРИЯ",
+      "clue": "Инфекционная болезнь, передающаяся некоторыми видами комаров, сопровождающаяся приступами лихорадки, малокровием.",
+      "category": "science",
+      "startX": 78,
+      "startY": 93,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w382",
+      "answer": "МАРГАНЕЦ",
+      "clue": "Химический элемент, металл серебристо-белого цвета.",
+      "category": "science",
+      "startX": 73,
+      "startY": 67,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w383",
+      "answer": "МЕСТКОМ",
+      "clue": "Местный комитет (профсоюзной организации) прежнее название профкома.",
+      "category": "science",
+      "startX": 41,
+      "startY": -1,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w384",
+      "answer": "НИКОТИН",
+      "clue": "Ядовитое вещество, содержащееся в табаке.",
+      "category": "science",
+      "startX": 68,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w385",
+      "answer": "ПЕРЛАМУТР",
+      "clue": "Твёрдый внутренний слой раковин некоторых моллюсков ценное вещество с переливчатой радужной окраской.",
+      "category": "science",
+      "startX": 81,
+      "startY": 115,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w386",
+      "answer": "РАДОН",
+      "clue": "Радиоактивный химический элемент инертный газ, продукт распада радия, используемый в научной практике и в медицине.",
+      "category": "science",
+      "startX": 29,
+      "startY": 6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w387",
+      "answer": "ХВОРЬ",
+      "clue": "Болезнь, недомогание, нездоровье.",
+      "category": "science",
+      "startX": 82,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w388",
+      "answer": "ГЕМОГЛОБИН",
+      "clue": "Красный пигмент крови, переносящий кислород от органов дыхания к тканям.",
+      "category": "science",
+      "startX": 59,
+      "startY": 16,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w389",
+      "answer": "ГИДРОЛИЗ",
+      "clue": "Реакция обменного разложения соединений с водой.",
+      "category": "science",
+      "startX": 73,
+      "startY": 70,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w390",
+      "answer": "КАДМИЙ",
+      "clue": "Химический элемент, серебристо-белый мягкий металл.",
+      "category": "science",
+      "startX": 46,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w391",
+      "answer": "ПОЛИЧНОЕ",
+      "clue": "С поличным (поймать, захватить, попасться) при явных уликах, на месте преступления.",
+      "category": "science",
+      "startX": 57,
+      "startY": 65,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w392",
+      "answer": "СЕТЧАТКА",
+      "clue": "Внутренняя оболочка глазного яблока, содержащая клетки, чувствительные к свету.",
+      "category": "science",
+      "startX": 82,
+      "startY": 88,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w393",
+      "answer": "ХИМЧИСТКА",
+      "clue": "Химическая чистка (одежды, изделий из тканей), а также пункт, мастерская, где производится приём одежды в такую чистку.",
+      "category": "science",
+      "startX": 79,
+      "startY": 91,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w394",
+      "answer": "ЭПИЛЕПСИЯ",
+      "clue": "Хроническое заболевание головного мозга, характеризующееся периодически возникающими приступами сильных судорог с потерей сознания.",
+      "category": "science",
+      "startX": 6,
+      "startY": 81,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w395",
+      "answer": "АКУШЕРКА",
+      "clue": "Специалистка по акушерству, имеющая среднее медицинское образование.",
+      "category": "science",
+      "startX": 85,
+      "startY": 120,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w396",
+      "answer": "МЕЖДОМЕТИЕ",
+      "clue": "В грамматике: неизменяемое слово, непосредственно выражающее эмоциональную реакцию, чувство, ощущение.",
+      "category": "science",
+      "startX": 74,
+      "startY": 43,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w397",
+      "answer": "ПЛУТОНИЙ",
+      "clue": "Серебристо-белый металл, изотоп которого является ядерным горючим.",
+      "category": "science",
+      "startX": 83,
+      "startY": 122,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w398",
+      "answer": "РАКЕТЧИК",
+      "clue": "Военнослужащий ракетных войск.",
+      "category": "science",
+      "startX": 8,
+      "startY": 113,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w399",
+      "answer": "РАСПЛАВ",
+      "clue": "Вещество в расплавленном состоянии.",
+      "category": "science",
+      "startX": 45,
+      "startY": 100,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w400",
+      "answer": "ХИМИКАТ",
+      "clue": "Химический препарат, продукт.",
+      "category": "science",
+      "startX": 71,
+      "startY": 31,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w401",
+      "answer": "ЦИНГА",
+      "clue": "Болезнь, вызываемая недостатком витаминов в организме и проявляющаяся в разрыхлении и кровоточивости слизистой оболочки дёсен, в мышечно-сосудистых болях, слабости.",
+      "category": "science",
+      "startX": 72,
+      "startY": 23,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w402",
+      "answer": "ГИБРИДИЗАЦИЯ",
+      "clue": "Скрещивание организмов, разнородных в наследственном отношении.",
+      "category": "science",
+      "startX": 82,
+      "startY": 125,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w403",
+      "answer": "ДИНАМИТ",
+      "clue": "Сильное взрывчатое вещество.",
+      "category": "science",
+      "startX": 67,
+      "startY": 22,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w404",
+      "answer": "ЛИКБЕЗ",
+      "clue": "Ликвидация безграмотности, обучение неграмотных взрослых и подростков, а также школа, осуществляющая такое обучение.",
+      "category": "science",
+      "startX": -21,
+      "startY": 22,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w405",
+      "answer": "МИНЕРАЛКА",
+      "clue": "Столовая минеральная вода.",
+      "category": "science",
+      "startX": 71,
+      "startY": 33,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w406",
+      "answer": "ОЖИРЕНИЕ",
+      "clue": "Избыточное отложение жира в подкожной клетчатке, сальнике и других тканях организма при переедании, неподвижном образе жизни, эндокринных заболеваниях и так далее Борьба с ожирением - диета (ограничение потребления жиров и углеводов), повышение мышечной активности; при эндокринных нарушениях - специальное лечение.",
+      "category": "science",
+      "startX": 38,
+      "startY": -15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w407",
+      "answer": "ОСКОМИНА",
+      "clue": "Ощущение во рту терпкости и вяжущей кислоты.",
+      "category": "science",
+      "startX": 64,
+      "startY": 88,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w408",
+      "answer": "ПЛАНЕТАРИЙ",
+      "clue": "Устройство, показывающее движение планет и других светил на полусферическом экране-куполе.",
+      "category": "science",
+      "startX": 55,
+      "startY": 114,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w409",
+      "answer": "ПОЛУМЕСЯЦ",
+      "clue": "Неполная луна, лунный серп.",
+      "category": "science",
+      "startX": 87,
+      "startY": 112,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w410",
+      "answer": "РАТУША",
+      "clue": "В средневековой Европе и в России 18 нач.",
+      "category": "science",
+      "startX": 72,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w411",
+      "answer": "СБРОД",
+      "clue": "Люди, принадлежащие к разложившимся, преступным, антиобщественным элементам.",
+      "category": "science",
+      "startX": 84,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w412",
+      "answer": "УЗДЕЧКА",
+      "clue": "Перепонка, соединяющая что-либо в органах или в частях тела.",
+      "category": "science",
+      "startX": 37,
+      "startY": 109,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w413",
+      "answer": "АММОНИЙ",
+      "clue": "Не существующее в свободном виде соединение атомов азота и водорода, обладающее химическими свойствами металлов.",
+      "category": "science",
+      "startX": 66,
+      "startY": 105,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w414",
+      "answer": "АПАТИТ",
+      "clue": "Минерал класса фосфатов, сырьё для производства суперфосфата, фосфорной кислоты.",
+      "category": "science",
+      "startX": 66,
+      "startY": 105,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w415",
+      "answer": "АСТЕРОИД",
+      "clue": "Малая планета (с диаметром от до 1000 км).",
+      "category": "science",
+      "startX": 92,
+      "startY": 119,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w416",
+      "answer": "ИНВЕРСИЯ",
+      "clue": "Изменение нормального положения компонентов, расположение их в обратном порядке.",
+      "category": "science",
+      "startX": 75,
+      "startY": 29,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w417",
+      "answer": "ИНДИГО",
+      "clue": "Краситель синего цвета, первоначально добывавшийся из тропических растений семейства бобовых, а затем - синтетическим путем.",
+      "category": "science",
+      "startX": 38,
+      "startY": -13,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w418",
+      "answer": "КОБАЛЬТ",
+      "clue": "Химический элемент, твёрдый серебристо-белый металл с красноватым отливом.",
+      "category": "science",
+      "startX": 79,
+      "startY": 30,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w419",
+      "answer": "КОНВУЛЬСИЯ",
+      "clue": "Обычно резкое непроизвольное сокращение мышц; судорога.",
+      "category": "science",
+      "startX": 69,
+      "startY": 99,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w420",
+      "answer": "МЕТЕОР",
+      "clue": "Вспышка небольшого небесного тела, влетающего в верхнюю атмосферу из космоса.",
+      "category": "science",
+      "startX": 73,
+      "startY": 67,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w421",
+      "answer": "НЕЙТРИНО",
+      "clue": "Стабильная нейтральная элементарная частица с массой, равной или близкой к нулю.",
+      "category": "science",
+      "startX": 74,
+      "startY": 54,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w422",
+      "answer": "ОРГТЕХНИКА",
+      "clue": "Организационная техника разнообразные технические средства механизации и автоматизации инженерного и управленческого труда.",
+      "category": "science",
+      "startX": 83,
+      "startY": 117,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w423",
+      "answer": "ПЕРЕКИСЬ",
+      "clue": "Соединение элемента с атомами кислорода, связанными между собой.",
+      "category": "science",
+      "startX": 4,
+      "startY": 110,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w424",
+      "answer": "ПОДВЕСКА",
+      "clue": "Подвешенное украшение.",
+      "category": "science",
+      "startX": 15,
+      "startY": 102,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w425",
+      "answer": "ПРОКАЗА",
+      "clue": "Хроническая инфекционная болезнь, поражающая кожу, глаза, нервную систему и некоторые внутренние органы.",
+      "category": "science",
+      "startX": 73,
+      "startY": 58,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w426",
+      "answer": "ЭЛИКСИР",
+      "clue": "Вытяжка из растений или крепкий настой на спирту, маслах и тому подобное, употребляемые в медицине, косметике.",
+      "category": "science",
+      "startX": 39,
+      "startY": 57,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w427",
+      "answer": "БОРЖОМИ",
+      "clue": "Минеральная лечебная вода, для питья и ванн.",
+      "category": "science",
+      "startX": 71,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w428",
+      "answer": "ВЗВЕСЬ",
+      "clue": "Суспензия, в которой из-за малой разницы в величине и плотности составляющих элементов частицы оседают или всплывают очень медленно.",
+      "category": "science",
+      "startX": 67,
+      "startY": 41,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w429",
+      "answer": "ИЗВЕСТКА",
+      "clue": "Раствор извести (для побелки, штукатурки).",
+      "category": "science",
+      "startX": 88,
+      "startY": 125,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w430",
+      "answer": "КРЕСТ",
+      "clue": "Фигура из двух пересекающихся под прямым углом линий.",
+      "category": "general",
+      "startX": 27,
+      "startY": 11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w431",
+      "answer": "НАРЗАН",
+      "clue": "Лечебная минеральная вода.",
+      "category": "science",
+      "startX": 29,
+      "startY": 99,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w432",
+      "answer": "ПАРАНОЙЯ",
+      "clue": "Психическая болезнь, характеризующаяся стойким бредом.",
+      "category": "science",
+      "startX": 69,
+      "startY": 27,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w433",
+      "answer": "ТЫЧИНКА",
+      "clue": "Мужской орган цветка, содержащий пыльцу.",
+      "category": "science",
+      "startX": 76,
+      "startY": 50,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w434",
+      "answer": "ЩЕЛОЧЬ",
+      "clue": "Едкое химическое соединение, дающее при реакции с кислотами соли и окрашивающее лакмусовую бумагу в синий цвет.",
+      "category": "science",
+      "startX": 2,
+      "startY": 62,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w435",
+      "answer": "ГАШИШ",
+      "clue": "Наркотик из индийской конопли.",
+      "category": "science",
+      "startX": 59,
+      "startY": 16,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w436",
+      "answer": "ГРАНУЛА",
+      "clue": "Мелкий, плотный комочек какого-нибудь вещества.",
+      "category": "science",
+      "startX": 4,
+      "startY": 52,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w437",
+      "answer": "ЖЕЛАТИН",
+      "clue": "Прозрачное вещество, образующее студенистую массу (обычно в тонких пластинках или гранулах), в кулинарии, фотографии и других областях.",
+      "category": "science",
+      "startX": 61,
+      "startY": 93,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w438",
+      "answer": "ЗАВОДИЛА",
+      "clue": "Живой, энергичный человек, увлекающий за собой других.",
+      "category": "science",
+      "startX": 79,
+      "startY": 54,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w439",
+      "answer": "КЛЕТЧАТКА",
+      "clue": "Главная составная часть оболочки растительной клетки, целлюлоза.",
+      "category": "science",
+      "startX": 1,
+      "startY": 59,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w440",
+      "answer": "МЕТАСТАЗ",
+      "clue": "Развитие вторичных очагов болезненного процесса в новых местах организма.",
+      "category": "science",
+      "startX": 74,
+      "startY": 43,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w441",
+      "answer": "НАРОДОВОЛЕЦ",
+      "clue": "Член тайной народнической организации «Народная воля».",
+      "category": "science",
+      "startX": 72,
+      "startY": 25,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w442",
+      "answer": "НАФТАЛИН",
+      "clue": "Белое кристаллическое вещество с резким запахом, в технике, а также для предохранения шерсти и меха от моли.",
+      "category": "science",
+      "startX": 65,
+      "startY": 78,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w443",
+      "answer": "НЕЗДОРОВЬЕ",
+      "clue": "Болезненное состояние, недомогание.",
+      "category": "science",
+      "startX": 73,
+      "startY": 72,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w444",
+      "answer": "ОФИЦИОЗ",
+      "clue": "Официозный печатный орган.",
+      "category": "science",
+      "startX": 43,
+      "startY": -3,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w445",
+      "answer": "РАЙСОВЕТ",
+      "clue": "Районный Совет народных депутатов представительный орган государственной власти в районе.",
+      "category": "science",
+      "startX": 64,
+      "startY": 82,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w446",
+      "answer": "ТРОТИЛ",
+      "clue": "Органическое кристаллическое соединение взрывчатое вещество.",
+      "category": "science",
+      "startX": 61,
+      "startY": 97,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w447",
+      "answer": "МЕДБРАТ",
+      "clue": "Медицинский специалист среднего звена, ассистирующий доктору.",
+      "category": "science",
+      "startX": 66,
+      "startY": 107,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w448",
+      "answer": "АЛХИМИЯ",
+      "clue": "Донаучное направление в химии: изыскание способов превращать простые металлы в драгоценные при помощи фантастического философского камня, поиски эликсира долголетия.",
+      "category": "science",
+      "startX": 54,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w449",
+      "answer": "АСБЕСТ",
+      "clue": "Волокнистый светлый огнеупорный минерал класса силикатов.",
+      "category": "science",
+      "startX": 11,
+      "startY": -6,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w450",
+      "answer": "АСТРОЛОГИЯ",
+      "clue": "Учение о возможной связи, существующей между расположением небесных светил и судьбами людей и народов, о возможности предсказания будущего по положению звёзд.",
+      "category": "science",
+      "startX": 91,
+      "startY": 120,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w451",
+      "answer": "БАЦИЛЛА",
+      "clue": "Бактерия (обычно болезнетворная) в форме палочки.",
+      "category": "science",
+      "startX": 71,
+      "startY": 15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w452",
+      "answer": "ВАТКА",
+      "clue": "Кусочек медицинской ваты.",
+      "category": "science",
+      "startX": 69,
+      "startY": 78,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w453",
+      "answer": "ДИЗЕНТЕРИЯ",
+      "clue": "Острая инфекционная кишечная болезнь с интоксикацией и поносом.",
+      "category": "science",
+      "startX": 38,
+      "startY": 107,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w454",
+      "answer": "ЛАТУНЬ",
+      "clue": "Сплав меди с цинком и другими элементами.",
+      "category": "science",
+      "startX": 75,
+      "startY": 15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w455",
+      "answer": "ЛУНАТИК",
+      "clue": "Тот, кто страдает лунатизмом.",
+      "category": "science",
+      "startX": 16,
+      "startY": 106,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w456",
+      "answer": "МИКСТУРА",
+      "clue": "Жидкое лекарство из смеси нескольких веществ.",
+      "category": "science",
+      "startX": 65,
+      "startY": 96,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w457",
+      "answer": "МЫШЬЯК",
+      "clue": "Химический элемент, твёрдое ядовитое вещество, входящее в состав некоторых минералов, а также препараты из этого вещества, в медицине и технике.",
+      "category": "science",
+      "startX": -11,
+      "startY": 18,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w458",
+      "answer": "РАСКОЛЬНИК",
+      "clue": "Последователь раскола, старообрядец.",
+      "category": "science",
+      "startX": 18,
+      "startY": 106,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w459",
+      "answer": "РАХИТ",
+      "clue": "Детская болезнь нарушение развития костей вследствие недостатка в организме необходимых витаминов.",
+      "category": "science",
+      "startX": 24,
+      "startY": -2,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w460",
+      "answer": "РЕКТОРАТ",
+      "clue": "Административный орган, возглавляемый ректором.",
+      "category": "science",
+      "startX": 8,
+      "startY": -1,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w461",
+      "answer": "ГОНОРЕЯ",
+      "clue": "Венерическая болезнь гнойное воспаление мочеполовых органов.",
+      "category": "science",
+      "startX": 65,
+      "startY": 124,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w462",
+      "answer": "ГРАФИТ",
+      "clue": "Минерал тёмно-серого или чёрного цвета, для изготовления карандашных стержней, огнеупорных тиглей, смазочных материалов и в других технических целях.",
+      "category": "science",
+      "startX": 15,
+      "startY": -6,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w463",
+      "answer": "ГРУДИНА",
+      "clue": "Кость в середине передней стенки грудной клетки.",
+      "category": "science",
+      "startX": 28,
+      "startY": 107,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w464",
+      "answer": "ДЕГАЗАЦИЯ",
+      "clue": "Обезвреживание или удаление откуда-нибудь газов, отравляющих веществ.",
+      "category": "science",
+      "startX": 48,
+      "startY": 120,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w465",
+      "answer": "МАЛАХИТ",
+      "clue": "Непрозрачный минерал ярко-зелёного цвета, ценный поделочный камень.",
+      "category": "science",
+      "startX": 85,
+      "startY": 52,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w466",
+      "answer": "МОРФИЙ",
+      "clue": "Наркотическое и болеутоляющее вещество, добываемое из млечного сока опиумного мака.",
+      "category": "science",
+      "startX": 55,
+      "startY": 40,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w467",
+      "answer": "МРАКОБЕС",
+      "clue": "Реакционер, враг прогресса, культуры, науки.",
+      "category": "science",
+      "startX": -15,
+      "startY": 12,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w468",
+      "answer": "НЕОТЛОЖКА",
+      "clue": "Автомашина этого учреждения, приезжающая с врачом для оказания неотложной помощи.",
+      "category": "science",
+      "startX": 81,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w469",
+      "answer": "ОКИСЬ",
+      "clue": "Соединение элементов средней степени окисления с кислородом.",
+      "category": "science",
+      "startX": -19,
+      "startY": 21,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w470",
+      "answer": "ПАРАФИН",
+      "clue": "Похожее на воск светлое плавкое вещество, получаемое из нефти, используемое в промышленности и медицине.",
+      "category": "science",
+      "startX": 94,
+      "startY": 118,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w471",
+      "answer": "ПОДЪЕЗД",
+      "clue": "Место, по которому подъезжают к чему-нибудь.",
+      "category": "general",
+      "startX": 58,
+      "startY": 104,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w472",
+      "answer": "СЕЛИТРА",
+      "clue": "Азотнокислая соль калия, натрия, аммония, в технике взрывчатых веществ, в агрономии.",
+      "category": "science",
+      "startX": 71,
+      "startY": 101,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w473",
+      "answer": "СКАРЛАТИНА",
+      "clue": "Инфекционная болезнь, детская, сопровождающаяся воспалением миндалин, сыпью и последующим шелушением кожи.",
+      "category": "science",
+      "startX": 71,
+      "startY": 101,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w474",
+      "answer": "СТЕНОКАРДИЯ",
+      "clue": "Одна из форм ишемической болезни сердца, заболевание артерий сердца.",
+      "category": "science",
+      "startX": 88,
+      "startY": 129,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w475",
+      "answer": "СУДОСТРОЕНИЕ",
+      "clue": "Теория и практика постройки судна.",
+      "category": "science",
+      "startX": 31,
+      "startY": -15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w476",
+      "answer": "СУРГУЧ",
+      "clue": "Цветная твёрдая смесь смолистых веществ и воска, в расплавленном виде для заклеивания, накладывания печатей.",
+      "category": "science",
+      "startX": 59,
+      "startY": 24,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w477",
+      "answer": "ЦИРЮЛЬНИК",
+      "clue": "Парикмахер, владеющий также элементарными приёмами врачевания.",
+      "category": "science",
+      "startX": 73,
+      "startY": 74,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w478",
+      "answer": "ЭССЕНЦИЯ",
+      "clue": "Концентрированный раствор какого-либо летучего вещества, употребляемый в пищевой, фармацевтической и парфюмерной промышленности.",
+      "category": "science",
+      "startX": 43,
+      "startY": 126,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w479",
+      "answer": "АВИТАМИНОЗ",
+      "clue": "Заболевание, вызываемое резким недостатком витаминов в организме.",
+      "category": "science",
+      "startX": 83,
+      "startY": 57,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w480",
+      "answer": "АВТОМАТ",
+      "clue": "Аппарат (машина, прибор, устройство), после включения самостоятельно выполняющий ряд заданных операций.",
+      "category": "tech",
+      "startX": 29,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w481",
+      "answer": "АРТИКУЛЯЦИЯ",
+      "clue": "В языкознании: работа органов речи при произнесении звука.",
+      "category": "science",
+      "startX": 65,
+      "startY": 103,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w482",
+      "answer": "ВАЗЕЛИН",
+      "clue": "Мазь, в медицине, косметике, технике.",
+      "category": "science",
+      "startX": 77,
+      "startY": 28,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w483",
+      "answer": "ГИНЕКОЛОГИЯ",
+      "clue": "Раздел медицины наука об анатомо-физиологических особенностях женского организма, о женских болезнях и их лечении.",
+      "category": "science",
+      "startX": 25,
+      "startY": -10,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w484",
+      "answer": "ГОМЕОПАТИЯ",
+      "clue": "Способ лекарственного лечения, заключающийся в применении очень малых доз тех лекарств, которые в больших дозах вызывают у здорового человека признаки данной болезни.",
+      "category": "science",
+      "startX": 100,
+      "startY": 111,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w485",
+      "answer": "ДИСТРОФИЯ",
+      "clue": "Нарушение обмена, питания тканей, органов или организма в целом.",
+      "category": "science",
+      "startX": 96,
+      "startY": 129,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w486",
+      "answer": "ЖЕЛТУХА",
+      "clue": "Пожелтение кожи и слизистых оболочек при болезнях печени и желчных путей.",
+      "category": "science",
+      "startX": 46,
+      "startY": 125,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w487",
+      "answer": "ЖЕРДОЧКА",
+      "clue": "Перекладина в птичьей клетке, а также насест.",
+      "category": "science",
+      "startX": 41,
+      "startY": 116,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w488",
+      "answer": "ИНТОКСИКАЦИЯ",
+      "clue": "Отравление организма токсинами.",
+      "category": "science",
+      "startX": 73,
+      "startY": 60,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w489",
+      "answer": "КАРБИД",
+      "clue": "Химическое соединение углерода с металлами и некоторыми неметаллами.",
+      "category": "science",
+      "startX": 88,
+      "startY": 131,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w490",
+      "answer": "ЛЕММА",
+      "clue": "В математике: вспомогательная теорема, необходимая для доказательства другой теоремы.",
+      "category": "science",
+      "startX": 77,
+      "startY": 74,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w491",
+      "answer": "ЛОМОТА",
+      "clue": "Болезненное ощущение к костях.",
+      "category": "science",
+      "startX": 54,
+      "startY": 99,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w492",
+      "answer": "МЕЛЬХИОР",
+      "clue": "Серебристо-белый сплав меди с никелем и некоторыми другими элементами.",
+      "category": "science",
+      "startX": 26,
+      "startY": -15,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w493",
+      "answer": "ОНКОЛОГИЯ",
+      "clue": "Медико-биологическая наука, занимающаяся опухолями, их распознаванием, лечением и профилактикой.",
+      "category": "science",
+      "startX": 3,
+      "startY": 101,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w494",
+      "answer": "РЕАКЦИОНЕР",
+      "clue": "Сторонник политической реакции, враг прогресса, демократии.",
+      "category": "science",
+      "startX": 15,
+      "startY": 115,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w495",
+      "answer": "СЕРОВОДОРОД",
+      "clue": "Бесцветный газ с резким неприятным запахом, образующийся при разложении белковых веществ.",
+      "category": "science",
+      "startX": 93,
+      "startY": 134,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w496",
+      "answer": "АЛЛЕРГЕН",
+      "clue": "Раздражитель, вызывающий аллергию.",
+      "category": "science",
+      "startX": 97,
+      "startY": 114,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w497",
+      "answer": "АРГОН",
+      "clue": "Химический элемент, инертный газ без цвета и запаха, в электрических лампах и осветительных трубках дающий синеватое свечение.",
+      "category": "science",
+      "startX": -1,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w498",
+      "answer": "АТОМОХОД",
+      "clue": "Судно с ядерной силовой установкой.",
+      "category": "science",
+      "startX": 17,
+      "startY": 115,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w499",
+      "answer": "БЕЛИЛА",
+      "clue": "Белая минеральная краска, применяемая в малярных работах и в живописи.",
+      "category": "science",
+      "startX": 96,
+      "startY": 118,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w500",
+      "answer": "ВОЛЬФРАМ",
+      "clue": "Химический элемент, тугоплавкий металл серебристого цвета.",
+      "category": "science",
+      "startX": 20,
+      "startY": 105,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w501",
+      "answer": "ИММУНОЛОГИЯ",
+      "clue": "Раздел медицины наука о невосприимчивости организма к инфекционным заболеваниям, о его защитных реакциях.",
+      "category": "science",
+      "startX": 15,
+      "startY": 118,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w502",
+      "answer": "КОСМЕТОЛОГИЯ",
+      "clue": "Раздел медицины, занимающийся лечебной косметикой.",
+      "category": "science",
+      "startX": 81,
+      "startY": 31,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w503",
+      "answer": "ЛИШАЙ",
+      "clue": "Кожная болезнь с характерной мелкой зудящей сыпью.",
+      "category": "science",
+      "startX": 89,
+      "startY": 56,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w504",
+      "answer": "МИНДАЛИНА",
+      "clue": "Парный орган лимфатической системы, расположенный в слизистой оболочке на стенке ротовой полости и глотки.",
+      "category": "science",
+      "startX": 29,
+      "startY": 92,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w505",
+      "answer": "ПОДАГРА",
+      "clue": "Болезнь, вызываемая нарушением обмена веществ, с преимущественным поражением суставов.",
+      "category": "science",
+      "startX": 52,
+      "startY": 72,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w506",
+      "answer": "СЕКСОЛОГИЯ",
+      "clue": "Наука, изучающая биолого-медицинский, социальный и психологический аспекты половой жизни.",
+      "category": "science",
+      "startX": 93,
+      "startY": 111,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w507",
+      "answer": "СЛЮДА",
+      "clue": "Прозрачный слоистый минерал.",
+      "category": "science",
+      "startX": 77,
+      "startY": 54,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w508",
+      "answer": "ХРОМОТА",
+      "clue": "Хромающая походка, неправильное движение ног, вызванное укороченностью ноги или болезнью.",
+      "category": "science",
+      "startX": 46,
+      "startY": 130,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w509",
+      "answer": "ДЕТОНАЦИЯ",
+      "clue": "Мгновенный взрыв вещества, вызванный взрывом другого вещества или сотрясением, ударом.",
+      "category": "science",
+      "startX": 73,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w510",
+      "answer": "ДИФРАКЦИЯ",
+      "clue": "В физике: отклонение, рассеяние.",
+      "category": "science",
+      "startX": 47,
+      "startY": -4,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w511",
+      "answer": "КАПСЮЛЬ",
+      "clue": "В патронах, снарядах: колпачок с воспламеняющимся от удара взрывчатым веществом.",
+      "category": "science",
+      "startX": 86,
+      "startY": 91,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w512",
+      "answer": "КУПОРОС",
+      "clue": "Название некоторых солей серной кислоты.",
+      "category": "science",
+      "startX": 81,
+      "startY": 74,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w513",
+      "answer": "МОЛИБДЕН",
+      "clue": "Химический элемент твёрдый блестящий серебристо-белый металл.",
+      "category": "science",
+      "startX": 5,
+      "startY": 67,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w514",
+      "answer": "НЕФОРМАЛ",
+      "clue": "Член неформальной, официально не утверждённой организации, группы.",
+      "category": "science",
+      "startX": 22,
+      "startY": 115,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w515",
+      "answer": "ОКИСЕЛ",
+      "clue": "Соединение химического элемента с кислородом, оксид.",
+      "category": "science",
+      "startX": -19,
+      "startY": 34,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w516",
+      "answer": "ОКИСЛИТЕЛЬ",
+      "clue": "Вещество, способное производить окисление.",
+      "category": "science",
+      "startX": 88,
+      "startY": 27,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w517",
+      "answer": "ОКУЛИСТ",
+      "clue": "Врач специалист по глазным болезням.",
+      "category": "science",
+      "startX": 82,
+      "startY": 130,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w518",
+      "answer": "ПАРОКСИЗМ",
+      "clue": "Внезапный и сильный приступ (болезни, чувства).",
+      "category": "science",
+      "startX": 18,
+      "startY": -15,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w519",
+      "answer": "РАКЕТНИЦА",
+      "clue": "Сигнальный пистолет для пуска сигнальных и осветительных ракет.",
+      "category": "science",
+      "startX": 55,
+      "startY": 121,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w520",
+      "answer": "СИМУЛЯНТ",
+      "clue": "Человек, который симулирует болезнь.",
+      "category": "science",
+      "startX": 55,
+      "startY": 11,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w521",
+      "answer": "СПАЙКА",
+      "clue": "Врождённое или возникшее после болезни, травмы сращение соседних органов или оболочек, выстилающих внутренние полости тела.",
+      "category": "science",
+      "startX": 86,
+      "startY": 112,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w522",
+      "answer": "СТРОНЦИЙ",
+      "clue": "Химический элемент, лёгкий серебристо-белый металл.",
+      "category": "science",
+      "startX": 89,
+      "startY": 105,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w523",
+      "answer": "УТОМЛЯЕМОСТЬ",
+      "clue": "Свойство организма утомляться.",
+      "category": "science",
+      "startX": 96,
+      "startY": 102,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w524",
+      "answer": "ФЕРРОСПЛАВ",
+      "clue": "Сплав железа с другими элементами, используемый для легирования стали.",
+      "category": "science",
+      "startX": 91,
+      "startY": 53,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w525",
+      "answer": "ФОРМАЛИН",
+      "clue": "Дезинфицирующий и консервирующий раствор с острым запахом.",
+      "category": "science",
+      "startX": 91,
+      "startY": 53,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w526",
+      "answer": "ЭПИЗООТИЯ",
+      "clue": "Широкое распространение инфекционной болезни животных, значительно превышающее обычный уровень заболеваемости на данной территории.",
+      "category": "science",
+      "startX": 100,
+      "startY": 130,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w527",
+      "answer": "АКУШЕРСТВО",
+      "clue": "Раздел медицины, занимающийся проблемами зачатия, беременности, родов и протекания послеродового периода.",
+      "category": "science",
+      "startX": 87,
+      "startY": 28,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w528",
+      "answer": "АНАМНЕЗ",
+      "clue": "Совокупность медицинских сведений, получаемых путём опроса обследуемого, знающих его лиц.",
+      "category": "science",
+      "startX": 81,
+      "startY": 37,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w529",
+      "answer": "ГИАЦИНТ",
+      "clue": "Луковичное садовое растение лилейных с продолговатыми листьями и собранными в соцветие пахучими цветками.",
+      "category": "science",
+      "startX": 15,
+      "startY": 117,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w530",
+      "answer": "ГЛИЦЕРИН",
+      "clue": "Вязкая прозрачная жидкость, получаемая путём химической обработки жиров, для медицинских и технических целей.",
+      "category": "science",
+      "startX": 87,
+      "startY": 35,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w531",
+      "answer": "ДИАТЕЗ",
+      "clue": "Состояние организма, предрасполагающее к определённым заболеваниям или к аллергии.",
+      "category": "science",
+      "startX": -9,
+      "startY": 24,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w532",
+      "answer": "ДИЭЛЕКТРИК",
+      "clue": "Вещество, плохо проводящее электрический ток, непроводник.",
+      "category": "science",
+      "startX": 69,
+      "startY": 94,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w533",
+      "answer": "КАНИФОЛЬ",
+      "clue": "Желтовато-красное хрупкое смолистое вещество, в резиновом, лаковом, бумажном и некоторых других производствах, а также для натирания смычков.",
+      "category": "science",
+      "startX": 61,
+      "startY": 118,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w534",
+      "answer": "КАРОТИН",
+      "clue": "Оранжево-жёлтый растительный пигмент, обеспечивающий образование в организме витамина А.",
+      "category": "science",
+      "startX": 76,
+      "startY": 97,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w535",
+      "answer": "КАРТЕЛЬ",
+      "clue": "Одна из форм монополийобъединение крупных предприятий какой-нибудь отрасли промышленности, сохраняющих коммерческую и производственную самостоятельность, организованное в целях регулирования производства, обеспечения господства на рынке, контроля над ценами и извлечения монопольной прибыли.",
+      "category": "science",
+      "startX": 90,
+      "startY": 61,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w536",
+      "answer": "КИНОВАРЬ",
+      "clue": "Минерал красного цвета (сернистая ртуть), сырьё для получения ртути, а также краска из этого минерала.",
+      "category": "science",
+      "startX": 79,
+      "startY": 41,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w537",
+      "answer": "КИСТА",
+      "clue": "Патологическое полое образование в организме, обычно наполненное жидкостью.",
+      "category": "science",
+      "startX": 14,
+      "startY": -5,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w538",
+      "answer": "НАШАТЫРЬ",
+      "clue": "Хлористый аммоний, бесцветные кристаллы, в технике, сельском хозяйстве, медицине.",
+      "category": "science",
+      "startX": 92,
+      "startY": 103,
+      "direction": "H",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w539",
+      "answer": "ОБМАНКА",
+      "clue": "Составная часть названий некоторых минералов, обладающих рядом признаков металлов, являющихся, как правило, рудами.",
+      "category": "science",
+      "startX": 77,
+      "startY": 9,
+      "direction": "V",
+      "tier": 4
+    },
+    {
+      "id": "region_europe_boreal_w540",
+      "answer": "ОРГАНИСТ",
+      "clue": "Музыкант, играющий на органе.",
+      "category": "science",
+      "startX": 81,
+      "startY": 77,
+      "direction": "H",
+      "tier": 4
+    }
+  ],
+  "sampleWords": [
+    "ВЕЩЕСТВО",
+    "ТЕЛЕСКОП",
+    "КВАНТ",
+    "ГЕЛИЙ",
+    "ТЕРМИН"
+  ]
+}

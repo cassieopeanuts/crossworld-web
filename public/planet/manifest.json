@@ -1,0 +1,4684 @@
+{
+  "version": 1,
+  "name": "Planet Crossworld",
+  "totalWords": 68942,
+  "totalSectors": 216,
+  "faces": {
+    "EQUATOR_0": {
+      "title": "Континент Колыбели",
+      "description": "Земли первых открытий и базовых понятий. Здесь начинается путь каждого эрудита.",
+      "themeColor": "#38bdf8"
+    },
+    "EQUATOR_1": {
+      "title": "Архипелаг Прогресса",
+      "description": "Острова изобретений, точных наук, технологий и великих открытий человечества.",
+      "themeColor": "#a855f7"
+    },
+    "EQUATOR_2": {
+      "title": "Материк Истории и Искусств",
+      "description": "Древние царства, литература, шедевры живописи и легенды веков.",
+      "themeColor": "#f59e0b"
+    },
+    "EQUATOR_3": {
+      "title": "Долина Биосферы",
+      "description": "Бескрайние леса, океаны жизни, флора, фауна и географические чудеса.",
+      "themeColor": "#10b981"
+    },
+    "NORTH": {
+      "title": "Полярная Обсерватория",
+      "description": "Ледяной купол с кристальным обзором созвездий. Царство сложнейших загадок и звездных тайн.",
+      "themeColor": "#06b6d4"
+    },
+    "SOUTH": {
+      "title": "Океаническая Бездна",
+      "description": "Глубинные тайны мироздания, забытые мифы и сокровища древней эрудиции.",
+      "themeColor": "#6366f1"
+    }
+  },
+  "sectors": [
+    {
+      "id": "EQUATOR_0_0_0",
+      "name": "Континент: Долина Истоков 1-1",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        -0.53916,
+        -0.53916,
+        0.647
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "starterLevel": 1,
+      "adjacentIds": [
+        "EQUATOR_0_1_0",
+        "EQUATOR_0_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_0",
+      "name": "Континент: Священный Перекресток 2-1",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        -0.35857,
+        -0.59761,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 2,
+      "adjacentIds": [
+        "EQUATOR_0_0_0",
+        "EQUATOR_0_2_0",
+        "EQUATOR_0_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_0",
+      "name": "Континент: Плато Мудрости 3-1",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        -0.127,
+        -0.635,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 3,
+      "adjacentIds": [
+        "EQUATOR_0_1_0",
+        "EQUATOR_0_3_0",
+        "EQUATOR_0_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_3_0",
+      "name": "Континент: Оазис Знаний 4-1",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        0.127,
+        -0.635,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 4,
+      "adjacentIds": [
+        "EQUATOR_0_2_0",
+        "EQUATOR_0_4_0",
+        "EQUATOR_0_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_0",
+      "name": "Континент: Хрустальный Пик 5-1",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        0.35857,
+        -0.59761,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 5,
+      "adjacentIds": [
+        "EQUATOR_0_3_0",
+        "EQUATOR_0_5_0",
+        "EQUATOR_0_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_0",
+      "name": "Континент: Солнечная Заводь 6-1",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        0.53916,
+        -0.53916,
+        0.647
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "starterLevel": 6,
+      "adjacentIds": [
+        "EQUATOR_0_4_0",
+        "EQUATOR_0_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_0_1",
+      "name": "Континент: Врата Ветров 1-2",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        -0.59761,
+        -0.35857,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 7,
+      "adjacentIds": [
+        "EQUATOR_0_1_1",
+        "EQUATOR_0_0_0",
+        "EQUATOR_0_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_1",
+      "name": "Континент: Аллея Мысли 2-2",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        -0.40825,
+        -0.40825,
+        0.8165
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 8,
+      "adjacentIds": [
+        "EQUATOR_0_0_1",
+        "EQUATOR_0_2_1",
+        "EQUATOR_0_1_0",
+        "EQUATOR_0_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_1",
+      "name": "Континент: Заповедная Тропа 3-2",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        -0.14744,
+        -0.44233,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 9,
+      "adjacentIds": [
+        "EQUATOR_0_1_1",
+        "EQUATOR_0_3_1",
+        "EQUATOR_0_2_0",
+        "EQUATOR_0_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_3_1",
+      "name": "Континент: Хранитель Огня 4-2",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        0.14744,
+        -0.44233,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 10,
+      "adjacentIds": [
+        "EQUATOR_0_2_1",
+        "EQUATOR_0_4_1",
+        "EQUATOR_0_3_0",
+        "EQUATOR_0_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_1",
+      "name": "Континент: Звездный Залив 5-2",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        0.40825,
+        -0.40825,
+        0.8165
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 11,
+      "adjacentIds": [
+        "EQUATOR_0_3_1",
+        "EQUATOR_0_5_1",
+        "EQUATOR_0_4_0",
+        "EQUATOR_0_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_1",
+      "name": "Континент: Цитадель Памяти 6-2",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        0.59761,
+        -0.35857,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 12,
+      "adjacentIds": [
+        "EQUATOR_0_4_1",
+        "EQUATOR_0_5_0",
+        "EQUATOR_0_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_0_2",
+      "name": "Континент: Холм Просвещения 1-3",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        -0.635,
+        -0.127,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 13,
+      "adjacentIds": [
+        "EQUATOR_0_1_2",
+        "EQUATOR_0_0_1",
+        "EQUATOR_0_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_2",
+      "name": "Континент: Остров Вдохновения 2-3",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        -0.44233,
+        -0.14744,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 14,
+      "adjacentIds": [
+        "EQUATOR_0_0_2",
+        "EQUATOR_0_2_2",
+        "EQUATOR_0_1_1",
+        "EQUATOR_0_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_2",
+      "name": "Континент: Лабиринт Истин 3-3",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        -0.16222,
+        -0.16222,
+        0.97333
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 1,
+      "wordsCount": 20,
+      "starterLevel": 15,
+      "adjacentIds": [
+        "EQUATOR_0_1_2",
+        "EQUATOR_0_3_2",
+        "EQUATOR_0_2_1",
+        "EQUATOR_0_2_3"
+      ],
+      "isUnlockedInitially": true
+    },
+    {
+      "id": "EQUATOR_0_3_2",
+      "name": "Континент: Средоточие Света 4-3",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        0.16222,
+        -0.16222,
+        0.97333
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 1,
+      "wordsCount": 20,
+      "starterLevel": 16,
+      "adjacentIds": [
+        "EQUATOR_0_2_2",
+        "EQUATOR_0_4_2",
+        "EQUATOR_0_3_1",
+        "EQUATOR_0_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_2",
+      "name": "Континент: Эхо Времен 5-3",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        0.44233,
+        -0.14744,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 17,
+      "adjacentIds": [
+        "EQUATOR_0_3_2",
+        "EQUATOR_0_5_2",
+        "EQUATOR_0_4_1",
+        "EQUATOR_0_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_2",
+      "name": "Континент: Гавань Открытий 6-3",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        0.635,
+        -0.127,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 18,
+      "adjacentIds": [
+        "EQUATOR_0_4_2",
+        "EQUATOR_0_5_1",
+        "EQUATOR_0_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_0_3",
+      "name": "Континент: Янтарный Берег 1-4",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        -0.635,
+        0.127,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 19,
+      "adjacentIds": [
+        "EQUATOR_0_1_3",
+        "EQUATOR_0_0_2",
+        "EQUATOR_0_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_3",
+      "name": "Континент: Кедровая Роща 2-4",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        -0.44233,
+        0.14744,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 20,
+      "adjacentIds": [
+        "EQUATOR_0_0_3",
+        "EQUATOR_0_2_3",
+        "EQUATOR_0_1_2",
+        "EQUATOR_0_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_3",
+      "name": "Континент: Башня Наблюдений 3-4",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        -0.16222,
+        0.16222,
+        0.97333
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 1,
+      "wordsCount": 20,
+      "starterLevel": 21,
+      "adjacentIds": [
+        "EQUATOR_0_1_3",
+        "EQUATOR_0_3_3",
+        "EQUATOR_0_2_2",
+        "EQUATOR_0_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_3_3",
+      "name": "Континент: Серебряный Родник 4-4",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        0.16222,
+        0.16222,
+        0.97333
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 1,
+      "wordsCount": 20,
+      "starterLevel": 22,
+      "adjacentIds": [
+        "EQUATOR_0_2_3",
+        "EQUATOR_0_4_3",
+        "EQUATOR_0_3_2",
+        "EQUATOR_0_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_3",
+      "name": "Континент: Предел Горизонта 5-4",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        0.44233,
+        0.14744,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 23,
+      "adjacentIds": [
+        "EQUATOR_0_3_3",
+        "EQUATOR_0_5_3",
+        "EQUATOR_0_4_2",
+        "EQUATOR_0_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_3",
+      "name": "Континент: Купол Тайн 6-4",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        0.635,
+        0.127,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 24,
+      "adjacentIds": [
+        "EQUATOR_0_4_3",
+        "EQUATOR_0_5_2",
+        "EQUATOR_0_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_0_4",
+      "name": "Континент: Долина Истоков 1-5",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        -0.59761,
+        0.35857,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 25,
+      "adjacentIds": [
+        "EQUATOR_0_1_4",
+        "EQUATOR_0_0_3",
+        "EQUATOR_0_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_4",
+      "name": "Континент: Священный Перекресток 2-5",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        -0.40825,
+        0.40825,
+        0.8165
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 26,
+      "adjacentIds": [
+        "EQUATOR_0_0_4",
+        "EQUATOR_0_2_4",
+        "EQUATOR_0_1_3",
+        "EQUATOR_0_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_4",
+      "name": "Континент: Плато Мудрости 3-5",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        -0.14744,
+        0.44233,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 27,
+      "adjacentIds": [
+        "EQUATOR_0_1_4",
+        "EQUATOR_0_3_4",
+        "EQUATOR_0_2_3",
+        "EQUATOR_0_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_3_4",
+      "name": "Континент: Оазис Знаний 4-5",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        0.14744,
+        0.44233,
+        0.88465
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 28,
+      "adjacentIds": [
+        "EQUATOR_0_2_4",
+        "EQUATOR_0_4_4",
+        "EQUATOR_0_3_3",
+        "EQUATOR_0_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_4",
+      "name": "Континент: Хрустальный Пик 5-5",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        0.40825,
+        0.40825,
+        0.8165
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 29,
+      "adjacentIds": [
+        "EQUATOR_0_3_4",
+        "EQUATOR_0_5_4",
+        "EQUATOR_0_4_3",
+        "EQUATOR_0_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_4",
+      "name": "Континент: Солнечная Заводь 6-5",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        0.59761,
+        0.35857,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 30,
+      "adjacentIds": [
+        "EQUATOR_0_4_4",
+        "EQUATOR_0_5_3",
+        "EQUATOR_0_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_0_5",
+      "name": "Континент: Врата Ветров 1-6",
+      "face": "EQUATOR_0",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        -0.53916,
+        0.53916,
+        0.647
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "starterLevel": 31,
+      "adjacentIds": [
+        "EQUATOR_0_1_5",
+        "EQUATOR_0_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_1_5",
+      "name": "Континент: Аллея Мысли 2-6",
+      "face": "EQUATOR_0",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        -0.35857,
+        0.59761,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 32,
+      "adjacentIds": [
+        "EQUATOR_0_0_5",
+        "EQUATOR_0_2_5",
+        "EQUATOR_0_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_2_5",
+      "name": "Континент: Заповедная Тропа 3-6",
+      "face": "EQUATOR_0",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        -0.127,
+        0.635,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 33,
+      "adjacentIds": [
+        "EQUATOR_0_1_5",
+        "EQUATOR_0_3_5",
+        "EQUATOR_0_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_3_5",
+      "name": "Континент: Хранитель Огня 4-6",
+      "face": "EQUATOR_0",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        0.127,
+        0.635,
+        0.762
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 34,
+      "adjacentIds": [
+        "EQUATOR_0_2_5",
+        "EQUATOR_0_4_5",
+        "EQUATOR_0_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_4_5",
+      "name": "Континент: Звездный Залив 5-6",
+      "face": "EQUATOR_0",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        0.35857,
+        0.59761,
+        0.71714
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "starterLevel": 35,
+      "adjacentIds": [
+        "EQUATOR_0_3_5",
+        "EQUATOR_0_5_5",
+        "EQUATOR_0_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_0_5_5",
+      "name": "Континент: Цитадель Памяти 6-6",
+      "face": "EQUATOR_0",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        0.53916,
+        0.53916,
+        0.647
+      ],
+      "biome": "Cradle Plains",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "starterLevel": 36,
+      "adjacentIds": [
+        "EQUATOR_0_4_5",
+        "EQUATOR_0_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_0",
+      "name": "Архипелаг: Холм Просвещения 1-1",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        0.647,
+        -0.53916,
+        0.53916
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_0",
+        "EQUATOR_1_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_0",
+      "name": "Архипелаг: Остров Вдохновения 2-1",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        0.71714,
+        -0.59761,
+        0.35857
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_0_0",
+        "EQUATOR_1_2_0",
+        "EQUATOR_1_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_0",
+      "name": "Архипелаг: Лабиринт Истин 3-1",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        0.762,
+        -0.635,
+        0.127
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_0",
+        "EQUATOR_1_3_0",
+        "EQUATOR_1_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_0",
+      "name": "Архипелаг: Средоточие Света 4-1",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        0.762,
+        -0.635,
+        -0.127
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_2_0",
+        "EQUATOR_1_4_0",
+        "EQUATOR_1_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_0",
+      "name": "Архипелаг: Эхо Времен 5-1",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        0.71714,
+        -0.59761,
+        -0.35857
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_3_0",
+        "EQUATOR_1_5_0",
+        "EQUATOR_1_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_0",
+      "name": "Архипелаг: Гавань Открытий 6-1",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        0.647,
+        -0.53916,
+        -0.53916
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_0",
+        "EQUATOR_1_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_1",
+      "name": "Архипелаг: Янтарный Берег 1-2",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        0.71714,
+        -0.35857,
+        0.59761
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_1",
+        "EQUATOR_1_0_0",
+        "EQUATOR_1_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_1",
+      "name": "Архипелаг: Кедровая Роща 2-2",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        0.8165,
+        -0.40825,
+        0.40825
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_0_1",
+        "EQUATOR_1_2_1",
+        "EQUATOR_1_1_0",
+        "EQUATOR_1_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_1",
+      "name": "Архипелаг: Башня Наблюдений 3-2",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        0.88465,
+        -0.44233,
+        0.14744
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_1_1",
+        "EQUATOR_1_3_1",
+        "EQUATOR_1_2_0",
+        "EQUATOR_1_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_1",
+      "name": "Архипелаг: Серебряный Родник 4-2",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        0.88465,
+        -0.44233,
+        -0.14744
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_2_1",
+        "EQUATOR_1_4_1",
+        "EQUATOR_1_3_0",
+        "EQUATOR_1_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_1",
+      "name": "Архипелаг: Предел Горизонта 5-2",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        0.8165,
+        -0.40825,
+        -0.40825
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_3_1",
+        "EQUATOR_1_5_1",
+        "EQUATOR_1_4_0",
+        "EQUATOR_1_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_1",
+      "name": "Архипелаг: Купол Тайн 6-2",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        0.71714,
+        -0.35857,
+        -0.59761
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_1",
+        "EQUATOR_1_5_0",
+        "EQUATOR_1_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_2",
+      "name": "Архипелаг: Долина Истоков 1-3",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        0.762,
+        -0.127,
+        0.635
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_2",
+        "EQUATOR_1_0_1",
+        "EQUATOR_1_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_2",
+      "name": "Архипелаг: Священный Перекресток 2-3",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        0.88465,
+        -0.14744,
+        0.44233
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_0_2",
+        "EQUATOR_1_2_2",
+        "EQUATOR_1_1_1",
+        "EQUATOR_1_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_2",
+      "name": "Архипелаг: Плато Мудрости 3-3",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        0.97333,
+        -0.16222,
+        0.16222
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_1_1_2",
+        "EQUATOR_1_3_2",
+        "EQUATOR_1_2_1",
+        "EQUATOR_1_2_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_2",
+      "name": "Архипелаг: Оазис Знаний 4-3",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        0.97333,
+        -0.16222,
+        -0.16222
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_1_2_2",
+        "EQUATOR_1_4_2",
+        "EQUATOR_1_3_1",
+        "EQUATOR_1_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_2",
+      "name": "Архипелаг: Хрустальный Пик 5-3",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        0.88465,
+        -0.14744,
+        -0.44233
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_3_2",
+        "EQUATOR_1_5_2",
+        "EQUATOR_1_4_1",
+        "EQUATOR_1_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_2",
+      "name": "Архипелаг: Солнечная Заводь 6-3",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        0.762,
+        -0.127,
+        -0.635
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_2",
+        "EQUATOR_1_5_1",
+        "EQUATOR_1_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_3",
+      "name": "Архипелаг: Врата Ветров 1-4",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        0.762,
+        0.127,
+        0.635
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_3",
+        "EQUATOR_1_0_2",
+        "EQUATOR_1_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_3",
+      "name": "Архипелаг: Аллея Мысли 2-4",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        0.88465,
+        0.14744,
+        0.44233
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_0_3",
+        "EQUATOR_1_2_3",
+        "EQUATOR_1_1_2",
+        "EQUATOR_1_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_3",
+      "name": "Архипелаг: Заповедная Тропа 3-4",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        0.97333,
+        0.16222,
+        0.16222
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_1_1_3",
+        "EQUATOR_1_3_3",
+        "EQUATOR_1_2_2",
+        "EQUATOR_1_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_3",
+      "name": "Архипелаг: Хранитель Огня 4-4",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        0.97333,
+        0.16222,
+        -0.16222
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_1_2_3",
+        "EQUATOR_1_4_3",
+        "EQUATOR_1_3_2",
+        "EQUATOR_1_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_3",
+      "name": "Архипелаг: Звездный Залив 5-4",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        0.88465,
+        0.14744,
+        -0.44233
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_3_3",
+        "EQUATOR_1_5_3",
+        "EQUATOR_1_4_2",
+        "EQUATOR_1_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_3",
+      "name": "Архипелаг: Цитадель Памяти 6-4",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        0.762,
+        0.127,
+        -0.635
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_3",
+        "EQUATOR_1_5_2",
+        "EQUATOR_1_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_4",
+      "name": "Архипелаг: Холм Просвещения 1-5",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        0.71714,
+        0.35857,
+        0.59761
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_4",
+        "EQUATOR_1_0_3",
+        "EQUATOR_1_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_4",
+      "name": "Архипелаг: Остров Вдохновения 2-5",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        0.8165,
+        0.40825,
+        0.40825
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_0_4",
+        "EQUATOR_1_2_4",
+        "EQUATOR_1_1_3",
+        "EQUATOR_1_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_4",
+      "name": "Архипелаг: Лабиринт Истин 3-5",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        0.88465,
+        0.44233,
+        0.14744
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_1_4",
+        "EQUATOR_1_3_4",
+        "EQUATOR_1_2_3",
+        "EQUATOR_1_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_4",
+      "name": "Архипелаг: Средоточие Света 4-5",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        0.88465,
+        0.44233,
+        -0.14744
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_2_4",
+        "EQUATOR_1_4_4",
+        "EQUATOR_1_3_3",
+        "EQUATOR_1_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_4",
+      "name": "Архипелаг: Эхо Времен 5-5",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        0.8165,
+        0.40825,
+        -0.40825
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_1_3_4",
+        "EQUATOR_1_5_4",
+        "EQUATOR_1_4_3",
+        "EQUATOR_1_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_4",
+      "name": "Архипелаг: Гавань Открытий 6-5",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        0.71714,
+        0.35857,
+        -0.59761
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_4",
+        "EQUATOR_1_5_3",
+        "EQUATOR_1_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_0_5",
+      "name": "Архипелаг: Янтарный Берег 1-6",
+      "face": "EQUATOR_1",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        0.647,
+        0.53916,
+        0.53916
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_5",
+        "EQUATOR_1_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_1_5",
+      "name": "Архипелаг: Кедровая Роща 2-6",
+      "face": "EQUATOR_1",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        0.71714,
+        0.59761,
+        0.35857
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_0_5",
+        "EQUATOR_1_2_5",
+        "EQUATOR_1_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_2_5",
+      "name": "Архипелаг: Башня Наблюдений 3-6",
+      "face": "EQUATOR_1",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        0.762,
+        0.635,
+        0.127
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_1_5",
+        "EQUATOR_1_3_5",
+        "EQUATOR_1_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_3_5",
+      "name": "Архипелаг: Серебряный Родник 4-6",
+      "face": "EQUATOR_1",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        0.762,
+        0.635,
+        -0.127
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_2_5",
+        "EQUATOR_1_4_5",
+        "EQUATOR_1_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_4_5",
+      "name": "Архипелаг: Предел Горизонта 5-6",
+      "face": "EQUATOR_1",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        0.71714,
+        0.59761,
+        -0.35857
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_3_5",
+        "EQUATOR_1_5_5",
+        "EQUATOR_1_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_1_5_5",
+      "name": "Архипелаг: Купол Тайн 6-6",
+      "face": "EQUATOR_1",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        0.647,
+        0.53916,
+        -0.53916
+      ],
+      "biome": "Techno Archipelago",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_1_4_5",
+        "EQUATOR_1_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_0",
+      "name": "Материк: Долина Истоков 1-1",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        0.53916,
+        -0.53916,
+        -0.647
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_0",
+        "EQUATOR_2_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_0",
+      "name": "Материк: Священный Перекресток 2-1",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        0.35857,
+        -0.59761,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_0_0",
+        "EQUATOR_2_2_0",
+        "EQUATOR_2_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_0",
+      "name": "Материк: Плато Мудрости 3-1",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        0.127,
+        -0.635,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_0",
+        "EQUATOR_2_3_0",
+        "EQUATOR_2_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_0",
+      "name": "Материк: Оазис Знаний 4-1",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        -0.127,
+        -0.635,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_2_0",
+        "EQUATOR_2_4_0",
+        "EQUATOR_2_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_0",
+      "name": "Материк: Хрустальный Пик 5-1",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        -0.35857,
+        -0.59761,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_3_0",
+        "EQUATOR_2_5_0",
+        "EQUATOR_2_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_0",
+      "name": "Материк: Солнечная Заводь 6-1",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        -0.53916,
+        -0.53916,
+        -0.647
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_0",
+        "EQUATOR_2_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_1",
+      "name": "Материк: Врата Ветров 1-2",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        0.59761,
+        -0.35857,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_1",
+        "EQUATOR_2_0_0",
+        "EQUATOR_2_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_1",
+      "name": "Материк: Аллея Мысли 2-2",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        0.40825,
+        -0.40825,
+        -0.8165
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_0_1",
+        "EQUATOR_2_2_1",
+        "EQUATOR_2_1_0",
+        "EQUATOR_2_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_1",
+      "name": "Материк: Заповедная Тропа 3-2",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        0.14744,
+        -0.44233,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_1_1",
+        "EQUATOR_2_3_1",
+        "EQUATOR_2_2_0",
+        "EQUATOR_2_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_1",
+      "name": "Материк: Хранитель Огня 4-2",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        -0.14744,
+        -0.44233,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_2_1",
+        "EQUATOR_2_4_1",
+        "EQUATOR_2_3_0",
+        "EQUATOR_2_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_1",
+      "name": "Материк: Звездный Залив 5-2",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        -0.40825,
+        -0.40825,
+        -0.8165
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_3_1",
+        "EQUATOR_2_5_1",
+        "EQUATOR_2_4_0",
+        "EQUATOR_2_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_1",
+      "name": "Материк: Цитадель Памяти 6-2",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        -0.59761,
+        -0.35857,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_1",
+        "EQUATOR_2_5_0",
+        "EQUATOR_2_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_2",
+      "name": "Материк: Холм Просвещения 1-3",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        0.635,
+        -0.127,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_2",
+        "EQUATOR_2_0_1",
+        "EQUATOR_2_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_2",
+      "name": "Материк: Остров Вдохновения 2-3",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        0.44233,
+        -0.14744,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_0_2",
+        "EQUATOR_2_2_2",
+        "EQUATOR_2_1_1",
+        "EQUATOR_2_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_2",
+      "name": "Материк: Лабиринт Истин 3-3",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        0.16222,
+        -0.16222,
+        -0.97333
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_2_1_2",
+        "EQUATOR_2_3_2",
+        "EQUATOR_2_2_1",
+        "EQUATOR_2_2_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_2",
+      "name": "Материк: Средоточие Света 4-3",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        -0.16222,
+        -0.16222,
+        -0.97333
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_2_2_2",
+        "EQUATOR_2_4_2",
+        "EQUATOR_2_3_1",
+        "EQUATOR_2_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_2",
+      "name": "Материк: Эхо Времен 5-3",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        -0.44233,
+        -0.14744,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_3_2",
+        "EQUATOR_2_5_2",
+        "EQUATOR_2_4_1",
+        "EQUATOR_2_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_2",
+      "name": "Материк: Гавань Открытий 6-3",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        -0.635,
+        -0.127,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_2",
+        "EQUATOR_2_5_1",
+        "EQUATOR_2_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_3",
+      "name": "Материк: Янтарный Берег 1-4",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        0.635,
+        0.127,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_3",
+        "EQUATOR_2_0_2",
+        "EQUATOR_2_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_3",
+      "name": "Материк: Кедровая Роща 2-4",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        0.44233,
+        0.14744,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_0_3",
+        "EQUATOR_2_2_3",
+        "EQUATOR_2_1_2",
+        "EQUATOR_2_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_3",
+      "name": "Материк: Башня Наблюдений 3-4",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        0.16222,
+        0.16222,
+        -0.97333
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_2_1_3",
+        "EQUATOR_2_3_3",
+        "EQUATOR_2_2_2",
+        "EQUATOR_2_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_3",
+      "name": "Материк: Серебряный Родник 4-4",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        -0.16222,
+        0.16222,
+        -0.97333
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_2_2_3",
+        "EQUATOR_2_4_3",
+        "EQUATOR_2_3_2",
+        "EQUATOR_2_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_3",
+      "name": "Материк: Предел Горизонта 5-4",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        -0.44233,
+        0.14744,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_3_3",
+        "EQUATOR_2_5_3",
+        "EQUATOR_2_4_2",
+        "EQUATOR_2_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_3",
+      "name": "Материк: Купол Тайн 6-4",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        -0.635,
+        0.127,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_3",
+        "EQUATOR_2_5_2",
+        "EQUATOR_2_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_4",
+      "name": "Материк: Долина Истоков 1-5",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        0.59761,
+        0.35857,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_4",
+        "EQUATOR_2_0_3",
+        "EQUATOR_2_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_4",
+      "name": "Материк: Священный Перекресток 2-5",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        0.40825,
+        0.40825,
+        -0.8165
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_0_4",
+        "EQUATOR_2_2_4",
+        "EQUATOR_2_1_3",
+        "EQUATOR_2_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_4",
+      "name": "Материк: Плато Мудрости 3-5",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        0.14744,
+        0.44233,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_1_4",
+        "EQUATOR_2_3_4",
+        "EQUATOR_2_2_3",
+        "EQUATOR_2_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_4",
+      "name": "Материк: Оазис Знаний 4-5",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        -0.14744,
+        0.44233,
+        -0.88465
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_2_4",
+        "EQUATOR_2_4_4",
+        "EQUATOR_2_3_3",
+        "EQUATOR_2_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_4",
+      "name": "Материк: Хрустальный Пик 5-5",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        -0.40825,
+        0.40825,
+        -0.8165
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_2_3_4",
+        "EQUATOR_2_5_4",
+        "EQUATOR_2_4_3",
+        "EQUATOR_2_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_4",
+      "name": "Материк: Солнечная Заводь 6-5",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        -0.59761,
+        0.35857,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_4",
+        "EQUATOR_2_5_3",
+        "EQUATOR_2_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_0_5",
+      "name": "Материк: Врата Ветров 1-6",
+      "face": "EQUATOR_2",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        0.53916,
+        0.53916,
+        -0.647
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_5",
+        "EQUATOR_2_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_1_5",
+      "name": "Материк: Аллея Мысли 2-6",
+      "face": "EQUATOR_2",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        0.35857,
+        0.59761,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_0_5",
+        "EQUATOR_2_2_5",
+        "EQUATOR_2_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_2_5",
+      "name": "Материк: Заповедная Тропа 3-6",
+      "face": "EQUATOR_2",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        0.127,
+        0.635,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_1_5",
+        "EQUATOR_2_3_5",
+        "EQUATOR_2_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_3_5",
+      "name": "Материк: Хранитель Огня 4-6",
+      "face": "EQUATOR_2",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        -0.127,
+        0.635,
+        -0.762
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_2_5",
+        "EQUATOR_2_4_5",
+        "EQUATOR_2_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_4_5",
+      "name": "Материк: Звездный Залив 5-6",
+      "face": "EQUATOR_2",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        -0.35857,
+        0.59761,
+        -0.71714
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_3_5",
+        "EQUATOR_2_5_5",
+        "EQUATOR_2_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_2_5_5",
+      "name": "Материк: Цитадель Памяти 6-6",
+      "face": "EQUATOR_2",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        -0.53916,
+        0.53916,
+        -0.647
+      ],
+      "biome": "Golden Citadel",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_2_4_5",
+        "EQUATOR_2_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_0",
+      "name": "Долина: Холм Просвещения 1-1",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        -0.647,
+        -0.53916,
+        -0.53916
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_0",
+        "EQUATOR_3_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_0",
+      "name": "Долина: Остров Вдохновения 2-1",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        -0.71714,
+        -0.59761,
+        -0.35857
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_0_0",
+        "EQUATOR_3_2_0",
+        "EQUATOR_3_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_0",
+      "name": "Долина: Лабиринт Истин 3-1",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        -0.762,
+        -0.635,
+        -0.127
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_0",
+        "EQUATOR_3_3_0",
+        "EQUATOR_3_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_0",
+      "name": "Долина: Средоточие Света 4-1",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        -0.762,
+        -0.635,
+        0.127
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_2_0",
+        "EQUATOR_3_4_0",
+        "EQUATOR_3_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_0",
+      "name": "Долина: Эхо Времен 5-1",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        -0.71714,
+        -0.59761,
+        0.35857
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_3_0",
+        "EQUATOR_3_5_0",
+        "EQUATOR_3_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_0",
+      "name": "Долина: Гавань Открытий 6-1",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        -0.647,
+        -0.53916,
+        0.53916
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_0",
+        "EQUATOR_3_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_1",
+      "name": "Долина: Янтарный Берег 1-2",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        -0.71714,
+        -0.35857,
+        -0.59761
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_1",
+        "EQUATOR_3_0_0",
+        "EQUATOR_3_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_1",
+      "name": "Долина: Кедровая Роща 2-2",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        -0.8165,
+        -0.40825,
+        -0.40825
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_0_1",
+        "EQUATOR_3_2_1",
+        "EQUATOR_3_1_0",
+        "EQUATOR_3_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_1",
+      "name": "Долина: Башня Наблюдений 3-2",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        -0.88465,
+        -0.44233,
+        -0.14744
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_1_1",
+        "EQUATOR_3_3_1",
+        "EQUATOR_3_2_0",
+        "EQUATOR_3_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_1",
+      "name": "Долина: Серебряный Родник 4-2",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        -0.88465,
+        -0.44233,
+        0.14744
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_2_1",
+        "EQUATOR_3_4_1",
+        "EQUATOR_3_3_0",
+        "EQUATOR_3_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_1",
+      "name": "Долина: Предел Горизонта 5-2",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        -0.8165,
+        -0.40825,
+        0.40825
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_3_1",
+        "EQUATOR_3_5_1",
+        "EQUATOR_3_4_0",
+        "EQUATOR_3_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_1",
+      "name": "Долина: Купол Тайн 6-2",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        -0.71714,
+        -0.35857,
+        0.59761
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_1",
+        "EQUATOR_3_5_0",
+        "EQUATOR_3_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_2",
+      "name": "Долина: Долина Истоков 1-3",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        -0.762,
+        -0.127,
+        -0.635
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_2",
+        "EQUATOR_3_0_1",
+        "EQUATOR_3_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_2",
+      "name": "Долина: Священный Перекресток 2-3",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        -0.88465,
+        -0.14744,
+        -0.44233
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_0_2",
+        "EQUATOR_3_2_2",
+        "EQUATOR_3_1_1",
+        "EQUATOR_3_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_2",
+      "name": "Долина: Плато Мудрости 3-3",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        -0.97333,
+        -0.16222,
+        -0.16222
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_3_1_2",
+        "EQUATOR_3_3_2",
+        "EQUATOR_3_2_1",
+        "EQUATOR_3_2_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_2",
+      "name": "Долина: Оазис Знаний 4-3",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        -0.97333,
+        -0.16222,
+        0.16222
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_3_2_2",
+        "EQUATOR_3_4_2",
+        "EQUATOR_3_3_1",
+        "EQUATOR_3_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_2",
+      "name": "Долина: Хрустальный Пик 5-3",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        -0.88465,
+        -0.14744,
+        0.44233
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_3_2",
+        "EQUATOR_3_5_2",
+        "EQUATOR_3_4_1",
+        "EQUATOR_3_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_2",
+      "name": "Долина: Солнечная Заводь 6-3",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        -0.762,
+        -0.127,
+        0.635
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_2",
+        "EQUATOR_3_5_1",
+        "EQUATOR_3_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_3",
+      "name": "Долина: Врата Ветров 1-4",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        -0.762,
+        0.127,
+        -0.635
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_3",
+        "EQUATOR_3_0_2",
+        "EQUATOR_3_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_3",
+      "name": "Долина: Аллея Мысли 2-4",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        -0.88465,
+        0.14744,
+        -0.44233
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_0_3",
+        "EQUATOR_3_2_3",
+        "EQUATOR_3_1_2",
+        "EQUATOR_3_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_3",
+      "name": "Долина: Заповедная Тропа 3-4",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        -0.97333,
+        0.16222,
+        -0.16222
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_3_1_3",
+        "EQUATOR_3_3_3",
+        "EQUATOR_3_2_2",
+        "EQUATOR_3_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_3",
+      "name": "Долина: Хранитель Огня 4-4",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        -0.97333,
+        0.16222,
+        0.16222
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 2,
+      "wordsCount": 25,
+      "adjacentIds": [
+        "EQUATOR_3_2_3",
+        "EQUATOR_3_4_3",
+        "EQUATOR_3_3_2",
+        "EQUATOR_3_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_3",
+      "name": "Долина: Звездный Залив 5-4",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        -0.88465,
+        0.14744,
+        0.44233
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_3_3",
+        "EQUATOR_3_5_3",
+        "EQUATOR_3_4_2",
+        "EQUATOR_3_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_3",
+      "name": "Долина: Цитадель Памяти 6-4",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        -0.762,
+        0.127,
+        0.635
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_3",
+        "EQUATOR_3_5_2",
+        "EQUATOR_3_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_4",
+      "name": "Долина: Холм Просвещения 1-5",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        -0.71714,
+        0.35857,
+        -0.59761
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_4",
+        "EQUATOR_3_0_3",
+        "EQUATOR_3_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_4",
+      "name": "Долина: Остров Вдохновения 2-5",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        -0.8165,
+        0.40825,
+        -0.40825
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_0_4",
+        "EQUATOR_3_2_4",
+        "EQUATOR_3_1_3",
+        "EQUATOR_3_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_4",
+      "name": "Долина: Лабиринт Истин 3-5",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        -0.88465,
+        0.44233,
+        -0.14744
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_1_4",
+        "EQUATOR_3_3_4",
+        "EQUATOR_3_2_3",
+        "EQUATOR_3_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_4",
+      "name": "Долина: Средоточие Света 4-5",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        -0.88465,
+        0.44233,
+        0.14744
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_2_4",
+        "EQUATOR_3_4_4",
+        "EQUATOR_3_3_3",
+        "EQUATOR_3_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_4",
+      "name": "Долина: Эхо Времен 5-5",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        -0.8165,
+        0.40825,
+        0.40825
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "EQUATOR_3_3_4",
+        "EQUATOR_3_5_4",
+        "EQUATOR_3_4_3",
+        "EQUATOR_3_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_4",
+      "name": "Долина: Гавань Открытий 6-5",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        -0.71714,
+        0.35857,
+        0.59761
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_4",
+        "EQUATOR_3_5_3",
+        "EQUATOR_3_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_0_5",
+      "name": "Долина: Янтарный Берег 1-6",
+      "face": "EQUATOR_3",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        -0.647,
+        0.53916,
+        -0.53916
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_5",
+        "EQUATOR_3_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_1_5",
+      "name": "Долина: Кедровая Роща 2-6",
+      "face": "EQUATOR_3",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        -0.71714,
+        0.59761,
+        -0.35857
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_0_5",
+        "EQUATOR_3_2_5",
+        "EQUATOR_3_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_2_5",
+      "name": "Долина: Башня Наблюдений 3-6",
+      "face": "EQUATOR_3",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        -0.762,
+        0.635,
+        -0.127
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_1_5",
+        "EQUATOR_3_3_5",
+        "EQUATOR_3_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_3_5",
+      "name": "Долина: Серебряный Родник 4-6",
+      "face": "EQUATOR_3",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        -0.762,
+        0.635,
+        0.127
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_2_5",
+        "EQUATOR_3_4_5",
+        "EQUATOR_3_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_4_5",
+      "name": "Долина: Предел Горизонта 5-6",
+      "face": "EQUATOR_3",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        -0.71714,
+        0.59761,
+        0.35857
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_3_5",
+        "EQUATOR_3_5_5",
+        "EQUATOR_3_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "EQUATOR_3_5_5",
+      "name": "Долина: Купол Тайн 6-6",
+      "face": "EQUATOR_3",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        -0.647,
+        0.53916,
+        0.53916
+      ],
+      "biome": "Verdant Forest",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "EQUATOR_3_4_5",
+        "EQUATOR_3_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_0",
+      "name": "Полярная: Долина Истоков 1-1",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        -0.53916,
+        0.647,
+        0.53916
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_0",
+        "NORTH_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_0",
+      "name": "Полярная: Священный Перекресток 2-1",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        -0.35857,
+        0.71714,
+        0.59761
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_0",
+        "NORTH_2_0",
+        "NORTH_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_0",
+      "name": "Полярная: Плато Мудрости 3-1",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        -0.127,
+        0.762,
+        0.635
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_0",
+        "NORTH_3_0",
+        "NORTH_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_0",
+      "name": "Полярная: Оазис Знаний 4-1",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        0.127,
+        0.762,
+        0.635
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_2_0",
+        "NORTH_4_0",
+        "NORTH_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_0",
+      "name": "Полярная: Хрустальный Пик 5-1",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        0.35857,
+        0.71714,
+        0.59761
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_0",
+        "NORTH_5_0",
+        "NORTH_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_0",
+      "name": "Полярная: Солнечная Заводь 6-1",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        0.53916,
+        0.647,
+        0.53916
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_0",
+        "NORTH_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_1",
+      "name": "Полярная: Врата Ветров 1-2",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        -0.59761,
+        0.71714,
+        0.35857
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_1",
+        "NORTH_0_0",
+        "NORTH_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_1",
+      "name": "Полярная: Аллея Мысли 2-2",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        -0.40825,
+        0.8165,
+        0.40825
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_1",
+        "NORTH_2_1",
+        "NORTH_1_0",
+        "NORTH_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_1",
+      "name": "Полярная: Заповедная Тропа 3-2",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        -0.14744,
+        0.88465,
+        0.44233
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_1",
+        "NORTH_3_1",
+        "NORTH_2_0",
+        "NORTH_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_1",
+      "name": "Полярная: Хранитель Огня 4-2",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        0.14744,
+        0.88465,
+        0.44233
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_2_1",
+        "NORTH_4_1",
+        "NORTH_3_0",
+        "NORTH_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_1",
+      "name": "Полярная: Звездный Залив 5-2",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        0.40825,
+        0.8165,
+        0.40825
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_1",
+        "NORTH_5_1",
+        "NORTH_4_0",
+        "NORTH_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_1",
+      "name": "Полярная: Цитадель Памяти 6-2",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        0.59761,
+        0.71714,
+        0.35857
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_1",
+        "NORTH_5_0",
+        "NORTH_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_2",
+      "name": "Полярная: Холм Просвещения 1-3",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        -0.635,
+        0.762,
+        0.127
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_2",
+        "NORTH_0_1",
+        "NORTH_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_2",
+      "name": "Полярная: Остров Вдохновения 2-3",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        -0.44233,
+        0.88465,
+        0.14744
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_2",
+        "NORTH_2_2",
+        "NORTH_1_1",
+        "NORTH_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_2",
+      "name": "Полярная: Лабиринт Истин 3-3",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        -0.16222,
+        0.97333,
+        0.16222
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "NORTH_1_2",
+        "NORTH_3_2",
+        "NORTH_2_1",
+        "NORTH_2_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_2",
+      "name": "Полярная: Средоточие Света 4-3",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        0.16222,
+        0.97333,
+        0.16222
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "NORTH_2_2",
+        "NORTH_4_2",
+        "NORTH_3_1",
+        "NORTH_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_2",
+      "name": "Полярная: Эхо Времен 5-3",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        0.44233,
+        0.88465,
+        0.14744
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_2",
+        "NORTH_5_2",
+        "NORTH_4_1",
+        "NORTH_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_2",
+      "name": "Полярная: Гавань Открытий 6-3",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        0.635,
+        0.762,
+        0.127
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_2",
+        "NORTH_5_1",
+        "NORTH_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_3",
+      "name": "Полярная: Янтарный Берег 1-4",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        -0.635,
+        0.762,
+        -0.127
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_3",
+        "NORTH_0_2",
+        "NORTH_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_3",
+      "name": "Полярная: Кедровая Роща 2-4",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        -0.44233,
+        0.88465,
+        -0.14744
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_3",
+        "NORTH_2_3",
+        "NORTH_1_2",
+        "NORTH_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_3",
+      "name": "Полярная: Башня Наблюдений 3-4",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        -0.16222,
+        0.97333,
+        -0.16222
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "NORTH_1_3",
+        "NORTH_3_3",
+        "NORTH_2_2",
+        "NORTH_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_3",
+      "name": "Полярная: Серебряный Родник 4-4",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        0.16222,
+        0.97333,
+        -0.16222
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "NORTH_2_3",
+        "NORTH_4_3",
+        "NORTH_3_2",
+        "NORTH_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_3",
+      "name": "Полярная: Предел Горизонта 5-4",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        0.44233,
+        0.88465,
+        -0.14744
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_3",
+        "NORTH_5_3",
+        "NORTH_4_2",
+        "NORTH_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_3",
+      "name": "Полярная: Купол Тайн 6-4",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        0.635,
+        0.762,
+        -0.127
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_3",
+        "NORTH_5_2",
+        "NORTH_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_4",
+      "name": "Полярная: Долина Истоков 1-5",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        -0.59761,
+        0.71714,
+        -0.35857
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_4",
+        "NORTH_0_3",
+        "NORTH_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_4",
+      "name": "Полярная: Священный Перекресток 2-5",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        -0.40825,
+        0.8165,
+        -0.40825
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_4",
+        "NORTH_2_4",
+        "NORTH_1_3",
+        "NORTH_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_4",
+      "name": "Полярная: Плато Мудрости 3-5",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        -0.14744,
+        0.88465,
+        -0.44233
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_4",
+        "NORTH_3_4",
+        "NORTH_2_3",
+        "NORTH_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_4",
+      "name": "Полярная: Оазис Знаний 4-5",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        0.14744,
+        0.88465,
+        -0.44233
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_2_4",
+        "NORTH_4_4",
+        "NORTH_3_3",
+        "NORTH_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_4",
+      "name": "Полярная: Хрустальный Пик 5-5",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        0.40825,
+        0.8165,
+        -0.40825
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_4",
+        "NORTH_5_4",
+        "NORTH_4_3",
+        "NORTH_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_4",
+      "name": "Полярная: Солнечная Заводь 6-5",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        0.59761,
+        0.71714,
+        -0.35857
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_4",
+        "NORTH_5_3",
+        "NORTH_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_0_5",
+      "name": "Полярная: Врата Ветров 1-6",
+      "face": "NORTH",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        -0.53916,
+        0.647,
+        -0.53916
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_5",
+        "NORTH_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_1_5",
+      "name": "Полярная: Аллея Мысли 2-6",
+      "face": "NORTH",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        -0.35857,
+        0.71714,
+        -0.59761
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_0_5",
+        "NORTH_2_5",
+        "NORTH_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_2_5",
+      "name": "Полярная: Заповедная Тропа 3-6",
+      "face": "NORTH",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        -0.127,
+        0.762,
+        -0.635
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_1_5",
+        "NORTH_3_5",
+        "NORTH_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_3_5",
+      "name": "Полярная: Хранитель Огня 4-6",
+      "face": "NORTH",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        0.127,
+        0.762,
+        -0.635
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_2_5",
+        "NORTH_4_5",
+        "NORTH_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_4_5",
+      "name": "Полярная: Звездный Залив 5-6",
+      "face": "NORTH",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        0.35857,
+        0.71714,
+        -0.59761
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_3_5",
+        "NORTH_5_5",
+        "NORTH_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "NORTH_5_5",
+      "name": "Полярная: Цитадель Памяти 6-6",
+      "face": "NORTH",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        0.53916,
+        0.647,
+        -0.53916
+      ],
+      "biome": "Aurora Glacier",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "NORTH_4_5",
+        "NORTH_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_0",
+      "name": "Океаническая: Холм Просвещения 1-1",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 0,
+      "spherePos": [
+        -0.53916,
+        -0.647,
+        -0.53916
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_0",
+        "SOUTH_0_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_0",
+      "name": "Океаническая: Остров Вдохновения 2-1",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 0,
+      "spherePos": [
+        -0.35857,
+        -0.71714,
+        -0.59761
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_0",
+        "SOUTH_2_0",
+        "SOUTH_1_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_0",
+      "name": "Океаническая: Лабиринт Истин 3-1",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 0,
+      "spherePos": [
+        -0.127,
+        -0.762,
+        -0.635
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_0",
+        "SOUTH_3_0",
+        "SOUTH_2_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_0",
+      "name": "Океаническая: Средоточие Света 4-1",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 0,
+      "spherePos": [
+        0.127,
+        -0.762,
+        -0.635
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_2_0",
+        "SOUTH_4_0",
+        "SOUTH_3_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_0",
+      "name": "Океаническая: Эхо Времен 5-1",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 0,
+      "spherePos": [
+        0.35857,
+        -0.71714,
+        -0.59761
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_0",
+        "SOUTH_5_0",
+        "SOUTH_4_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_0",
+      "name": "Океаническая: Гавань Открытий 6-1",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 0,
+      "spherePos": [
+        0.53916,
+        -0.647,
+        -0.53916
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_0",
+        "SOUTH_5_1"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_1",
+      "name": "Океаническая: Янтарный Берег 1-2",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 1,
+      "spherePos": [
+        -0.59761,
+        -0.71714,
+        -0.35857
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_1",
+        "SOUTH_0_0",
+        "SOUTH_0_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_1",
+      "name": "Океаническая: Кедровая Роща 2-2",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 1,
+      "spherePos": [
+        -0.40825,
+        -0.8165,
+        -0.40825
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_1",
+        "SOUTH_2_1",
+        "SOUTH_1_0",
+        "SOUTH_1_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_1",
+      "name": "Океаническая: Башня Наблюдений 3-2",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 1,
+      "spherePos": [
+        -0.14744,
+        -0.88465,
+        -0.44233
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_1",
+        "SOUTH_3_1",
+        "SOUTH_2_0",
+        "SOUTH_2_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_1",
+      "name": "Океаническая: Серебряный Родник 4-2",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 1,
+      "spherePos": [
+        0.14744,
+        -0.88465,
+        -0.44233
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_2_1",
+        "SOUTH_4_1",
+        "SOUTH_3_0",
+        "SOUTH_3_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_1",
+      "name": "Океаническая: Предел Горизонта 5-2",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 1,
+      "spherePos": [
+        0.40825,
+        -0.8165,
+        -0.40825
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_1",
+        "SOUTH_5_1",
+        "SOUTH_4_0",
+        "SOUTH_4_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_1",
+      "name": "Океаническая: Купол Тайн 6-2",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 1,
+      "spherePos": [
+        0.59761,
+        -0.71714,
+        -0.35857
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_1",
+        "SOUTH_5_0",
+        "SOUTH_5_2"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_2",
+      "name": "Океаническая: Долина Истоков 1-3",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 2,
+      "spherePos": [
+        -0.635,
+        -0.762,
+        -0.127
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_2",
+        "SOUTH_0_1",
+        "SOUTH_0_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_2",
+      "name": "Океаническая: Священный Перекресток 2-3",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 2,
+      "spherePos": [
+        -0.44233,
+        -0.88465,
+        -0.14744
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_2",
+        "SOUTH_2_2",
+        "SOUTH_1_1",
+        "SOUTH_1_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_2",
+      "name": "Океаническая: Плато Мудрости 3-3",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 2,
+      "spherePos": [
+        -0.16222,
+        -0.97333,
+        -0.16222
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "SOUTH_1_2",
+        "SOUTH_3_2",
+        "SOUTH_2_1",
+        "SOUTH_2_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_2",
+      "name": "Океаническая: Оазис Знаний 4-3",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 2,
+      "spherePos": [
+        0.16222,
+        -0.97333,
+        -0.16222
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "SOUTH_2_2",
+        "SOUTH_4_2",
+        "SOUTH_3_1",
+        "SOUTH_3_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_2",
+      "name": "Океаническая: Хрустальный Пик 5-3",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 2,
+      "spherePos": [
+        0.44233,
+        -0.88465,
+        -0.14744
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_2",
+        "SOUTH_5_2",
+        "SOUTH_4_1",
+        "SOUTH_4_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_2",
+      "name": "Океаническая: Солнечная Заводь 6-3",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 2,
+      "spherePos": [
+        0.635,
+        -0.762,
+        -0.127
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_2",
+        "SOUTH_5_1",
+        "SOUTH_5_3"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_3",
+      "name": "Океаническая: Врата Ветров 1-4",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 3,
+      "spherePos": [
+        -0.635,
+        -0.762,
+        0.127
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_3",
+        "SOUTH_0_2",
+        "SOUTH_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_3",
+      "name": "Океаническая: Аллея Мысли 2-4",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 3,
+      "spherePos": [
+        -0.44233,
+        -0.88465,
+        0.14744
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_3",
+        "SOUTH_2_3",
+        "SOUTH_1_2",
+        "SOUTH_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_3",
+      "name": "Океаническая: Заповедная Тропа 3-4",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 3,
+      "spherePos": [
+        -0.16222,
+        -0.97333,
+        0.16222
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "SOUTH_1_3",
+        "SOUTH_3_3",
+        "SOUTH_2_2",
+        "SOUTH_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_3",
+      "name": "Океаническая: Хранитель Огня 4-4",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 3,
+      "spherePos": [
+        0.16222,
+        -0.97333,
+        0.16222
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 3,
+      "wordsCount": 30,
+      "adjacentIds": [
+        "SOUTH_2_3",
+        "SOUTH_4_3",
+        "SOUTH_3_2",
+        "SOUTH_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_3",
+      "name": "Океаническая: Звездный Залив 5-4",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 3,
+      "spherePos": [
+        0.44233,
+        -0.88465,
+        0.14744
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_3",
+        "SOUTH_5_3",
+        "SOUTH_4_2",
+        "SOUTH_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_3",
+      "name": "Океаническая: Цитадель Памяти 6-4",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 3,
+      "spherePos": [
+        0.635,
+        -0.762,
+        0.127
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_3",
+        "SOUTH_5_2",
+        "SOUTH_5_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_4",
+      "name": "Океаническая: Холм Просвещения 1-5",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 4,
+      "spherePos": [
+        -0.59761,
+        -0.71714,
+        0.35857
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_4",
+        "SOUTH_0_3",
+        "SOUTH_0_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_4",
+      "name": "Океаническая: Остров Вдохновения 2-5",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 4,
+      "spherePos": [
+        -0.40825,
+        -0.8165,
+        0.40825
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_4",
+        "SOUTH_2_4",
+        "SOUTH_1_3",
+        "SOUTH_1_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_4",
+      "name": "Океаническая: Лабиринт Истин 3-5",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 4,
+      "spherePos": [
+        -0.14744,
+        -0.88465,
+        0.44233
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_4",
+        "SOUTH_3_4",
+        "SOUTH_2_3",
+        "SOUTH_2_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_4",
+      "name": "Океаническая: Средоточие Света 4-5",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 4,
+      "spherePos": [
+        0.14744,
+        -0.88465,
+        0.44233
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_2_4",
+        "SOUTH_4_4",
+        "SOUTH_3_3",
+        "SOUTH_3_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_4",
+      "name": "Океаническая: Эхо Времен 5-5",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 4,
+      "spherePos": [
+        0.40825,
+        -0.8165,
+        0.40825
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_4",
+        "SOUTH_5_4",
+        "SOUTH_4_3",
+        "SOUTH_4_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_4",
+      "name": "Океаническая: Гавань Открытий 6-5",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 4,
+      "spherePos": [
+        0.59761,
+        -0.71714,
+        0.35857
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_4",
+        "SOUTH_5_3",
+        "SOUTH_5_5"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_0_5",
+      "name": "Океаническая: Янтарный Берег 1-6",
+      "face": "SOUTH",
+      "gridX": 0,
+      "gridY": 5,
+      "spherePos": [
+        -0.53916,
+        -0.647,
+        0.53916
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_5",
+        "SOUTH_0_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_1_5",
+      "name": "Океаническая: Кедровая Роща 2-6",
+      "face": "SOUTH",
+      "gridX": 1,
+      "gridY": 5,
+      "spherePos": [
+        -0.35857,
+        -0.71714,
+        0.59761
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_0_5",
+        "SOUTH_2_5",
+        "SOUTH_1_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_2_5",
+      "name": "Океаническая: Башня Наблюдений 3-6",
+      "face": "SOUTH",
+      "gridX": 2,
+      "gridY": 5,
+      "spherePos": [
+        -0.127,
+        -0.762,
+        0.635
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_1_5",
+        "SOUTH_3_5",
+        "SOUTH_2_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_3_5",
+      "name": "Океаническая: Серебряный Родник 4-6",
+      "face": "SOUTH",
+      "gridX": 3,
+      "gridY": 5,
+      "spherePos": [
+        0.127,
+        -0.762,
+        0.635
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_2_5",
+        "SOUTH_4_5",
+        "SOUTH_3_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_4_5",
+      "name": "Океаническая: Предел Горизонта 5-6",
+      "face": "SOUTH",
+      "gridX": 4,
+      "gridY": 5,
+      "spherePos": [
+        0.35857,
+        -0.71714,
+        0.59761
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_3_5",
+        "SOUTH_5_5",
+        "SOUTH_4_4"
+      ],
+      "isUnlockedInitially": false
+    },
+    {
+      "id": "SOUTH_5_5",
+      "name": "Океаническая: Купол Тайн 6-6",
+      "face": "SOUTH",
+      "gridX": 5,
+      "gridY": 5,
+      "spherePos": [
+        0.53916,
+        -0.647,
+        0.53916
+      ],
+      "biome": "Abyssal Trench",
+      "difficulty": 4,
+      "wordsCount": 35,
+      "adjacentIds": [
+        "SOUTH_4_5",
+        "SOUTH_5_4"
+      ],
+      "isUnlockedInitially": false
+    }
+  ]
+}
