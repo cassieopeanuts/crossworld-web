@@ -351,6 +351,20 @@ export class WorldScene {
   private sTarget = biomeRange(0).mid;
   private zoom = 0.42;
   private zoomTarget = 0.42;
+  // Smooth eased camera glide for button/pin navigation (cancelled immediately on manual pan/zoom)
+  private camGlide: {
+    startX: number;
+    startZ: number;
+    endX: number;
+    endZ: number;
+    startZoom: number;
+    endZoom: number;
+    startS: number;
+    endS: number;
+    arcLift: number;
+    elapsed: number;
+    duration: number;
+  } | null = null;
   private camX = 0;
   private camZ = 0;
   private targetX = 0;
@@ -2145,18 +2159,42 @@ export class WorldScene {
     return (b + (j + 0.5) / STONES_PER_BIOME) / BIOME_COUNT;
   }
 
+  private startGlideTo(endX: number, endZ: number, endS: number, endZoom: number) {
+    const dist = Math.hypot(endX - this.camX, endZ - this.camZ);
+    if (dist < 0.25 && Math.abs(endZoom - this.zoom) < 0.01) {
+      this.camGlide = null;
+      return;
+    }
+    const duration = Math.max(0.85, Math.min(1.55, 0.78 + dist / 46));
+    const arcLift = dist > 14 ? Math.min(0.22, (dist - 14) * 0.008) : 0;
+    this.camGlide = {
+      startX: this.camX,
+      startZ: this.camZ,
+      endX,
+      endZ,
+      startZoom: this.zoom,
+      endZoom,
+      startS: this.sCam,
+      endS,
+      arcLift,
+      elapsed: 0,
+      duration,
+    };
+  }
+
   focusBiome(index: number, s?: number) {
     const r = biomeRange(index);
     const sUse = s ?? r.mid;
     const p = index === BIOME_COUNT - 1 && s === undefined ? { x: 0, z: 0 } : pathXZ(sUse);
     this.sTarget = sUse;
-    this.sCam = lerp(this.sCam, sUse, 0.01);
     this.targetX = p.x;
     this.targetZ = p.z;
     this.velX = 0;
     this.velZ = 0;
     this.manualPanActive = false;
-    if (this.zoomTarget > 0.55) this.zoomTarget = 0.38;
+    const nextZoom = this.zoomTarget > 0.55 ? 0.42 : this.zoomTarget;
+    this.zoomTarget = nextZoom;
+    this.startGlideTo(p.x, p.z, sUse, nextZoom);
   }
 
   focusPlayer() {
@@ -2169,10 +2207,12 @@ export class WorldScene {
     this.velZ = 0;
     this.manualPanActive = false;
     this.zoomTarget = 0.42;
+    this.startGlideTo(p.x, p.z, s, 0.42);
   }
 
   /** Jump directly to a world coordinate (used by the interactive minimap). */
   panToWorld(wx: number, wz: number) {
+    this.camGlide = null;
     this.targetX = wx;
     this.targetZ = wz;
     this.clampTarget();
@@ -2334,6 +2374,7 @@ export class WorldScene {
       this.velZ = 0;
       this.lastMoveT = performance.now();
     } else if (this.pointers.size === 2) {
+      this.camGlide = null;
       const [a, b] = [...this.pointers.values()];
       this.pinchStart = Math.hypot(a.x - b.x, a.y - b.y);
       this.pinchZoom = this.zoomTarget;
@@ -2363,6 +2404,7 @@ export class WorldScene {
       const moveUp = (dy * worldPerPx) / 0.61595;
       const dWx = moveRight * 0.9341 + moveUp * 0.3570;
       const dWz = moveRight * 0.3570 - moveUp * 0.9341;
+      this.camGlide = null;
       this.targetX += dWx;
       this.targetZ += dWz;
       this.clampTarget();
@@ -2401,6 +2443,7 @@ export class WorldScene {
 
   private onWheel = (e: WheelEvent) => {
     e.preventDefault();
+    this.camGlide = null;
     this.zoomTarget = Math.min(1, Math.max(0, this.zoomTarget + e.deltaY * 0.0011));
     this.clampTarget();
   };
@@ -2626,34 +2669,54 @@ export class WorldScene {
   };
 
   private frame(dt: number) {
-    // Unified world-XZ orthographic pan inertia
-    if (this.pointers.size === 0 && (Math.abs(this.velX) > 1e-4 || Math.abs(this.velZ) > 1e-4)) {
-      this.targetX += this.velX * dt;
-      this.targetZ += this.velZ * dt;
-      this.clampTarget();
-      const decay = Math.exp(-dt * 5.0);
-      this.velX *= decay;
-      this.velZ *= decay;
-    }
-    const ks = 1 - Math.exp(-dt * 7);
-    this.camX += (this.targetX - this.camX) * ks;
-    this.camZ += (this.targetZ - this.camZ) * ks;
-    this.zoom += (this.zoomTarget - this.zoom) * (1 - Math.exp(-dt * 6));
+    // Cinematic cubic ease-in-out glide for button/pin navigation
+    if (this.camGlide) {
+      const g = this.camGlide;
+      g.elapsed = Math.min(g.duration, g.elapsed + dt);
+      const t = g.duration > 0 ? g.elapsed / g.duration : 1;
+      const eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      this.camX = lerp(g.startX, g.endX, eased);
+      this.camZ = lerp(g.startZ, g.endZ, eased);
+      this.sCam = lerp(g.startS, g.endS, eased);
+      const baseZoom = lerp(g.startZoom, g.endZoom, eased);
+      this.zoom = Math.min(1, Math.max(0, baseZoom + g.arcLift * Math.sin(Math.PI * t)));
+      if (g.elapsed >= g.duration) {
+        this.camX = g.endX;
+        this.camZ = g.endZ;
+        this.sCam = g.endS;
+        this.zoom = g.endZoom;
+        this.camGlide = null;
+      }
+    } else {
+      // Unified world-XZ orthographic pan inertia
+      if (this.pointers.size === 0 && (Math.abs(this.velX) > 1e-4 || Math.abs(this.velZ) > 1e-4)) {
+        this.targetX += this.velX * dt;
+        this.targetZ += this.velZ * dt;
+        this.clampTarget();
+        const decay = Math.exp(-dt * 5.0);
+        this.velX *= decay;
+        this.velZ *= decay;
+      }
+      const ks = 1 - Math.exp(-dt * 5.5);
+      this.camX += (this.targetX - this.camX) * ks;
+      this.camZ += (this.targetZ - this.camZ) * ks;
+      this.zoom += (this.zoomTarget - this.zoom) * (1 - Math.exp(-dt * 5.2));
 
-    // Sync spiral parameter to manual pan only when close enough to navigate biomes
-    if (this.manualPanActive && this.zoom < 0.52) {
-      if (Math.hypot(this.camX, this.camZ) < 6.0) {
-        this.sTarget = 0.96;
-      } else {
-        const loc = locateOnSpiral(this.camX, this.camZ);
-        if (loc.s1 >= -0.02 && loc.s1 <= 1.02 && Math.abs(loc.d1) < 7.5) {
-          this.sTarget = Math.min(1, Math.max(0, loc.s1));
+      // Sync spiral parameter to manual pan only when close enough to navigate biomes
+      if (this.manualPanActive && this.zoom < 0.52) {
+        if (Math.hypot(this.camX, this.camZ) < 6.0) {
+          this.sTarget = 0.96;
         } else {
-          this.sTarget = biomeRange(biomeAt(this.camX, this.camZ)).mid;
+          const loc = locateOnSpiral(this.camX, this.camZ);
+          if (loc.s1 >= -0.02 && loc.s1 <= 1.02 && Math.abs(loc.d1) < 7.5) {
+            this.sTarget = Math.min(1, Math.max(0, loc.s1));
+          } else {
+            this.sTarget = biomeRange(biomeAt(this.camX, this.camZ)).mid;
+          }
         }
       }
+      this.sCam += (this.sTarget - this.sCam) * ks;
     }
-    this.sCam += (this.sTarget - this.sCam) * ks;
 
     // Update OrthographicCamera frustum for current zoom level
     this.updateOrthoFrustum();
