@@ -292,43 +292,34 @@ class BiomeAudioEngine {
     const g = ctx.createGain();
     const lp = ctx.createBiquadFilter();
     lp.type = 'lowpass';
-    lp.frequency.value = 500 + bright * 1600;
-    lp.Q.value = 0.4;
+    lp.frequency.value = 380 + bright * 950;
+    lp.Q.value = 0.35;
     g.connect(this.musicBus!);
     lp.connect(g);
     g.gain.setValueAtTime(0.0001, t);
-    g.gain.linearRampToValueAtTime(gain, t + Math.min(1.4, dur * 0.35));
-    g.gain.setValueAtTime(gain, t + dur * 0.7);
+    g.gain.linearRampToValueAtTime(gain, t + Math.min(1.6, dur * 0.4));
+    g.gain.setValueAtTime(gain, t + dur * 0.68);
     g.gain.linearRampToValueAtTime(0.0001, t + dur);
-    this.osc('triangle', f, t, dur, lp, -6);
-    this.osc('sawtooth', f, t, dur, lp, 7).frequency.value = f;
-    const s = this.osc('sine', f * 2, t, dur, lp);
-    void s;
+    this.osc('triangle', f, t, dur, lp, -4);
+    this.osc('sine', f, t, dur, lp, 4);
+    this.osc('sine', f * 2, t, dur, lp);
   }
 
   private drone(f: number, t: number, dur: number) {
     const ctx = this.ctx!;
     const g = ctx.createGain();
-    const bp = ctx.createBiquadFilter();
-    bp.type = 'bandpass';
-    bp.frequency.setValueAtTime(320, t);
-    bp.Q.value = 1.6;
-    const lfo = ctx.createOscillator();
-    const lfoG = ctx.createGain();
-    lfo.frequency.value = 0.18;
-    lfoG.gain.value = 180;
-    lfo.connect(lfoG);
-    lfoG.connect(bp.frequency);
-    lfo.start(t);
-    lfo.stop(t + dur + 0.1);
-    bp.connect(g);
+    const lp = ctx.createBiquadFilter();
+    lp.type = 'lowpass';
+    lp.frequency.setValueAtTime(220, t);
+    lp.Q.value = 0.5;
+    lp.connect(g);
     g.connect(this.musicBus!);
     g.gain.setValueAtTime(0.0001, t);
-    g.gain.linearRampToValueAtTime(0.05, t + 1.2);
-    g.gain.setValueAtTime(0.05, t + dur - 1);
+    g.gain.linearRampToValueAtTime(0.028, t + 1.6);
+    g.gain.setValueAtTime(0.028, t + dur - 1.2);
     g.gain.linearRampToValueAtTime(0.0001, t + dur);
-    this.osc('sawtooth', f, t, dur, bp);
-    this.osc('sawtooth', f * 1.003, t, dur, bp);
+    this.osc('sine', f, t, dur, lp);
+    this.osc('triangle', f * 1.5, t, dur, lp);
   }
 
   private bass(f: number, t: number, dur: number) {
@@ -365,12 +356,12 @@ class BiomeAudioEngine {
     const v = 0.6 + I * 0.4;
     switch (kind) {
       case 'shaker':
-        this.noise(t, 0.05, bus, (s % 2 ? 0.035 : 0.018) * v, 'highpass', 6500);
-        if (s === 0 || s === 5) this.thump(t, 85, 0.12 * v);
+        this.noise(t, 0.045, bus, (s % 2 ? 0.018 : 0.01) * v, 'highpass', 5800);
+        if (s === 0) this.thump(t, 80, 0.055 * v);
         break;
       case 'frame':
-        if (s === 0 || s === 3 || s === 6) this.thump(t, 70, 0.16 * v);
-        if (s === 4) this.noise(t, 0.08, bus, 0.05 * v, 'bandpass', 1100, 1.2);
+        if (s === 0 || s === 4) this.thump(t, 72, 0.065 * v);
+        if (s === 4) this.noise(t, 0.07, bus, 0.022 * v, 'bandpass', 950, 0.9);
         break;
       case 'bells':
         if (s === 2 || s === 6) this.bell(2400 + (s === 6 ? 300 : 0), t, 0.02 * v);
@@ -439,35 +430,26 @@ class BiomeAudioEngine {
         break;
       }
       case 'mandolin': {
-        lp.frequency.setValueAtTime(3600, t);
-        lp.frequency.exponentialRampToValueAtTime(900, t + 0.4);
-        this.env(g, t, 0.002, gain * 0.7, 0.45);
-        this.osc('sawtooth', f, t, 0.5, lp);
-        this.osc('sawtooth', f * 1.004, t, 0.5, lp);
-        // tremolo re-strike
-        const g2 = ctx.createGain();
-        g2.connect(lp);
-        this.env(g2, t + 0.09, 0.002, 0.6, 0.3);
-        this.osc('sawtooth', f, t + 0.09, 0.35, g2);
+        lp.frequency.setValueAtTime(2000, t);
+        lp.frequency.exponentialRampToValueAtTime(700, t + 0.55);
+        this.env(g, t, 0.004, gain * 0.72, 0.75);
+        this.osc('triangle', f, t, 0.8, lp);
+        this.osc('sine', f * 2, t, 0.5, lp, 2);
         break;
       }
       case 'oud': {
-        lp.frequency.setValueAtTime(2200, t);
-        lp.frequency.exponentialRampToValueAtTime(700, t + 0.6);
-        this.env(g, t, 0.003, gain * 0.8, 0.85);
-        const o = this.osc('sawtooth', f * 0.985, t, 0.9, lp);
-        o.frequency.linearRampToValueAtTime(f, t + 0.06);
+        lp.frequency.setValueAtTime(1400, t);
+        lp.frequency.exponentialRampToValueAtTime(520, t + 0.9);
+        this.env(g, t, 0.008, gain * 0.8, 1.25);
+        this.osc('triangle', f, t, 1.3, lp);
+        this.osc('sine', f * 2, t, 0.75, lp);
         break;
       }
       case 'dombra': {
-        lp.frequency.value = 2400;
-        this.env(g, t, 0.002, gain * 0.7, 0.55);
-        this.osc('triangle', f, t, 0.6, lp);
-        this.osc('sawtooth', f * 1.5, t, 0.4, lp);
-        const g2 = ctx.createGain();
-        g2.connect(lp);
-        this.env(g2, t + 0.07, 0.002, 0.5, 0.4);
-        this.osc('triangle', f, t + 0.07, 0.45, g2);
+        lp.frequency.value = 1600;
+        this.env(g, t, 0.004, gain * 0.75, 0.85);
+        this.osc('triangle', f, t, 0.9, lp);
+        this.osc('sine', f * 1.5, t, 0.5, lp);
         break;
       }
       case 'guzheng': {
@@ -491,11 +473,11 @@ class BiomeAudioEngine {
         break;
       }
       case 'guitar': {
-        lp.frequency.setValueAtTime(2800, t);
-        lp.frequency.exponentialRampToValueAtTime(600, t + 1.0);
-        this.env(g, t, 0.002, gain * 0.7, 1.2);
-        this.osc('sawtooth', f, t, 1.3, lp);
-        this.osc('square', f * 0.5, t, 1.3, lp).detune.value = 3;
+        lp.frequency.setValueAtTime(1900, t);
+        lp.frequency.exponentialRampToValueAtTime(520, t + 1.2);
+        this.env(g, t, 0.005, gain * 0.8, 1.45);
+        this.osc('triangle', f, t, 1.5, lp);
+        this.osc('sine', f * 0.5, t, 1.5, lp);
         break;
       }
       case 'didgeridoo': {
@@ -666,12 +648,12 @@ class BiomeAudioEngine {
         this.every(6000, 12000, () => this.chirp(bus, 1300, 950, 0.35, 0.01), alive); // gull
         break;
       case 'desertWind':
-        wind(520, 0.06, 0.06);
-        wind(1400, 0.015, 0.11);
+        wind(380, 0.022, 0.035);
+        wind(900, 0.007, 0.05);
         break;
       case 'steppeWind':
-        wind(760, 0.05, 0.08);
-        this.every(4000, 9000, () => this.bell(2600 + Math.random() * 800, ctx.currentTime, 0.008, bus, 1.2), alive);
+        wind(520, 0.022, 0.045);
+        this.every(5000, 10000, () => this.bell(2200 + Math.random() * 600, ctx.currentTime, 0.007, bus, 1.6), alive);
         break;
       case 'stream': {
         add(this.loopNoise(bus, 'highpass', 1400, 0.5, 0.022, fade));
@@ -723,25 +705,12 @@ class BiomeAudioEngine {
         break;
       }
       case 'highWind':
-        wind(600, 0.065, 0.09);
-        wind(1600, 0.02, 0.13);
+        wind(440, 0.024, 0.04);
+        wind(1050, 0.008, 0.06);
         break;
       case 'ice':
-        wind(380, 0.025, 0.04);
-        this.every(5000, 12000, () => {
-          const t = ctx.currentTime;
-          const g = ctx.createGain();
-          const bp = ctx.createBiquadFilter();
-          bp.type = 'bandpass';
-          bp.frequency.value = 220;
-          bp.Q.value = 6;
-          bp.connect(g);
-          g.connect(bus);
-          this.env(g, t, 0.2, 0.03, 0.8);
-          const o = this.osc('sawtooth', 70, t, 1.0, bp);
-          o.frequency.linearRampToValueAtTime(55, t + 1.0);
-        }, alive); // creak
-        this.every(2500, 7000, () => this.bell(3000 + Math.random() * 2000, ctx.currentTime, 0.006, bus, 2.2), alive);
+        wind(340, 0.016, 0.03);
+        this.every(4000, 9000, () => this.bell(2600 + Math.random() * 1400, ctx.currentTime, 0.006, bus, 2.4), alive);
         break;
     }
 

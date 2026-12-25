@@ -36,29 +36,29 @@ export const DAILY_QUESTS: DailyQuestDef[] = [
     title: 'Разминка ума',
     description: 'Решите 3 слова за день',
     target: 3,
-    lenses: 1,
-    xp: 60,
+    lenses: 0,
+    xp: 80,
   },
   {
     id: 'clean_3',
     title: 'Чистое перо',
     description: 'Решите 3 слова без подсказок',
     target: 3,
-    lenses: 1,
-    xp: 80,
+    lenses: 0,
+    xp: 100,
   },
   {
     id: 'solve_10',
     title: 'Страница дневника',
     description: 'Решите 10 слов за день',
     target: 10,
-    lenses: 2,
-    xp: 150,
+    lenses: 0,
+    xp: 180,
   },
 ];
 
 export const GRAND_CHEST_REWARD = {
-  lenses: 3,
+  lenses: 1,
   xp: 250,
 } as const;
 
@@ -71,10 +71,10 @@ export interface CrateReward {
 }
 
 const CRATE_REWARD_TABLE: CrateReward[] = [
-  { lenses: 2, xp: 70, label: 'Мешочек картографа' },
-  { lenses: 3, xp: 90, label: 'Латунный футляр Гильдии' },
-  { lenses: 3, xp: 120, label: 'Путевые заметки мастера' },
-  { lenses: 4, xp: 150, label: 'Золотой тайник Атласа' },
+  { lenses: 1, xp: 70, label: 'Мешочек картографа' },
+  { lenses: 2, xp: 90, label: 'Латунный футляр Гильдии' },
+  { lenses: 1, xp: 120, label: 'Путевые заметки мастера' },
+  { lenses: 2, xp: 150, label: 'Золотой тайник Атласа' },
 ];
 
 export interface ComboBonus {
@@ -91,8 +91,9 @@ export interface ComboBonus {
 export function getComboBonus(combo: number): ComboBonus {
   const safe = Math.max(0, Math.floor(combo));
   const isSpark = safe > 0 && safe % 5 === 0;
-  const sparkLenses = isSpark ? 1 : 0;
-  const sparkXP = isSpark ? 50 : 0;
+  // Combos reward extra XP (hints stay tied to progression milestones & Rewarded Video)
+  const sparkLenses = 0;
+  const sparkXP = isSpark ? 60 : 0;
 
   if (safe >= 7) {
     return { combo: safe, multiplier: 1.5, label: 'Озарение ×1.5', sparkLenses, sparkXP };
@@ -207,7 +208,7 @@ export function countPendingBadges(state: EngagementState, today: string): numbe
   if (s.dailyWordSolvedDay !== today) {
     count++;
   }
-  if (s.cratesOpenedToday === 0) {
+  if (s.cratesOpenedToday < CRATE_DAILY_CAP) {
     count++;
   }
   return count;
@@ -444,7 +445,7 @@ class EngagementService {
         : 1;
     const isSevenDayMilestone = nextStreak > 0 && nextStreak % 7 === 0;
 
-    const lensesAwarded = 2 + (isSevenDayMilestone ? 5 : 0);
+    const lensesAwarded = 1 + (isSevenDayMilestone ? 3 : 0);
     const xpAwarded = entry.xp + (isSevenDayMilestone ? 300 : 0);
 
     this.commit({
@@ -487,7 +488,8 @@ class EngagementService {
   openSupplyCrate(usedRewardedAd: boolean, today: string = dayKey()): CrateReward | null {
     const s = this.getState(today);
     if (s.cratesOpenedToday >= CRATE_DAILY_CAP) return null;
-    if (s.cratesOpenedToday > 0 && !usedRewardedAd) return null;
+    // Supply crates are rewarded-video only (no free lens flood)
+    if (!usedRewardedAd) return null;
 
     const reward = getCrateRewardForSlot(today, s.cratesOpenedToday);
     this.commit({

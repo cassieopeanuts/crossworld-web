@@ -555,7 +555,7 @@ export const DailyHubSheet: React.FC<DailyHubSheetProps> = ({
               Посылка Гильдии
             </h3>
             <p className="text-[13px] text-[#6E5A46] dark:text-[#BFAF9F] mt-1">
-              Первая посылка каждый день — бесплатно! Ещё 2 можно открыть за просмотр видео.
+              Открывайте до {CRATE_DAILY_CAP} посылок Гильдии в день за просмотр короткого видео.
             </p>
             <div className="mt-2 text-[12px] font-semibold text-[#8A5A1F] dark:text-[#E2B777]">
               Осталось сегодня: {cratesLeft} из {CRATE_DAILY_CAP}
@@ -572,15 +572,6 @@ export const DailyHubSheet: React.FC<DailyHubSheetProps> = ({
                 <div className="py-3 rounded-xl bg-[#F2ECE0] dark:bg-[#2A221B] text-[13px] text-[#6E5A46] dark:text-[#A69B8D]">
                   Все посылки на сегодня открыты — ждём завтрашнего рейса!
                 </div>
-              ) : eng.cratesOpenedToday === 0 ? (
-                <button
-                  type="button"
-                  data-testid="open-free-crate"
-                  onClick={() => handleOpenCrate(false)}
-                  className="w-full h-14 rounded-full bg-[#4A6B53] hover:bg-[#3A5642] text-white font-serif font-bold text-[16px] shadow-md cursor-pointer active:scale-95 transition"
-                >
-                  Открыть бесплатно
-                </button>
               ) : (
                 <button
                   type="button"

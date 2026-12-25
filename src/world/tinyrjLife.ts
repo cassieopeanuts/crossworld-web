@@ -556,43 +556,22 @@ export class TinyRjLifeSystem implements WorldEffect {
 
   private buildShippingLanes() {
     const specs: { kind: VesselKind; r: number; a0: number; speed: number; scale: number; arcSpan?: number; lean?: number }[] = [
-      // Foreground Coastal Bay vessels + High-speed Jet-Skis & Speedboats (boat.js + ships.js)
-      { kind: 'ferry', r: 35.9, a0: 0.02, speed: 0.14, scale: 1.15, arcSpan: 0.55 },
-      { kind: 'tug', r: 36.5, a0: -0.12, speed: -0.16, scale: 1.12, arcSpan: 0.52 },
-      { kind: 'sailboat', r: 35.4, a0: 0.18, speed: 0.18, scale: 1.2, arcSpan: 0.62, lean: 0.18 },
-      { kind: 'sailboat', r: 36.1, a0: -0.25, speed: -0.15, scale: 1.18, arcSpan: 0.48, lean: 0.18 },
-      { kind: 'jetski', r: 35.2, a0: -0.05, speed: 0.42, scale: 1.35, arcSpan: 0.38, lean: 0.48 },
-      { kind: 'jetski', r: 35.5, a0: -0.62, speed: -0.45, scale: 1.35, arcSpan: 0.36, lean: 0.48 },
-      { kind: 'speedboat', r: 36.2, a0: -0.42, speed: 0.28, scale: 1.25, arcSpan: 0.48, lean: 0.22 },
-      { kind: 'speedboat', r: 36.0, a0: 0.45, speed: -0.26, scale: 1.25, arcSpan: 0.46, lean: 0.22 },
-      { kind: 'jetski', r: 35.6, a0: -1.15, speed: 0.38, scale: 1.35, arcSpan: 0.35, lean: 0.48 },
-      { kind: 'speedboat', r: 36.3, a0: 2.30, speed: 0.25, scale: 1.25, arcSpan: 0.42, lean: 0.22 },
-      { kind: 'cargo', r: 37.3, a0: 0.08, speed: 0.11, scale: 1.12, arcSpan: 0.58 },
-      { kind: 'sailboat', r: 35.8, a0: -0.65, speed: 0.16, scale: 1.15, arcSpan: 0.45, lean: 0.18 },
-      { kind: 'ferry', r: 36.4, a0: -0.95, speed: -0.13, scale: 1.1, arcSpan: 0.42 },
-      { kind: 'sailboat', r: 35.7, a0: 0.68, speed: -0.17, scale: 1.16, arcSpan: 0.46, lean: 0.18 },
-      // Deep-water outer shipping lanes circling the entire 360° island
-      { kind: 'cargo', r: 43.2, a0: 0.2, speed: 0.032, scale: 1.15 },
-      { kind: 'tanker', r: 44.1, a0: 1.25, speed: -0.026, scale: 1.2 },
-      { kind: 'cargo', r: 43.5, a0: 2.35, speed: 0.030, scale: 1.15 },
-      { kind: 'tanker', r: 44.3, a0: 3.45, speed: -0.025, scale: 1.22 },
-      { kind: 'cargo', r: 43.6, a0: 4.55, speed: 0.029, scale: 1.12 },
-      { kind: 'tanker', r: 44.0, a0: 5.65, speed: -0.027, scale: 1.18 },
-      { kind: 'ferry', r: 41.6, a0: 0.85, speed: 0.052, scale: 1.05 },
-      { kind: 'ferry', r: 41.8, a0: 2.65, speed: -0.048, scale: 1.05 },
-      { kind: 'ferry', r: 41.5, a0: 4.35, speed: 0.050, scale: 1.05 },
-      { kind: 'tug', r: 41.2, a0: 1.85, speed: -0.045, scale: 1.02 },
-      { kind: 'tug', r: 41.2, a0: 5.1, speed: 0.044, scale: 1.0 },
-      { kind: 'sailboat', r: 40.5, a0: 0.45, speed: 0.038, scale: 1.1 },
-      { kind: 'sailboat', r: 40.8, a0: 1.55, speed: -0.035, scale: 1.05 },
-      { kind: 'sailboat', r: 40.4, a0: 2.25, speed: 0.041, scale: 1.15 },
-      { kind: 'sailboat', r: 40.6, a0: 3.15, speed: -0.037, scale: 1.1 },
-      { kind: 'sailboat', r: 40.7, a0: 4.05, speed: 0.036, scale: 1.08 },
-      { kind: 'sailboat', r: 40.5, a0: 4.95, speed: -0.039, scale: 1.12 },
-      { kind: 'sailboat', r: 40.6, a0: 5.85, speed: 0.040, scale: 1.1 },
-      // Anchored vessels near bays (speed = 0)
-      { kind: 'tanker', r: 42.6, a0: 1.42, speed: 0, scale: 1.1 },
-      { kind: 'sailboat', r: 39.9, a0: 0.42, speed: 0, scale: 1.0 },
+      // Fewer, larger, clearly readable vessels in the coastal bay & outer lanes
+      { kind: 'ferry', r: 36.0, a0: 0.02, speed: 0.13, scale: 1.65, arcSpan: 0.55 },
+      { kind: 'sailboat', r: 35.5, a0: 0.22, speed: 0.17, scale: 1.75, arcSpan: 0.62, lean: 0.18 },
+      { kind: 'jetski', r: 35.3, a0: -0.08, speed: 0.38, scale: 1.95, arcSpan: 0.38, lean: 0.42 },
+      { kind: 'speedboat', r: 36.2, a0: -0.42, speed: 0.26, scale: 1.8, arcSpan: 0.48, lean: 0.2 },
+      { kind: 'cargo', r: 37.4, a0: 0.1, speed: 0.1, scale: 1.55, arcSpan: 0.58 },
+      { kind: 'sailboat', r: 35.8, a0: -0.82, speed: 0.16, scale: 1.7, arcSpan: 0.46, lean: 0.18 },
+      // Deep-water outer shipping lanes spaced cleanly around the island
+      { kind: 'cargo', r: 43.3, a0: 0.4, speed: 0.032, scale: 1.6 },
+      { kind: 'tanker', r: 44.2, a0: 1.9, speed: -0.026, scale: 1.65 },
+      { kind: 'cargo', r: 43.6, a0: 3.4, speed: 0.03, scale: 1.6 },
+      { kind: 'tanker', r: 44.0, a0: 5.0, speed: -0.027, scale: 1.65 },
+      { kind: 'ferry', r: 41.6, a0: 1.1, speed: 0.05, scale: 1.55 },
+      { kind: 'ferry', r: 41.6, a0: 4.2, speed: -0.048, scale: 1.55 },
+      { kind: 'sailboat', r: 40.5, a0: 2.5, speed: 0.038, scale: 1.65 },
+      { kind: 'sailboat', r: 40.6, a0: 5.4, speed: -0.037, scale: 1.65 },
     ];
 
     const geoCache = new Map<VesselKind, THREE.BufferGeometry>();
@@ -748,19 +727,10 @@ export class TinyRjLifeSystem implements WorldEffect {
 
     const spots = [
       besidePath(0.042, 1.4),
-      besidePath(0.118, 1.6),
-      besidePath(0.138, 2.2),
       besidePath(0.205, 1.6),
-      besidePath(0.295, -1.6),
-      besidePath(0.378, -1.8),
       besidePath(0.458, -1.6),
-      besidePath(0.535, 1.6),
-      besidePath(0.625, -2.0),
       besidePath(0.715, 1.6),
-      besidePath(0.795, 1.6),
       besidePath(0.872, -1.5),
-      besidePath(0.945, -1.2),
-      { x: Math.cos(2.35) * 36.8, z: Math.sin(2.35) * 36.8 },
     ];
     spots.forEach((center, i) => {
       const [c1, c2] = palettes[i % palettes.length];
@@ -768,7 +738,7 @@ export class TinyRjLifeSystem implements WorldEffect {
       this.disposables.push(g);
 
       const mesh = new THREE.Mesh(g, gliderMat);
-      mesh.scale.setScalar(1.45);
+      mesh.scale.setScalar(2.15);
       const group = new THREE.Group();
       group.add(mesh);
 
@@ -808,9 +778,8 @@ export class TinyRjLifeSystem implements WorldEffect {
     this.disposables.push(planeMat, propGeo, bannerSegGeo, shadowGeo, shadowMat);
 
     const planeSpecs = [
-      { body: '#F2C12E', accent: '#D01C24', bannerCols: ['#FFFFFF', '#E63946', '#FFFFFF', '#F4A261', '#FFFFFF'], r: 35.8, y: 6.4, speed: 0.085, phase: 0.1 },
-      { body: '#D01C24', accent: '#F4F1EA', bannerCols: ['#FFE66D', '#1D3557', '#FFE66D', '#E63946', '#FFE66D'], r: 32.5, y: 8.8, speed: -0.078, phase: 2.2 },
-      { body: '#2A9D8F', accent: '#E9C46A', bannerCols: ['#F8F9FA', '#2A9D8F', '#F8F9FA', '#E76F51', '#F8F9FA'], r: 27.5, y: 12.2, speed: 0.092, phase: 4.3 },
+      { body: '#F2C12E', accent: '#D01C24', bannerCols: ['#FFFFFF', '#E63946', '#FFFFFF', '#F4A261', '#FFFFFF'], r: 35.8, y: 6.6, speed: 0.08, phase: 0.1 },
+      { body: '#2A9D8F', accent: '#E9C46A', bannerCols: ['#F8F9FA', '#2A9D8F', '#F8F9FA', '#E76F51', '#F8F9FA'], r: 28.5, y: 11.8, speed: -0.075, phase: 3.3 },
     ];
 
     planeSpecs.forEach((ps) => {
@@ -818,7 +787,7 @@ export class TinyRjLifeSystem implements WorldEffect {
       this.disposables.push(pGeo);
       const group = new THREE.Group();
       const bodyMesh = new THREE.Mesh(pGeo, planeMat);
-      bodyMesh.scale.setScalar(1.55);
+      bodyMesh.scale.setScalar(2.15);
       bodyMesh.castShadow = true;
       group.add(bodyMesh);
 
@@ -863,9 +832,8 @@ export class TinyRjLifeSystem implements WorldEffect {
     this.disposables.push(mainRotorGeo, tailRotorGeo);
 
     const heliSpecs = [
-      { center: besidePath(0.125, 2.4), rx: 3.4, rz: 2.6, yOff: 3.8, speed: 0.28, phase: 0.4, c1: '#E63946', c2: '#F8F9FA' },
-      { center: besidePath(0.465, -2.2), rx: 3.1, rz: 2.5, yOff: 4.2, speed: -0.26, phase: 1.9, c1: '#2868B8', c2: '#FFD166' },
-      { center: besidePath(0.815, 2.0), rx: 2.9, rz: 2.3, yOff: 4.0, speed: 0.30, phase: 3.8, c1: '#F4A261', c2: '#1D3557' },
+      { center: besidePath(0.125, 2.4), rx: 3.4, rz: 2.6, yOff: 3.9, speed: 0.24, phase: 0.4, c1: '#E63946', c2: '#F8F9FA' },
+      { center: besidePath(0.815, 2.0), rx: 2.9, rz: 2.3, yOff: 4.2, speed: -0.25, phase: 3.8, c1: '#F4A261', c2: '#1D3557' },
     ];
 
     heliSpecs.forEach((hs) => {
@@ -884,7 +852,7 @@ export class TinyRjLifeSystem implements WorldEffect {
       tailRotor.position.set(-0.40, 0.05, 0.025);
       group.add(tailRotor);
 
-      group.scale.setScalar(1.38);
+      group.scale.setScalar(1.9);
 
       const shadow = new THREE.Mesh(shadowGeo, shadowMat);
       shadow.renderOrder = 3.5;
@@ -909,12 +877,10 @@ export class TinyRjLifeSystem implements WorldEffect {
   private buildHotAirBalloons() {
     // 6 Colorful Painted Hot-Air Balloons with flickering warm burner glow across the biomes
     const balloonSpecs: { s: number; off: number; c1: string; c2: string; c3: string; lift: number }[] = [
-      { s: 0.052, off: -2.6, c1: '#E63946', c2: '#FFD166', c3: '#1D3557', lift: 4.2 }, // Savanna Serengeti balloon
-      { s: 0.225, off: -2.4, c1: '#F4A261', c2: '#2A9D8F', c3: '#E9C46A', lift: 4.5 }, // Sahara desert balloon
-      { s: 0.312, off: 2.2, c1: '#2EC4B6', c2: '#FF9F1C', c3: '#FFFFFF', lift: 4.4 },  // Silk Road Cappadocia/Samarkand balloon
-      { s: 0.392, off: 2.4, c1: '#D62828', c2: '#FCBF49', c3: '#EAE2B7', lift: 4.6 },  // Orient lantern-festival balloon
-      { s: 0.618, off: 2.5, c1: '#9B5DE5', c2: '#FEE440', c3: '#F15BB5', lift: 4.3 },  // Outback red-centre balloon
-      { s: 0.865, off: 2.2, c1: '#00BBF9', c2: '#00F5D4', c3: '#FEE440', lift: 4.5 },  // Andes highland balloon
+      { s: 0.052, off: -2.6, c1: '#E63946', c2: '#FFD166', c3: '#1D3557', lift: 4.4 }, // Savanna Serengeti balloon
+      { s: 0.225, off: -2.4, c1: '#F4A261', c2: '#2A9D8F', c3: '#E9C46A', lift: 4.7 }, // Sahara desert balloon
+      { s: 0.392, off: 2.4, c1: '#D62828', c2: '#FCBF49', c3: '#EAE2B7', lift: 4.8 },  // Orient lantern-festival balloon
+      { s: 0.865, off: 2.2, c1: '#00BBF9', c2: '#00F5D4', c3: '#FEE440', lift: 4.7 },  // Andes highland balloon
     ];
 
     const bMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.58 });
@@ -944,7 +910,7 @@ export class TinyRjLifeSystem implements WorldEffect {
       const burnerGlow = new THREE.Mesh(glowGeo, glowMat);
       burnerGlow.position.set(0, 0.16, 0);
       group.add(burnerGlow);
-      group.scale.setScalar(1.35);
+      group.scale.setScalar(1.95);
 
       const shadow = new THREE.Mesh(shadowGeo, shadowMat);
       shadow.renderOrder = 3.5;
@@ -980,7 +946,7 @@ export class TinyRjLifeSystem implements WorldEffect {
 
     const jerseys = ['#E0784D', '#2A9A96', '#E6B631', '#7A5FC0', '#E63946', '#1982C4', '#8AC926', '#FF9F1C'];
     const kinds: PathRiderKind[] = ['bike', 'patinete', 'bike', 'hiker', 'buggy', 'bike', 'patinete', 'hiker'];
-    const totalRiders = 32;
+    const totalRiders = 12;
 
     for (let i = 0; i < totalRiders; i++) {
       const kind = kinds[i % kinds.length];
@@ -990,7 +956,7 @@ export class TinyRjLifeSystem implements WorldEffect {
 
       const mesh = new THREE.Mesh(rGeo, riderMat);
       mesh.castShadow = true;
-      const scale = kind === 'buggy' ? 1.55 : kind === 'hiker' ? 1.65 : 1.75;
+      const scale = kind === 'buggy' ? 2.2 : kind === 'hiker' ? 2.35 : 2.5;
       mesh.scale.setScalar(scale);
 
       const shadow = new THREE.Mesh(shadowGeo, shadowMat);
@@ -1096,12 +1062,12 @@ export class TinyRjLifeSystem implements WorldEffect {
       { s: 0.945, off: -1.6, tint: '#FFFFFF' },
     ];
 
-    const birdsPerFlock = 12;
+    const birdsPerFlock = 5;
     this.totalPigeons = spots.length * birdsPerFlock;
 
     const pGeo = merge([
-      part(box(0.09, 0.045, 0.045), '#D8DEE6', mat([0, 0, 0])),
-      part(box(0.05, 0.014, 0.16), '#FFFFFF', mat([0, 0.01, 0])),
+      part(box(0.14, 0.07, 0.07), '#D8DEE6', mat([0, 0, 0])),
+      part(box(0.08, 0.022, 0.25), '#FFFFFF', mat([0, 0.015, 0])),
     ]);
     const pMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.65 });
     this.pigeonMesh = new THREE.InstancedMesh(pGeo, pMat, this.totalPigeons);

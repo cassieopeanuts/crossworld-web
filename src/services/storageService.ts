@@ -36,23 +36,41 @@ export interface HintWalletState {
   pityToday: number;
 }
 
+/** Persistent state of the soft energy pool ("Свечи картографа"). */
+export interface EnergyState {
+  /** Current available energy units (0..max) */
+  current: number;
+  /** Epoch ms of last regeneration tick */
+  lastRegenAtMs: number;
+}
+
 export interface CrossWorldSaveData {
   version: 2;
   solvedWordsByRegion: Record<string, string[]>; // regionId -> array of solved wordIds
   audioMuted: boolean;
   /** Optional: hint wallet (absent in legacy saves → defaults applied) */
   hints?: HintWalletState;
+  /** Optional: soft energy pool for opening new chapters/pages */
+  energy?: EnergyState;
+  /** Optional: pages already unlocked with energy per region (page 0 is always free) */
+  unlockedPagesByRegion?: Record<string, number[]>;
   /** Optional: last opened region id */
   lastRegionId?: string;
   /** Optional: player progression (level, xp, clean solves, ink) */
   progression?: PlayerProgressionState;
-  /** Optional: retention quests, daily word, streak, combo, guest passes, ad caps */
+  /** Optional: retention quests, daily word, streak, combo, guest passes, ad telemetry */
   engagement?: EngagementState;
 }
 
 export const STORAGE_KEY = 'crossworld_save_v2';
 
-export const STARTING_HINT_BALANCE = 3;
+export const STARTING_HINT_BALANCE = 2;
+export const MAX_ENERGY = 10;
+
+export const DEFAULT_ENERGY_STATE: EnergyState = {
+  current: MAX_ENERGY,
+  lastRegenAtMs: 0,
+};
 
 export const DEFAULT_HINT_WALLET: HintWalletState = {
   balance: STARTING_HINT_BALANCE,
@@ -147,6 +165,31 @@ export function normalizeEngagement(raw: unknown): EngagementState | undefined {
   };
 }
 
+/** Sanitize soft energy state payload. Returns undefined if absent. */
+export function normalizeEnergy(raw: unknown): EnergyState | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const r = raw as Partial<EnergyState>;
+  return {
+    current: Math.min(MAX_ENERGY, toNonNegInt(r.current, MAX_ENERGY)),
+    lastRegenAtMs: toNonNegInt(r.lastRegenAtMs, 0),
+  };
+}
+
+/** Sanitize unlocked pages map (regionId -> unique non-negative page indices). */
+export function normalizeUnlockedPages(raw: unknown): Record<string, number[]> | undefined {
+  if (!raw || typeof raw !== 'object') return undefined;
+  const out: Record<string, number[]> = {};
+  for (const [regionId, val] of Object.entries(raw as Record<string, unknown>)) {
+    if (Array.isArray(val)) {
+      const unique = Array.from(
+        new Set(val.filter((n): n is number => typeof n === 'number' && Number.isInteger(n) && n >= 0))
+      );
+      if (unique.length > 0) out[regionId] = unique;
+    }
+  }
+  return Object.keys(out).length > 0 ? out : undefined;
+}
+
 /**
  * Single source of truth for turning any parsed payload (localStorage, platform storage,
  * legacy saves) into a clean CrossWorldSaveData. Always returns fresh objects (no aliasing).
@@ -166,6 +209,10 @@ export function normalizeSaveData(raw: unknown): CrossWorldSaveData {
   };
   const hints = normalizeHintWallet(parsed.hints);
   if (hints) data.hints = hints;
+  const energy = normalizeEnergy(parsed.energy);
+  if (energy) data.energy = energy;
+  const unlockedPages = normalizeUnlockedPages(parsed.unlockedPagesByRegion);
+  if (unlockedPages) data.unlockedPagesByRegion = unlockedPages;
   if (typeof parsed.lastRegionId === 'string' && parsed.lastRegionId) data.lastRegionId = parsed.lastRegionId;
   const progression = normalizeProgression(parsed.progression);
   if (progression) data.progression = progression;
@@ -417,6 +464,8 @@ export class StorageService {
     const current = this.load();
     current.solvedWordsByRegion = {};
     delete current.hints;
+    delete current.energy;
+    delete current.unlockedPagesByRegion;
     delete current.lastRegionId;
     delete current.progression;
     delete current.engagement;
@@ -452,6 +501,38 @@ export class StorageService {
     current.audioMuted = muted;
     this.save(current);
     return this.load();
+  }
+
+  /**
+   * Soft energy pool ("Свечи картографа").
+   */
+  public getEnergy(): EnergyState {
+    return { ...(this.load().energy || DEFAULT_ENERGY_STATE) };
+  }
+
+  public setEnergy(energy: EnergyState): EnergyState {
+    const current = this.load();
+    current.energy = normalizeEnergy(energy) || { ...DEFAULT_ENERGY_STATE };
+    this.save(current);
+    return { ...current.energy };
+  }
+
+  public getUnlockedPages(regionId: string): number[] {
+    const list = this.load().unlockedPagesByRegion?.[regionId];
+    return Array.isArray(list) ? [...list] : [];
+  }
+
+  public addUnlockedPage(regionId: string, pageIndex: number): void {
+    if (pageIndex < 0) return;
+    const current = this.load();
+    const map = current.unlockedPagesByRegion ? { ...current.unlockedPagesByRegion } : {};
+    const list = map[regionId] ? [...map[regionId]] : [];
+    if (!list.includes(pageIndex)) {
+      list.push(pageIndex);
+      map[regionId] = list;
+      current.unlockedPagesByRegion = map;
+      this.save(current);
+    }
   }
 
   /**

@@ -347,8 +347,8 @@ export class WorldScene {
   private disposables: { dispose: () => void }[] = [];
 
   // Camera rail & unified world XZ orthographic pan state
-  private sCam = 0.02;
-  private sTarget = 0.02;
+  private sCam = biomeRange(0).mid;
+  private sTarget = biomeRange(0).mid;
   private zoom = 0.12;
   private zoomTarget = 0.12;
   private camX = 0;
@@ -2109,14 +2109,18 @@ export class WorldScene {
     fresh.dispose();
 
     if (first) {
-      this.sCam = this.sTarget = s;
-      const sp = pathXZ(s);
+      // Frame the current biome's level badge (biomeRange(b).mid) on initial entry
+      // rather than the very edge of the spiral coast path (s ≈ 0.005).
+      const sFocus = j === 0 ? biomeRange(b).mid : s;
+      const sp = b === BIOME_COUNT - 1 && j === 0 ? { x: 0, z: 0 } : pathXZ(sFocus);
+      const focusY = b === BIOME_COUNT - 1 && j === 0 ? heightAt(0, 0) + 0.12 : pathHeight(sFocus) + 0.12;
+      this.sCam = this.sTarget = sFocus;
       this.camX = this.targetX = sp.x;
       this.camZ = this.targetZ = sp.z;
       this.velX = this.velZ = 0;
       this.manualPanActive = false;
-      this.focusIndex = -1;
-      this.focusRingTarget.set(fp.x, flagY + 0.08, fp.z);
+      this.focusIndex = b;
+      this.focusRingTarget.set(sp.x, focusY, sp.z);
       this.focusRingPos.copy(this.focusRingTarget);
       this.focusRing.position.copy(this.focusRingPos);
     }
@@ -2132,11 +2136,12 @@ export class WorldScene {
     }
   }
 
-  /** Path parameter of the player's banner. */
+  /** Path parameter of the player's current position (centers on biome badge when fresh). */
   getPlayerS(): number {
-    if (this.currentStoneIndex < 0) return 0.02;
+    if (this.currentStoneIndex < 0) return biomeRange(0).mid;
     const b = Math.floor(this.currentStoneIndex / STONES_PER_BIOME);
     const j = this.currentStoneIndex % STONES_PER_BIOME;
+    if (j === 0) return biomeRange(b).mid;
     return (b + (j + 0.5) / STONES_PER_BIOME) / BIOME_COUNT;
   }
 

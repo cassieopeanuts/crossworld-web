@@ -449,7 +449,8 @@ export function getExplorerTitle(level: number): string {
  * - Ink unlocks at milestone levels 5, 10, 20, 30
  */
 export function getCozyLevelReward(level: number): { lenses: number; inkUnlock?: InkPreset } {
-  const lenses = level % 10 === 0 ? 3 : level % 5 === 0 ? 2 : 1;
+  // Lenses granted on milestone levels (5, 10, 15...) to keep Rewarded Video valuable
+  const lenses = level % 10 === 0 ? 2 : level % 5 === 0 ? 1 : 0;
   const inkUnlock = INK_PRESETS.find((ink) => ink.unlockLevel === level);
   return { lenses, inkUnlock };
 }
@@ -611,7 +612,7 @@ class ProgressionService {
   }
 
   /** A 12-word page was completed: passport stamp + reward lens. */
-  recordPageComplete(rewardLenses: number = 1): number {
+  recordPageComplete(rewardLenses: number = 0): number {
     const current = this.getState();
     const pagesCompleted = (current.pagesCompleted ?? 0) + 1;
     const updated = storageService.setProgression({ ...current, pagesCompleted });

@@ -21,15 +21,15 @@ import { isHintUnlockedAtLevel, daysBetween } from './journey';
 // ---------------------------------------------------------------------------
 
 export const HINT_ECONOMY = {
-  /** Solved words needed to fill the jar and earn +1 lens */
-  JAR_SIZE: 8,
-  DAILY_GIFT: 2,
-  REGION_COMPLETE_BONUS: 5,
-  AD_REWARD: 3,
-  /** Soft daily cap for rewarded ads ("на сегодня хватит, отдохни") */
-  AD_DAILY_CAP: 10,
-  /** Max "on the house" grants per day when an ad fails / is unavailable */
-  PITY_DAILY_CAP: 3,
+  /** Solved words needed to fill the jar and earn +1 lens (rebalanced for Rewarded Video) */
+  JAR_SIZE: 15,
+  DAILY_GIFT: 1,
+  REGION_COMPLETE_BONUS: 3,
+  AD_REWARD: 2,
+  /** Soft daily cap for rewarded video hint refills */
+  AD_DAILY_CAP: 12,
+  /** Max "on the house" grants per day when an ad technically fails (never on manual skip) */
+  PITY_DAILY_CAP: 1,
   PITY_REWARD: 1,
 } as const;
 
@@ -157,7 +157,7 @@ export function applyWordSolved(wallet: HintWalletState): { wallet: HintWalletSt
 }
 
 /** Max days of daily gifts the pigeon keeps for an absent player. */
-export const COMEBACK_MAX_DAYS = 3;
+export const COMEBACK_MAX_DAYS = 2;
 
 export function applyDailyGift(
   wallet: HintWalletState,
@@ -324,21 +324,26 @@ class HintService {
 
   /**
    * Show a rewarded ad and grant lenses.
-   * `showAd` is injected (platform.showRewardedAd) to keep this testable.
-   * If the ad fails / is unavailable, a small "on the house" pity grant is given (capped per day).
+   * `showAd` returns true if watched to completion, false if skipped early, or throws on SDK error.
+   * A small pity grant (+1, max 1/day) is given ONLY on technical failure, never on manual dismiss.
    */
-  async watchAdForHints(showAd: () => Promise<boolean>): Promise<AdOutcome> {
+  async watchAdForHints(
+    showAd: () => Promise<boolean>,
+    options?: { allowPityOnFalse?: boolean }
+  ): Promise<AdOutcome> {
     if (this.adInFlight) return { status: 'failed' };
     const today = dayKey();
     if (adsLeftToday(this.getWallet(), today) <= 0) return { status: 'capped' };
 
     this.adInFlight = true;
     let rewarded = false;
+    let technicalError = false;
     try {
       rewarded = await showAd();
     } catch (err) {
       console.warn('[hintService] rewarded ad failed', err);
       rewarded = false;
+      technicalError = true;
     } finally {
       this.adInFlight = false;
     }
@@ -349,10 +354,12 @@ class HintService {
       return { status: 'rewarded', granted };
     }
 
-    const { wallet, granted } = applyPity(this.getWallet(), today);
-    if (granted > 0) {
-      this.commit(wallet, { amount: granted, source: 'pity' });
-      return { status: 'pity', granted };
+    if (technicalError || options?.allowPityOnFalse) {
+      const { wallet, granted } = applyPity(this.getWallet(), today);
+      if (granted > 0) {
+        this.commit(wallet, { amount: granted, source: 'pity' });
+        return { status: 'pity', granted };
+      }
     }
     return { status: 'failed' };
   }

@@ -66,6 +66,11 @@ export const App: React.FC = () => {
   // Local Save Data & Settings Modal State
   const [saveData, setSaveData] = useState<CrossWorldSaveData>(() => storageService.load());
   const [isSettingsOpen, setIsSettingsOpen] = useState<boolean>(false);
+  const [comebackGift, setComebackGift] = useState<{
+    granted: number;
+    daysAccumulated: number;
+    warmDays: number;
+  } | null>(null);
 
   // One-time interaction gesture listener for graceful AudioContext unlock
   useEffect(() => {
@@ -89,21 +94,34 @@ export const App: React.FC = () => {
     terrariaBgm.setMuted(isMuted);
   }, []);
 
-  // Platform initialization & ATT prompt on iOS once onboarding is complete
+  // Platform initialization & native storage hydration if WebView cache was cleared
   useEffect(() => {
-    platform.init().catch((err) => {
-      console.warn('[Platform] Init fallback:', err);
-    });
+    let active = true;
+    platform
+      .init()
+      .then(() => storageService.hydrateFromPlatform())
+      .then((hydrated) => {
+        if (active && hydrated) {
+          setSaveData({ ...hydrated });
+        }
+      })
+      .catch((err) => {
+        console.warn('[Platform] Init fallback:', err);
+      });
+    return () => {
+      active = false;
+    };
   }, []);
 
+  // Avoid stacking the iOS ATT system prompt on top of the Comeback Gift modal
   useEffect(() => {
-    if (viewMode === 'map' && renderMode !== null) {
+    if (viewMode === 'map' && renderMode !== null && !comebackGift) {
       const t = window.setTimeout(() => {
         adManager.requestATTIfNeeded().catch(() => {});
       }, 1500);
       return () => window.clearTimeout(t);
     }
-  }, [viewMode, renderMode]);
+  }, [viewMode, renderMode, comebackGift]);
 
   // Dynamically sync Safari / mobile browser theme-color bar with active view
   useEffect(() => {
@@ -184,11 +202,6 @@ export const App: React.FC = () => {
 
   // Cozy map toast (e.g. daily gift). Set via setMapToast(message); cleared when the toast hides.
   const [mapToast, setMapToast] = useState<string | null>(null);
-  const [comebackGift, setComebackGift] = useState<{
-    granted: number;
-    daysAccumulated: number;
-    warmDays: number;
-  } | null>(null);
 
   // Check daily gift availability on startup
   useEffect(() => {

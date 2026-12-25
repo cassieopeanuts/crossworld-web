@@ -170,7 +170,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(168, 98, 34, 0.30)', fxColors: ['#3A2A1C', '#C9862E', '#F2C46A'], particle: 'dust', burst: 'birds',
       trayFrom: '#F1DDB4', trayTo: '#D9B47C', trayBorder: '#6B3E1E',
     },
-    audio: { root: 62, scale: MAJOR_PENT, lead: 'kalimba', percussion: 'shaker', ambience: 'savanna', bpm: 92, space: 0.25, brightness: 0.55 },
+    audio: { root: 62, scale: MAJOR_PENT, lead: 'kalimba', percussion: 'shaker', ambience: 'savanna', bpm: 78, space: 0.4, brightness: 0.42 },
   },
   {
     id: 'mediterranean',
@@ -191,7 +191,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(46, 125, 181, 0.26)', fxColors: ['#2E7DB5', '#F28DB2', '#F6D06A', '#FFFFFF'], particle: 'petals', burst: 'mosaic',
       trayFrom: '#F7F5EE', trayTo: '#DCE6EA', trayBorder: '#2E5F82',
     },
-    audio: { root: 65, scale: LYDIAN, lead: 'mandolin', percussion: 'bells', ambience: 'cicadas', bpm: 100, space: 0.35, brightness: 0.7 },
+    audio: { root: 65, scale: LYDIAN, lead: 'mandolin', percussion: 'bells', ambience: 'cicadas', bpm: 76, space: 0.48, brightness: 0.46 },
   },
   {
     id: 'sahara',
@@ -212,7 +212,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(196, 128, 52, 0.32)', fxColors: ['#E8BE7A', '#C98A44', '#FFE2A6'], particle: 'sand', burst: 'sand',
       trayFrom: '#F2DBAE', trayTo: '#D8AF72', trayBorder: '#7A4A20',
     },
-    audio: { root: 62, scale: HIJAZ, lead: 'oud', percussion: 'frame', ambience: 'desertWind', bpm: 84, space: 0.3, drone: true, brightness: 0.45 },
+    audio: { root: 62, scale: MIXOLYDIAN, lead: 'oud', percussion: 'shaker', ambience: 'desertWind', bpm: 72, space: 0.52, drone: false, brightness: 0.36 },
   },
   {
     id: 'silkroad',
@@ -233,7 +233,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(42, 127, 128, 0.24)', fxColors: ['#2FA3A3', '#C83A3A', '#E8B44A'], particle: 'pollen', burst: 'silk',
       trayFrom: '#F2ECD8', trayTo: '#D6CDAE', trayBorder: '#2A6060',
     },
-    audio: { root: 57, scale: MINOR_PENT, lead: 'dombra', percussion: 'bells', ambience: 'steppeWind', bpm: 96, space: 0.4, drone: true, brightness: 0.5 },
+    audio: { root: 57, scale: MAJOR_PENT, lead: 'dombra', percussion: 'bells', ambience: 'steppeWind', bpm: 74, space: 0.52, drone: false, brightness: 0.4 },
   },
   {
     id: 'orient',
@@ -254,7 +254,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(40, 46, 40, 0.24)', fxColors: ['#1C1C1C', '#C2362E', '#F6C2CF'], particle: 'petals', burst: 'ink',
       trayFrom: '#F4F1E8', trayTo: '#D9D6C6', trayBorder: '#7E221C',
     },
-    audio: { root: 67, scale: MAJOR_PENT, lead: 'guzheng', percussion: 'wood', ambience: 'stream', bpm: 76, space: 0.55, brightness: 0.55 },
+    audio: { root: 67, scale: MAJOR_PENT, lead: 'guzheng', percussion: 'wood', ambience: 'stream', bpm: 68, space: 0.6, brightness: 0.42 },
   },
   {
     id: 'amazon',
@@ -275,7 +275,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(28, 72, 30, 0.34)', fxColors: ['#E9FF8A', '#3FA0E0', '#F2A23A', '#E04A8A'], particle: 'fireflies', burst: 'butterflies',
       trayFrom: '#E6EDD6', trayTo: '#BCCDA0', trayBorder: '#2C4A1E',
     },
-    audio: { root: 60, scale: MIXOLYDIAN, lead: 'marimba', percussion: 'wood', ambience: 'rain', bpm: 104, space: 0.45, brightness: 0.6 },
+    audio: { root: 60, scale: MIXOLYDIAN, lead: 'marimba', percussion: 'wood', ambience: 'rain', bpm: 80, space: 0.52, brightness: 0.44 },
   },
   {
     id: 'cape',
@@ -296,7 +296,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(70, 110, 140, 0.26)', fxColors: ['#FFF6D8', '#E06A3A', '#FFFFFF'], particle: 'spray', burst: 'beam',
       trayFrom: '#F2F1EC', trayTo: '#D4D6D2', trayBorder: '#4A5A64',
     },
-    audio: { root: 67, scale: IONIAN, lead: 'guitar', percussion: 'clap', ambience: 'surf', bpm: 98, space: 0.4, brightness: 0.65 },
+    audio: { root: 67, scale: IONIAN, lead: 'guitar', percussion: 'shaker', ambience: 'surf', bpm: 78, space: 0.5, brightness: 0.46 },
   },
   {
     id: 'outback',
@@ -317,7 +317,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(122, 46, 22, 0.32)', fxColors: ['#FFFFFF', '#F2C14E', '#9A3E22', '#1E140C'], particle: 'stars', burst: 'dots',
       trayFrom: '#F0D2B4', trayTo: '#D49A70', trayBorder: '#6A2614',
     },
-    audio: { root: 52, scale: MINOR_PENT, lead: 'didgeridoo', percussion: 'sticks', ambience: 'nightCicadas', bpm: 88, space: 0.35, drone: true, brightness: 0.4 },
+    audio: { root: 57, scale: MAJOR_PENT, lead: 'kalimba', percussion: 'sticks', ambience: 'nightCicadas', bpm: 70, space: 0.55, drone: false, brightness: 0.36 },
   },
   {
     id: 'pacific',
@@ -338,7 +338,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(60, 80, 70, 0.30)', fxColors: ['#FFFFFF', '#CFE4E8', '#B87333'], particle: 'mist', burst: 'steam',
       trayFrom: '#EDEAE0', trayTo: '#CFCBBA', trayBorder: '#5A3420',
     },
-    audio: { root: 62, scale: IONIAN, lead: 'piano', percussion: 'none', ambience: 'forest', bpm: 80, space: 0.6, brightness: 0.55 },
+    audio: { root: 62, scale: IONIAN, lead: 'piano', percussion: 'none', ambience: 'forest', bpm: 70, space: 0.65, brightness: 0.44 },
   },
   {
     id: 'boreal',
@@ -359,7 +359,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(30, 60, 80, 0.32)', fxColors: ['#5EE0B0', '#7AA8FF', '#C27AFF'], particle: 'snow', burst: 'aurora',
       trayFrom: '#E8ECEA', trayTo: '#C2CCCC', trayBorder: '#2E3E44',
     },
-    audio: { root: 52, scale: AEOLIAN, lead: 'kantele', percussion: 'none', ambience: 'campfire', bpm: 72, space: 0.6, drone: true, brightness: 0.45 },
+    audio: { root: 60, scale: LYDIAN_PENT, lead: 'kantele', percussion: 'none', ambience: 'campfire', bpm: 66, space: 0.65, drone: false, brightness: 0.42 },
   },
   {
     id: 'andes',
@@ -380,7 +380,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(70, 90, 120, 0.26)', fxColors: ['#2A2420', '#D4A030', '#FFFFFF'], particle: 'clouds', burst: 'condor',
       trayFrom: '#EEEBE2', trayTo: '#CCC6B6', trayBorder: '#4A4236',
     },
-    audio: { root: 57, scale: MINOR_PENT, lead: 'kena', percussion: 'frame', ambience: 'highWind', bpm: 100, space: 0.5, brightness: 0.6 },
+    audio: { root: 60, scale: MINOR_PENT, lead: 'kena', percussion: 'shaker', ambience: 'highWind', bpm: 74, space: 0.58, brightness: 0.44 },
   },
   {
     id: 'antarctica',
@@ -401,7 +401,7 @@ export const BIOMES: BiomeDef[] = [
       vignette: 'rgba(40, 90, 140, 0.30)', fxColors: ['#FFFFFF', '#AEE6FF', '#7AD8FF', '#C9B8FF'], particle: 'snow', burst: 'frost',
       trayFrom: '#EAF2F8', trayTo: '#C6D8E6', trayBorder: '#2E5070',
     },
-    audio: { root: 59, scale: LYDIAN_PENT, lead: 'glass', percussion: 'none', ambience: 'ice', bpm: 66, space: 0.75, brightness: 0.75 },
+    audio: { root: 59, scale: LYDIAN_PENT, lead: 'glass', percussion: 'none', ambience: 'ice', bpm: 62, space: 0.78, brightness: 0.58 },
   },
 ];
 

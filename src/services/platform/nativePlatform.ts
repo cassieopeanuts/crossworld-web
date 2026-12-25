@@ -80,9 +80,8 @@ export class NativePlatform implements IPlatformService {
     this.rewardedAdUnitId = getRewardedAdUnitId();
     this.interstitialAdUnitId = getInterstitialAdUnitId();
 
-    // Warm up Yandex Rewarded & Interstitial Ad caches non-blockingly on startup
+    // Warm up Yandex Rewarded Video cache non-blockingly on startup (interstitials disabled)
     this.preloadRewardedAd().catch(() => {});
-    this.preloadInterstitialAd().catch(() => {});
   }
 
   public async getUser(): Promise<UserProfile | null> {
@@ -106,34 +105,13 @@ export class NativePlatform implements IPlatformService {
     }
   }
 
-  public async preloadInterstitialAd(adUnitId?: string): Promise<boolean> {
-    if (adUnitId) {
-      this.interstitialAdUnitId = adUnitId;
-    }
-    const yandexAds = this.capacitor?.Plugins?.YandexAds;
-    if (!yandexAds || typeof yandexAds.preloadInterstitialAd !== 'function') {
-      return false;
-    }
-    try {
-      const res = await yandexAds.preloadInterstitialAd({ adUnitId: this.interstitialAdUnitId });
-      return Boolean(res?.loaded);
-    } catch (e) {
-      console.warn('[NativePlatform] preloadInterstitialAd failed:', e);
-      return false;
-    }
+  public async preloadInterstitialAd(_adUnitId?: string): Promise<boolean> {
+    // Interstitial ads are disabled: CrossWorld uses voluntary Rewarded Video only
+    return false;
   }
 
   public async isInterstitialAdReady(): Promise<boolean> {
-    const yandexAds = this.capacitor?.Plugins?.YandexAds;
-    if (!yandexAds || typeof yandexAds.isInterstitialAdReady !== 'function') {
-      return false;
-    }
-    try {
-      const res = await yandexAds.isInterstitialAdReady();
-      return Boolean(res?.ready);
-    } catch {
-      return false;
-    }
+    return false;
   }
 
   public async showRewardedAd(timeoutMs: number = 10000): Promise<boolean> {
@@ -185,31 +163,16 @@ export class NativePlatform implements IPlatformService {
       }
     }
 
-    // 3. In Capacitor web browser or when native ad plugin is unavailable, safely resolve true
+    // 3. On native devices, fail closed if ad plugin is missing; keep web preview convenient
+    if (cap?.isNativePlatform?.()) {
+      console.warn('[NativePlatform] No native rewarded ad plugin available');
+      return false;
+    }
     return true;
   }
 
-  public async showInterstitialAd(timeoutMs: number = 8000): Promise<boolean> {
-    const yandexAds = this.capacitor?.Plugins?.YandexAds;
-    if (yandexAds && typeof yandexAds.showInterstitialAd === 'function') {
-      let timer: any;
-      try {
-        const adPromise = yandexAds.showInterstitialAd({ adUnitId: this.interstitialAdUnitId });
-        const timeoutPromise = new Promise<never>((_, reject) => {
-          timer = setTimeout(
-            () => reject(new Error(`Native YandexAds Interstitial Ad timed out after ${timeoutMs}ms`)),
-            timeoutMs
-          );
-        });
-        const res = await Promise.race([adPromise, timeoutPromise]);
-        return Boolean(res?.shown);
-      } catch (e) {
-        console.warn('[NativePlatform] YandexAds showInterstitialAd error or timeout:', e);
-        return false;
-      } finally {
-        clearTimeout(timer);
-      }
-    }
+  public async showInterstitialAd(_timeoutMs: number = 8000): Promise<boolean> {
+    // Interstitial ads are disabled: CrossWorld uses voluntary Rewarded Video only
     return false;
   }
 

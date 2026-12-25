@@ -50,7 +50,5 @@ export function getInterstitialAdUnitId(os: AdPlatformOs = getActivePlatformOs()
 }
 
 export function isUsingTestAdUnits(os: AdPlatformOs = getActivePlatformOs()): boolean {
-  const rewarded = getRewardedAdUnitId(os);
-  const interstitial = getInterstitialAdUnitId(os);
-  return rewarded.startsWith('demo-') || interstitial.startsWith('demo-');
+  return getRewardedAdUnitId(os).startsWith('demo-');
 }

@@ -241,7 +241,7 @@ export const HintSheet: React.FC<HintSheetProps> = ({
                   {isAdLoading ? <Loader2 className="w-5 h-5 animate-spin" /> : <Play className="w-4.5 h-4.5 fill-current" />}
                   <span>Открыть букву сейчас</span>
                   <span className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[12px] font-bold bg-white/20 text-white">
-                    +2 <LensIcon size={14} className="ml-1" /> в запас
+                    +{Math.max(0, HINT_ECONOMY.AD_REWARD - 1)} <LensIcon size={14} className="ml-1" /> в запас
                   </span>
                 </button>
               )}

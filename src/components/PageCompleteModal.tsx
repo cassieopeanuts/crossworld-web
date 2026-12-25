@@ -114,12 +114,12 @@ export const PageCompleteModal: React.FC<PageCompleteModalProps> = ({
           <LensIcon size={24} />
           <span className="font-serif font-bold text-[15px] text-[#8A5A1F] dark:text-[#E2B777]">
             {bonusClaimed
-              ? '+4 Лупы и +120 XP получено!'
-              : '+1 Лупа в дорожную сумку'}
+              ? '+2 Лупы и +120 XP получено!'
+              : 'Штамп главы добавлен в паспорт'}
           </span>
         </div>
 
-        {/* Optional 3x Video Multiplier CTA */}
+        {/* Optional Video Reward CTA */}
         {showAdOffer && (
           <button
             type="button"
@@ -133,7 +133,7 @@ export const PageCompleteModal: React.FC<PageCompleteModalProps> = ({
             ) : (
               <Play className="w-4.5 h-4.5 fill-current" />
             )}
-            <span>Ещё +3 🔍 и +120 XP за видео</span>
+            <span>Забрать +2 🔍 и +120 XP за видео</span>
           </button>
         )}
 

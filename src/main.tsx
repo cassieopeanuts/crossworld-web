@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
+import { ErrorBoundary } from './components/ErrorBoundary';
 // Bundled game font (works offline, no CDN round-trip on cold start)
 import '@fontsource/lora/cyrillic-400.css';
 import '@fontsource/lora/cyrillic-400-italic.css';
@@ -17,6 +18,8 @@ initNativeShell();
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <App />
+    <ErrorBoundary>
+      <App />
+    </ErrorBoundary>
   </React.StrictMode>
 );

@@ -1173,8 +1173,9 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
           progressionService.markIntroSeen();
           setIsIntroOpen(false);
           unlockedAudioRef.current = true;
-          if (!audioMuted) biomeAudio.start(BIOMES[focus], 'map');
-          sceneRef.current?.focusPlayer();
+          if (!audioMuted) biomeAudio.start(BIOMES[progress.current], 'map');
+          setFocus(progress.current);
+          sceneRef.current?.focusBiome(progress.current);
         }}
       />
 

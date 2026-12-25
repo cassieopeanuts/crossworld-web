@@ -1,6 +1,4 @@
 @import "tailwindcss";
-@import "@fontsource/lora/600.css";
-@import "@fontsource/lora/700.css";
 
 @theme {
   --color-cw-canvas: #E2D3B8;

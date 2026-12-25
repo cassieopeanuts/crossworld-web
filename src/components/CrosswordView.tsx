@@ -5,8 +5,10 @@ import { InfiniteCanvas } from './InfiniteCanvas';
 import { ClueBanner } from './ClueBanner';
 import { CyrillicKeyboard } from './CyrillicKeyboard';
 import { HintSheet } from './HintSheet';
+import { EnergySheet } from './EnergySheet';
 import { LevelUpToast } from './LevelUpToast';
 import { hintService, HintType } from '../progression/hintService';
+import { energyService, ENERGY_CONFIG } from '../progression/energyService';
 import { progressionService } from '../progression/progressionService';
 import { engagementService } from '../progression/engagementService';
 import type { LevelUpEvent } from '../progression/types';
@@ -16,10 +18,11 @@ import { sounds } from '../utils/sound';
 import { storageService } from '../services/storageService';
 import { sectorManager } from '../planet/SectorManager';
 import { themeManager } from '../themes/themeManager';
-import { ArrowLeft, Volume2, VolumeX, Loader2, Search, Flame } from 'lucide-react';
+import { ArrowLeft, Volume2, VolumeX, Loader2, Search, Flame, Zap } from 'lucide-react';
 import { LensIcon } from './LensIcon';
 import { PageCompleteModal } from './PageCompleteModal';
-import { getPageInfo, completedPageAfterSolve, buildPages } from '../progression/journey';
+import { getPageInfo, completedPageAfterSolve, buildPages, pageIndexOfWord } from '../progression/journey';
+import { pickInitialWord, pickNextSmartWord } from '../engine/wordNavigator';
 import { DesignVariant } from '../types/variant';
 import type { BiomeDef } from '../world/biomes';
 import { BiomeFxLayer, type BiomeFxHandle } from './BiomeFxLayer';
@@ -283,7 +286,13 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
   });
 
   // Hint Economy State
+  // Track skipped/visited words and real Back history so Next/Prev never loop tightly
+  const visitedWordIdsRef = useRef<Set<string>>(new Set());
+  const navHistoryRef = useRef<CrosswordWord[]>([]);
+
   const [hintWallet, setHintWallet] = useState(() => hintService.getWallet());
+  const [energySnap, setEnergySnap] = useState(() => energyService.getSnapshot());
+  const [isEnergySheetOpen, setIsEnergySheetOpen] = useState(false);
   const [isHintSheetOpen, setIsHintSheetOpen] = useState(false);
   const [isAdLoading, setIsAdLoading] = useState(false);
   const [isIdleHintActive, setIsIdleHintActive] = useState(false);
@@ -439,15 +448,28 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         setWordsCount(chunk.wordsCount || chunk.words.length);
         setSolvedCount(solvedIds.length);
         const words = engine.getAllWords();
-        setRegionWordIds(words.map((w) => w.id));
+        const orderedIds = words.map((w) => w.id);
+        setRegionWordIds(orderedIds);
         setSolvedWordIds(new Set(solvedIds));
+        visitedWordIdsRef.current = new Set();
+        navHistoryRef.current = [];
         if (words.length > 0) {
-          const firstUnsolved = words.find((w) => !w.solved) || words[0];
+          const solvedSet = new Set(solvedIds);
+          const pages = buildPages(orderedIds);
+          const unlockedIds = new Set<string>();
+          pages.forEach((pIds, pIdx) => {
+            const hasSolved = pIds.some((id) => solvedSet.has(id));
+            if (energyService.isPageUnlocked(regionId, pIdx, hasSolved)) {
+              pIds.forEach((id) => unlockedIds.add(id));
+            }
+          });
+          const initialWord = pickInitialWord(engine, unlockedIds) || words.find((w) => !w.solved) || words[0];
+          visitedWordIdsRef.current.add(initialWord.id);
           echoRunStateRef.current = null;
-          setActiveWord(firstUnsolved);
-          setActiveCellIndex(findNextEditableCellIndex(engine, firstUnsolved, {}, 0));
+          setActiveWord(initialWord);
+          setActiveCellIndex(findNextEditableCellIndex(engine, initialWord, {}, 0));
           setTimeout(() => {
-            cameraRef.current.flyToWordVisible?.(firstUnsolved, 1.05, 450);
+            cameraRef.current.flyToWordVisible?.(initialWord, 1.05, 450);
           }, 80);
         }
       } catch (err) {
@@ -460,9 +482,50 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     };
   }, [regionId, engine]);
 
-  // Handle word selection and auto-center camera
+  useEffect(() => {
+    const unsub = energyService.subscribe(setEnergySnap);
+    return unsub;
+  }, []);
+
+  useEffect(() => {
+    if (!isEnergySheetOpen) return;
+    setEnergySnap(energyService.getSnapshot());
+    const id = window.setInterval(() => {
+      setEnergySnap(energyService.getSnapshot());
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [isEnergySheetOpen]);
+
+  // Handle word selection and auto-center camera (soft-gates new pages >= 1 with 1 energy)
   const handleSelectWord = useCallback(
     (word: CrosswordWord, cellIndex?: number) => {
+      if (!word.solved && regionWordIds.length > 0) {
+        const targetPageIdx = pageIndexOfWord(regionWordIds, word.id);
+        if (targetPageIdx >= 1) {
+          const pages = buildPages(regionWordIds);
+          const pageIds = pages[targetPageIdx] || [];
+          const hasSolvedInPage = pageIds.some((id) => solvedWordIds.has(id));
+          const { unlocked, spent, snapshot } = energyService.tryUnlockPage(
+            regionId,
+            targetPageIdx,
+            hasSolvedInPage
+          );
+          setEnergySnap(snapshot);
+          if (!unlocked) {
+            setIsEnergySheetOpen(true);
+            return;
+          }
+          if (spent) {
+            showQuickToast(`⚡ Стр. ${targetPageIdx + 1} открыта (−${ENERGY_CONFIG.PAGE_COST} энергия)`);
+          }
+        }
+      }
+
+      if (activeWord && activeWord.id !== word.id) {
+        navHistoryRef.current.push(activeWord);
+        if (navHistoryRef.current.length > 80) navHistoryRef.current.shift();
+      }
+      visitedWordIdsRef.current.add(word.id);
       echoRunStateRef.current = null;
       setActiveWord(word);
       const dx = word.direction === 'H' ? 1 : 0;
@@ -479,7 +542,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
       }
       cameraRef.current.flyToWordVisible?.(word);
     },
-    [engine, typedLetters]
+    [engine, typedLetters, activeWord, regionId, regionWordIds, solvedWordIds, showQuickToast]
   );
 
   // Solve validation handler
@@ -551,9 +614,28 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         } catch {}
 
         // Auto-advance to next unsolved word
-        const allWords = engine.getAllWords();
-        const nextUnsolved = allWords.find((w) => !w.solved && w.id !== word.id);
+        const pages = buildPages(regionWordIds);
+        const solvedAfter = new Set(solvedWordIds);
+        solvedAfter.add(word.id);
+        const unlockedIds = new Set<string>();
+        pages.forEach((pIds, pIdx) => {
+          const hasSolved = pIds.some((id) => solvedAfter.has(id));
+          if (energyService.isPageUnlocked(regionId, pIdx, hasSolved)) {
+            pIds.forEach((id) => unlockedIds.add(id));
+          }
+        });
+        visitedWordIdsRef.current.add(word.id);
+        const nextPick = pickNextSmartWord(engine, word, {
+          visitedIds: visitedWordIdsRef.current,
+          preferredIds: unlockedIds,
+          onlyUnsolved: true,
+        });
+        const nextUnsolved = nextPick.word;
+        if (nextPick.didResetVisited && nextUnsolved) {
+          visitedWordIdsRef.current = new Set([word.id]);
+        }
         if (nextUnsolved) {
+          visitedWordIdsRef.current.add(nextUnsolved.id);
           setTimeout(() => {
             echoRunStateRef.current = null;
             setActiveWord(nextUnsolved);
@@ -939,6 +1021,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     try {
       const outcome = await hintService.watchAdForHints(async () => {
         const res = await adManager.showRewarded('hint_refill');
+        if (res.error) throw new Error('ad_sdk_error');
         return res.rewarded;
       });
       if (outcome.status === 'rewarded' || outcome.status === 'pity') {
@@ -954,12 +1037,33 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     }
   }, []);
 
-  // One-tap Rewarded Ad -> Reveal letter immediately (+2 lenses left in wallet)
+  // Rewarded Ad Watch Handler (Energy Refill +3)
+  const handleWatchEnergyAd = useCallback(async () => {
+    setIsAdLoading(true);
+    try {
+      const res = await adManager.showRewarded('energy_refill');
+      if (res.rewarded) {
+        const nextSnap = energyService.grantAdRefill(ENERGY_CONFIG.AD_REFILL);
+        setEnergySnap(nextSnap);
+        sounds.playWordSolved();
+        try {
+          platform.hapticFeedback?.('success');
+        } catch {}
+        showQuickToast(`⚡ +${ENERGY_CONFIG.AD_REFILL} энергии восстановлено`);
+        setIsEnergySheetOpen(false);
+      }
+    } finally {
+      setIsAdLoading(false);
+    }
+  }, [showQuickToast]);
+
+  // One-tap Rewarded Ad -> Reveal letter immediately (+1 lens left in wallet)
   const handleWatchAdAndRevealLetter = useCallback(async () => {
     setIsAdLoading(true);
     try {
       const outcome = await hintService.watchAdForHints(async () => {
         const res = await adManager.showRewarded('instant_letter');
+        if (res.error) throw new Error('ad_sdk_error');
         return res.rewarded;
       });
       if (outcome.status === 'rewarded' || outcome.status === 'pity') {
@@ -972,14 +1076,14 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     }
   }, [handleUseHint]);
 
-  // 3x Page Completion Video Bonus
+  // Optional Video Bonus on Page Completion (Rewarded Video Only — zero interstitials)
   const handleWatchPageBonusAd = useCallback(async () => {
     if (pageBonusClaimed) return;
     setIsAdLoading(true);
     try {
       const { rewarded } = await adManager.showRewarded('page_bonus_3x');
       if (rewarded) {
-        hintService.grantBonus(3, 'ad_bonus');
+        hintService.grantBonus(2, 'ad_bonus');
         progressionService.grantBonusXP(120);
         setPageBonusClaimed(true);
         sounds.playVictoryFanfare();
@@ -993,13 +1097,8 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
   }, [pageBonusClaimed]);
 
   const handleClosePageModal = useCallback(() => {
-    const hadBonus = pageBonusClaimed;
     setCompletedPageModal(null);
-    if (!hadBonus) {
-      const pagesCompleted = progressionService.getState().pagesCompleted ?? 0;
-      adManager.maybeShowInterstitial('page_complete_continue', pagesCompleted).catch(() => {});
-    }
-  }, [pageBonusClaimed]);
+  }, []);
 
   // Primary hint button tap handler
   const handleHintButtonClick = useCallback(() => {
@@ -1007,24 +1106,59 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     setIsHintSheetOpen(true);
   }, [activeWord]);
 
-  // Prev / Next Word Cycle
-  const handlePrevWord = useCallback(() => {
-    const words = engine.getAllWords();
-    if (!words.length || !activeWord) return;
-    const currentIndex = words.findIndex((w) => w.id === activeWord.id);
-    const prevIndex = (currentIndex - 1 + words.length) % words.length;
-    const prevWord = words[prevIndex];
-    handleSelectWord(prevWord);
-  }, [engine, activeWord, handleSelectWord]);
+  // Build set of words inside currently unlocked pages so Next glides smoothly without hitting locks
+  const getUnlockedWordIds = useCallback((): Set<string> => {
+    const pages = buildPages(regionWordIds);
+    const unlockedIds = new Set<string>();
+    pages.forEach((pIds, pIdx) => {
+      const hasSolved = pIds.some((id) => solvedWordIds.has(id));
+      if (energyService.isPageUnlocked(regionId, pIdx, hasSolved)) {
+        pIds.forEach((id) => unlockedIds.add(id));
+      }
+    });
+    return unlockedIds;
+  }, [regionId, regionWordIds, solvedWordIds]);
 
+  // Prev Word: true Back through navigation history (no jarring raw-index wrap)
+  const handlePrevWord = useCallback(() => {
+    while (navHistoryRef.current.length > 0) {
+      const prev = navHistoryRef.current.pop()!;
+      if (activeWord && prev.id === activeWord.id) continue;
+      echoRunStateRef.current = null;
+      setActiveWord(prev);
+      setActiveCellIndex(findNextEditableCellIndex(engine, prev, typedLetters, 0));
+      cameraRef.current.flyToWordVisible?.(prev);
+      return;
+    }
+
+    // History empty: fall back to a smart neighbor without repeating current word
+    const nextPick = pickNextSmartWord(engine, activeWord, {
+      visitedIds: visitedWordIdsRef.current,
+      preferredIds: getUnlockedWordIds(),
+      onlyUnsolved: true,
+    });
+    if (nextPick.word) {
+      handleSelectWord(nextPick.word);
+    }
+  }, [engine, activeWord, typedLetters, getUnlockedWordIds, handleSelectWord]);
+
+  // Next Word: smart proximity + intersection walk with anti-loop visited tracking
   const handleNextWord = useCallback(() => {
-    const words = engine.getAllWords();
-    if (!words.length || !activeWord) return;
-    const currentIndex = words.findIndex((w) => w.id === activeWord.id);
-    const nextIndex = (currentIndex + 1) % words.length;
-    const nextWord = words[nextIndex];
-    handleSelectWord(nextWord);
-  }, [engine, activeWord, handleSelectWord]);
+    if (!activeWord) return;
+    visitedWordIdsRef.current.add(activeWord.id);
+    const unlockedIds = getUnlockedWordIds();
+    const pick = pickNextSmartWord(engine, activeWord, {
+      visitedIds: visitedWordIdsRef.current,
+      preferredIds: unlockedIds,
+      onlyUnsolved: true,
+    });
+    if (pick.didResetVisited) {
+      visitedWordIdsRef.current = new Set([activeWord.id]);
+    }
+    if (pick.word) {
+      handleSelectWord(pick.word);
+    }
+  }, [engine, activeWord, getUnlockedWordIds, handleSelectWord]);
 
   const pct = wordsCount > 0 ? Math.min(100, Math.round((solvedCount / wordsCount) * 100)) : 0;
 
@@ -1057,8 +1191,12 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
             <span>Карта</span>
           </button>
 
-          {/* Center Progress Pill (Always visible across mobile & desktop) */}
-          <div className="cw-journal-card flex flex-col items-center justify-center px-3 sm:px-4 py-1.5 rounded-full text-[#1E140C] dark:text-[#F2E9DC] min-w-[136px] max-w-[48vw] sm:max-w-[260px]">
+          {/* Center Progress Pill (tap to inspect/refill energy; stays non-button for minimal chrome test) */}
+          <div
+            onClick={() => setIsEnergySheetOpen(true)}
+            title="Открыть энергию экспедиции"
+            className="cw-journal-card flex flex-col items-center justify-center px-3 sm:px-4 py-1.5 rounded-full text-[#1E140C] dark:text-[#F2E9DC] min-w-[136px] max-w-[48vw] sm:max-w-[260px] cursor-pointer"
+          >
             {regionName && (
               <span className="font-serif font-bold text-[11.5px] sm:text-[12.5px] leading-tight truncate max-w-full tracking-tight">
                 {regionName.replace(/\s+Колыбели$/i, '')}
@@ -1083,6 +1221,14 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
                   <span className="text-[#5C4430] dark:text-[#A69B8D]">из {wordsCount}</span>
                 </>
               )}
+              <span className="text-[#5C4430] dark:text-[#A69B8D]">·</span>
+              <span
+                data-testid="energy-pill-value"
+                className="inline-flex items-center gap-0.5 tabular-nums font-bold text-[#9E381B] dark:text-[#E2B777]"
+              >
+                <Zap className="w-3 h-3 fill-current" />
+                {energySnap.current}
+              </span>
             </div>
             <div className="w-full h-1.5 bg-[#C8B292] dark:bg-[#2F241C] border border-[#6E5036]/40 rounded-full overflow-hidden mt-1">
               <div
@@ -1209,6 +1355,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
       {/* ===================================================================== */}
       {/* Cozy Hint Bottom Sheet                                                */}
       {/* ===================================================================== */}
+      {/* Cozy Hint Bottom Sheet */}
       <HintSheet
         isOpen={isHintSheetOpen}
         onClose={() => setIsHintSheetOpen(false)}
@@ -1220,6 +1367,15 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         onWatchAdAndRevealLetter={handleWatchAdAndRevealLetter}
         isAdLoading={isAdLoading}
         adsLeftToday={hintService.adsLeftToday()}
+      />
+
+      {/* Soft Energy Bottom Sheet */}
+      <EnergySheet
+        isOpen={isEnergySheetOpen}
+        onClose={() => setIsEnergySheetOpen(false)}
+        snapshot={energySnap}
+        onWatchAd={handleWatchEnergyAd}
+        isAdLoading={isAdLoading}
       />
 
       {/* Quick Combo / Quest Toast */}
