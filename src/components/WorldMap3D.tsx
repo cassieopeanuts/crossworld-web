@@ -37,6 +37,8 @@ import { IntroLetterModal } from './map/IntroLetterModal';
 import { MapToast, MapOverlayStyles } from './map/MapToast';
 import { progressionService } from '../progression/progressionService';
 import { engagementService } from '../progression/engagementService';
+import { countClaimableAchievements, getPlayerGreeting } from '../progression/achievementsService';
+import { storageService } from '../services/storageService';
 import { adManager } from '../services/adManager';
 import { isRegionUnlocked, getRegionUnlockLevel } from '../progression/journey';
 import { sounds } from '../utils/sound';
@@ -89,6 +91,8 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
   const [levelProgress, setLevelProgress] = useState(() => progressionService.getProgress());
   const [hasPassportUnread, setHasPassportUnread] = useState(() => progressionService.getState().passportUnread ?? false);
   const [isPassportOpen, setIsPassportOpen] = useState(false);
+  const [playerName, setPlayerName] = useState(() => storageService.getPlayerName());
+  const [claimableAch, setClaimableAch] = useState(() => countClaimableAchievements());
   const [isDailyHubOpen, setIsDailyHubOpen] = useState(false);
   const [engState, setEngState] = useState(() => engagementService.getState());
   const [pendingBadges, setPendingBadges] = useState(() => engagementService.getPendingBadgeCount());
@@ -656,15 +660,23 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
             type="button"
             onClick={() => setIsPassportOpen(true)}
             title="Открыть паспорт исследователя"
-            className="pointer-events-auto flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-full bg-[#1C1E24]/86 backdrop-blur-md text-[#F4EFE6] text-[13px] font-medium shadow-[0_4px_16px_rgba(0,0,0,0.28)] border border-white/10 hover:bg-[#1C1E24]/95 transition-colors cursor-pointer"
+            className="pointer-events-auto flex items-center gap-2 px-3 sm:px-3.5 py-2 rounded-full bg-[#1C1E24]/86 backdrop-blur-md text-[#F4EFE6] text-[13px] font-medium shadow-[0_4px_16px_rgba(0,0,0,0.28)] border border-white/10 hover:bg-[#1C1E24]/95 transition-colors cursor-pointer max-w-[60vw]"
           >
             <Compass className="w-3.5 h-3.5 text-[#D86B43] shrink-0" />
-            <span className="font-serif font-semibold">CrossWorld</span>
-            <span className="hidden sm:inline text-[#E5E0D5]/70">· Тропа Слов</span>
+            <span className="font-serif font-semibold truncate">
+              {playerName ? getPlayerGreeting(playerName) : 'CrossWorld'}
+            </span>
+            {!playerName && (
+              <span className="hidden sm:inline text-[#E5E0D5]/70">· Тропа Слов</span>
+            )}
           </button>
 
           <div className="pointer-events-auto">
-            <LevelBadge progress={levelProgress} onClick={() => setIsPassportOpen(true)} hasUnread={hasPassportUnread} />
+            <LevelBadge
+              progress={levelProgress}
+              onClick={() => setIsPassportOpen(true)}
+              hasUnread={hasPassportUnread || claimableAch > 0}
+            />
           </div>
         </div>
 
@@ -1165,8 +1177,9 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
       {/* First-Time Onboarding Letter */}
       <IntroLetterModal
         isOpen={isIntroOpen}
-        onStart={() => {
+        onStart={(savedName) => {
           progressionService.markIntroSeen();
+          if (savedName !== undefined) setPlayerName(savedName);
           setIsIntroOpen(false);
           unlockedAudioRef.current = true;
           if (!audioMuted) biomeAudio.start(BIOMES[progress.current], 'map');
@@ -1175,7 +1188,15 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
         }}
       />
 
-      {isPassportOpen && <PassportSheet onClose={() => setIsPassportOpen(false)} />}
+      {isPassportOpen && (
+        <PassportSheet
+          onClose={() => {
+            setIsPassportOpen(false);
+            setClaimableAch(countClaimableAchievements());
+          }}
+          onNameChange={(name) => setPlayerName(name)}
+        />
+      )}
 
       {isDailyHubOpen && (
         <DailyHubSheet

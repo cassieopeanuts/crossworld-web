@@ -1,32 +1,38 @@
 import React, { useState, useCallback, useEffect } from 'react';
 import { Compass, Feather, Sparkles } from 'lucide-react';
 import { sounds } from '../../utils/sound';
+import { storageService } from '../../services/storageService';
 
 export interface IntroLetterModalProps {
   isOpen: boolean;
-  onStart: () => void;
+  onStart: (playerName?: string) => void;
 }
 
 export const IntroLetterModal: React.FC<IntroLetterModalProps> = ({ isOpen, onStart }) => {
   const [closing, setClosing] = useState(false);
+  const [name, setName] = useState(() => storageService.getPlayerName());
 
   useEffect(() => {
     if (isOpen) {
+      setName(storageService.getPlayerName());
       try {
         sounds.playPaperFlutter();
       } catch {}
     }
   }, [isOpen]);
 
+  const trimmed = name.trim();
+
   const handleStart = useCallback(() => {
+    const saved = storageService.setPlayerName(name);
     try {
       sounds.playLetterCorrect();
     } catch {}
     setClosing(true);
     setTimeout(() => {
-      onStart();
+      onStart(saved);
     }, 250);
-  }, [onStart]);
+  }, [name, onStart]);
 
   if (!isOpen) return null;
 
@@ -69,13 +75,13 @@ export const IntroLetterModal: React.FC<IntroLetterModalProps> = ({ isOpen, onSt
           <Sparkles className="w-3.5 h-3.5 text-[#D4A359]" />
         </div>
 
-        {/* Title */}
+        {/* Live personalized title */}
         <h2 className="font-serif font-bold text-[22px] sm:text-[24px] text-[#2D2620] dark:text-[#F7F2EC] leading-tight mb-3">
-          Атлас Знаний ждёт тебя!
+          {trimmed ? `Атлас Знаний ждёт тебя, ${trimmed}!` : 'Атлас Знаний ждёт тебя!'}
         </h2>
 
         {/* Letter Body */}
-        <div className="space-y-3 font-serif text-[15px] leading-relaxed text-[#5C5248] dark:text-[#D5CABE] mb-6">
+        <div className="space-y-3 font-serif text-[14.5px] leading-relaxed text-[#5C5248] dark:text-[#D5CABE] mb-4">
           <p>
             Время стёрло чернила со старинного Атласа. Земли поблекли, а слова потеряли свои буквы.
           </p>
@@ -83,8 +89,31 @@ export const IntroLetterModal: React.FC<IntroLetterModalProps> = ({ isOpen, onSt
             «Лишь тот, кто находит верные слова, возвращает миру свет и ясность».
           </p>
           <p>
-            Твоё ученичество начинается в <strong className="text-[#BD6346] dark:text-[#E2A053] font-semibold">Великой Саванне</strong>. Разгадывай слова страница за страницей, собирай лупы и открой все тайны континентов!
+            Твоё ученичество начинается в <strong className="text-[#BD6346] dark:text-[#E2A053] font-semibold">Великой Саванне</strong>. Разгадывай слова, собирай лупы и открывай достижения!
           </p>
+        </div>
+
+        {/* Optional Player Name Input */}
+        <div className="w-full mb-5 text-left">
+          <label
+            htmlFor="intro-player-name"
+            className="block text-[11.5px] font-serif font-semibold text-[#7A6B5D] dark:text-[#BFAF9F] mb-1.5 pl-1"
+          >
+            Как к тебе обращаться? <span className="font-normal opacity-75">(необязательно)</span>
+          </label>
+          <input
+            id="intro-player-name"
+            data-testid="intro-name-input"
+            type="text"
+            maxLength={24}
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') handleStart();
+            }}
+            placeholder="Например, Анна или Макс"
+            className="w-full h-11 px-4 rounded-2xl bg-white/85 dark:bg-[#17120E] border border-[#D8CFC0] dark:border-[#423428] focus:border-[#BD6346] dark:focus:border-[#E2A053] outline-none font-serif text-[15px] text-[#2D2620] dark:text-[#F7F2EC] placeholder:text-[#A69B8D] select-text transition-colors"
+          />
         </div>
 
         {/* Start CTA Button */}

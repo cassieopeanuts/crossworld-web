@@ -48,6 +48,10 @@ export interface CrossWorldSaveData {
   version: 2;
   solvedWordsByRegion: Record<string, string[]>; // regionId -> array of solved wordIds
   audioMuted: boolean;
+  /** Optional: player's chosen display name for greetings & passport */
+  playerName?: string;
+  /** Optional: IDs of achievements already claimed */
+  claimedAchievements?: string[];
   /** Optional: hint wallet (absent in legacy saves → defaults applied) */
   hints?: HintWalletState;
   /** Optional: soft energy pool for opening new chapters/pages */
@@ -190,6 +194,13 @@ export function normalizeUnlockedPages(raw: unknown): Record<string, number[]> |
   return Object.keys(out).length > 0 ? out : undefined;
 }
 
+/** Sanitize player display name (trimmed, collapsed spaces, max 24 chars). */
+export function normalizePlayerName(raw: unknown): string | undefined {
+  if (typeof raw !== 'string') return undefined;
+  const cleaned = raw.replace(/\s+/g, ' ').trim().slice(0, 24);
+  return cleaned.length > 0 ? cleaned : undefined;
+}
+
 /**
  * Single source of truth for turning any parsed payload (localStorage, platform storage,
  * legacy saves) into a clean CrossWorldSaveData. Always returns fresh objects (no aliasing).
@@ -207,6 +218,14 @@ export function normalizeSaveData(raw: unknown): CrossWorldSaveData {
     solvedWordsByRegion: solved,
     audioMuted: typeof parsed.audioMuted === 'boolean' ? parsed.audioMuted : false,
   };
+  const playerName = normalizePlayerName(parsed.playerName);
+  if (playerName) data.playerName = playerName;
+  if (Array.isArray(parsed.claimedAchievements)) {
+    const unique = Array.from(
+      new Set(parsed.claimedAchievements.filter((id): id is string => typeof id === 'string' && id.length > 0))
+    );
+    if (unique.length > 0) data.claimedAchievements = unique;
+  }
   const hints = normalizeHintWallet(parsed.hints);
   if (hints) data.hints = hints;
   const energy = normalizeEnergy(parsed.energy);
@@ -466,6 +485,7 @@ export class StorageService {
     delete current.hints;
     delete current.energy;
     delete current.unlockedPagesByRegion;
+    delete current.claimedAchievements;
     delete current.lastRegionId;
     delete current.progression;
     delete current.engagement;
@@ -501,6 +521,35 @@ export class StorageService {
     current.audioMuted = muted;
     this.save(current);
     return this.load();
+  }
+
+  public getPlayerName(): string {
+    return this.load().playerName || '';
+  }
+
+  public setPlayerName(name: string): string {
+    const current = this.load();
+    const cleaned = normalizePlayerName(name);
+    if (cleaned) current.playerName = cleaned;
+    else delete current.playerName;
+    this.save(current);
+    return cleaned || '';
+  }
+
+  public getClaimedAchievements(): string[] {
+    const list = this.load().claimedAchievements;
+    return Array.isArray(list) ? [...list] : [];
+  }
+
+  public addClaimedAchievement(achievementId: string): void {
+    if (!achievementId) return;
+    const current = this.load();
+    const list = current.claimedAchievements ? [...current.claimedAchievements] : [];
+    if (!list.includes(achievementId)) {
+      list.push(achievementId);
+      current.claimedAchievements = list;
+      this.save(current);
+    }
   }
 
   /**
