@@ -4,6 +4,7 @@
  * Full-Bleed Turquoise Lagoon & Ocean, Coastal Beach Umbrellas/Kiosks & Road Vehicles.
  */
 import * as THREE from 'three';
+import { assetUrl } from '../utils/assetUrl';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { BIOME_COUNT } from './biomes';
 import {
@@ -1099,7 +1100,7 @@ export class TinyRjCitySystem implements WorldEffect {
 
     const bldgMat = createDioramaBuildingMaterial(this.shared);
     const terrazzoLoader = new THREE.TextureLoader();
-    terrazzoLoader.load('/assets/iso_urban_plaza_brick.jpg', (tex) => {
+    terrazzoLoader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.RepeatWrapping;
       tex.wrapT = THREE.RepeatWrapping;

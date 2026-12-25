@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl';
 import { storageService } from '../services/storageService';
 import { terrariaBgm, SoundPresetType } from './terrariaBgm';
 
@@ -41,7 +42,7 @@ class SoundSystem {
       'action_dash_whoosh',
     ];
     for (const track of tracks) {
-      fetch(`/assets/audio/${track}.wav`)
+      fetch(assetUrl(`assets/audio/${track}.wav`))
         .then((res) => (res.ok ? res.arrayBuffer() : null))
         .then((buf) => (buf && this.ctx ? this.ctx.decodeAudioData(buf) : null))
         .then((decoded) => {

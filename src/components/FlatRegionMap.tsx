@@ -1,4 +1,5 @@
 import React, { useRef, useState, useEffect, useCallback, useMemo } from 'react';
+import { assetUrl } from '../utils/assetUrl';
 import {
   Volume2,
   VolumeX,
@@ -833,7 +834,7 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
       >
         {/* Hand-painted Cozy Atlas Background */}
         <img
-          src="/atlas/atlas_light.jpg"
+          src={assetUrl('atlas/atlas_light.jpg')}
           alt="Atlas Map Light"
           loading="eager"
           decoding="sync"
@@ -841,7 +842,7 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
           draggable={false}
         />
         <img
-          src="/atlas/atlas_dark.jpg"
+          src={assetUrl('atlas/atlas_dark.jpg')}
           alt="Atlas Map Dark"
           loading="eager"
           decoding="sync"

@@ -7,6 +7,7 @@
  * the path, pinch / wheel = zoom out to the full diorama.
  */
 import * as THREE from 'three';
+import { assetUrl } from '../utils/assetUrl';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
@@ -749,7 +750,7 @@ export class WorldScene {
 
     const mat = createDioramaTerrainMaterial(this.shared);
     const loader = new THREE.TextureLoader();
-    loader.load('/assets/iso_golden_beach_sand.jpg', (tex) => {
+    loader.load(assetUrl('assets/iso_golden_beach_sand.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
       const u = mat.userData?.uniforms;
@@ -759,7 +760,7 @@ export class WorldScene {
       }
       this.disposables.push(tex);
     });
-    loader.load('/assets/iso_urban_plaza_brick.jpg', (tex) => {
+    loader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
       const u = mat.userData?.uniforms;
@@ -969,7 +970,7 @@ export class WorldScene {
 
     const mat = createDioramaRoadMaterial(this.shared);
     const loader = new THREE.TextureLoader();
-    loader.load('/assets/iso_copacabana_paving.jpg', (tex) => {
+    loader.load(assetUrl('assets/iso_copacabana_paving.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
       const u = mat.userData?.uniforms;
@@ -979,7 +980,7 @@ export class WorldScene {
       }
       this.disposables.push(tex);
     });
-    loader.load('/assets/iso_urban_plaza_brick.jpg', (tex) => {
+    loader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
       const u = mat.userData?.uniforms;

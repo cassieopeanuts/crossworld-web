@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl';
 import { PlanetManifest, PlanetSector, SectorChunkData, PlanetFace, RegionCrosswordChunk } from './types';
 import { CONTINENTAL_REGIONS, ContinentalRegion } from './regionsData';
 
@@ -52,7 +53,7 @@ export class SectorManager {
       if (providedManifest) {
         data = providedManifest;
       } else {
-        const response = await fetch('/planet/manifest.json');
+        const response = await fetch(assetUrl('planet/manifest.json'));
         if (!response.ok) {
           throw new Error(`Failed to load manifest: ${response.statusText}`);
         }
@@ -171,7 +172,7 @@ export class SectorManager {
     }
 
     try {
-      const res = await fetch(`/planet/chunks/${sectorId}.json`);
+      const res = await fetch(assetUrl(`planet/chunks/${sectorId}.json`));
       if (res.ok) {
         const data: SectorChunkData = await res.json();
         this.chunkCache.set(sectorId, data);

@@ -1,9 +1,32 @@
-import { defineConfig } from 'vite';
+import fs from 'node:fs';
+import path from 'node:path';
+import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
+function pruneUnusedAssets(): Plugin {
+  return {
+    name: 'prune-unused-assets',
+    closeBundle() {
+      const distDir = path.resolve(__dirname, 'dist');
+      if (!fs.existsSync(distDir)) return;
+      const unused = [
+        path.join(distDir, 'assets', 'iso_rooftop_terrazzo.jpg'),
+        path.join(distDir, 'assets', 'miniature_plaster_grain.jpg'),
+        path.join(distDir, 'assets', 'tabletop_walnut_brass.jpg'),
+      ];
+      for (const target of unused) {
+        if (fs.existsSync(target)) {
+          fs.rmSync(target, { recursive: true, force: true });
+        }
+      }
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  base: './',
+  plugins: [react(), tailwindcss(), pruneUnusedAssets()],
   build: {
     rollupOptions: {
       output: {
