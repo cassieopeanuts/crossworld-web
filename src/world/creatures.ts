@@ -275,10 +275,10 @@ export interface WalkerHerd {
 }
 
 export const HERDS: WalkerHerd[] = [
-  { kind: 'giraffe', biome: 0, s: 0.036, offset: -3.2, count: 2, radius: 1.4, speed: 0.07, scale: 1.85 },
-  { kind: 'zebra', biome: 0, s: 0.044, offset: -4.1, count: 2, radius: 1.3, speed: 0.1, scale: 1.8 },
-  { kind: 'elephant', biome: 0, s: 0.07, offset: -3.6, count: 2, radius: 1.5, speed: 0.06, scale: 1.65, caravan: true },
-  { kind: 'flamingo', biome: 0, s: 0.05, offset: -4.2, count: 3, radius: 1.0, speed: 0.05, scale: 1.9 },
+  { kind: 'giraffe', biome: 0, s: 0.032, offset: -5.4, count: 2, radius: 1.3, speed: 0.07, scale: 1.8 },
+  { kind: 'zebra', biome: 0, s: 0.056, offset: -5.6, count: 2, radius: 1.3, speed: 0.1, scale: 1.75 },
+  { kind: 'elephant', biome: 0, s: 0.07, offset: -4.8, count: 2, radius: 1.5, speed: 0.06, scale: 1.65, caravan: true },
+  { kind: 'flamingo', biome: 0, s: 0.05, offset: -5.0, count: 3, radius: 1.0, speed: 0.05, scale: 1.85 },
   { kind: 'goat', biome: 1, s: 0.148, offset: -2.6, count: 2, radius: 1.3, speed: 0.08, scale: 1.85 },
   { kind: 'camel', biome: 2, s: 0.198, offset: 2.2, count: 3, radius: 2.3, speed: 0.11, scale: 1.75, caravan: true },
   { kind: 'flamingo', biome: 2, s: 0.215, offset: -4.0, count: 2, radius: 0.9, speed: 0.05, scale: 1.8 },

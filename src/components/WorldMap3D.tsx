@@ -189,29 +189,26 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
           setIsOverview(ovNow);
         }
 
-        // 1. Update Overview 3D Biome Pins (container always passes pointer events through!)
+        // 1. Update 3D Biome Pins: ALWAYS show the focused biome badge, fade in all others on zoom-out
         const container = markersContainerRef.current;
         if (container) {
-          const op = Math.max(0, Math.min(1, (vp.zoom - 0.36) / 0.18));
-          container.style.opacity = op.toFixed(3);
-          const interactive = op > 0.25;
-          if (op > 0.02) {
-            const markers = sc.getBiomeScreenMarkers();
-            for (const m of markers) {
-              const el = markerRefs.current[m.index];
-              if (!el) continue;
-              if (m.visible) {
-                el.style.display = 'flex';
-                el.style.pointerEvents = interactive ? 'auto' : 'none';
-                el.style.transform = `translate3d(${m.x.toFixed(1)}px, ${m.y.toFixed(1)}px, 0) translate(-50%, -100%)`;
-              } else {
-                el.style.display = 'none';
-                el.style.pointerEvents = 'none';
-              }
-            }
-          } else {
-            for (const el of markerRefs.current) {
-              if (el) el.style.pointerEvents = 'none';
+          const otherOp = Math.max(0, Math.min(1, (vp.zoom - 0.36) / 0.18));
+          container.style.opacity = '1';
+          const markers = sc.getBiomeScreenMarkers();
+          const currentFocusIdx = focusRef.current;
+          for (const m of markers) {
+            const el = markerRefs.current[m.index];
+            if (!el) continue;
+            const isFocusedPin = m.index === currentFocusIdx;
+            const pinOp = isFocusedPin ? 1 : otherOp;
+            if (m.visible && pinOp > 0.02) {
+              el.style.display = 'flex';
+              el.style.opacity = pinOp.toFixed(3);
+              el.style.pointerEvents = pinOp > 0.25 ? 'auto' : 'none';
+              el.style.transform = `translate3d(${m.x.toFixed(1)}px, ${m.y.toFixed(1)}px, 0) translate(-50%, -100%)`;
+            } else {
+              el.style.display = 'none';
+              el.style.pointerEvents = 'none';
             }
           }
         }
@@ -585,8 +582,7 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
       <div
         ref={markersContainerRef}
         className="absolute inset-0 z-20 pointer-events-none"
-        style={{ opacity: 0 }}
-        aria-hidden={!isOverview}
+        style={{ opacity: 1 }}
       >
         {BIOMES.map((b, i) => {
           const bSolved = (solvedWordsByRegion[b.regionId] || []).length;

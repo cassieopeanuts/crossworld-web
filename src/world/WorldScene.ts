@@ -349,8 +349,8 @@ export class WorldScene {
   // Camera rail & unified world XZ orthographic pan state
   private sCam = biomeRange(0).mid;
   private sTarget = biomeRange(0).mid;
-  private zoom = 0.12;
-  private zoomTarget = 0.12;
+  private zoom = 0.42;
+  private zoomTarget = 0.42;
   private camX = 0;
   private camZ = 0;
   private targetX = 0;
@@ -2156,7 +2156,7 @@ export class WorldScene {
     this.velX = 0;
     this.velZ = 0;
     this.manualPanActive = false;
-    if (this.zoomTarget > 0.45) this.zoomTarget = 0.14;
+    if (this.zoomTarget > 0.55) this.zoomTarget = 0.38;
   }
 
   focusPlayer() {
@@ -2168,7 +2168,7 @@ export class WorldScene {
     this.velX = 0;
     this.velZ = 0;
     this.manualPanActive = false;
-    this.zoomTarget = 0.12;
+    this.zoomTarget = 0.42;
   }
 
   /** Jump directly to a world coordinate (used by the interactive minimap). */
