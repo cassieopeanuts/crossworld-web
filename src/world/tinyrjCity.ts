@@ -4,7 +4,6 @@
  * Full-Bleed Turquoise Lagoon & Ocean, Coastal Beach Umbrellas/Kiosks & Road Vehicles.
  */
 import * as THREE from 'three';
-import { assetUrl } from '../utils/assetUrl';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { BIOME_COUNT } from './biomes';
 import {
@@ -13,7 +12,6 @@ import {
   biomeAt,
   heightAt,
   locateOnSpiral,
-  pathXZ,
   pathHeight,
   besidePath,
   outwardAt,
@@ -624,6 +622,14 @@ export class TinyRjCitySystem implements WorldEffect {
   private movingCarsShadowMesh!: THREE.InstancedMesh;
   private spiralVehicles: SpiralVehicle[] = [];
   private floraBuilt = false;
+  private bldgMat: THREE.Material | null = null;
+  // Reusable scratch objects to eliminate per-frame GC allocations in update()
+  private readonly _carMat = new THREE.Matrix4();
+  private readonly _carPos = new THREE.Vector3();
+  private readonly _carQuat = new THREE.Quaternion();
+  private readonly _carScl = new THREE.Vector3(0.88, 0.88, 0.88);
+  private readonly _shadowScl = new THREE.Vector3(1, 1, 1);
+  private readonly _up = new THREE.Vector3(0, 1, 0);
 
   constructor(shared?: DioramaSharedUniforms) {
     this.shared = shared ?? {
@@ -635,6 +641,15 @@ export class TinyRjCitySystem implements WorldEffect {
     this.object.name = 'TinyRjCitySystem';
     this.buildFullBleedOceanAndCoastalPromenade();
     this.buildTwelveBiomeIslandArchitecture();
+  }
+
+  /** Attach a shared terrazzo/brick texture owned and disposed by WorldScene. */
+  public setTerrazzoTexture(tex: THREE.Texture) {
+    const u = this.bldgMat?.userData?.uniforms;
+    if (u?.uTerrazzoTex) {
+      u.uTerrazzoTex.value = tex;
+      u.uHasTerrazzo.value = 1.0;
+    }
   }
 
   /** Populates biome flora, trees & road vehicles AFTER WorldScene finishes registering landmarks & fields. */
@@ -1099,17 +1114,7 @@ export class TinyRjCitySystem implements WorldEffect {
     bldgGeo.computeBoundingSphere();
 
     const bldgMat = createDioramaBuildingMaterial(this.shared);
-    const terrazzoLoader = new THREE.TextureLoader();
-    terrazzoLoader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      tex.wrapS = THREE.RepeatWrapping;
-      tex.wrapT = THREE.RepeatWrapping;
-      const u = bldgMat.userData?.uniforms;
-      if (u?.uTerrazzoTex) {
-        u.uTerrazzoTex.value = tex;
-        u.uHasTerrazzo.value = 1.0;
-      }
-    });
+    this.bldgMat = bldgMat;
     const bldgMesh = new THREE.Mesh(bldgGeo, bldgMat);
     bldgMesh.castShadow = true;
     bldgMesh.receiveShadow = true;
@@ -1322,11 +1327,12 @@ export class TinyRjCitySystem implements WorldEffect {
 
   update(dt: number, _time: number) {
     if (!this.movingCarsMesh) return;
-    const m = new THREE.Matrix4();
-    const pos = new THREE.Vector3();
-    const quat = new THREE.Quaternion();
-    const scl = new THREE.Vector3(0.88, 0.88, 0.88);
-    const up = new THREE.Vector3(0, 1, 0);
+    const m = this._carMat;
+    const pos = this._carPos;
+    const quat = this._carQuat;
+    const scl = this._carScl;
+    const shadowScl = this._shadowScl;
+    const up = this._up;
 
     for (let i = 0; i < this.spiralVehicles.length; i++) {
       const v = this.spiralVehicles[i];
@@ -1346,7 +1352,7 @@ export class TinyRjCitySystem implements WorldEffect {
       this.movingCarsMesh.setMatrixAt(i, m);
 
       pos.set(p.x - 0.04, y + 0.015, p.z + 0.03);
-      m.compose(pos, quat, new THREE.Vector3(1, 1, 1));
+      m.compose(pos, quat, shadowScl);
       this.movingCarsShadowMesh.setMatrixAt(i, m);
     }
     this.movingCarsMesh.instanceMatrix.needsUpdate = true;

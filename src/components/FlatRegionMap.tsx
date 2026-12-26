@@ -26,6 +26,8 @@ import { TinyRjAtlasOverlay } from './map/TinyRjAtlasOverlay';
 import { sounds } from '../utils/sound';
 import { progressionService } from '../progression/progressionService';
 import { engagementService } from '../progression/engagementService';
+import { countClaimableAchievements, getPlayerGreeting } from '../progression/achievementsService';
+import { storageService } from '../services/storageService';
 import { adManager } from '../services/adManager';
 import {
   isRegionUnlocked,
@@ -326,6 +328,8 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
   const [localToast, setLocalToast] = useState<string | null>(null);
   const [levelProgress, setLevelProgress] = useState(() => progressionService.getProgress());
   const [hasPassportUnread, setHasPassportUnread] = useState(() => progressionService.getState().passportUnread ?? false);
+  const [playerName, setPlayerName] = useState(() => storageService.getPlayerName());
+  const [claimableAch, setClaimableAch] = useState(() => countClaimableAchievements());
   const [isIntroModalOpen, setIsIntroModalOpen] = useState(() => !progressionService.isIntroSeen());
   const [activeDecorLore, setActiveDecorLore] = useState<MapDecor | null>(null);
 
@@ -333,10 +337,12 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
     const unsubProg = progressionService.subscribe(() => {
       setLevelProgress(progressionService.getProgress());
       setHasPassportUnread(progressionService.getState().passportUnread ?? false);
+      setClaimableAch(countClaimableAchievements());
     });
     const unsubEng = engagementService.subscribe((next) => {
       setEngState(next);
       setPendingBadges(engagementService.getPendingBadgeCount());
+      setClaimableAch(countClaimableAchievements());
     });
     return () => {
       unsubProg();
@@ -698,12 +704,13 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
     setIsPassportOpen(true);
   }, []);
 
-  const handleIntroStart = useCallback(() => {
+  const handleIntroStart = useCallback((savedName?: string) => {
     progressionService.markIntroSeen();
+    if (savedName !== undefined) setPlayerName(savedName);
     setIsIntroModalOpen(false);
     const cradle = REGION_MAP_LAYOUT.find((r) => r.id === 'region_africa_cradle');
     if (cradle) {
-      setCamera((prev) =>
+      setCamera(() =>
         clampCamera(cradle.x, cradle.y, Math.max(1.1, minZoom * 1.4), containerSize.width, containerSize.height)
       );
     }
@@ -818,7 +825,7 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
       <div className="hidden md:flex absolute top-4 left-1/2 -translate-x-1/2 pointer-events-none z-20 items-center gap-2.5 px-4 py-1.5 rounded-full cw-journal-card mt-[env(safe-area-inset-top,0px)]">
         <Compass className="w-4 h-4 text-[#B84020] dark:text-[#E2A053] shrink-0" />
         <span className="text-[15px] font-bold tracking-tight text-[#1E140C] dark:text-[#F2E9DC] font-serif">
-          CrossWorld
+          {playerName ? getPlayerGreeting(playerName) : 'CrossWorld'}
         </span>
         <span className="text-[#8A6D4E] dark:text-[#5C4D3C]">•</span>
         <span className="text-xs text-[#4A3524] dark:text-[#B8A99A] font-serif italic">
@@ -837,15 +844,15 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
           src={assetUrl('atlas/atlas_light.jpg')}
           alt="Atlas Map Light"
           loading="eager"
-          decoding="sync"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none dark:hidden"
           draggable={false}
         />
         <img
           src={assetUrl('atlas/atlas_dark.jpg')}
           alt="Atlas Map Dark"
-          loading="eager"
-          decoding="sync"
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 w-full h-full object-cover pointer-events-none select-none hidden dark:block"
           draggable={false}
         />
@@ -1126,7 +1133,7 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
         >
           <LevelBadge
             progress={levelProgress}
-            hasUnread={hasPassportUnread}
+            hasUnread={hasPassportUnread || claimableAch > 0}
             onClick={handleOpenPassport}
           />
         </aside>
@@ -1251,7 +1258,13 @@ export const FlatRegionMap: React.FC<FlatRegionMapProps> = ({
 
       {/* Passport Sheet Modal */}
       {isPassportOpen && (
-        <PassportSheet onClose={() => setIsPassportOpen(false)} />
+        <PassportSheet
+          onClose={() => {
+            setIsPassportOpen(false);
+            setClaimableAch(countClaimableAchievements());
+          }}
+          onNameChange={(name) => setPlayerName(name)}
+        />
       )}
 
       {/* Daily Expedition Hub Sheet */}

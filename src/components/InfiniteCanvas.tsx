@@ -9,7 +9,6 @@ import {
   clampCameraToBounds,
   calculateKineticVelocityDecay,
   calculateArcZoom,
-  calculateFogShroud,
   createFogDissipationParticles,
   FogDissipationParticle,
 } from './MinimapRadar';

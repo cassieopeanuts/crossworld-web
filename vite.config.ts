@@ -14,6 +14,8 @@ function pruneUnusedAssets(): Plugin {
         path.join(distDir, 'assets', 'iso_rooftop_terrazzo.jpg'),
         path.join(distDir, 'assets', 'miniature_plaster_grain.jpg'),
         path.join(distDir, 'assets', 'tabletop_walnut_brass.jpg'),
+        path.join(distDir, 'assets', 'audio', 'foley_footstep_step.wav'),
+        path.join(distDir, 'assets', 'audio', 'combat_hit_impact.wav'),
       ];
       for (const target of unused) {
         if (fs.existsSync(target)) {

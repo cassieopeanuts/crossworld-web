@@ -4,7 +4,7 @@
  * rendered directly over the 2D Atlas coastlines.
  */
 import React, { useEffect, useRef } from 'react';
-import { SURF, wave, pOf, peakOf, breakAt, onBeach, surfClock, type SurfWave } from '../../world/tinyrjSurf';
+import { SURF, wave, pOf, surfClock, type SurfWave } from '../../world/tinyrjSurf';
 
 interface AtlasBeach {
   i: number;

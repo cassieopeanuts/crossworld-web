@@ -80,6 +80,8 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
 }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const miniCanvasRef = useRef<HTMLCanvasElement | null>(null);
+  const miniBgCanvasRef = useRef<HTMLCanvasElement | null>(null);
+  const miniLastStateRef = useRef<{ x: number; z: number; s: number } | null>(null);
   const sceneRef = useRef<WorldScene | null>(null);
   const markersContainerRef = useRef<HTMLDivElement | null>(null);
   const markerRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -217,90 +219,111 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
           }
         }
 
-        // 2. Update Minimap Canvas
+        // 2. Update Minimap Canvas (cached static background + dirty check)
         const mc = miniCanvasRef.current;
         const ctx = mc?.getContext('2d');
         if (mc && ctx) {
           const w = mc.width;
           const h = mc.height;
-          ctx.clearRect(0, 0, w, h);
+          const ps = sc.getPlayerS();
+          const last = miniLastStateRef.current;
+          const moved =
+            !last ||
+            Math.abs(last.x - vp.x) > 0.08 ||
+            Math.abs(last.z - vp.z) > 0.08 ||
+            Math.abs(last.s - ps) > 0.0005;
 
-          ctx.fillStyle = '#143848';
-          ctx.fillRect(0, 0, w, h);
+          if (moved) {
+            miniLastStateRef.current = { x: vp.x, z: vp.z, s: ps };
+            let bg = miniBgCanvasRef.current;
+            if (!bg || bg.width !== w || bg.height !== h) {
+              bg = document.createElement('canvas');
+              bg.width = w;
+              bg.height = h;
+              const bctx = bg.getContext('2d');
+              if (bctx) {
+                bctx.fillStyle = '#143848';
+                bctx.fillRect(0, 0, w, h);
 
-          const icx = w * 0.5;
-          const icy = h * 0.5;
-          const rx = w * 0.36;
-          const ry = h * 0.4;
+                const icx = w * 0.5;
+                const icy = h * 0.5;
+                const rx = w * 0.36;
+                const ry = h * 0.4;
 
-          ctx.fillStyle = '#246C74';
-          ctx.beginPath();
-          ctx.ellipse(icx, icy, rx * 1.12, ry * 1.12, 0, 0, Math.PI * 2);
-          ctx.fill();
+                bctx.fillStyle = '#246C74';
+                bctx.beginPath();
+                bctx.ellipse(icx, icy, rx * 1.12, ry * 1.12, 0, 0, Math.PI * 2);
+                bctx.fill();
 
-          ctx.fillStyle = '#E6C278';
-          ctx.beginPath();
-          ctx.ellipse(icx, icy, rx, ry, 0, 0, Math.PI * 2);
-          ctx.fill();
+                bctx.fillStyle = '#E6C278';
+                bctx.beginPath();
+                bctx.ellipse(icx, icy, rx, ry, 0, 0, Math.PI * 2);
+                bctx.fill();
 
-          for (let b = 0; b < 12; b++) {
-            const a0 = (b / 12) * Math.PI * 2;
-            const a1 = ((b + 1) / 12) * Math.PI * 2;
-            ctx.fillStyle = miniColors[b];
+                for (let b = 0; b < 12; b++) {
+                  const a0 = (b / 12) * Math.PI * 2;
+                  const a1 = ((b + 1) / 12) * Math.PI * 2;
+                  bctx.fillStyle = miniColors[b];
+                  bctx.beginPath();
+                  bctx.moveTo(icx, icy);
+                  bctx.arc(icx, icy, Math.min(rx, ry) * 0.92, a0, a1);
+                  bctx.closePath();
+                  bctx.fill();
+                }
+
+                bctx.fillStyle = '#EAF4FC';
+                bctx.beginPath();
+                bctx.arc(icx, icy, Math.min(rx, ry) * 0.24, 0, Math.PI * 2);
+                bctx.fill();
+
+                // Spiral road overlay on minimap
+                bctx.strokeStyle = 'rgba(255, 232, 184, 0.48)';
+                bctx.lineWidth = 1.1;
+                bctx.beginPath();
+                for (let k = 0; k <= 48; k++) {
+                  const p = pathXZ(k / 48);
+                  const sx = ((p.x + 38) / 76) * w;
+                  const sy = ((p.z + 38) / 76) * h;
+                  if (k === 0) bctx.moveTo(sx, sy);
+                  else bctx.lineTo(sx, sy);
+                }
+                bctx.stroke();
+              }
+              miniBgCanvasRef.current = bg;
+            }
+
+            ctx.drawImage(bg, 0, 0);
+
+            // Player's current journey banner position on minimap
+            const pp = pathXZ(ps);
+            const ppx = Math.max(4, Math.min(w - 4, ((pp.x + 38) / 76) * w));
+            const ppy = Math.max(4, Math.min(h - 4, ((pp.z + 38) / 76) * h));
+            ctx.fillStyle = '#1C1E24';
             ctx.beginPath();
-            ctx.moveTo(icx, icy);
-            ctx.arc(icx, icy, Math.min(rx, ry) * 0.92, a0, a1);
-            ctx.closePath();
+            ctx.arc(ppx, ppy, 3.6, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.fillStyle = '#FFD166';
+            ctx.beginPath();
+            ctx.arc(ppx, ppy, 2.4, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Live camera viewport terracotta ring (#D86B43)
+            const normX = Math.max(0.12, Math.min(0.88, (vp.x + 38) / 76));
+            const normZ = Math.max(0.12, Math.min(0.88, (vp.z + 38) / 76));
+            const cx = normX * w;
+            const cy = normZ * h;
+
+            ctx.strokeStyle = '#D86B43';
+            ctx.lineWidth = 2.0;
+            ctx.beginPath();
+            ctx.arc(cx, cy, 8.5, 0, Math.PI * 2);
+            ctx.stroke();
+
+            ctx.fillStyle = '#D86B43';
+            ctx.beginPath();
+            ctx.arc(cx, cy, 2.2, 0, Math.PI * 2);
             ctx.fill();
           }
-
-          ctx.fillStyle = '#EAF4FC';
-          ctx.beginPath();
-          ctx.arc(icx, icy, Math.min(rx, ry) * 0.24, 0, Math.PI * 2);
-          ctx.fill();
-
-          // Spiral road overlay on minimap
-          ctx.strokeStyle = 'rgba(255, 232, 184, 0.48)';
-          ctx.lineWidth = 1.1;
-          ctx.beginPath();
-          for (let k = 0; k <= 48; k++) {
-            const p = pathXZ(k / 48);
-            const sx = ((p.x + 38) / 76) * w;
-            const sy = ((p.z + 38) / 76) * h;
-            if (k === 0) ctx.moveTo(sx, sy);
-            else ctx.lineTo(sx, sy);
-          }
-          ctx.stroke();
-
-          // Player's current journey banner position on minimap
-          const pp = pathXZ(sc.getPlayerS());
-          const ppx = Math.max(4, Math.min(w - 4, ((pp.x + 38) / 76) * w));
-          const ppy = Math.max(4, Math.min(h - 4, ((pp.z + 38) / 76) * h));
-          ctx.fillStyle = '#1C1E24';
-          ctx.beginPath();
-          ctx.arc(ppx, ppy, 3.6, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.fillStyle = '#FFD166';
-          ctx.beginPath();
-          ctx.arc(ppx, ppy, 2.4, 0, Math.PI * 2);
-          ctx.fill();
-
-          // Live camera viewport terracotta ring (#D86B43)
-          const normX = Math.max(0.12, Math.min(0.88, (vp.x + 38) / 76));
-          const normZ = Math.max(0.12, Math.min(0.88, (vp.z + 38) / 76));
-          const cx = normX * w;
-          const cy = normZ * h;
-
-          ctx.strokeStyle = '#D86B43';
-          ctx.lineWidth = 2.0;
-          ctx.beginPath();
-          ctx.arc(cx, cy, 8.5, 0, Math.PI * 2);
-          ctx.stroke();
-
-          ctx.fillStyle = '#D86B43';
-          ctx.beginPath();
-          ctx.arc(cx, cy, 2.2, 0, Math.PI * 2);
-          ctx.fill();
         }
       }
       raf = requestAnimationFrame(drawFrame);
@@ -313,16 +336,25 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
     const unsubProg = progressionService.subscribe(() => {
       setLevelProgress(progressionService.getProgress());
       setHasPassportUnread(progressionService.getState().passportUnread ?? false);
+      setClaimableAch(countClaimableAchievements());
     });
     const unsubEng = engagementService.subscribe((next) => {
       setEngState(next);
       setPendingBadges(engagementService.getPendingBadgeCount());
+      setClaimableAch(countClaimableAchievements());
     });
     return () => {
       unsubProg();
       unsubEng();
     };
   }, []);
+
+  useEffect(() => {
+    if (active) {
+      setClaimableAch(countClaimableAchievements());
+      setPlayerName(storageService.getPlayerName());
+    }
+  }, [active]);
 
   // Progress snapshot for the scene
   const progress: WorldProgress = useMemo(() => {
@@ -509,7 +541,7 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
 
   // Full keyboard navigation & diorama shortcuts
   useEffect(() => {
-    if (!active || isPassportOpen || isIntroOpen) return;
+    if (!active || isPassportOpen || isIntroOpen || isDailyHubOpen) return;
     const onKey = (e: KeyboardEvent) => {
       if (
         e.target instanceof HTMLInputElement ||
@@ -554,7 +586,7 @@ export const WorldMap3D: React.FC<WorldMap3DProps> = ({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [active, isPassportOpen, isIntroOpen, goBiome, handlePlay, toggleTiltShift, cyclePixelMode]);
+  }, [active, isPassportOpen, isIntroOpen, isDailyHubOpen, goBiome, handlePlay, toggleTiltShift, cyclePixelMode]);
 
   const handleMiniClick = (e: React.MouseEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();

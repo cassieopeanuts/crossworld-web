@@ -144,10 +144,8 @@ export interface BiomeDef {
 const MAJOR_PENT = [0, 2, 4, 7, 9];
 const MINOR_PENT = [0, 3, 5, 7, 10];
 const LYDIAN = [0, 2, 4, 6, 7, 9, 11];
-const HIJAZ = [0, 1, 4, 5, 7, 8, 10];
 const MIXOLYDIAN = [0, 2, 4, 5, 7, 9, 10];
 const IONIAN = [0, 2, 4, 5, 7, 9, 11];
-const AEOLIAN = [0, 2, 3, 5, 7, 8, 10];
 const LYDIAN_PENT = [0, 4, 6, 7, 11];
 
 export const BIOMES: BiomeDef[] = [

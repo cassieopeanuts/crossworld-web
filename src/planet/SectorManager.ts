@@ -1,5 +1,5 @@
 import { assetUrl } from '../utils/assetUrl';
-import { PlanetManifest, PlanetSector, SectorChunkData, PlanetFace, RegionCrosswordChunk } from './types';
+import { PlanetManifest, PlanetSector, SectorChunkData, RegionCrosswordChunk } from './types';
 import { CONTINENTAL_REGIONS, ContinentalRegion } from './regionsData';
 
 const PLANET_STORAGE_KEY = 'crossworld_planet_state_v1';
@@ -189,7 +189,7 @@ export class SectorManager {
     return chunk;
   }
 
-  private synthesizeSectorChunk(sectorId: string, difficulty: number): SectorChunkData {
+  private synthesizeSectorChunk(sectorId: string, _difficulty: number): SectorChunkData {
     // Deterministic organic words for this sector
     const words = [
       { id: `${sectorId}_w1`, answer: 'СФЕРА', clue: 'Геометрическое тело, поверхность которого равноудалена от центра.', startX: 0, startY: 0, direction: 'H' as const, category: 'science' },

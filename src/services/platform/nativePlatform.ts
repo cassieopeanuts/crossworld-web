@@ -7,7 +7,7 @@ import {
 } from './types';
 import { Preferences } from '@capacitor/preferences';
 import { Haptics, ImpactStyle, NotificationType } from '@capacitor/haptics';
-import { getRewardedAdUnitId, getInterstitialAdUnitId } from '../../config/adsConfig';
+import { getRewardedAdUnitId } from '../../config/adsConfig';
 
 declare global {
   interface Window {
@@ -62,7 +62,6 @@ export class NativePlatform implements IPlatformService {
   public readonly isSupported: boolean = true;
   private user: UserProfile | null = null;
   private rewardedAdUnitId: string = getRewardedAdUnitId();
-  private interstitialAdUnitId: string = getInterstitialAdUnitId();
 
   private get capacitor(): any {
     if (typeof window !== 'undefined' && window.Capacitor) {
@@ -78,7 +77,6 @@ export class NativePlatform implements IPlatformService {
       avatarUrl: undefined,
     };
     this.rewardedAdUnitId = getRewardedAdUnitId();
-    this.interstitialAdUnitId = getInterstitialAdUnitId();
 
     // Warm up Yandex Rewarded Video cache non-blockingly on startup (interstitials disabled)
     this.preloadRewardedAd().catch(() => {});

@@ -128,77 +128,6 @@ function biomeOfS(s: number): number {
 // Procedural textures
 // ---------------------------------------------------------------------------
 
-function makeGrainTexture(): THREE.Texture {
-  // Fine, tileable speckle (soil grain). Kept subtle so it never forms visible patterns.
-  const size = 64;
-  const raw = new Float32Array(size * size);
-  const rnd = mulberry32(77);
-  for (let i = 0; i < raw.length; i++) raw[i] = rnd();
-  const data = new Uint8Array(size * size * 4);
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      let s = 0;
-      for (let dy = -1; dy <= 1; dy++)
-        for (let dx = -1; dx <= 1; dx++) s += raw[((y + dy + size) % size) * size + ((x + dx + size) % size)] * (dx === 0 && dy === 0 ? 4 : 1);
-      const v = s / 12;
-      const c = Math.round(232 + (v - 0.5) * 46);
-      const i = (y * size + x) * 4;
-      data[i] = c;
-      data[i + 1] = c;
-      data[i + 2] = c;
-      data[i + 3] = 255;
-    }
-  }
-  const tex = new THREE.DataTexture(data, size, size);
-  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
-  tex.colorSpace = THREE.SRGBColorSpace;
-  tex.magFilter = THREE.LinearFilter;
-  tex.minFilter = THREE.LinearMipmapLinearFilter;
-  tex.generateMipmaps = true;
-  tex.needsUpdate = true;
-  return tex;
-}
-
-function makeWaterNormal(): THREE.Texture {
-  const size = 128;
-  const n = new Simplex2(5);
-  const hgt = new Float32Array(size * size);
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      const ax = (x / size) * Math.PI * 2;
-      const ay = (y / size) * Math.PI * 2;
-      hgt[y * size + x] =
-        n.noise(Math.cos(ax) * 1.5, Math.sin(ax) * 1.5 + Math.cos(ay) * 1.5) * 0.6 +
-        n.noise(Math.sin(ay) * 4 + 7, Math.cos(ax) * 4 + Math.sin(ax) * 4) * 0.4;
-    }
-  }
-  const data = new Uint8Array(size * size * 4);
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      const l = hgt[y * size + ((x - 1 + size) % size)];
-      const r = hgt[y * size + ((x + 1) % size)];
-      const u = hgt[((y - 1 + size) % size) * size + x];
-      const d = hgt[((y + 1) % size) * size + x];
-      const nx = (l - r) * 2.2;
-      const ny = (u - d) * 2.2;
-      const nz = 1;
-      const len = Math.hypot(nx, ny, nz);
-      const i = (y * size + x) * 4;
-      data[i] = ((nx / len) * 0.5 + 0.5) * 255;
-      data[i + 1] = ((ny / len) * 0.5 + 0.5) * 255;
-      data[i + 2] = ((nz / len) * 0.5 + 0.5) * 255;
-      data[i + 3] = 255;
-    }
-  }
-  const tex = new THREE.DataTexture(data, size, size);
-  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
-  tex.generateMipmaps = true;
-  tex.minFilter = THREE.LinearMipmapLinearFilter;
-  tex.magFilter = THREE.LinearFilter;
-  tex.needsUpdate = true;
-  return tex;
-}
-
 function makeCanvasTexture(size: number, draw: (ctx: CanvasRenderingContext2D, s: number) => void): THREE.Texture {
   const c = document.createElement('canvas');
   c.width = c.height = size;
@@ -231,21 +160,6 @@ const cloudTex = () =>
       g.addColorStop(1, 'rgba(255,255,255,0)');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, s, s);
-    }
-  });
-
-const woodTex = () =>
-  makeCanvasTexture(256, (ctx, s) => {
-    ctx.fillStyle = '#4A2E1C';
-    ctx.fillRect(0, 0, s, s);
-    const n = new Simplex2(9);
-    for (let y = 0; y < s; y++) {
-      for (let x = 0; x < s; x += 2) {
-        const v = Math.sin((y + n.noise(x * 0.01, y * 0.04) * 26) * 0.32) * 0.5 + 0.5;
-        const a = 0.12 + v * 0.18;
-        ctx.fillStyle = `rgba(${v > 0.8 ? 30 : 92}, ${v > 0.8 ? 18 : 60}, ${v > 0.8 ? 10 : 36}, ${a})`;
-        ctx.fillRect(x, y, 2, 1);
-      }
     }
   });
 
@@ -322,8 +236,10 @@ export class WorldScene {
     uSunColor: { value: new THREE.Color('#FFE6C0') },
   };
   private terrain!: THREE.Mesh;
-  private waterMat!: THREE.MeshPhysicalMaterial;
   private waterNormal!: THREE.Texture;
+  private isDisposed = false;
+  private readonly textureLoader = new THREE.TextureLoader();
+  private readonly sharedTextureCache = new Map<string, { tex?: THREE.Texture; callbacks: Array<(t: THREE.Texture) => void> }>();
   private props: PropBatch[] = [];
   private stoneGlow!: THREE.InstancedMesh;
   private stoneHalo!: THREE.Points;
@@ -749,26 +665,19 @@ export class WorldScene {
     geo.setAttribute('aPathInfo', new THREE.BufferAttribute(pathInfo, 3));
 
     const mat = createDioramaTerrainMaterial(this.shared);
-    const loader = new THREE.TextureLoader();
-    loader.load(assetUrl('assets/iso_golden_beach_sand.jpg'), (tex) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    this.loadSharedTexture('assets/iso_golden_beach_sand.jpg', (tex) => {
       const u = mat.userData?.uniforms;
       if (u?.uSandTex) {
         u.uSandTex.value = tex;
         u.uHasSand.value = 1.0;
       }
-      this.disposables.push(tex);
     });
-    loader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    this.loadSharedTexture('assets/iso_urban_plaza_brick.jpg', (tex) => {
       const u = mat.userData?.uniforms;
       if (u?.uPlazaTex) {
         u.uPlazaTex.value = tex;
         u.uHasPlaza.value = 1.0;
       }
-      this.disposables.push(tex);
     });
 
     this.terrain = new THREE.Mesh(geo, mat);
@@ -865,10 +774,38 @@ export class WorldScene {
     return best;
   }
 
+  private loadSharedTexture(relPath: string, onLoad: (tex: THREE.Texture) => void) {
+    const existing = this.sharedTextureCache.get(relPath);
+    if (existing) {
+      if (existing.tex) onLoad(existing.tex);
+      else existing.callbacks.push(onLoad);
+      return;
+    }
+    const entry: { tex?: THREE.Texture; callbacks: Array<(t: THREE.Texture) => void> } = {
+      callbacks: [onLoad],
+    };
+    this.sharedTextureCache.set(relPath, entry);
+    this.textureLoader.load(assetUrl(relPath), (tex) => {
+      if (this.isDisposed) {
+        tex.dispose();
+        return;
+      }
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+      entry.tex = tex;
+      this.disposables.push(tex);
+      for (const cb of entry.callbacks) cb(tex);
+      entry.callbacks.length = 0;
+    });
+  }
+
   private buildDiorama() {
     // Full-Bleed Orthographic Isometric Metropolis, Coastal Boulevard, Copacabana Wave-Mosaic Promenade,
     // Golden Sand Beach, Multi-Story Facade Towers, Rooftop Pools, Parked/Moving Cars & Street Trees
     this.citySystem = new TinyRjCitySystem(this.shared);
+    this.loadSharedTexture('assets/iso_urban_plaza_brick.jpg', (tex) => {
+      this.citySystem.setTerrazzoTexture(tex);
+    });
     this.scene.add(this.citySystem.object);
     this.effects.push(this.citySystem);
   }
@@ -969,26 +906,19 @@ export class WorldScene {
     geo.computeVertexNormals();
 
     const mat = createDioramaRoadMaterial(this.shared);
-    const loader = new THREE.TextureLoader();
-    loader.load(assetUrl('assets/iso_copacabana_paving.jpg'), (tex) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    this.loadSharedTexture('assets/iso_copacabana_paving.jpg', (tex) => {
       const u = mat.userData?.uniforms;
       if (u?.uMosaicTex) {
         u.uMosaicTex.value = tex;
         u.uHasMosaic.value = 1.0;
       }
-      this.disposables.push(tex);
     });
-    loader.load(assetUrl('assets/iso_urban_plaza_brick.jpg'), (tex) => {
-      tex.colorSpace = THREE.SRGBColorSpace;
-      tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    this.loadSharedTexture('assets/iso_urban_plaza_brick.jpg', (tex) => {
       const u = mat.userData?.uniforms;
       if (u?.uBrickTex) {
         u.uBrickTex.value = tex;
         u.uHasBrick.value = 1.0;
       }
-      this.disposables.push(tex);
     });
 
     const mesh = new THREE.Mesh(geo, mat);
@@ -1685,7 +1615,6 @@ export class WorldScene {
     const pos = new THREE.Vector3();
     const scl = new THREE.Vector3();
     const up = new THREE.Vector3(0, 1, 0);
-    const locks = this.shared.uLocks.value;
     // Only animate creatures reasonably close to the camera target (cheap LOD)
     const cx = this.cameraTarget.x;
     const cz = this.cameraTarget.z;
@@ -1693,7 +1622,6 @@ export class WorldScene {
     for (const w of this.walkers) {
       let dirty = false;
       w.items.forEach((it, i) => {
-        const vis = 1 - (locks[it.biome] ?? 0);
         const far = (it.cx - cx) ** 2 + (it.cz - cz) ** 2 > near2;
         if (far && w.mesh.userData.init) return;
         // Grazers pause now and then
@@ -2728,12 +2656,11 @@ export class WorldScene {
     this.cameraTarget.set(this.camX, camY, this.camZ);
 
     // Fixed orthographic isometric offset vector: azimuth = -20.8°, elevation = 38°
-    const camPos = new THREE.Vector3(
+    this.camera.position.set(
       this.cameraTarget.x - 25.8,
       this.cameraTarget.y + 56.5,
       this.cameraTarget.z + 67.5
     );
-    this.camera.position.copy(camPos);
     this.camera.lookAt(this.cameraTarget);
     this.shared.uZoom.value = this.zoom;
 
@@ -2867,8 +2794,10 @@ export class WorldScene {
   }
 
   dispose() {
+    this.isDisposed = true;
     this.active = false;
     cancelAnimationFrame(this.raf);
+    this.sharedTextureCache.clear();
     this.resizeObserver?.disconnect();
     const c = this.canvas;
     c.removeEventListener('pointerdown', this.onPointerDown);

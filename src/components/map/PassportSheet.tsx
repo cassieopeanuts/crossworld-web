@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import {
   X,
   Feather,
@@ -28,6 +28,7 @@ import {
 } from '../../progression/achievementsService';
 import { INK_PRESETS, InkPreset, LevelProgress } from '../../progression/types';
 import { storageService } from '../../services/storageService';
+import { energyService } from '../../progression/energyService';
 import { hintService } from '../../progression/hintService';
 import { sounds } from '../../utils/sound';
 import { platform } from '../../services/platform';
@@ -51,6 +52,17 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
   const [stats, setStats] = useState(() => collectPlayerStats());
   const [achievements, setAchievements] = useState(() => getAchievementStatuses());
   const [claimToast, setClaimToast] = useState<string | null>(null);
+  const editingNameRef = useRef(editingName);
+  editingNameRef.current = editingName;
+  const closeTimerRef = useRef<number | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current !== null) window.clearTimeout(closeTimerRef.current);
+      if (toastTimerRef.current !== null) window.clearTimeout(toastTimerRef.current);
+    };
+  }, []);
 
   const refreshStatsAndAchievements = useCallback(() => {
     const nextStats = collectPlayerStats();
@@ -61,7 +73,8 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
   const requestClose = useCallback(() => {
     if (closing) return;
     setClosing(true);
-    window.setTimeout(onClose, EXIT_MS);
+    if (closeTimerRef.current !== null) window.clearTimeout(closeTimerRef.current);
+    closeTimerRef.current = window.setTimeout(onClose, EXIT_MS);
   }, [closing, onClose]);
 
   useEffect(() => {
@@ -75,7 +88,7 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
     });
 
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && !editingName) requestClose();
+      if (e.key === 'Escape' && !editingNameRef.current) requestClose();
     };
     window.addEventListener('keydown', onKey);
 
@@ -84,7 +97,7 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
       unsubHint();
       window.removeEventListener('keydown', onKey);
     };
-  }, [requestClose, refreshStatsAndAchievements, editingName]);
+  }, [requestClose, refreshStatsAndAchievements]);
 
   const nextReward = getCozyLevelReward(progress.level + 1);
 
@@ -102,6 +115,7 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
   };
 
   const handleClaim = (id: string, title: string) => {
+    const energyBefore = energyService.getSnapshot();
     const reward = claimAchievement(id);
     if (!reward) return;
     try {
@@ -109,8 +123,15 @@ export const PassportSheet: React.FC<PassportSheetProps> = ({ onClose, onNameCha
       platform.hapticFeedback?.('success');
     } catch {}
     refreshStatsAndAchievements();
-    setClaimToast(`${title}: ${formatAchievementReward(reward)}`);
-    window.setTimeout(() => setClaimToast(null), 2600);
+    const energyCapped =
+      Boolean(reward.energy) && energyBefore.current >= energyBefore.max;
+    setClaimToast(
+      energyCapped
+        ? `${title}: ${formatAchievementReward(reward)} (энергия уже полна)`
+        : `${title}: ${formatAchievementReward(reward)}`
+    );
+    if (toastTimerRef.current !== null) window.clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = window.setTimeout(() => setClaimToast(null), 2600);
   };
 
   const claimableCount = achievements.filter((a) => a.claimable).length;

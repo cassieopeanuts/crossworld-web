@@ -1,5 +1,3 @@
-import { WordTier } from '../types';
-
 export interface InkPreset {
   id: string;
   name: string;

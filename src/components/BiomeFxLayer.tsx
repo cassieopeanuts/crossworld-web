@@ -5,7 +5,7 @@
  *  • A signature burst when a word is solved (birds, mosaic wave, ink ensō, aurora, frost…).
  * Pointer-events: none — never interferes with solving. Honors prefers-reduced-motion.
  */
-import React, { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
+import { forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import type { BiomeDef, AmbientParticle, SolveBurst } from '../world/biomes';
 
 export interface BiomeFxHandle {

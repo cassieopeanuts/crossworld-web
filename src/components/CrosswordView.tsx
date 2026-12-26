@@ -18,10 +18,10 @@ import { sounds } from '../utils/sound';
 import { storageService } from '../services/storageService';
 import { sectorManager } from '../planet/SectorManager';
 import { themeManager } from '../themes/themeManager';
-import { ArrowLeft, Volume2, VolumeX, Loader2, Search, Flame, Zap } from 'lucide-react';
+import { ArrowLeft, Volume2, VolumeX, Flame, Zap } from 'lucide-react';
 import { LensIcon } from './LensIcon';
 import { PageCompleteModal } from './PageCompleteModal';
-import { getPageInfo, completedPageAfterSolve, buildPages, pageIndexOfWord } from '../progression/journey';
+import { getPageInfo, completedPageAfterSolve, buildPages } from '../progression/journey';
 import { pickInitialWord, pickNextSmartWord } from '../engine/wordNavigator';
 import { DesignVariant } from '../types/variant';
 import type { BiomeDef } from '../world/biomes';
@@ -280,6 +280,15 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
     return getPageInfo(regionWordIds, solvedWordIds);
   }, [regionWordIds, solvedWordIds]);
 
+  const regionPages = useMemo(() => buildPages(regionWordIds), [regionWordIds]);
+  const wordPageIndexMap = useMemo(() => {
+    const map = new Map<string, number>();
+    regionPages.forEach((pIds, pIdx) => {
+      pIds.forEach((id) => map.set(id, pIdx));
+    });
+    return map;
+  }, [regionPages]);
+
   const [isMobileViewport, setIsMobileViewport] = useState<boolean>(() => {
     if (typeof window !== 'undefined') return window.innerWidth <= 768;
     return false;
@@ -303,7 +312,28 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
   const wordsWithHintsUsedRef = useRef<Set<string>>(new Set());
   const echoRunStateRef = useRef<EchoRunState | null>(null);
   const sessionToastTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pendingTimersRef = useRef<Set<ReturnType<typeof setTimeout>>>(new Set());
   const [selectedInk, setSelectedInk] = useState(() => progressionService.getSelectedInk());
+
+  const scheduleTimeout = useCallback((fn: () => void, ms: number) => {
+    const id = setTimeout(() => {
+      pendingTimersRef.current.delete(id);
+      fn();
+    }, ms);
+    pendingTimersRef.current.add(id);
+    return id;
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (sessionToastTimerRef.current) {
+        clearTimeout(sessionToastTimerRef.current);
+        sessionToastTimerRef.current = null;
+      }
+      pendingTimersRef.current.forEach((id) => clearTimeout(id));
+      pendingTimersRef.current.clear();
+    };
+  }, [regionId]);
 
   // Subscribe to hint wallet changes
   useEffect(() => {
@@ -468,7 +498,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
           echoRunStateRef.current = null;
           setActiveWord(initialWord);
           setActiveCellIndex(findNextEditableCellIndex(engine, initialWord, {}, 0));
-          setTimeout(() => {
+          scheduleTimeout(() => {
             cameraRef.current.flyToWordVisible?.(initialWord, 1.05, 450);
           }, 80);
         }
@@ -500,10 +530,9 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
   const handleSelectWord = useCallback(
     (word: CrosswordWord, cellIndex?: number) => {
       if (!word.solved && regionWordIds.length > 0) {
-        const targetPageIdx = pageIndexOfWord(regionWordIds, word.id);
+        const targetPageIdx = wordPageIndexMap.get(word.id) ?? -1;
         if (targetPageIdx >= 1) {
-          const pages = buildPages(regionWordIds);
-          const pageIds = pages[targetPageIdx] || [];
+          const pageIds = regionPages[targetPageIdx] || [];
           const hasSolvedInPage = pageIds.some((id) => solvedWordIds.has(id));
           const { unlocked, spent, snapshot } = energyService.tryUnlockPage(
             regionId,
@@ -542,7 +571,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
       }
       cameraRef.current.flyToWordVisible?.(word);
     },
-    [engine, typedLetters, activeWord, regionId, regionWordIds, solvedWordIds, showQuickToast]
+    [engine, typedLetters, activeWord, regionId, regionWordIds, regionPages, wordPageIndexMap, solvedWordIds, showQuickToast]
   );
 
   // Solve validation handler
@@ -571,23 +600,21 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         storageService.setWordSolved(regionId, word.id);
         setSolvedCount((c) => c + 1);
 
-        setSolvedWordIds((prev) => {
-          const next = new Set(prev);
-          next.add(word.id);
-          const completedPageIdx = completedPageAfterSolve(regionWordIds, next, word.id);
-          if (completedPageIdx >= 0) {
-            progressionService.recordPageComplete();
-            const pages = buildPages(regionWordIds);
-            setPageBonusClaimed(false);
-            setTimeout(() => {
-              setCompletedPageModal({
-                pageNumber: completedPageIdx + 1,
-                totalPages: pages.length,
-              });
-            }, 550);
-          }
-          return next;
-        });
+        const nextSolved = new Set(solvedWordIds);
+        nextSolved.add(word.id);
+        setSolvedWordIds(nextSolved);
+
+        const completedPageIdx = completedPageAfterSolve(regionWordIds, nextSolved, word.id);
+        if (completedPageIdx >= 0) {
+          progressionService.recordPageComplete();
+          setPageBonusClaimed(false);
+          scheduleTimeout(() => {
+            setCompletedPageModal({
+              pageNumber: completedPageIdx + 1,
+              totalPages: regionPages.length,
+            });
+          }, 550);
+        }
 
         onWordSolved(regionId, word.id);
 
@@ -614,12 +641,9 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         } catch {}
 
         // Auto-advance to next unsolved word
-        const pages = buildPages(regionWordIds);
-        const solvedAfter = new Set(solvedWordIds);
-        solvedAfter.add(word.id);
         const unlockedIds = new Set<string>();
-        pages.forEach((pIds, pIdx) => {
-          const hasSolved = pIds.some((id) => solvedAfter.has(id));
+        regionPages.forEach((pIds, pIdx) => {
+          const hasSolved = pIds.some((id) => nextSolved.has(id));
           if (energyService.isPageUnlocked(regionId, pIdx, hasSolved)) {
             pIds.forEach((id) => unlockedIds.add(id));
           }
@@ -636,7 +660,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         }
         if (nextUnsolved) {
           visitedWordIdsRef.current.add(nextUnsolved.id);
-          setTimeout(() => {
+          scheduleTimeout(() => {
             echoRunStateRef.current = null;
             setActiveWord(nextUnsolved);
             setActiveCellIndex(findNextEditableCellIndex(engine, nextUnsolved, currentLetters, 0));
@@ -647,7 +671,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
           try {
             hintService.onRegionCompleted();
           } catch {}
-          setTimeout(() => {
+          scheduleTimeout(() => {
             const soundObj = sounds as any;
             if (typeof soundObj.playRegionComplete === 'function') {
               soundObj.playRegionComplete();
@@ -658,7 +682,7 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
         }
       }
     },
-    [engine, regionId, onWordSolved, regionWordIds]
+    [engine, regionId, onWordSolved, regionWordIds, regionPages, solvedWordIds, scheduleTimeout, showQuickToast]
   );
 
   // Input char handler
@@ -1108,16 +1132,15 @@ export const CrosswordView: React.FC<CrosswordViewProps> = ({
 
   // Build set of words inside currently unlocked pages so Next glides smoothly without hitting locks
   const getUnlockedWordIds = useCallback((): Set<string> => {
-    const pages = buildPages(regionWordIds);
     const unlockedIds = new Set<string>();
-    pages.forEach((pIds, pIdx) => {
+    regionPages.forEach((pIds, pIdx) => {
       const hasSolved = pIds.some((id) => solvedWordIds.has(id));
       if (energyService.isPageUnlocked(regionId, pIdx, hasSolved)) {
         pIds.forEach((id) => unlockedIds.add(id));
       }
     });
     return unlockedIds;
-  }, [regionId, regionWordIds, solvedWordIds]);
+  }, [regionId, regionPages, solvedWordIds]);
 
   // Prev Word: true Back through navigation history (no jarring raw-index wrap)
   const handlePrevWord = useCallback(() => {

@@ -247,6 +247,7 @@ function cloneSaveData(data: CrossWorldSaveData): CrossWorldSaveData {
 
 export class StorageService {
   private memoryData: CrossWorldSaveData = normalizeSaveData(DEFAULT_SAVE_DATA);
+  private lastRawJson: string | null = null;
   private hasWriteFailed = false;
   private isHydrating = false;
   private hydrationPromise: Promise<CrossWorldSaveData | null> | null = null;
@@ -275,8 +276,26 @@ export class StorageService {
   /**
    * Helper to check if data object has any solved words or non-default state.
    */
+  private countSolved(data: CrossWorldSaveData): number {
+    let total = 0;
+    for (const ids of Object.values(data.solvedWordsByRegion || {})) {
+      total += Array.isArray(ids) ? ids.length : 0;
+    }
+    return total;
+  }
+
   private hasProgress(data: CrossWorldSaveData): boolean {
-    return Object.keys(data.solvedWordsByRegion || {}).length > 0 || Boolean(data.hints) || Boolean(data.lastRegionId);
+    return (
+      this.countSolved(data) > 0 ||
+      Boolean(data.playerName) ||
+      Boolean(data.claimedAchievements?.length) ||
+      Boolean(data.hints) ||
+      Boolean(data.energy) ||
+      Boolean(data.unlockedPagesByRegion) ||
+      Boolean(data.lastRegionId) ||
+      Boolean(data.progression) ||
+      Boolean(data.engagement)
+    );
   }
 
   /** Fallback when localStorage is unavailable/empty: return memory copy and kick off hydration. */
@@ -303,12 +322,37 @@ export class StorageService {
           const parsed = typeof nativeData === 'string' ? JSON.parse(nativeData) : nativeData;
           if (parsed && typeof parsed === 'object') {
             const hydratedData = normalizeSaveData(parsed);
-            this.memoryData = cloneSaveData(hydratedData);
-            // Write back to localStorage so subsequent synchronous reads immediately hit localStorage
             const storage = this.getStorage();
+            let existingRaw: string | null = null;
+            try {
+              existingRaw = storage?.getItem(STORAGE_KEY) ?? null;
+            } catch {}
+
+            // Never clobber newer localStorage progress with a stale native snapshot
+            if (existingRaw) {
+              try {
+                const existing = normalizeSaveData(JSON.parse(existingRaw));
+                if (
+                  this.countSolved(existing) >= this.countSolved(hydratedData) &&
+                  this.hasProgress(existing)
+                ) {
+                  return null;
+                }
+              } catch {}
+            } else if (
+              this.hasProgress(this.memoryData) &&
+              this.countSolved(this.memoryData) >= this.countSolved(hydratedData)
+            ) {
+              return null;
+            }
+
+            const serialized = JSON.stringify(hydratedData);
+            this.memoryData = cloneSaveData(hydratedData);
+            this.lastRawJson = serialized;
+            // Write back to localStorage so subsequent synchronous reads immediately hit localStorage
             if (storage) {
               try {
-                storage.setItem(STORAGE_KEY, JSON.stringify(hydratedData));
+                storage.setItem(STORAGE_KEY, serialized);
                 this.hasWriteFailed = false;
               } catch {}
             }
@@ -358,12 +402,19 @@ export class StorageService {
 
       if (!raw) {
         // localStorage is empty (e.g. fresh start or after WebView cache clear)!
+        this.lastRawJson = null;
         return this.memoryFallback();
+      }
+
+      // Fast path: skip JSON.parse + double normalization when raw string is unchanged
+      if (raw === this.lastRawJson) {
+        return cloneSaveData(this.memoryData);
       }
 
       // Parse + migrate/fallback in one place
       const data = normalizeSaveData(JSON.parse(raw));
       this.memoryData = cloneSaveData(data);
+      this.lastRawJson = raw;
       return data;
     } catch (e) {
       console.warn('[StorageService] Failed to parse save data, using default:', e);
@@ -399,11 +450,13 @@ export class StorageService {
   public save(data: CrossWorldSaveData): boolean {
     const clean = normalizeSaveData(data);
     this.memoryData = cloneSaveData(clean);
+    const serialized = JSON.stringify(clean);
     const storage = this.getStorage();
     let localSuccess = true;
     if (storage) {
       try {
-        storage.setItem(STORAGE_KEY, JSON.stringify(clean));
+        storage.setItem(STORAGE_KEY, serialized);
+        this.lastRawJson = serialized;
         this.hasWriteFailed = false;
       } catch (e) {
         console.error('[StorageService] Failed to write localStorage:', e);

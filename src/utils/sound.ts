@@ -37,8 +37,6 @@ class SoundSystem {
     const tracks = [
       'ui_hover_spring',
       'ui_click_confirm',
-      'foley_footstep_step',
-      'combat_hit_impact',
       'action_dash_whoosh',
     ];
     for (const track of tracks) {

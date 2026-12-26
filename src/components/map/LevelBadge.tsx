@@ -9,8 +9,6 @@ export interface LevelBadgeProps {
 }
 
 const BADGE_SIZE = 44; // Minimum touch target
-const RING_R = 19.5;
-const RING_C = 2 * Math.PI * RING_R;
 
 export const LevelBadge: React.FC<LevelBadgeProps> = React.memo(({ progress, onClick, hasUnread = false }) => {
   const { level, progressPercent } = progress;
